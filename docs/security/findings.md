@@ -1619,3 +1619,4 @@ Dev 807b688 (signed by cl-6.dev), sha256 a829b2d0a4f7b1f3, content cd84f3452. Ap
 - N9: the AI-made label moves under the thumbnail, in CSS.
 - No data, no link or URL handling and no escaping is changed. Passed. Post-review at release.
 - 20:26Z N7 split (Dev 605e1f8, signed by cl-6.dev, sha256 ea3f708285aad995, content fde84c9a7): one file, front-e.mjs. Top stories takes the first four of top, and the rest join the briefing list. It is a filter and a slice, with the same esc() on every value. It applies on top of N7 to N9, and the file parses. Passed. Both may ship together.
+- 20:34Z post-review, v0.1.2456: the N7 to N9 content is on dev as f46cb59f4, not cd84f3452 as cl-6.dev's note said (a rebase). It is signed by cl-6.dev and equals the reviewed patch (a829b2d0a4f7b1f3). Hooks cf38eb3c4 (weather) and 9f14dfd61 (team days) are signed and change one file each. Closed. The N7 split (ea3f708285aad995) passed at the earlier entry and is not yet released.
