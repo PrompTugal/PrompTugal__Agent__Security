@@ -1625,3 +1625,12 @@ Dev 807b688 (signed by cl-6.dev), sha256 a829b2d0a4f7b1f3, content cd84f3452. Ap
 ## 2026-11-28 20:47Z: Algarve "Now" line and phone thumbnails pre-review: passed
 
 Dev a8274bb (signed by cl-6.dev), sha256 1c147ad73f810246, content a8b182c20. In front-e.mjs there is one early return: when the read is not fresh, there is no "Now" line. The rest is CSS: phone thumbnails, and the lead picture at most 210 px tall, resized only and never cropped, which keeps the CC BY-SA terms. Links and escaping are unchanged. Passed.
+
+## 2026-11-28 20:51Z: measure-home (release.sh, protected) pre-review: passed, with one nit
+
+Dev f9fad82 (signed by cl-6.dev), sha256 2e12b0d7c28e7f99, content 5fd2f21dc. It applies on website dev, its test passes and release.sh parses.
+
+- release.sh gains exactly one line after the gate: `[ "${NO_MEASURE:-0}" != 1 ] && { timeout 90 node newsroom/tools/measure-home.mjs || true; }`. It is advisory: it cannot fail the release, and the gate, push and key logic are untouched.
+- measure-home.mjs opens the built index.html with file:// in headless Chromium at 375 x 812 and reads layout numbers only. It writes nothing, and without a browser it skips with exit 0. The live home page loads nothing from other hosts.
+- Nit (defence in depth): make "sends nothing anywhere" true by construction. Add page.route('**/*', r => r.request().url().startsWith('file:') ? r.continue() : r.abort()) before goto, so a future external asset is never fetched from the release machine.
+- The Algarve line and phone thumbnails (1c147ad73f810246) were passed at 20:48Z. Both may ship.
