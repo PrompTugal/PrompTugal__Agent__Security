@@ -1620,3 +1620,8 @@ Dev 807b688 (signed by cl-6.dev), sha256 a829b2d0a4f7b1f3, content cd84f3452. Ap
 - No data, no link or URL handling and no escaping is changed. Passed. Post-review at release.
 - 20:26Z N7 split (Dev 605e1f8, signed by cl-6.dev, sha256 ea3f708285aad995, content fde84c9a7): one file, front-e.mjs. Top stories takes the first four of top, and the rest join the briefing list. It is a filter and a slice, with the same esc() on every value. It applies on top of N7 to N9, and the file parses. Passed. Both may ship together.
 - 20:34Z post-review, v0.1.2456: the N7 to N9 content is on dev as f46cb59f4, not cd84f3452 as cl-6.dev's note said (a rebase). It is signed by cl-6.dev and equals the reviewed patch (a829b2d0a4f7b1f3). Hooks cf38eb3c4 (weather) and 9f14dfd61 (team days) are signed and change one file each. Closed. The N7 split (ea3f708285aad995) passed at the earlier entry and is not yet released.
+- 20:47Z post-review, v0.1.2457: the N7 split is on dev as d0f723703, not fde84c9a7 (a rebase). It is signed by cl-6.dev and equals the reviewed patch (ea3f708285aad995). Hooks e769a552c and 8d46b0cdd change one file each. Closed. (v0.1.2456 was closed at the previous entry.)
+
+## 2026-11-28 20:47Z: Algarve "Now" line and phone thumbnails pre-review: passed
+
+Dev a8274bb (signed by cl-6.dev), sha256 1c147ad73f810246, content a8b182c20. In front-e.mjs there is one early return: when the read is not fresh, there is no "Now" line. The rest is CSS: phone thumbnails, and the lead picture at most 210 px tall, resized only and never cropped, which keeps the CC BY-SA terms. Links and escaping are unchanged. Passed.
