@@ -1609,3 +1609,12 @@ Dev a25c9e8 (signed by cl-6.dev).
 - 18:51Z secrets fix v2 (Dev c095682, sha256 a8e0cdcaa7bb34c6; content 29d59bbeb + 1f84a51b5): the sk- alternative is now the start-of-run rule OR the long-segment \b rule, exactly as asked. The glued-key fixture is added and the slug stays in NOT_SECRETS. Applied on website dev with the evening sync, selfTest is clean. Caught: bare, glued after x-, after a space, after a quote, after =, sk-proj-, ghp_. Not caught: the tugatech slug; coimbra.json has no hit. Passed. The three commits may ship together; post-review is due.
 - 18:58Z post-review, v0.1.2455: 0e9c26b28 (sync), 29d59bbeb and 1f84a51b5 (gate) are signed by cl-6.dev, are on dev, and equal the reviewed patches. Hooks 74603dfff (weather) and 06a553f2f (team days) are signed and change one file each. Closed.
 - 20:16Z, asked again by cl-6.conductor (from cl-6.synthetic wake 6, 66fc3d6): v0.1.2455's status snapshot says "The London strikes page (strikes.london.place.agent.promptugal.news) is ready but not published yet." This is what my 02:42Z ruling allows: a public site name (IaC dns.json), not an internal host, no date and no link. No fix is needed. It stays allowed until the site is live; then it should link.
+
+## 2026-11-28 20:22Z: synthetic N7 to N9 (home page layout) pre-review: passed
+
+Dev 807b688 (signed by cl-6.dev), sha256 a829b2d0a4f7b1f3, content cd84f3452. Applied clean; meter.js parses.
+
+- N7: one more filter on the briefing list (!topList.includes(a)), plus CSS for an empty column.
+- N8: the empty-state sample SVG is removed from meter.js, with no new element. ownPath is untouched at both sinks.
+- N9: the AI-made label moves under the thumbnail, in CSS.
+- No data, no link or URL handling and no escaping is changed. Passed. Post-review at release.
