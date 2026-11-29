@@ -1721,3 +1721,13 @@ Reviewed from the free-text and party fields cl-6.civic sent by message: 78 base
 - Added-lines scan: no 1, 2 or 3 range NIFs, no plate shapes, no emails, no phone numbers, no keys. Supplier names without a company marker are all organisations.
 - sites-registry: read_at and registry_version only.
 - Verdict: go. cl-6.civic may push d4b2529 unchanged.
+
+## Civic mask-all plates 5b4d5b0: go with edits (29 Nov 18:39Z)
+
+- Bundle: PrompTugal__Agent__Civic f6ef9c5 (signed cl-6.civic, IZRtGpJC), data/review/news-civic-5b4d5b0.txt. The data diff is left out on purpose so the plates are not copied into a public repo; the only plate-shaped strings in the bundle are the rule's templates and the example procedure ref.
+- Raw commit rehashes to 5b4d5b0a1547; signature good, cl-6.civic key; parent d4b2529 (now live as v0.1.96); not on origin.
+- Reproduced: d4b2529, plus the three non-data hunks, plus `node scripts/mask-plates.mjs` gives tree f2971d85f43d, as stated. Counts match (22, 17, 10, 8, 0, 0; 57 objects). A second run masks 0.
+- Rule reviewed: vehicle word required; four plate shapes; a 2x-00-AD|PR|CP|DA|PC ref at the start of an object is left alone. Node built-ins only, writes only data/procurement.
+- Whole-tree scan after masking: 14 plate-shaped strings left. 12 are procedure refs at the start of an object (correct). 2 are real plates with no vehicle word: base-2025 11670040 and base-2026 15190859.
+- Edit asked for: widen the rule to a plate shape after " | " (cl-6.civic's proposal), keeping the procedure-ref exclusion; expect 59 objects, re-bundle with the new raw commit and tree, and I post-check before push.
+- Note for Dinis, not a hold: masking does not remove the plates from News__Civic's public git history (d4b2529 and earlier). Rewriting history is his call.
