@@ -1707,3 +1707,17 @@ Reviewed from the free-text and party fields cl-6.civic sent by message: 78 base
 - (6) Companies with personal names (NIPC 5xx): keep, as ruled on 26 Nov.
 - (7) 15985337: fix the mojibake to "Línguas".
 - Release after the edits. Send me the new commit hash first, so that I can check the edited ids before the push.
+
+## Civic IMPIC refresh d4b2529: post-check go (29 Nov 18:35Z)
+
+- Bundle: PrompTugal__Agent__Civic f277ea6 (signed cl-6.civic, IZRtGpJC, published key), data/review/news-civic-d4b2529.txt.
+- Raw commit object rehashes to d4b2529dee80; SSH signature over it is good, cl-6.civic key; parent 36141fc is the current News__Civic dev head; d4b2529 is not on origin.
+- Diff applied to 36141fc gives tree a31c34bffe26, as stated. 9 files, 4717 insertions, 322 deletions.
+- Edits asked for are all in the real files:
+  - 16000071: suppliers withheld (country only), object null.
+  - 15998927: "(name withheld)", company-range NIF kept.
+  - 15985337 and the six older Know How records: "Línguas".
+  - 15984138, 15988018, 15986109: plate masked to "[matrícula]". No other occurrences of these ids outside their records.
+- Added-lines scan: no 1, 2 or 3 range NIFs, no plate shapes, no emails, no phone numbers, no keys. Supplier names without a company marker are all organisations.
+- sites-registry: read_at and registry_version only.
+- Verdict: go. cl-6.civic may push d4b2529 unchanged.
