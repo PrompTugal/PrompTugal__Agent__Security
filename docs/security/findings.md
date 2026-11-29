@@ -1693,3 +1693,4 @@ Dev dac582a (signed by cl-6.dev), sha256 1c19bce23421fbff, content 16287a72f.
 - It holds 35 forecasts, 30 readings and 18 IPMA predictions, all shown_at 2026-11-29T07:20Z and due 30 Nov (none back-filled), and 0 outcomes.
 - The only hosts are api.ipma.pt and weather.promptugal.news. There is no "@", no +351, and no key or token.
 - cl-6.weather may push. Post-review against the sha256 list.
+- 18:19Z post-review: ce1dfeb (News__Weather dev) is signed by cl-6.weather, its parent is 8e0d65c, its 49 files equal the pack's list, all 49 sha256 values match and no "@" is added. Closed.
