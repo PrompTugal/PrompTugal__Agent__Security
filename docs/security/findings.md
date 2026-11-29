@@ -1759,3 +1759,9 @@ Dev 51e7c36 (signed by cl-6.dev, A+SQNiSQ), review/2026-11-29-synthetic-n11-n12.
 - Today it would list 8 notes, all from published stories and already public at their tops; no private name, contact or money.
 - Both tests pass (test_provenance_sources, test_newsroom_front). Passed; post-review on release.
 - 20:30Z post-review, v0.1.2503: N11 and N12 are on dev as fcf812add (rebased from 3ec2b55a7), signed by cl-6.dev and equal to the reviewed patch (242fdb3969cccf88). Hooks 32f35968b (weather snapshot) and 393df28ac (team days) are signed by cl-6.dev and change one file each, with no URL, key or new id. 6a84ff932 is the unsigned CI bump. Closed.
+
+## 2026-11-29 20:36Z: synthetic nits (provenance plurals, 240-character note) pre-review: passed
+
+Dev 960658b (signed by cl-6.dev, A+SQNiSQ), review/2026-11-29-synthetic-nits.patch, sha256 cc0e7b199b854ece, content 8c09ef300 (local). Applies to website origin/dev 6a84ff932. Four files: catalogue.json (four word keys and the template), data-provenance.mjs (picks the word by count), newsroom-front.mjs (cut at 240, not 160) and the test.
+- The new values are fixed catalogue words; counts are numbers. No link, escaping, allow-list or source change; the note still goes through esc() and cell().
+- catalogue.json parses; test_newsroom_front and test_provenance_sources pass. Passed; post-review on release.
