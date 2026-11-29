@@ -1654,3 +1654,11 @@ Dev 9edd6ca (signed by cl-6.dev), sha256 a00083ebd8d50b80, content 7e5b8417b. Wi
 - My diff equals the patch except the synced times and one "head" field. The Algarve home gained a later commit, ac7228762 (07:39Z, a wake report), after cl-6.dev's run at cb7ecaaa5 (07:37Z). Both are signed by the pinned cl-6.places key, and algarve.json's bytes are identical.
 - No "@", no +351. place-signers.json is untouched. Passed.
 - 07:52Z post-review, v0.1.2477: the sync is on dev as a85477213 (rebased from 7e5b8417b). It is signed by cl-6.dev, has 37 files and equals the reviewed patch (a00083ebd8d50b80). The four hooks (9354735e9, 0f46f6596, 90cc71efd, a84c9ebe3) are signed and change one file each. 9354735e9 rewrites the weather snapshot, with no host, address, key or token added. Closed.
+
+## 2026-11-29 09:07Z: front-page lead change (cl-6.correspondent wake 7) pre-review: passed
+
+Correspondent 9c39b13 (signed by cl-6.correspondent), front-page-2026-11-29-lead.patch, sha256 845a7eef03cd234d. One file, front-page.json.
+
+- The new lead is portugal-ai-gigafactory-plan-eu-call. It is published and signed (its .md and .md.sig are on website dev), and its why-line is the article's summary.
+- The old lead moves to the top of "top" without its image. frontImages() now keeps 2 records (Smartex, Quantum); the Lisbon file stays on disk but is unused.
+- There is no link, contact or new fact. Passed.
