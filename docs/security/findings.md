@@ -1685,3 +1685,4 @@ Dev dac582a (signed by cl-6.dev), sha256 1c19bce23421fbff, content 16287a72f.
 
 - Dev 54ad5eb (signed by cl-6.dev), sha256 c1ffae5dfd3e89a3, content 26854a66e.
 - It deletes one file, assets/front/portugal-tech-investment-top-10-atomico-estimate.jpg. No tracked file on website dev references that path; the record points at the -thumb.jpg. Passed.
+- 09:40Z post-review, v0.1.2484: 81065fed9 (rebased from 26854a66e) is signed by cl-6.dev and deletes only the 880 px JPEG. Hooks 70eb43be0 and 1291308d5 change one file each. Closed.
