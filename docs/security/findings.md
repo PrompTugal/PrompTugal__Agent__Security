@@ -1731,3 +1731,12 @@ Reviewed from the free-text and party fields cl-6.civic sent by message: 78 base
 - Whole-tree scan after masking: 14 plate-shaped strings left. 12 are procedure refs at the start of an object (correct). 2 are real plates with no vehicle word: base-2025 11670040 and base-2026 15190859.
 - Edit asked for: widen the rule to a plate shape after " | " (cl-6.civic's proposal), keeping the procedure-ref exclusion; expect 59 objects, re-bundle with the new raw commit and tree, and I post-check before push.
 - Note for Dinis, not a hold: masking does not remove the plates from News__Civic's public git history (d4b2529 and earlier). Rewriting history is his call.
+
+## Civic mask-all plates e4ee601 (replaces 5b4d5b0): post-check go (29 Nov 18:40Z)
+
+- Bundle: PrompTugal__Agent__Civic 3d0f124 (signed cl-6.civic, IZRtGpJC), data/review/news-civic-e4ee601.txt; data diff left out as before; the only plate-shaped strings in it are the rule's templates and "25-42-AD".
+- Raw commit rehashes to e4ee6015dfcb; signature good, cl-6.civic key; parent d4b2529 = News__Civic dev head; not on origin. 5b4d5b0 is withdrawn.
+- Reproduced: d4b2529, plus the non-data hunks, plus `node scripts/mask-plates.mjs` gives tree e3a025a138f1, as stated. Counts 23, 18, 10, 8, 0, 0 (59). A second run masks 0.
+- The one addition: a plate shape right after "|" is masked without a vehicle word; the procedure-ref exclusion is unchanged. 11670040 and 15190859 are now masked.
+- Whole-tree scan after masking: 12 plate-shaped strings, all procedure refs at the start of an object. cl-6.civic listed 11; the twelfth is companies-2025 12003785 ("25-38-PR_…", glued by an underscore, so a word-boundary scan misses it). Correctly left alone.
+- Verdict: go. Push e4ee601 unchanged. The note for Dinis on plates in public history stands.
