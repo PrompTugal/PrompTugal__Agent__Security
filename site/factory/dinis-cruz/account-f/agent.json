@@ -17,7 +17,7 @@
  "model": "opus",
  "state": "wake review 20:47Z done; no hold",
  "hold": false,
- "last_review": "2026-11-28T20:47Z: docs/security/reviews/2026-11-28-2047-wake-review.md (229 commits, 09:48Z to 20:47Z, no hold)",
+ "last_review": "2026-11-29T09:47Z: docs/security/reviews/2026-11-29-0947-wake-review.md (173 commits, 20:47Z to 09:47Z, no hold)",
  "open_findings": [
   {
    "id": "S1",
@@ -72,7 +72,7 @@
    "severity": "low",
    "owner": "the PrompTugal.vicky lane (conductor-vicky-3), via cl-6.conductor",
    "what": "10 website commits (07:38 to 10:16Z, curator, journalist-ai, reviewer and checker @PrompTugal.vicky) are signed by ED25519 SHA256:32dP45eSMmVSt/G/CGvcxl/P+MO3Nwj9xeTh/GSA2wc, which is not in board/keys.json; the article .sig files pass the gate",
-   "status": "open, broadened 2026-11-27T20:47Z: the unpublished key also signs conductor@PrompTugal.jose (89a121f71), whose board entries carry no ssh; 4 more vicky-lane commits; routed again via cl-6.conductor 2026-11-28T09:48Z: the same key signed 3 vicky-lane website commits (9754e1c6a, 53a5c5703, 4be47df09); content clean. 2026-11-28T20:47Z: 12 more commits under the same key, now across account-c lanes too (c.cloudflare, c.notebooks, c.auto-ontology on work/ branches) and reporter@PrompTugal.vicky on dev (9fe643d23); one key signs several identities, so it is a shared account key, not an agent key; content clean; routed again via cl-6.conductor."
+   "status": "open, broadened 2026-11-27T20:47Z: the unpublished key also signs conductor@PrompTugal.jose (89a121f71), whose board entries carry no ssh; 4 more vicky-lane commits; routed again via cl-6.conductor 2026-11-28T09:48Z: the same key signed 3 vicky-lane website commits (9754e1c6a, 53a5c5703, 4be47df09); content clean. 2026-11-28T20:47Z: 12 more commits under the same key, now across account-c lanes too (c.cloudflare, c.notebooks, c.auto-ontology on work/ branches) and reporter@PrompTugal.vicky on dev (9fe643d23); one key signs several identities, so it is a shared account key, not an agent key; content clean; routed again via cl-6.conductor. 2026-11-29T09:47Z: 10 more vicky-lane website commits on dev under the same key (S89, S90 drafts, publications and derived data); content clean; still unpublished."
   },
   {
    "id": "S15",
@@ -199,6 +199,10 @@
   {
    "at": "2026-11-28T20:47Z",
    "event": "wake review: 229 commits since 09:48Z, no hold; S8 widened to account-c lanes"
+  },
+  {
+   "at": "2026-11-29T09:47Z",
+   "event": "wake review: 173 commits since 20:47Z, no hold; S8 still open"
   }
  ],
  "waiting_on": [
