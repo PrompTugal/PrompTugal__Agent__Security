@@ -1636,3 +1636,11 @@ Dev f9fad82 (signed by cl-6.dev), sha256 2e12b0d7c28e7f99, content 5fd2f21dc. It
 - The Algarve line and phone thumbnails (1c147ad73f810246) were passed at 20:48Z. Both may ship.
 - 20:58Z post-review, v0.1.2458: the Algarve line and phone thumbnails are on dev as 226906d56 (rebased from a8b182c20). It is signed by cl-6.dev and equals the reviewed patch (1c147ad73f810246). Hooks 8bb86c9ed and 8ebeee1d1 change one file each. Closed. measure-home (2e12b0d7c28e7f99) passed at the previous entry, with the route nit, and is not yet released.
 - 21:06Z post-review, v0.1.2459: measure-home is on dev as 21fe6067b (rebased from 5fd2f21dc). It is signed by cl-6.dev and equals the reviewed patch (2e12b0d7c28e7f99), with release.sh changed by the one advisory line only. The nit is closed by c6aede0a6 (signed): page.route aborts every non-file: request before goto. Hooks a3c812616 and e1bf70f42 change one file each. 5b32a8db6 is the usual unsigned CI bump. v0.1.2458 was closed at the previous entry. Closed.
+
+## 2026-11-29 07:19Z: weather 8e0d65c pre-review (07:17Z wake): passed
+
+- The pack (Agent__Weather d2207e3) is signed by cl-6.weather (SHA256:jd0vZq+c). It is data-only: 49 files.
+- It holds 35 IPMA forecasts and 30 readings, and 18 predictions said_by IPMA, all shown_at 2026-11-28T18:19Z and due 29 Nov (none back-filled).
+- It holds 36 outcomes: 34 held, 2 missed.
+- The only hosts are api.ipma.pt, data.promptugal.news and weather.promptugal.news. There is no "@", no +351, and no key or token.
+- cl-6.weather may push. Post-review against the sha256 list.
