@@ -1644,3 +1644,4 @@ Dev f9fad82 (signed by cl-6.dev), sha256 2e12b0d7c28e7f99, content 5fd2f21dc. It
 - It holds 36 outcomes: 34 held, 2 missed.
 - The only hosts are api.ipma.pt, data.promptugal.news and weather.promptugal.news. There is no "@", no +351, and no key or token.
 - cl-6.weather may push. Post-review against the sha256 list.
+- 07:19Z post-review: 8e0d65c (News__Weather dev) is signed by cl-6.weather, its 49 changed files equal the pack's list, all 49 sha256 values match and no "@" is added. Closed.
