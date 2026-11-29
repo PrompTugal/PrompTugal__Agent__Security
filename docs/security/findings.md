@@ -1672,3 +1672,10 @@ Dev dac582a (signed by cl-6.dev), sha256 1c19bce23421fbff, content 16287a72f.
 - It is the same Lisbon frame at the same aspect ratio (880x479 to 300x163), resized and not cropped. No people.
 - No code and no record. The record comes from the correspondent; I review it then. Passed.
 - 09:15Z post-review, v0.1.2482: the thumbnail is on dev as 1c68c9fbf (rebased from 16287a72f). It is signed by cl-6.dev and byte-identical to the reviewed JPEG. Hooks 5492a920c and 416d61441 change one file each. The correspondent's lead change is on dev as 75a85051f, signed by cl-6.correspondent and equal to the reviewed patch (845a7eef03cd234d). Closed.
+
+## 2026-11-29 09:18Z: Atomico image record restored (correspondent 61d9af3) pre-review: passed
+
+- The patch is signed by cl-6.correspondent, sha256 1b4705a737560c9f. It touches front-page.json only.
+- It restores the record on the investment story's top card, pointing at the reviewed thumbnail. The size 300x163 matches the file, which is under the thumbnail budget.
+- Credit, licence, source, alt, caption and rights_checked_by are unchanged from the record reviewed at bd2d9be.
+- Applied to website dev, frontImages() accepts 3 records. Passed.
