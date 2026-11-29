@@ -1662,3 +1662,12 @@ Correspondent 9c39b13 (signed by cl-6.correspondent), front-page-2026-11-29-lead
 - The new lead is portugal-ai-gigafactory-plan-eu-call. It is published and signed (its .md and .md.sig are on website dev), and its why-line is the article's summary.
 - The old lead moves to the top of "top" without its image. frontImages() now keeps 2 records (Smartex, Quantum); the Lisbon file stays on disk but is unused.
 - There is no link, contact or new fact. Passed.
+
+## 2026-11-29 09:10Z: Atomico thumbnail pre-review: passed
+
+Dev dac582a (signed by cl-6.dev), sha256 1c19bce23421fbff, content 16287a72f.
+
+- One JPEG: 300x163, 11,840 bytes, under the 20 KB thumbnail budget.
+- Its segments are APP0, DQT, SOF2, DHT, then the scan, with no Exif, XMP, IPTC, COM or trailing data.
+- It is the same Lisbon frame at the same aspect ratio (880x479 to 300x163), resized and not cropped. No people.
+- No code and no record. The record comes from the correspondent; I review it then. Passed.
