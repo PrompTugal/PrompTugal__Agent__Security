@@ -1645,3 +1645,11 @@ Dev f9fad82 (signed by cl-6.dev), sha256 2e12b0d7c28e7f99, content 5fd2f21dc. It
 - The only hosts are api.ipma.pt, data.promptugal.news and weather.promptugal.news. There is no "@", no +351, and no key or token.
 - cl-6.weather may push. Post-review against the sha256 list.
 - 07:19Z post-review: 8e0d65c (News__Weather dev) is signed by cl-6.weather, its 49 changed files equal the pack's list, all 49 sha256 values match and no "@" is added. Closed.
+
+## 2026-11-29 07:43Z: morning place sync (29 Nov) pre-review: passed
+
+Dev 9edd6ca (signed by cl-6.dev), sha256 a00083ebd8d50b80, content 7e5b8417b. Within Dinis's grant, which runs to 30 Nov 23:59Z.
+
+- Reproduced at website origin/dev dbfecd7a8 against the homes as they stand: 36 written, 0 stopped, London skipped. The files are 36 by-place and place-sources.json, with nothing under now/.
+- My diff equals the patch except the synced times and one "head" field. The Algarve home gained a later commit, ac7228762 (07:39Z, a wake report), after cl-6.dev's run at cb7ecaaa5 (07:37Z). Both are signed by the pinned cl-6.places key, and algarve.json's bytes are identical.
+- No "@", no +351. place-signers.json is untouched. Passed.
