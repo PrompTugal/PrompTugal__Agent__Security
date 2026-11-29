@@ -1679,3 +1679,4 @@ Dev dac582a (signed by cl-6.dev), sha256 1c19bce23421fbff, content 16287a72f.
 - It restores the record on the investment story's top card, pointing at the reviewed thumbnail. The size 300x163 matches the file, which is under the thumbnail budget.
 - Credit, licence, source, alt, caption and rights_checked_by are unchanged from the record reviewed at bd2d9be.
 - Applied to website dev, frontImages() accepts 3 records. Passed.
+- 09:27Z post-review, v0.1.2483: 9b0822d8b is signed by cl-6.correspondent, is on dev, changes only front-page.json and equals the reviewed patch (1b4705a737560c9f). Closed.
