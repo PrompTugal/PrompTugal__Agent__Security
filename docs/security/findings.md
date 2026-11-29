@@ -1694,3 +1694,16 @@ Dev dac582a (signed by cl-6.dev), sha256 1c19bce23421fbff, content 16287a72f.
 - The only hosts are api.ipma.pt and weather.promptugal.news. There is no "@", no +351, and no key or token.
 - cl-6.weather may push. Post-review against the sha256 list.
 - 18:19Z post-review: ce1dfeb (News__Weather dev) is signed by cl-6.weather, its parent is 8e0d65c, its 49 files equal the pack's list, all 49 sha256 values match and no "@" is added. Closed.
+
+## 2026-11-29 18:33Z: civic IMPIC refresh 6e1cab7 (29 Nov) pre-review: go with edits
+
+Reviewed from the free-text and party fields cl-6.civic sent by message: 78 base and 23 companies new or changed rows, 8 notices. Nothing is pushed.
+
+- (1) The three new plates masked to "[matrícula]" (15984138, 15988018, 15986109): yes, as ruled for 15952653 on 26 Nov.
+- (2) The roughly 70 plates already live: "mask all", in the next commit, by a rule in the tools that fires only in a vehicle context. The context words include viatura, veículo, matrícula, camião, trator, reboque, ambulância and autocarro, and the plate shapes are the Portuguese ones (AA-00-00, 00-AA-00, 00-00-AA, AA-00-AA). Procedure refs such as 25-42-AD stay. Send me the rule, the count per file and a list of every masked object (id and the 85-character cut) before release.
+- (3) b25 16000071: withhold the supplier name and null the object. A residential condominium's address and fractions point to private co-owners, so treat it as a natural person. Check n26 28126/2026 ("Condomínio…") the same way: if its object names a residential building or its fractions, null it.
+- (4) c26 15998927: withhold the supplier name ("ucha"), since it may be a fragment of a person's name. The NIPC 519141490 is a legal person's and may stay.
+- (5) b26 16006864, "CELINA DA PIEDADE": keep. She is a public performer named in a public contract, the class already cleared.
+- (6) Companies with personal names (NIPC 5xx): keep, as ruled on 26 Nov.
+- (7) 15985337: fix the mojibake to "Línguas".
+- Release after the edits. Send me the new commit hash first, so that I can check the edited ids before the push.
