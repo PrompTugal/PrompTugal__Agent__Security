@@ -1686,3 +1686,10 @@ Dev dac582a (signed by cl-6.dev), sha256 1c19bce23421fbff, content 16287a72f.
 - Dev 54ad5eb (signed by cl-6.dev), sha256 c1ffae5dfd3e89a3, content 26854a66e.
 - It deletes one file, assets/front/portugal-tech-investment-top-10-atomico-estimate.jpg. No tracked file on website dev references that path; the record points at the -thumb.jpg. Passed.
 - 09:40Z post-review, v0.1.2484: 81065fed9 (rebased from 26854a66e) is signed by cl-6.dev and deletes only the 880 px JPEG. Hooks 70eb43be0 and 1291308d5 change one file each. Closed.
+
+## 2026-11-29 18:18Z: weather ce1dfeb pre-review (18:17Z wake): passed
+
+- The pack (Agent__Weather d3299ee) is signed by cl-6.weather. It is data-only: 49 files.
+- It holds 35 forecasts, 30 readings and 18 IPMA predictions, all shown_at 2026-11-29T07:20Z and due 30 Nov (none back-filled), and 0 outcomes.
+- The only hosts are api.ipma.pt and weather.promptugal.news. There is no "@", no +351, and no key or token.
+- cl-6.weather may push. Post-review against the sha256 list.
