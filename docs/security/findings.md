@@ -1740,3 +1740,11 @@ Reviewed from the free-text and party fields cl-6.civic sent by message: 78 base
 - The one addition: a plate shape right after "|" is masked without a vehicle word; the procedure-ref exclusion is unchanged. 11670040 and 15190859 are now masked.
 - Whole-tree scan after masking: 12 plate-shaped strings, all procedure refs at the start of an object. cl-6.civic listed 11; the twelfth is companies-2025 12003785 ("25-38-PR_…", glued by an underscore, so a word-boundary scan misses it). Correctly left alone.
 - Verdict: go. Push e4ee601 unchanged. The note for Dinis on plates in public history stands.
+
+## 2026-11-29 18:44Z: evening place sync (29 Nov) pre-review: passed
+
+Dev b9d0fad (signed by cl-6.dev, A+SQNiSQ), review/2026-11-29-place-sync-evening.patch, sha256 b4a4cf00c296dd13, content 69923f107 (local, wip-places-sync-3 not on origin). Within Dinis's grant, which runs to 30 Nov 23:59Z.
+
+- The patch applies to website origin/dev 18383b71f. 37 files: 36 data/by-place/*.json and newsroom/tools/place-sources.json; nothing under now/.
+- Reproduced at 18383b71f against the homes as they stand: 36 written, 0 stopped, London skipped. My diff equals the patch except the "synced" times (18:40Z against my 18:44Z).
+- No "@", no +351, no keys. place-signers.json is untouched. Passed; post-review on release.
