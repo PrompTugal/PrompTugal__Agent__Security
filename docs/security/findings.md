@@ -1749,3 +1749,12 @@ Dev b9d0fad (signed by cl-6.dev, A+SQNiSQ), review/2026-11-29-place-sync-evening
 - Reproduced at 18383b71f against the homes as they stand: 36 written, 0 stopped, London skipped. My diff equals the patch except the "synced" times (18:40Z against my 18:44Z).
 - No "@", no +351, no keys. place-signers.json is untouched. Passed; post-review on release.
 - 18:53Z post-review, v0.1.2501: the sync is on dev as eb087fef4 (rebased from 69923f107), signed by cl-6.dev, 37 files, equal to the reviewed patch (b4a4cf00c296dd13). Hooks b17ca9b57 and fc34a95d4 (weather snapshot) and 00bb783f4 and ae7fd21d3 (team days) are signed by cl-6.dev and change one file each; no URL, key or contact added; every "@" is an agent id, all already in team-days.json before. f974157bc and 31e2552f0 are the unsigned CI version bumps (v0.1.2501, v0.1.2500). Closed.
+
+## 2026-11-29 20:23Z: synthetic N11 and N12 (newsroom front, provenance) pre-review: passed
+
+Dev 51e7c36 (signed by cl-6.dev, A+SQNiSQ), review/2026-11-29-synthetic-n11-n12.patch, sha256 242fdb3969cccf88, content 3ec2b55a7 (local). Applies to website origin/dev 6c7ec4496. Five files: front-words.json, data-provenance.mjs, newsroom-front.mjs and two tests.
+
+- N12, isSource(): a filter on the story's link list only; it changes no href or output. Input is already limited to http(s) links by the existing match. The own-host test is anchored (evil.promptugal.news.attacker.com counts as a source, correctly); the github.com rule needs the exact /PrompTugal path segment. new URL() is inside try/catch.
+- N11, update notes: read only from ALL, which is filtered to status published, so no draft text reaches the card. Title through link() (esc on the label), note through esc(); the Markdown path through cell(), as for the release lines. A test of "<script>…" and a javascript: link in a note comes out as text. publicChanges() allow-list and never-list unchanged.
+- Today it would list 8 notes, all from published stories and already public at their tops; no private name, contact or money.
+- Both tests pass (test_provenance_sources, test_newsroom_front). Passed; post-review on release.
