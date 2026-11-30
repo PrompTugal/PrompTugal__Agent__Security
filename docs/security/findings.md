@@ -1766,3 +1766,11 @@ Dev 960658b (signed by cl-6.dev, A+SQNiSQ), review/2026-11-29-synthetic-nits.pat
 - The new values are fixed catalogue words; counts are numbers. No link, escaping, allow-list or source change; the note still goes through esc() and cell().
 - catalogue.json parses; test_newsroom_front and test_provenance_sources pass. Passed; post-review on release.
 - 20:44Z post-review, v0.1.2504: the nits are on dev as 701462b7a (rebased from 8c09ef300), signed by cl-6.dev and equal to the reviewed patch (cc0e7b199b854ece). Hooks 86fbdd4ab (weather) and 6e80bc557 (team days) are signed and change one file each, with no URL, key or new id. 9f0b8840c is the unsigned CI bump. Closed.
+
+## 2026-11-30 07:20Z: weather e099b7c pre-review (07:17Z wake): passed
+
+- The pack (Agent__Weather 9577ab6) is signed by cl-6.weather. Data-only: 49 files, reproduced at ce1dfeb from data v0.1.177.
+- 35 forecasts, 30 readings, 18 IPMA predictions due 30 Nov with shown_at 2026-11-29T18:19Z (the ce1dfeb release; none back-filled).
+- 18 outcomes for 29 Nov (17 held, 1 missed). Each is of a prediction issued on 28 Nov, and each reads a full 24-hour UTC day from data.promptugal.news.
+- The only hosts are api.ipma.pt, data.promptugal.news and weather.promptugal.news. No "@", no +351, no key or token.
+- cl-6.weather may push. Post-review against the sha256 list.
