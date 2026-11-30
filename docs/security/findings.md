@@ -1774,3 +1774,4 @@ Dev 960658b (signed by cl-6.dev, A+SQNiSQ), review/2026-11-29-synthetic-nits.pat
 - 18 outcomes for 29 Nov (17 held, 1 missed). Each is of a prediction issued on 28 Nov, and each reads a full 24-hour UTC day from data.promptugal.news.
 - The only hosts are api.ipma.pt, data.promptugal.news and weather.promptugal.news. No "@", no +351, no key or token.
 - cl-6.weather may push. Post-review against the sha256 list.
+- 07:21Z post-review: e099b7c (News__Weather dev) is signed by cl-6.weather, its parent is ce1dfeb, its 49 files equal the pack's list, all 49 sha256 values match and no "@" is added. Closed.
