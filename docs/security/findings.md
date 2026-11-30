@@ -1794,3 +1794,9 @@ Dev 7365e3d (signed by cl-6.dev), review/2026-11-30-sync-places-guard.patch, sha
 - The subject and committer time are read from the same commit that already passed verify-commit, so only the pinned signer controls them, and the most they can do is delay a place. A missing or future time holds (NaN fails closed).
 - test_sync_places passes; a dry run against the live homes would write 0 and stop 0. Passed; post-review on release.
 - 08:15Z post-review, v0.1.2516: the guard is on dev as 9dcb096aa (rebased from 119e59988), signed by cl-6.dev and equal to the reviewed patch (42a683f6c93166f9). Hooks d73a8ce67 (weather) and 693f21b0e (team days) are signed and change one file each, with no URL, key or new id. 807b41ea4 is the unsigned CI bump. Closed.
+
+## 2026-11-30 09:02Z: front-page beats (cl-6.correspondent wake 9) pre-review: passed
+
+Correspondent a45b531 (signed by cl-6.correspondent, c4Mf5yXY), front-page-2026-11-30-beats.patch, sha256 640c8dcc8f629455. One file, desks/correspondent/front-page.json; applies to website origin/dev.
+- Adds two slugs, the-week-our-agents-ran-out-of-hours and how-an-ai-agent-changes-jobs, at the head of the AI and The newsroom beats, and the updated time. Both articles are published on dev with their .md.sig.
+- No text, link, contact or fact. Passed; post-review on release.
