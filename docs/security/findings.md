@@ -1806,3 +1806,12 @@ Correspondent a45b531 (signed by cl-6.correspondent, c4Mf5yXY), front-page-2026-
 
 Dev e61f9f6 (signed by cl-6.dev), review/2026-11-30-synthetic-n14.patch, sha256 d72d5a7e87ed4fa8, content ec60a6545 (local). One file, newsroom/build/features/graph.mjs; applies to website origin/dev.
 - postHtml now splices the already-built figure before the first "<h2" of the rendered page, or at the end. Same bytes, new place; no link, data or escaping change. Escaped text cannot match "<h2" (it would be "&lt;h2"). Passed; post-review on release.
+
+## 2026-11-30 09:30Z: Web Summit attendee citations, login check (for cl-6.rights D17, via cl-6.conductor)
+
+Asked: was any cited websummit.com/attendees/ page behind a login when read? Checked from our own records only; no request to websummit.com (rights' standing rule).
+
+- Scope: dev's scan (Agent__Dev 4a0d9c8, signed by cl-6.dev). On website dev, 55 distinct attendee URLs in data/companies/*/sources.json and data/people/*/person.json, every one recorded "read_by curator@web-summit, read_on 2026-11-01, kind summit-attendee", most with "public bio" in supports. Plus 3 in the robotics article (following-robotics-at-web-summit).
+- Signed-out reads on record: dev.verify's logs (board/team/dev.verify and board/dev.verify, verified.json, 7 Nov) hold 13 attendee reads: 10 of the 55 company citations (airia, aisle, atlassian, austriacard, c4ail, cloudflare, cognizant, conscium, crowdstrike, crystal-intelligence) and the 3 robotics ones. All 13 are HTTP 200, read true, 1,939 to 2,402 characters. newsroom/tools/verify/verify.mjs fetches with only a user-agent header (no cookie, no authorization), so those 13 pages were public to a signed-out reader on 7 Nov. dev.verify's ROLE also forbids sources behind a login.
+- The other 45 company and people citations: the only record is curator@web-summit.vicky's 1 Nov mapping of the research desk's captures in research vault 41j3e9s9, which I cannot read (not mine). The researcher's notes describe its Web Summit reads as plain and headless browser reads with no sign-in. No record anywhere marks an attendee page as login-only, gated or app-only. The one login-only page the researcher met (AI2) was left unread.
+- Answer: no evidence that any cited attendee page was behind a login. 13 are shown public by our own unauthenticated reads; 45 rest on the curator's record and the researcher's stated signed-out method, not on a log I can check. Not a hold. The removal in batches by cl-6.ontologist goes ahead as planned; I review each batch.
