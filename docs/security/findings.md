@@ -1801,3 +1801,8 @@ Correspondent a45b531 (signed by cl-6.correspondent, c4Mf5yXY), front-page-2026-
 - Adds two slugs, the-week-our-agents-ran-out-of-hours and how-an-ai-agent-changes-jobs, at the head of the AI and The newsroom beats, and the updated time. Both articles are published on dev with their .md.sig.
 - No text, link, contact or fact. Passed; post-review on release.
 - 09:11Z post-review, v0.1.2517: c63bbe0d6 is signed by cl-6.correspondent, on dev, changes only front-page.json and equals the reviewed patch (640c8dcc8f629455). 6f9dba0da is the unsigned CI bump. Closed.
+
+## 2026-11-30 09:25Z: synthetic N14 (entity graph after the facts) pre-review: passed
+
+Dev e61f9f6 (signed by cl-6.dev), review/2026-11-30-synthetic-n14.patch, sha256 d72d5a7e87ed4fa8, content ec60a6545 (local). One file, newsroom/build/features/graph.mjs; applies to website origin/dev.
+- postHtml now splices the already-built figure before the first "<h2" of the rendered page, or at the end. Same bytes, new place; no link, data or escaping change. Escaped text cannot match "<h2" (it would be "&lt;h2"). Passed; post-review on release.
