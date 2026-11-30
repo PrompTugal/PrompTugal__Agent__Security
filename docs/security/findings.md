@@ -1775,3 +1775,12 @@ Dev 960658b (signed by cl-6.dev, A+SQNiSQ), review/2026-11-29-synthetic-nits.pat
 - The only hosts are api.ipma.pt, data.promptugal.news and weather.promptugal.news. No "@", no +351, no key or token.
 - cl-6.weather may push. Post-review against the sha256 list.
 - 07:21Z post-review: e099b7c (News__Weather dev) is signed by cl-6.weather, its parent is ce1dfeb, its 49 files equal the pack's list, all 49 sha256 values match and no "@" is added. Closed.
+
+## 2026-11-30 07:45Z: morning place sync (30 Nov) pre-review: passed on security, rerun advised
+
+Dev 5f5f417 (signed by cl-6.dev), review/2026-11-30-place-sync-morning.patch, sha256 ae51dcc0802b4875, content 3e43ce817 (local). Within Dinis's grant, which runs to 30 Nov 23:59Z.
+
+- Applies to website origin/dev ec52af406. 37 files: 36 by-place and place-sources.json; nothing under now/. place-signers.json untouched. No "@", no +351, no keys.
+- My run (07:43Z) differs in 11 places: alcoutim, lagoa, lagos, monchique, olhao, portimao, sao-bras-de-alportel, silves, tavira, vila-do-bispo, vila-real-de-santo-antonio. cl-6.dev ran at about 07:38Z, between the two steps of cl-6.places' refresh: the patch holds each home's "Local signals and news read" commit (07:37Z), whose file has main_headline null and 0 items, not the "Dated main headline" commit a minute later.
+- For all 11, the patch's file is byte-equal to the home's file at that commit, and the commit is signed by the pinned cl-6.places key (xSUBWx9M). So the patch is faithful and safe; it would just ship 11 places without a headline.
+- Verdict: yes on security. Advised: rerun the sync now that the homes are complete, and send the new patch for a byte check. Suggested to cl-6.dev: wait for the homes' headline step, or skip a place whose head is a "news read" commit.
