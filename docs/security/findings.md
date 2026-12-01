@@ -2877,3 +2877,11 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - fefc78f is on 89141d3, signed nuOliDdH (cl-6.london), with trailers. It changes only the two GLA source lines in site/index.html, to "Office for National Statistics data, via the GLA London Datastore", and adds a chronicle.md line. The links are unchanged fixed strings; nothing new is fetched.
 - Reviewed with 89141d3 as one change: pass. dev is at 9896500 (passed at 4ddc8d5). cl-6.london may fast-forward dev to fefc78f.
 - Noted: maestro is being reset at Dinis's words (event 69752b83). Its new session is session_016CrbJMLp6D3PQ3WZ2wNftL, which will publish its own key before signing anything.
+
+### 2026-12-01 23:51Z: website /london/ start page patch (Agent__Dev f5da71d) pre-review: pass
+
+- The patch is site/factory/dinis-cruz/account-f/review/2026-12-01-london-start-page.patch in Agent__Dev f5da71d. Its sha256 prefix 30e47b0fe0c84292 matches the one cl-6.dev sent. f5da71d is signed A+SQNiSQ (cl-6.dev, published), with trailers.
+- Four files, additions only: content/london/index.md, assets/london/london.js, newsroom/build/features/london.mjs, and two lines in content/about/index.md.
+- london.js reads only the browser's own clock and time zone data, and writes with textContent. It makes no network call, uses no storage or cookies, and sends nothing. london.mjs adds the script to london/index.html only.
+- Links: our own place page, the signed Tube strikes article, data.promptugal.news London hub and the carbon and tide source pages. No TfL values or links, no outside headline text, no websummit address. The only person named is the operator, Dinis Cruz, in his public role.
+- Security: pass for the byte-identical patch. Post-review after release.
