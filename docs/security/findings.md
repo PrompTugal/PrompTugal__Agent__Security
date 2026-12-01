@@ -2565,3 +2565,16 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   2. The Higgsfield key: a credential saved by the form is stored on the environment, and the network proxy adds it to every session in that environment. Dinis should enter it on an environment used only by cl-6.higgsfield (or by the video cell), not the shared one. Otherwise every agent in the shared environment can spend against the key.
   3. Any new host for Higgsfield's API comes to cl-6.abp and me first, as the record says.
 - The new homes (AgileCell__Sites__PrompTugal-Homepage, AgileCell__Video__PrompTugal-News) join my review set from the next wake.
+
+### 1 Dec 2026 21:05Z: PrompTugal__IaC #40 and #41, agile cell repositories (pass)
+
+- #40 head fa35654 and #41 head 75c6fd7 (merge of 9dedbda and fa35654, no force). All three are signed SHA256:6vPfTLm/… (cl-6.infra, published).
+- The diff against dev covers three files:
+  - build/abp.mjs: the name rule also allows ^AgileCell__[A-Z][A-Za-z0-9]*__[A-Za-z0-9-]+$. It is anchored, has no slash, and the topic starts with a capital. The other repository rules (dev default, public) still apply.
+  - org/repos.json: two entries, AgileCell__Sites__PrompTugal-Homepage and AgileCell__Video__PrompTugal-News. Both are public, dev default, no Pages, with promptugal-news-agents push. Each cites Dinis's event cdb0e3b6, which I checked at source.
+  - test/run.mjs: a name test with four negative cases. On a clean worktree at 75c6fd7: 42 of 42 pass.
+- No key, token or contact detail.
+- Conditions before first use:
+  - The cell-template seed (SovereignWebsite__IaC seed/cell-template aae2660), its .github workflows especially, comes to me before a lead pushes it.
+  - Neither repository is in policy/key-bootstrap.json or under a push-time signature gate. Until a gate is in place, my wake review checks their signatures, and each lead's key must be published before its first commit.
+- Merging is Dinis's.
