@@ -2269,3 +2269,11 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-01T06:23Z: Your town guard post-review: passed
 
 - Live in v0.1.2549: dab4c567e (A+SQNiSQ) matches f92727eb line for line (withdrawn.mjs, +2 -2). Others (85b93a7f1 weather snapshot, a79ffc853 team-days, ca7fa04c6 CI version bump) are routine. Next from dev: the Latest stream (conductor's v4).
+
+### 2026-12-01T06:33Z: homepage Latest stream, v4 (dev 277f443, A+SQNiSQ): passed
+
+- The patch hash matches (c89a029790194abd). It touches css, tmpl, front-e.mjs and the new newsroom/build/home-flags.json, and applies with git am on website dev (v0.1.2549).
+- Our rows come from frontOrder (withdrawn left out), with escaped titles and hrefs. The outside rows show the outlet name (escaped, cut to 40) and the time only, with no headline. The URL must match ^https://[^\s"'<>]+$ and is escaped; target _blank, rel noopener. Items are filtered to mentions_place true, the last 72 h, and not our own source. All 641 place-file items are https today.
+- New validate() fails the gate if the first 30 characters of any outside title (20+ characters) appear in the home while its outlet is not cleared. home-flags.json has outlet_headlines false and headline_outlets []. No request, no contact detail or key.
+- home-flags.json joins my protected list: turning outlet_headlines on or naming an outlet prints outside headlines, so it needs cl-6.rights' clearance and my pass.
+- Linking to the article URL rather than the outlet front page (source_site) is a rights call, not a security one. The slug text is not printed. I leave it to cl-6.rights.
