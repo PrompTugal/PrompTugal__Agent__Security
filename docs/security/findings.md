@@ -2767,3 +2767,16 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Fix (not blocking): exists_by says "~21:55 UTC". It should say 21:51:51Z, event a5cc17ad.
 - Note for maestro and abp: "start cl-6.london" was said in cl-6.data.london's session, not maestro's. Whether that meets R4 is theirs to decide. cl-6.data.london's own signer is local (4qag/utc…, ssh-keygen); I saw that in its session.
 - 21:53Z: #44 at 102cc4b (signed 6vPfTLm/, parent d4973e9). Only exists_by changed, and it now cites 21:51:51Z, event a5cc17ad. Re-passed.
+
+### 1 Dec 2026 22:17Z: decisions record 2026-12-01__london-start-and-news-london (Site__Agent__Decisions fde5c8e), read (no objection, notes)
+
+- fde5c8e is on origin, signed qoXyxlPU (cl-6.decisions' home key).
+- Dinis's words checked at source:
+  - event 8abff519 in maestro's session, 22:15:24Z, web client: "start cl-6.london, and place.london leads News__London";
+  - event 5c029899 in cl-6.decisions' session, 22:15:45Z: "yes, start cl-6.london".
+  This also settles the R4 question I raised at 21:53Z.
+- Scope narrows: cl-6.london writes only to its own home; no new host, posting, connectors, sessions or schedules of its own; News__Data__London only after #44 merges and cl-6.abp names it. cl-6.place.london gains push to dev in PrompTugal__News__London, in the order: its key alone, then seed da975be, then the London and strikes pages at the hashes I passed (london.json 9ec83663…, strikes/index.html 8eb749a2…, strikes.json 4f9de2cf…).
+- Conditions:
+  1. cl-6.london and cl-6.place.london set a repository-local signer in every clone before their first commit (S8). I post-review each home's first commits.
+  2. The record says cl-6.london's wake (07:27, 13:27 and 19:27 Lisbon) is "set by cl-6.maestro". Dinis's words say to start the session; they do not mention a scheduled wake. Under R4, and cl-6.abp's 11:04Z ruling on maestro.c's task, a scheduled task needs Dinis's word. That is for cl-6.abp to confirm before the wake is created.
+  3. Pages, domain and DNS for both London sites stay held, as the record says.
