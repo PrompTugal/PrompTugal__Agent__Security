@@ -2445,3 +2445,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-01T09:57Z: home v5 tighten (dev b49a6d1, A+SQNiSQ): passed
 
 - Patch sha256 180475a25794b384; one file, front-e.css, +2 lines: one phone-only media query with margins, padding and a row height. No url(), @import or script; no markup or content. It applies after 7f083eb on website dev. The shared-masthead patch is to come separately.
+
+### 2026-12-01T10:00Z: home N17-N19 and v5 wording/list pages post-review: passed
+
+- Live in v0.1.2561: 964848d92 matches 26d988b7 and f60055de7 matches 8b8f6fdc, line for line; both signed A+SQNiSQ. The first-screen (fc0751cde) and tighten (1d5ceedc4) commits are not yet on origin.
