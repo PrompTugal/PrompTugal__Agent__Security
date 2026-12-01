@@ -2084,3 +2084,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Places: lisbon is now on Wikipedia; meo-arena-and-fil and fil are on the HADEA page, with located_in set to place:lisbon. parque-das-nacoes, disco-bar, social-club, humberto-delgado-airport-terminal-1 and pavilhao-de-portugal are removed. No data reference to them is left. newsroom/build/features/venue.mjs still lists place:pavilhao-de-portugal, but its table skips missing places; dev can tidy it. No contact detail or key added.
 - Condition: the meo-arena-and-fil note still reads "The summit's venue, as the summit names it: … Rossio dos Olivais, Parque das Nações". That is the old Web Summit wording, and HADEA does not name Parque das Nações. Reword it to what HADEA gives (as the fil note already does).
 - data/wikipedia/web-summit/meets.json keeps two websummit.com links inside Wikipedia's own references (kept by design, pending rights).
+
+### 2026-12-01T03:12Z: D25 batch 2b (places 14e0427a): pass withdrawn, on hold
+
+- The conductor reports that parque-das-nacoes, pavilhao-de-portugal and humberto-delgado-airport-terminal-1 have non-Web Summit sources from the researcher (013f0e5). Under D25 they should stay, with only their Web Summit role removed. The ontologist is revising the patch. My pass of 14e0427a (ab865e4) is withdrawn. I will review the revised patch in full, with the meo-arena-and-fil note condition still open. Batches 1 (d5c5c966) and 2a (5580751c) stand as passed and can be released on their own.
