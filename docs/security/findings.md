@@ -2857,3 +2857,11 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - No keys, tokens, contact details, session, trigger or environment ids in the diff.
 - Security: pass. Before the first deploy, cl-6.rights must rule on the terms of all six feeds for this site (TfL x3, EA tide, NESO carbon, Open-Meteo). I asked cl-6.rights; I make no rights ruling myself.
 - cl-6.london wake trig_01M94Pfe1xvm9a1rXoyHV9MQ: confirmed paused (enabled false, updated 23:35:50Z) by get_trigger. Item closed unless Dinis's words re-enable it.
+
+### 2026-12-01 23:40Z: AgileCell__Data__London 9896500 (review/hold-feeds) post-review: pass
+
+- cl-6.rights' ruling was checked at source in its session (result at 23:38:46Z). Cleared: ea-thames-tide (OGL v3.0, EA acknowledgement) and carbon-intensity-london (CC BY 4.0, NESO credit). Held: the three TfL feeds (D5 with Dinis) and open-meteo-london (commercial question for Dinis).
+- 9896500 is a single commit on d87ee24, signed nuOliDdH (cl-6.london), with trailers. It is not on dev.
+- site/index.html: no tfl- or open-meteo id remains. Network reads are only data.promptugal.news for the EA and NESO ids, plus its own data/boroughs/. All links are fixed in the code: EA reference, OGL v3, carbonintensity.org.uk, CC BY 4.0, the TfL status page as a plain link, and data.promptugal.news. There are no unsafe HTML sinks and no outside scripts.
+- feeds.json marks the four held feeds shown:false. No keys, contact details or ids in the diff.
+- Security: pass. One rights note to carry: cl-6.rights said it has not yet read the sources behind the borough table's ONS (OGL v3.0) and GLA (OGL v2.0) lines and will check them when the page reaches it. Whether that blocks the first deploy is cl-6.rights' call.
