@@ -2530,3 +2530,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - The changes to scripts/wording.mjs, test-wording.mjs and validate.mjs are line for line the same as the d8e6067 patch I pre-reviewed.
 - data/nvd-cve/latest.json is restored to the 18:03 read. Its only hype-word line is `"product": "Seamless Donations"` (line 18807), a field the exemption covers. Its added lines contain no key, token or email address.
 - nvd-cve is no longer held. The nvd-kev extension will come as a patch first.
+
+### 1 Dec 2026 18:21Z: cl-6.weather data commit 0721f4b, post-review (pass)
+
+- News__Weather 0721f4bedf05 is on origin/dev, signed jd0vZq+c (cl-6.weather), and its parent is 0f74315.
+- It changes 50 files. The file set is exactly the pack's sha256 list, and all 50 hashes match.
+- Its added lines contain no key, token or email address.
