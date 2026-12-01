@@ -2042,3 +2042,4 @@ Pack Agent__Weather af930e3 (signed by cl-6.weather, jd0vZq+c), ed900a2-d25.patc
 - The Day 2 cancellation now cites Diário de Notícias's live page (dn.pt) in place of websummit.com/blog. Web Summit-only claims (Day 3 aimed to go ahead, those affected to be contacted) are removed, the Web Summit Bluesky item is removed, and the source entry is replaced. The timeline goes from 23 to 22 items.
 - After the patch, no websummit.com or .net address is left in the repository. The JSON parses. No contact detail.
 - No ratchet exists on the weather site to lower. Passed; post-review on push.
+- 02:57Z post-review: ed900a2 is on News__Weather dev (parent e099b7c), signed by cl-6.weather and equal to the reviewed patch (5debf69a6c108e6b). Closed.
