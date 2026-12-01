@@ -2216,3 +2216,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 
 - The patch hash matches (88ce1053dac73d34). It is one file, sites.mjs (+4 -1), and applies with git am on website dev. It only reorders this site's rendered bar (Videos after Weather); the registry, api/v1/sites.json and the bar's pinned code are untouched. No data, contact detail or key.
 - Nit, not a condition: phoneFirst uses Weather's index from before Videos is removed. If Videos ever came before Weather in the registry, it would land one place late. Today Videos comes after Weather, so the output is right.
+
+### 2026-12-01T05:07Z: home events chip post-review: passed
+
+- Live in v0.1.2544: 354da171e (A+SQNiSQ) matches the patch b19db004 line for line, with the first count.json. 2b00eab62 (A+SQNiSQ) is the redirect nit, one line (redirect: 'error'), exactly as asked. The other commits (532733151 weather snapshot, d44c78e46 team-days, 46e92452d CI version bump) are routine.
