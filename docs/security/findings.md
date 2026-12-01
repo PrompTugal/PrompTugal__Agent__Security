@@ -2427,3 +2427,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-01T09:11Z: correspondent lead update post-review: passed
 
 - Live in v0.1.2560: 26d2a7ada (c4Mf5yXY) matches fa359025 line for line.
+
+### 2026-12-01T09:24Z: home synthetic retest N17-N19 (dev 00d5ca8, A+SQNiSQ): passed
+
+- Patch sha256 26d988b7404aebc8; two files (+6 -6); applies with git am on website dev (v0.1.2560). Changes: the order of our three stories in the Latest stream (sort dropped); a running chip title attribute with a number only (runttl); two wording changes in the Your town data attributes. Escaping unchanged; no data, network, storage or content change. Post-review when live.
