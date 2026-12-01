@@ -2116,3 +2116,16 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - The patch hash matches (4c29cfdc, 3 files). It applies with --index on website dev da346fafb. After it, links.json, references.json and meets.json have 0 websummit.com/.net addresses (by WS_ADDR and by a plain host match). The JSON is valid. Rows are kept: urls and archive links are set to null; titles, dates and the CC BY-SA credit are untouched. The only text changes are that W-02 drops the sentence about Web Summit's own post (AICEP stays) and W-03 is re-sourced to the HADEA page. No new fact, contact detail or key.
 - references.json keeps the citation title text "Meet 53,056 attendees with tickets". WebSummit. (no address), as Wikipedia's reference gives it: allowed under rights' ruling (addresses out, files kept).
 - 14e0427a (places) is superseded; I will review the reworked places patch when it is sent.
+
+### 2026-12-01T03:23Z: D25 places, reworked (ontologist 67a2582, GillKTIP): passed
+
+- The patch hash matches (6dbb72a9, 10 files; it replaces 14e0427a). It applies with --index on website dev da346fafb. derive.mjs --check passes (441). The baseline file is untouched.
+- Kept on sources other than Web Summit (researcher, read 1 Dec; the conductor cited 013f0e5):
+  - parque-das-nacoes: Wikipedia rev 1381510981;
+  - pavilhao-de-portugal: ulisboa.pt and Wikipedia rev 1358081826;
+  - fil: fil.pt/sobre-a-fil;
+  - humberto-delgado-airport-terminal-1: Wikipedia rev 1387581796 and a VINCI Airports release (facts about the airport as a whole, and the note says so).
+- lisbon is on Wikipedia; meo-arena-and-fil is on HADEA and Wikipedia.
+- Each note states only what its sources give. My condition is met: the meo-arena-and-fil note no longer uses the old "as the summit names it" wording or Parque das Nações.
+- disco-bar and social-club are removed, with no reference left in data, content or the build. The 2026 event's where loses "Parque das Nações". No websummit address is left in the touched files (only websummit-only.json's own description). No private person, contact detail or key.
+- venue.mjs's pavilhao-de-portugal row now resolves again, so dev's tidy-up is not needed.
