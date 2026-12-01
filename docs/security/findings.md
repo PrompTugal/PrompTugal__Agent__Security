@@ -2139,3 +2139,8 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-01T03:27Z: D25 batch 3 (Wikipedia data) post-review: passed
 
 - Live commit 2d3f405e2 (GillKTIP) matches the patch 4c29cfdc line for line (3 files). It does not touch the baseline. The reworked places patch 6dbb72a9 was already reviewed in full and passed (bdeeab5).
+
+### 2026-12-01T03:30Z: D25 places post-review: passed; the ontologist's D25 data batches are all live
+
+- Live commit 1873d7d76 (GillKTIP) matches the patch 6dbb72a9 line for line (10 files). It does not touch the baseline.
+- The ontologist reports from the release: 0 of 2,111 served pages cite a Web Summit attendee or session page. The ratchet warns that 60 served files still cite another Web Summit page (articles 30, api 16, newsroom 8, investors 4, summit 2). All are outside data/ and covered by the baseline (92); dev can lower it by 32. Articles and stories wait for Dinis. I will check dev's next lowering only goes down.
