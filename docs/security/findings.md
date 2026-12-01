@@ -2164,3 +2164,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - Commit 2: frontOrder() in front.mjs leaves out any article titled exactly "Withdrawn", and the guard also fails if the home page shows ">Withdrawn<".
 - Only the home page changes. No content, data, withdrawn.json or Vicky-lane file is touched. No contact detail or key.
 - Note for the conductor and the Vicky lane: R1 and R2 (how-an-ai-agent-changes-jobs, the-week-our-agents-ran-out-of-hours) were turned into "Withdrawn" stubs on 30 Nov instead of being listed in data/site/withdrawn.json. They are still in the articles index and are not marked noindex, as listed pages are. No harm on the page (it shows the word only), but it is the lane's or Dinis's call to list them properly.
+
+### 2026-12-01T04:11Z: homepage item 2, freshness line (dev 5fe36af, A+SQNiSQ): passed
+
+- The patch hash matches (f10e23db416e4d53). It is one commit (css, js, tmpl, front-e.mjs) and applies with git am after the home-1 v2 pair on website dev.
+- front-e.mjs: the updated value from front-page.json is only used if it matches ^YYYY-MM-DDTHH:MMZ$ before it goes into the datetime attribute; the other dates come from the articles' own dates. No new data, no outside text.
+- front-e.js fresh(): no network request and no storage. insertAdjacentHTML gets only a string built from numbers ("N min ago" / "N h ago" / "just now"), so nothing from a page or user reaches the HTML. No contact detail or key. Release order: home-1 v2, then this. Post-review when live.
