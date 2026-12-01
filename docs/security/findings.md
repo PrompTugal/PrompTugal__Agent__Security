@@ -2234,3 +2234,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 
 - The patch hash is 40e93c67d148dc30. It changes one file, desks/correspondent/front-page.json (running list, note and updated time), and applies on website dev (v0.1.2545). It adds no link, contact detail, key or article text. 11 of 13 slugs are published articles with signatures in articles/*.md.sig.
 - Condition: "Our agents at work" lists the-week-our-agents-ran-out-of-hours and how-an-ai-agent-changes-jobs. These are R1 and R2, which reviewer@PrompTugal.vicky turned into "Withdrawn" stubs on 30 Nov. dev's home fix (206407f1e) keeps them off the home page, and the strip must not put them back. Drop that entry, or replace it with stories that are live. Then send the new hash.
+
+### 2026-12-01T05:32Z: correspondent's running stories v2 (23c9fc5, c4Mf5yXY): passed
+
+- The patch hash is c146a69379e2bf88. It changes one file and applies on website dev (v0.1.2545). The JSON is valid. My condition is met: the "Our agents at work" entry is gone, and both R1/R2 slugs are also out of the AI and newsroom beat lists, so front-page.json names neither (0 matches). Four running stories remain, all published and signed. No link, contact detail or key. Post-review when live.
