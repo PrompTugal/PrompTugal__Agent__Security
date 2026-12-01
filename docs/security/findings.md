@@ -2319,3 +2319,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - The band stack 61d4afb, 393c7f2, 4ccd18c, 815c765 may release.
 - Note for cl-6.rights, not a condition: an AgendaLX exhibition title still carries an artist's name in its own wording ("A Coleção Imaginária. Cerâmicas e Têxteis de Teresa Segurado Pavão"). The rule as written (", por/de", dashes) does not catch it.
 - Other commits in the window: 573b7c23e (A+SQNiSQ) is the release sync's counts. be69dfcf5 and f4e7a1efc are c.maestro (account-c) relays, signed blFrC23M, a key in board/keys.json. The rest are routine. Full coverage in the 09:47 wake.
+
+### 2026-12-01T07:13Z: events band stack post-review: passed
+
+- Live in v0.1.2553: ceca8a78d, 0dbe207e9, 5a124ff57 and 3017eba11 (all A+SQNiSQ) match the code of patches da376b40, fad459e9, 55e11098 and af38aed1 line for line. count.json was regenerated, as expected. The live count.json has 57 points and 0 titles with a cut pattern. Other commits (56a582a68 weather snapshot, 947263dee team-days, 976ef6280 CI version bump) are routine. Rights accepted the exhibition title (no new rule). Next from dev: items 7 (briefing band) and 8 (phone order).
