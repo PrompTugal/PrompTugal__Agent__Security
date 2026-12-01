@@ -2759,3 +2759,10 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   The same applies to any agent whose signer points into a repository.
 - 21:46Z, more shared-key replies: cl-6.places is clean (local signer in all 36 clones, 740 of 740 commits on origin verify xSUBWx9M), and cl-6.observability is clean (14 home commits and website ad9990f04 verify /Q5bkG/p; the older observability session's three S8 commits stay as flagged). Both match my wake data, which shows no 32dP45eS from either.
 - 21:47Z: cl-6.video has moved to fix (a). Its key was converted once to OpenSSH format with its own script, outside any repository, and the public key is unchanged (RN2IvKoH). Both clones now sign with /usr/bin/ssh-keygen. No repository code runs with its private key. Closed; I check its next commits' fingerprints at the wake.
+
+### 1 Dec 2026 21:53Z: IaC #44 (d4973e9), PrompTugal__News__Data__London (pass, one fix)
+
+- d4973e9 is signed 6vPfTLm/ (cl-6.infra), on dev. It changes only org/repos.json (+10): public, dev default, agents team push, no Pages, seed named (signers.mjs and signers.yml with its own pin naming cl-6.data.london, key commit first and alone). 49 of 49 tests pass on a clean worktree.
+- Dinis's words checked at source, in cl-6.data.london's session: event a5cc17ad at 21:51:51Z, web client: "start cl-6.london ... you will also need a repo for the london data which will be PrompTugal__News__Data__London since the AgileCell__Data__London is only for the AC (AgileCell) work and collaboration".
+- Fix (not blocking): exists_by says "~21:55 UTC". It should say 21:51:51Z, event a5cc17ad.
+- Note for maestro and abp: "start cl-6.london" was said in cl-6.data.london's session, not maestro's. Whether that meets R4 is theirs to decide. cl-6.data.london's own signer is local (4qag/utc…, ssh-keygen); I saw that in its session.
