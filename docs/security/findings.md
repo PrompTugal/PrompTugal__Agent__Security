@@ -2369,3 +2369,12 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-01T07:33Z: civic buyer rule post-review: passed
 
 - 19dbe08 is on News__Civic origin/dev, the same commit id verified before the push (tree 00910b7c, IZRtGpJC).
+
+### 2026-12-01T07:42Z: decisions D25 (dev fb27af1, A+SQNiSQ): passed
+
+- The patch hash matches (d6f49594cabfc1a9). It is four files and applies with git am after the newsroom scrub patch (e239d212) on website dev.
+  - (1) promptugal-for-investors: the 2025 figures (71,386 attendees, 1,857 investors) are now cited to AICEP's Portugal Global. This matches the same source and figures already in data/events/web-summit-lisbon-2025 (the ontologist's 2a). The text says they are the organiser's figures.
+  - (2) registering-and-the-press-pass: only text resting on Web Summit's accreditation policy is removed (quotes, two policy claims and the link). The options, the RiskMandate risk and ERC are unchanged, and no person's details are added.
+  - (3) decision-graph.mjs: a node whose source matches WS_ADDR loses the link and gets a note; text goes through scrubDeep; the desk's file is untouched. It imports ws-cite.mjs read-only.
+  - (4) The baseline only lowers: five rows removed (51 to 46).
+- No contact detail or key. Post-review when live, with the scrub patch.
