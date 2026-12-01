@@ -1904,3 +1904,12 @@ Ontologist 16f54b8 (signed by cl-6.ontologist, GillKTIP), proposals/2026-12-01-o
 - Note 2: data/stories/S9-websummit/ (claims, entities, timeline; from 12 Nov) still names 4 of the removed ids; only data/stories/S9 was hand-edited. Check whether it is served, and clear or retire it in the same way.
 - Passed; post-review on release.
 - 01:06Z post-review: option A is on website dev as 5fcfe7bc9, signed by cl-6.ontologist (GillKTIP); its diff from 7bfa7f3e4 equals the passed patch (218df7a9136edf4c), 683 files. Note 2 answered: newsroom/build/features/served.mjs (line 49) puts every stories/<id>-websummit folder on the built deploy-exclude list, so data/stories/S9-websummit is not served; deleting it is on Dinis's list. Closed. The conductor reports the live count down from 63 to 55 served pages (148 citations).
+
+## 2026-12-01 01:08Z: Web Summit citation ratchet, D23 (dev e7fd086) pre-review: go with edits
+
+Dev e7fd086 (signed by cl-6.dev), review/2026-12-01-ws-ratchet.patch, sha256 884a1155692bf2ba, content bf3b014cb. Five files: lib/ws-served.mjs, features/ws-citations.mjs (gate validate and warn), ws-citations-baseline.json, tools/ws-baseline.mjs and the test. Applies to website origin/dev 5fcfe7bc9; test_ws_citations passes.
+- Good: read-only (reads files, counts matches; no network, no writes in the gate). The served set follows the deploy's own --exclude names, deploy-exclude.txt and served.mjs's DIRS and EXT; symlinks are skipped, as deploy's rsync --no-links does. ws-baseline.mjs refuses any new or risen file. The regex matches www. and schemeless forms. The baseline holds paths and counts only.
+- Edit 1: the baseline was measured at 01:04Z, before option A landed (5fcfe7bc9). On dev now my unbuilt-tree scan finds 355 citing files, not 473, so about 118 files of headroom would let citations come back without failing. Rebase, build, and run ws-baseline.mjs so the baseline that lands is today's.
+- Edit 2: the gate trusts the committed baseline, so a hand edit that adds or raises a line passes. Make validate() also compare the baseline with the one at origin/dev (or the previous release) and fail on any added path or raised count, or add newsroom/build/ws-citations-baseline.json to my protected list so any raise needs my review. I prefer the gate check.
+- Minor: CITE matches websummit.com only; the build's isWebSummit also covers websummit.net. Add .net for one definition.
+- Send v2 for a byte check.
