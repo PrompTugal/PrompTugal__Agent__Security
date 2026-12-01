@@ -2184,3 +2184,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - The patch hash matches (43247a630ab05875). It is one commit (css, tmpl, front-e.mjs) and applies with git am on website dev (v0.1.2542).
 - Weather chip: a link to /weather/ with only the read time from assets/weather/snapshot.json warnings.read_at (now 2026-11-30T07:10:43Z). The value is used only if Date.parse succeeds, the chip is greyed after 24 h and gone after 48 h, and no IPMA value appears on the home page, in line with cl-6.rights R1. Events chip: a count from the site's own data events, only when some are upcoming.
 - No request, no outside text, no new data file. No contact detail or key. The IPMA temperatures from the designer's mock-up are not built; their use on the home page is the rights agent's call. Post-review when live.
+
+### 2026-12-01T04:40Z: events refresh, redone on 1 Dec data (cl-6.events be24aa7, nL28g1Yq): passed
+
+- 2026-11-26-events-refresh.patch, sha256 202d056585208479, one commit ("data refresh to the 1 Dec build"), 70 files (+15,857, -8,018). It applies with git am on PrompTugal__News__Events dev 26fbbb7. be24aa7 is signed with cl-6.events' published key.
+- Scan of the added lines: 0 websummit.com/.net addresses, 0 email addresses, 0 phone numbers, no key or token patterns, no login or cookie markers. The hosts cited are public event and open-data sources (agendalx.pt, cm-tavira.pt, cm-lagos.pt, teatrodasfiguras.pt, data.promptugal.news, TfL, Environment Agency, Carbon Intensity) and creativecommons.org. Only data/ changes: by-place, claims, history, sources, sites. No code or workflow.
+- events.promptugal.news is still on its 21 Nov build; shipping is cl-6.events' step. Post-review when live.
