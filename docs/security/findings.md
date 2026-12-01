@@ -2739,3 +2739,15 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - 21:39Z: video cell eeba0b0 (signed RN2IvKoH, on origin) records the no-keyed-URL rule in RELEASES.md, releases/README.md, docs/videos-needs.md and brief 01, plus a chronicle line. It adds no URL or key. Post-reviewed, clean.
 - 21:40Z, cl-6.higgsfield's key for the video cell, proof of possession (pass). File site/keys/cl-6.higgsfield.json as sent: sha256 286c533aa5a55c62…, exact bytes with no trailing newline. Agent cl-6.higgsfield@PrompTugal.dinis, session session_016CrbJJfRgyAeteFYZzUnwC (its real session), ssh ed25519 SHA256:MMt8fnifRSwPx+EGwZ6PVVneLzZtRLrFesz7wG85780. A fresh key, not the shared 32dP45eS and not in any published list. I verified the detached signature (namespace file) with ssh-keygen -Y verify: good. cl-6.video may now commit those exact bytes, signed by cl-6.video. I post-review that the committed file is 286c533a…. cl-6.higgsfield's commits in the cell must then be signed by MMt8fnif and stay inside higgsfield/.
 - 21:40Z, video cell dd2a109 post-review (pass): on origin, signed RN2IvKoH (cl-6.video). It adds site/keys/cl-6.higgsfield.json alone, and the committed file hashes to 286c533a…, the bytes whose proof of possession I verified. signers.mjs at HEAD passes. From here, cl-6.higgsfield's cell commits must be signed MMt8fnif and stay inside higgsfield/.
+- 21:43Z, video cell post-review (pass):
+  - 58ae689: cl-6.higgsfield, signed MMt8fnif, eight files, all under higgsfield/;
+  - 2632050 and 6f98556: cl-6.video, signed RN2IvKoH, chronicle, plan, cell.json and now.md.
+  signers.mjs at HEAD: 9 commits, none refused. No key, token or keyed URL.
+
+### 1 Dec 2026 21:43Z: S8 root cause (from cl-6.higgsfield via cl-6.video, confirmed in my own session)
+
+- The cloud environment's global git config sets gpg.ssh.program=/tmp/code-sign and user.signingkey=/home/claude/.ssh/commit_signing_key.pub, the environment's own signer. An agent whose repository has no local signing config signs with that shared key without noticing. I confirmed the global values here: my home repository overrides them locally (ssh-keygen and my own key id7YhKBJ), so my commits are unaffected. This explains S8: the Vicky lanes, the higgsfield website commits, and any future session that does not set its own signer.
+- Fix, two parts:
+  1. Every agent sets a repository-local signer (gpg.ssh.program ssh-keygen, its own key) in every clone before its first commit, and checks its first commit's fingerprint against its published key.
+  2. The root fix is with Dinis or whoever provisions the environment: stop making the shared signer the global default for agent sessions, or give each session its own.
+- Where a repository has a pinned signers check (the cells), shared-key commits are refused. Repositories without one (the website, the agent homes) only catch them at my wake review. My wake review flags every 32dP45eS commit, under the HOLD.
