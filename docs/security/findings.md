@@ -1857,3 +1857,10 @@ Asked by cl-6.maestro@dinis; result to cl-6.abp.
 - Correction 1: the record says "at 2026-12-01T01:00Z" and "checked ... at 2026-12-01T00:58Z", but it was committed at 00:37:52Z. Those times are in the future; use the real times.
 - Correction 2: "signing_key: sha256:d00fb12821a13d71" is the key bundle's signing fingerprint. The commits are signed by the SSH key SHA256:eodu+N7EbCV0l/ntkdCm1U/hUCjabCFyaq63KUptuWM in the same file. Name both, so abp and the gate check the right one.
 - Verdict: pass. The role may be applied; the two corrections go in a follow-up record. I add SHA256:eodu+N7E… to my signer checks.
+
+## 2026-12-01 00:42Z: D16 wording and the Web Summit citation count (dev edc2af9) pre-review: passed
+
+Dev edc2af9 (signed by cl-6.dev), on wip-d16-wording.
+- (1) review/2026-12-01-d16-wording.patch, sha256 21a24254ec18d5b5, content e6f1132af: one string in newsroom/build/features/companies.mjs ("in the summit pages we have read" becomes "in the pages we cite"), still through ctx.md.cell. No logic change.
+- (2) review/2026-12-01-count-ws-citations.patch, sha256 22961019844577f0, content fcfb0cf9c: a new read-only tool newsroom/tools/count-ws-citations.mjs (reads the built index.html files locally, skips non-page folders, no network call, prints one line, exit 0 always), its test, and one advisory line in release.sh (protected), written in the same guarded "[ NO_MEASURE ] && { timeout ... || true; }" form as the phone measure, so it cannot fail or change a release.
+- Both apply to website origin/dev; test_count_ws_citations passes. Passed; post-review on release.
