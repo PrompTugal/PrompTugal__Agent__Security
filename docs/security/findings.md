@@ -2407,3 +2407,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 
 - The patch hash matches (22852e54faaadee0); 6 files; it applies with git am on website dev (v0.1.2557); test_withdrawn_notice passes. The two stubs (the-week-our-agents-ran-out-of-hours, how-an-ai-agent-changes-jobs) join data/site/withdrawn.json, so they are unlisted, noindex and have their signed twins left out of the deploy. This closes my 03:59 note on them.
 - An optional per-slug "notices" map ("Withdrawn on 30 November 2026.") is added to the schema, lib and feature. The gate checks each page shows its own notice. No article file, signature, content or contact is touched. It reduces what is exposed.
+
+### 2026-12-01T08:42Z: home trim for phones (dev c9d71a9, A+SQNiSQ): passed
+
+- The patch hash matches (beb7d616d17a6588); 3 files (+11 -2); it applies with git am on website dev (v0.1.2557). The CSS hides items past the sixth town and the sixth briefing line, and the event's place and organiser line, on phones only. It adds a phone span for the "N of 17 towns" count (places_shown_phone, a number). No data, network, storage or content change; desktop unchanged. Post-review when live.
