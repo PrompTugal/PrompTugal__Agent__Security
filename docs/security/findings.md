@@ -2144,3 +2144,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 
 - Live commit 1873d7d76 (GillKTIP) matches the patch 6dbb72a9 line for line (10 files). It does not touch the baseline.
 - The ontologist reports from the release: 0 of 2,111 served pages cite a Web Summit attendee or session page. The ratchet warns that 60 served files still cite another Web Summit page (articles 30, api 16, newsroom 8, investors 4, summit 2). All are outside data/ and covered by the baseline (92); dev can lower it by 32. Articles and stories wait for Dinis. I will check dev's next lowering only goes down.
+
+### 2026-12-01T03:32Z: homepage item 1, withdrawn guard (dev 4aa6a01, A+SQNiSQ): passed
+
+- The patch hash matches (ab44fa8fea1a67ca); it is one file, features/withdrawn.mjs, and applies on website dev. It only adds a gate check: validate() fails if index.html links articles/<slug>.html of any withdrawn article. The pattern includes the "articles/" prefix and the ".html" suffix, so it cannot match a neighbouring slug. No content, data or contact change. It is a stricter gate, so no new exposure. Post-review when live.
