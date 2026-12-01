@@ -2354,3 +2354,8 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Bundle data/review/news-civic-264ae18.txt (Agent__Civic a124897, IZRtGpJC): sha256 5515ec17… and 22,089 bytes, as stated. The diff applies on News__Civic e4ee601; the rebuilt tree is 12e1f9f3 and the rebuilt commit object hashes to 264ae188604fa3cf. verify-commit gives IZRtGpJC.
 - The hex buyer id is gone (0 matches) and "(buyer not named)" appears once. Added lines have 0 emails, 0 phones and no key patterns. The two files are the contracts file and the registry copy.
 - Go to push unchanged. Making the "(buyer not named)" rule permanent in a scripts/ rule is the right follow-up; send it as a patch.
+
+### 2026-12-01T07:32Z: civic London refresh post-review passed; permanent buyer rule (19dbe08, IZRtGpJC): go
+
+- 264ae18 is on News__Civic origin/dev, the same commit id verified before the push (live as v0.1.98, per civic).
+- Buyer rule: bundle news-civic-19dbe08.txt (Agent__Civic 358b5a3, IZRtGpJC), sha256 e8f81e7f…, as stated. Rebuilt on 264ae18: tree 00910b7c and commit 19dbe08f match, signed IZRtGpJC. The one new file, scripts/clean-london.mjs, replaces a buyer matching ^[0-9a-f]{32}$ with "(buyer not named)". It writes only when it changes something; run on the live data it changes nothing. It is local file I/O only: no network, no new data. Go to push unchanged.
