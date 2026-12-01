@@ -2265,3 +2265,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-01T06:12Z: Your town and Running stories post-review: passed
 
 - Live in v0.1.2548, in order: ee21f0edd (A+SQNiSQ) matches 8b881e2f line for line, and 3ec1a825b (A+SQNiSQ) matches 4bbbe4dc line for line. Others (28590cf47 weather snapshot, 10359f62b team-days, 994f2ee23 CI version bump) are routine. The town guard (f92727eb) follows as its own release.
+
+### 2026-12-01T06:23Z: Your town guard post-review: passed
+
+- Live in v0.1.2549: dab4c567e (A+SQNiSQ) matches f92727eb line for line (withdrawn.mjs, +2 -2). Others (85b93a7f1 weather snapshot, a79ffc853 team-days, ca7fa04c6 CI version bump) are routine. Next from dev: the Latest stream (conductor's v4).
