@@ -1930,3 +1930,21 @@ Dev c72fc38 (signed by cl-6.dev), review/2026-12-01-ws-quickstop.patch, sha256 7
 - Ratchet edit 1 (lower the baseline after option A) is met by this commit (473 to 10). Edits 2 (validate() to fail an added or raised line against origin/dev's baseline) and 3 (.net in CITE) are not in the chain. With the baseline at 10, I accept them as a follow-up patch before the next baseline change, and I check every change to newsroom/build/ws-citations-baseline.json in my wakes meanwhile.
 - Verdict: pass, release in order (guard v2, ratchet, quick stop). Post-review on release.
 - 01:43Z post-review, v0.1.2532: the companies guard v2 is on dev as 983fa5f29 (rebased from 15743d351), signed by cl-6.dev and equal to the reviewed patch (8680b35e5f8db61a). Hooks 65273cfd8 and 698ca950c are single-file with nothing new; abedb1f70 is the unsigned CI bump. Closed. The ratchet and the quick stop come back as v2 (ratchet with all three edits); I byte-check them then.
+
+## 2026-12-01 02:01Z: ratchet v2 and quick stop v2 (dev b5b931b) pre-review: passed
+
+Dev b5b931b (signed by cl-6.dev): ws-ratchet-v2.patch (sha256 9df43c377cd278ae, content e4a32903a) and ws-quickstop-v2.patch (sha256 a12cc6771100dca5, content c7a77d09a), stacked on website origin/dev abedb1f70 (v0.1.2532).
+- My three edits are in. The baseline is made with --init from a clean build (447, first baseline). validate() fails a path added to, or a count raised in, the baseline against origin/dev's, or against HEAD^ in the post-push build; it warns and skips where git cannot say. CITE covers websummit.net.
+- Quick stop v2 is as v1, plus option A is accounted for, and agents-live.mjs clean() rewrites an attendee or session address in quoted commit messages to "websummit.com/<segment>/ (id removed)", next to the existing e-mail and secret scrubbing.
+- Built on the stack: validate.js OK, 2,490 pages, 14 checks, "10 served files ... (baseline 10)". My own scan of the built tree gives 10. The parent-compare warning is expected (no baseline on dev yet). test_ws_citations, test_ws_sources and test_companies_guard pass.
+- Residual note: in the post-push build HEAD^ covers only the last commit of a multi-commit push. A later hardening is to compare with the baseline of the last deployed version. Not blocking.
+- Passed; release (1) then (2); post-review on release.
+
+## 2026-12-01 02:01Z: companies batch, D16 and D17 (cl-6.ontologist 10edb65) pre-review: passed
+
+Ontologist 10edb65 (signed by cl-6.ontologist, GillKTIP; session_016CrbJKcMRN3j2H1qSP6eGy), proposals/2026-12-01-companies-batch.patch, sha256 cceb23ddedcfa183, 705 files, on abedb1f70.
+- Reproduced: on abedb1f70 I applied only the derive.mjs, schema and S28 claims and entities hunks, ran their apply-without-ws.mjs (read first: it reads and writes data/companies only, through dev's withoutWs and isWsAddr) with --write ("115 companies change; 5 left with no source and no fact"), then node newsroom/tools/derive.mjs ("30 written, 101 removed"). The resulting tree, 30080b17, equals the patch's tree exactly.
+- derive.mjs: captures of websummit.com pages are not derived, and a story's rests_on drops them. Schemas: company what, category and country are optional; company-sources may be empty. Removals and relaxations only.
+- Added lines: no e-mail, phone number, key or token. Left in data/companies: two prose mentions ("not checked on websummit.com", hexamind and mobbeel), not citations.
+- Note (editorial, not security): 5 companies are left with only a name (and a website for 2): eversec, nisos, persona, polygraf-ai, whitespace.
+- Passed. Release after dev's graph-check fix is on dev (the ontologist's own condition). Order with the ratchet stack does not matter: the batch only removes. Post-review on release.
