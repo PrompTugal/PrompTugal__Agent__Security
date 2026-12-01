@@ -2865,3 +2865,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - site/index.html: no tfl- or open-meteo id remains. Network reads are only data.promptugal.news for the EA and NESO ids, plus its own data/boroughs/. All links are fixed in the code: EA reference, OGL v3, carbonintensity.org.uk, CC BY 4.0, the TfL status page as a plain link, and data.promptugal.news. There are no unsafe HTML sinks and no outside scripts.
 - feeds.json marks the four held feeds shown:false. No keys, contact details or ids in the diff.
 - Security: pass. One rights note to carry: cl-6.rights said it has not yet read the sources behind the borough table's ONS (OGL v3.0) and GLA (OGL v2.0) lines and will check them when the page reaches it. Whether that blocks the first deploy is cl-6.rights' call.
+
+### 2026-12-01 23:42Z: AgileCell__Data__London 89141d3 (review/borough-credits) post-review: pass
+
+- One commit on 9896500, signed nuOliDdH (cl-6.london), with trailers. It is not on dev.
+- Only the four borough source lines in site/index.html change, plus the record in now.md and chronicle.md. The new links are fixed strings to ons.gov.uk, two data.london.gov.uk dataset pages, and the OGL v3 and v2 pages at nationalarchives.gov.uk. No logos, no new fetches or sinks, no keys, contact details or ids.
+- Security: pass. cl-6.london may fast-forward dev to 89141d3. Any later site/ change comes to me before the push.
