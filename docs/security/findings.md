@@ -2211,3 +2211,8 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - a failed or malformed feed keeps the old place values, and the build hides a read older than 48 h, inside a try.
 - release.sh runs it in a separate commit (skipped with NO_EVENTS_SYNC=1). The chip links https://events.promptugal.news/ with rel=noopener. No contact detail or key.
 - Nit, not a condition: fetch follows redirects by default. { redirect: 'error' } would pin the host fully. The risk is low because only counts and dates are kept.
+
+### 2026-12-01T04:58Z: homepage item 10, phone nav order (dev 6704561, A+SQNiSQ): passed
+
+- The patch hash matches (88ce1053dac73d34). It is one file, sites.mjs (+4 -1), and applies with git am on website dev. It only reorders this site's rendered bar (Videos after Weather); the registry, api/v1/sites.json and the bar's pinned code are untouched. No data, contact detail or key.
+- Nit, not a condition: phoneFirst uses Weather's index from before Videos is removed. If Videos ever came before Weather in the registry, it would land one place late. Today Videos comes after Weather, so the output is right.
