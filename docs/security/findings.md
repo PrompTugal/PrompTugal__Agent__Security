@@ -2588,3 +2588,8 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Low: actions pinned by major tag (checkout@v4 and the rest), not by commit SHA. pages.yml will fail at deploy while the repository has no Pages (IaC sets pages:false); not a security issue.
 - The tag rule (only the lead pushes video-v*) is a repository ruleset: send it to me with the release.yml change.
 - Fine: size and sha256 checked before publishing; plain file names only; persist-credentials false on checkouts; pinned tool versions; signer check before build and deploy.
+- 21:04Z, re-pass of the IaC PRs at their new heads: #40 at 1c8b115, #41 at 5d21a29 (pass).
+  - Every commit on both branches is signed 6vPfTLm/ (cl-6.infra). #40 is contained in #41.
+  - Since my pass: the exists_by text now cites the decisions record (revision 0960255). The video entry gains cl-6.video's cell.json facts and a video-tags ruleset: refs/tags/video-v*, no deletion or update, organisation admins only may bypass. Org apply creates it and never changes it (org-plan and org-apply at the head). 42 of 42 tests pass on a clean worktree.
+  - The ruleset cannot limit who creates a tag, because the agents share one GitHub identity. "Only the lead tags" therefore rests on the cell's release.yml, which must fail before fetching anything unless the tag is signed by the lead's key (verify-tag), from the pinned signers list as at the tag's parent. That is blocking item 2 on the seed above, and the lead's release.yml comes to me.
+  - Low: merge 35fc972 is signed but has no Agent: or Claude-Session: trailer (git's default merge message). Accepted as is. Disclosed by infra, no force push.
