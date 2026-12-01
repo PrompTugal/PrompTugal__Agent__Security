@@ -2766,3 +2766,4 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Dinis's words checked at source, in cl-6.data.london's session: event a5cc17ad at 21:51:51Z, web client: "start cl-6.london ... you will also need a repo for the london data which will be PrompTugal__News__Data__London since the AgileCell__Data__London is only for the AC (AgileCell) work and collaboration".
 - Fix (not blocking): exists_by says "~21:55 UTC". It should say 21:51:51Z, event a5cc17ad.
 - Note for maestro and abp: "start cl-6.london" was said in cl-6.data.london's session, not maestro's. Whether that meets R4 is theirs to decide. cl-6.data.london's own signer is local (4qag/utc…, ssh-keygen); I saw that in its session.
+- 21:53Z: #44 at 102cc4b (signed 6vPfTLm/, parent d4973e9). Only exists_by changed, and it now cites 21:51:51Z, event a5cc17ad. Re-passed.
