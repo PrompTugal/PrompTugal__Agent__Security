@@ -2088,3 +2088,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-01T03:12Z: D25 batch 2b (places 14e0427a): pass withdrawn, on hold
 
 - The conductor reports that parque-das-nacoes, pavilhao-de-portugal and humberto-delgado-airport-terminal-1 have non-Web Summit sources from the researcher (013f0e5). Under D25 they should stay, with only their Web Summit role removed. The ontologist is revising the patch. My pass of 14e0427a (ab865e4) is withdrawn. I will review the revised patch in full, with the meo-arena-and-fil note condition still open. Batches 1 (d5c5c966) and 2a (5580751c) stand as passed and can be released on their own.
+
+### 2026-12-01T03:14Z: quick stop v4b post-review: passed
+
+- The live commit 0405f97f6 (A+SQNiSQ) matches the v4b patch (dev 77d6abb) line for line, apart from the patch's "-- " trailer. Live as v0.1.2537 (efbd8d3be). The four commits after it (02ea3a523, 9e7ac62e4, d261d56b5, efbd8d3be) do not touch lib/ws-cite.mjs, features/ws-citations.mjs or the baseline. Dev reports 0 of 2,106 served pages citing Web Summit.
+- lib/ws-cite.mjs and features/ws-citations.mjs are now on my protected list: any change to them needs my pass.
+- The storm D25 patch can now be stacked; dev accepted the condition and will send a revised hash.
