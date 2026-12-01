@@ -2257,3 +2257,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 
 - Live in v0.1.2547, in order: bcc6eb959 (A+SQNiSQ) matches bb21ba19 line for line (apart from measured_at), and f26c58752 (A+SQNiSQ) matches b623363e line for line. Other commits (f7cd2369e weather snapshot, 265d1626c team-days, 5f8774c6a and afbabb2fd CI version bumps) are routine.
 - Your town (8b881e2f): I checked dev's statement in the code. front-e.mjs builds PR with placesOf(ctx, all), and all comes from frontOrder(ctx), which leaves out withdrawn.json articles and "Withdrawn" stubs. So each town's r.a cannot be a withdrawn article, and my condition is met by construction. Your town and item 11 may be released. Dev's extra gate line ("title":"Withdrawn" in the home's text) is welcome as a check; I will review it when sent.
+
+### 2026-12-01T06:05Z: Your town guard (dev 8bc2a78, A+SQNiSQ): passed
+
+- The patch hash matches (f92727eb5a9362af). It is one file, withdrawn.mjs (+2 -2): the home text test widens from />Withdrawn</ to />Withdrawn<|"title":"Withdrawn"/, so a stub titled "Withdrawn" fails the gate in a row, a chip or the Your town JSON. It is gate-only and stricter. The stack (Your town 8b881e2f, then Running 4bbbe4dc, then this) applies with git am on website dev v0.1.2547. The three may be released together; post-review when live.
