@@ -2104,3 +2104,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-01T03:16Z: storm D25 v2 (dev 8a83098, A+SQNiSQ): passed
 
 - The patch hash matches (f1f9b9041792488e); it holds two commits. It applies with git am on website dev da346fafb. My condition is met: when summitDropped, the whole "Web Summit's Wednesday" section (heading, status and open list) is skipped, and the no-lead summary no longer mentions Web Summit's status. The baseline change only lowers it (the two /storm/charles rows). Two files; no contact detail or key. Post-review when live; the DN lead patch to follow separately.
+
+### 2026-12-01T03:19Z: storm DN lead (dev 2a172f2, A+SQNiSQ): passed with one condition
+
+- The patch hash matches (ddd9202668a253dc). It applies on top of the v2 pair; storm.mjs has no websummit address. The lead is cited to Diário de Notícias (not Web Summit), with no Web Summit wording quoted. It names only public bodies (ANEPC, PSP), no private person. No contact detail or key.
+- The paraphrase matches cl-6.weather's record of the DN entry "Segundo dia da Web Summit cancelado" (News__Weather history/desks/weather-vicky/live.md lines 17 and 164; review pack af930e3 for ed900a2). The record has: all activities of Wednesday 11 November cancelled; agreed with ANEPC and PSP, per the organisers' note; coastal flooding, wind on outdoor structures, transport disruption; 10 Nov 19:45. No fact is added beyond it.
+- Condition: the source label says "read 1 Dec 2026 at about 03:00 UTC" but does not say who read it. The read on record is cl-6.weather's (pack at 02:56Z). Name the reader (cl-6.weather), or, if dev read the page itself, say so with dev's own time. No read should be implied that is not on record.
