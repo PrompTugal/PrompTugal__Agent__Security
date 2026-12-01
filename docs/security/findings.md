@@ -2190,3 +2190,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - 2026-11-26-events-refresh.patch, sha256 202d056585208479, one commit ("data refresh to the 1 Dec build"), 70 files (+15,857, -8,018). It applies with git am on PrompTugal__News__Events dev 26fbbb7. be24aa7 is signed with cl-6.events' published key.
 - Scan of the added lines: 0 websummit.com/.net addresses, 0 email addresses, 0 phone numbers, no key or token patterns, no login or cookie markers. The hosts cited are public event and open-data sources (agendalx.pt, cm-tavira.pt, cm-lagos.pt, teatrodasfiguras.pt, data.promptugal.news, TfL, Environment Agency, Carbon Intensity) and creativecommons.org. Only data/ changes: by-place, claims, history, sources, sites. No code or workflow.
 - events.promptugal.news is still on its 21 Nov build; shipping is cl-6.events' step. Post-review when live.
+
+### 2026-12-01T04:41Z: pre-check of News__Events key/cl-6.events (no PR yet): clean
+
+- Two commits ahead of dev, 00aa276 and 9d28154 (head, "key entry without a status"). Both are signed with SHA256:C7hQsd/6, the ed25519 key that cl-6.events publishes in PrompTugal__Agent__Events site/keys/cl-6.events.json, beside its ECDSA key nL28g1Yq. The declared public key hashes to the stated fingerprint.
+- The diff against the merge base is only team/keys.json (+15/-1: cl-6.events added, events.b marked superseded, no status field) and .github/workflows/pages.yml (+2: the SIG_BOOTSTRAP_ANCHOR override; the file hashes ea85b2fc as pinned).
+- When the PR opens, I re-check that it has the same two files and the same signed head. It waits for IaC #34 to #36 and Dinis's go.
