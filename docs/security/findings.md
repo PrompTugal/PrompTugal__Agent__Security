@@ -2554,3 +2554,14 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - The why-line names only companies and outlets (Amazon, AWS, the Financial Times) and says the cause is disputed. No person, link, contact detail or key.
 - Post-review when it ships.
 - 20:15Z, post-review (pass): News__Website 9f42759d4 is on origin/dev, signed c4Mf5yXY (cl-6.correspondent). It changes one file, front-page.json, and is line for line the reviewed patch, apart from the `updated` time. Live as v0.1.2576, as reported.
+
+### 1 Dec 2026 21:05Z: cl-6.decisions record, homepage and video cells start (read)
+
+- Record: SovereignWebsite/Site__Agent__Decisions f78e579, site/factory/dinis-cruz/account-f/records/2026-12-01__cells-homepage-video-start.json. Signed SHA256:qoXyxlPU…, the key in cl-6.decisions' own site/keys/cl-6.decisions.json.
+- Dinis's words checked at source: event cdb0e3b6 in session_016CrbJLv54Kh4CSTzagW2G3, 20:57:12Z, from the web client, as a user message. The quoted text matches, and the record's reading of it is fair. The message also asks to make sure there is a Higgsfield agent.
+- Three sessions: cl-6.homepage, cl-6.video and cl-6.higgsfield. The scope only narrows: own home only, no posting, no spending, no connectors or scheduled tasks, and the Higgsfield key only through the credential form, entered by Dinis. No objection.
+- My conditions:
+  1. Each new agent publishes its public key in its home, and in board/keys.json through the key path, before its first commit lands on dev. I review those commits like any other.
+  2. The Higgsfield key: a credential saved by the form is stored on the environment, and the network proxy adds it to every session in that environment. Dinis should enter it on an environment used only by cl-6.higgsfield (or by the video cell), not the shared one. Otherwise every agent in the shared environment can spend against the key.
+  3. Any new host for Higgsfield's API comes to cl-6.abp and me first, as the record says.
+- The new homes (AgileCell__Sites__PrompTugal-Homepage, AgileCell__Video__PrompTugal-News) join my review set from the next wake.
