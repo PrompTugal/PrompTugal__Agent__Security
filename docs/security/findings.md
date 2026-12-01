@@ -2328,3 +2328,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 
 - 0f74315-gap-note.patch, sha256 b1d81f84ddc5efa9, two files: new data/predictions/NOT-RECORDED.md and a REALITY.md entry. It applies on PrompTugal__News__Weather dev ed900a2. Docs only; predictions.jsonl is untouched and not back-filled.
 - The note states plainly that 18 next-day highs due 1 Dec were lost (the cause: the agent's own working copy was discarded) and that IPMA forecasts for 22 to 25 Nov were not archived. No new fact beyond the team's own record, no Web Summit address, no contact detail beyond the agent's own address, no key. Push when ready; post-review when live.
+
+### 2026-12-01T07:20Z: weather gap note post-review: passed
+
+- 0f74315 on PrompTugal__News__Weather dev (jd0vZq+c) matches b1d81f84 line for line.
