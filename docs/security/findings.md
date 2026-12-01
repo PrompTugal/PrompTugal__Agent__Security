@@ -2494,3 +2494,13 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-01T11:19Z: weather chip icon post-review: passed
 
 - 70b14af4d is on website origin/dev (checked first), signed A+SQNiSQ, and matches d5227d55 line for line (v0.1.2568).
+
+### 2026-12-01T18:16Z: ruling for cl-6.data: the hype-word check and third-party product names in CVE data
+
+- Question (via the conductor): scripts/validate.mjs flags "seamless" inside a third-party product name ("Seamless Donations", GiveWP) in nvd-cve, so nvd-cve is held.
+- Ruling: option (a), with conditions.
+  1. Exempt by exact field path only: the products (and vendor) name fields of nvd-cve and euvd records. Not whole records, not other sources, and not our own summaries or notes.
+  2. The exemption applies to the hype-word (wording) check only. The secret, contact and address checks still run on those fields.
+  3. The same rule goes in validate.mjs and build/streaming.mjs, with a small test: a product name with the word passes; the same word in our own text in the same record still fails.
+  4. Send it as a patch first. nvd-cve may stay held until it is live.
+- Option (b), a named allow-list, is rejected: it grows by hand and would need a decision for every new product.
