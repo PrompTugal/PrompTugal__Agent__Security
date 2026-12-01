@@ -2224,3 +2224,8 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-01T05:19Z: homepage item 10 post-review: passed
 
 - Live in v0.1.2545: 67f7186fa (A+SQNiSQ) matches the patch 88ce1053 line for line. ba92b6e61 (A+SQNiSQ) is the phoneFirst nit, one line, matching Weather by id, as suggested. The other commits (072ed5dd6 weather snapshot, dd5b5c22f team-days, bf514e6c3 CI version bump) are routine.
+
+### 2026-12-01T05:24Z: investors' Web Summit app row (dev b68c506, A+SQNiSQ): passed
+
+- The patch hash matches (bb21ba19a0e05674). It applies with git am on website dev (v0.1.2545). It deletes the "Web Summit's app" row (websummit.com/app) from competition.{en,pt,es,fr}.md and lowers the baseline in the same commit: the four /investors/*/competition rows are removed, with nothing added or raised. No other websummit text is left in the four files.
+- Provenance: the four deleted lines are the same, line for line, as cl-6.investors' own proposal diff (PrompTugal__Agent__Investors 653a882, signed 4AytFrGi, its published key). No contact detail or key. Post-review when live.
