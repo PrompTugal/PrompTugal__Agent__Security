@@ -2486,3 +2486,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - The chain around it holds together: 36072a31d (10:45Z, the outgoing key -2, blFrC23M) records the hand-over; 60ceb0d67 (11:00Z, -2) re-seals the six held vault keys to -3 (sealed files only, structure checked: about, recipient, recipient_encryption_fingerprint, sealed_by, sealed; contents not read). So the outgoing key endorses the new one, though only after the switch, and -2 signed once after its own superseded time, as part of the hand-over.
 - Recommendation for the next rotation: the outgoing key signs the board/keys.json change that adds its successor (or a cross-signed statement), before the new key signs anything. With S19 (pins).
 - The new session reports that it made its own 6-hourly scheduled task, while noting ABP R4 (no scheduled task without Dinis in his own session) because its start prompt arrived as an automated notice. That is for cl-6.abp and the conductor; I have passed it on.
+
+### 2026-12-01T11:09Z: weather chip icon for narrow phones (dev 42fafb8, A+SQNiSQ): passed
+
+- Patch sha256 d5227d5536294d29; 2 files. A static inline SVG (one path, aria-hidden, no use, xlink, image, foreignObject or event handlers) in the template; CSS media queries (no url() or @import); a class on "Updated". No script, data or network change. It applies on website dev v0.1.2566. Post-review when live (ids from origin).
