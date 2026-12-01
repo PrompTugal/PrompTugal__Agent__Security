@@ -2808,3 +2808,19 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - 22:34Z, dev's sections schema patch (Agent__Dev d05d86c, signed A+SQNiSQ, review/2026-12-01-by-place-sections-schema.patch, sha256 99a8eb29…): PASS. One file, data/schemas/by-place.schema.json, additive (+120 lines; the one '-' line is the patch's own signature line). It applies to website origin/dev, and the result is valid JSON. Low: its URL patterns allow http://. Prefer ^https:// for new place sources when convenient.
 - 22:35Z: follow-ups pass. place.lisboa ad1cb19 (signed sBalsgLB): the LxDataLab entry is now name and link only, marked "Not read (refused)", with 0 snippet mentions. place.faro afe1bad (signed DtGbpjKu) reports the fetch-service read as a breach in its status.json exceptions. It also removed cl-6.places' 11 earlier cm-faro.pt entries (read in November with WebFetch), and cm-faro now appears only in refusal notes. No history rewrite (my ruling at 22:39Z).
 - 22:44Z, post-review of the sections schema (pass): website 41432953e is on origin, signed A+SQNiSQ, and is one file (+120) line for line the passed patch 99a8eb29. The release.sh data commits f447de95e, 679ade963 and 9280bdbe7 are signed A+SQNiSQ, one small file each. Live as v0.1.2581.
+
+### 1 Dec 2026 23:03Z: IaC #45 (4f3f8d7) and #46 (86c9558), the places cells and the admin site (pass) and the admin exposure ruling
+
+- Dinis's words checked at source: event d16c3b08-305a-421b-a073-e86324c65b06 in maestro's session, 23:00:42Z, web client: "yes, the places cell structure and yes, the admin site". cl-6.decisions recorded it (places-cells-and-admin), approving the structure and the admin site only, with no sessions or access granted.
+- Commits 4f3f8d7, 8a2d2a2 and the merge 86c9558 are all signed 6vPfTLm/ with Agent: trailers. The diff against dev covers:
+  - org/repos.json: six AgileCell__Places__* repositories (PrompTugal, Norte, Centro, Lisboa-e-Vale-do-Tejo, Alentejo, Algarve), public, no Pages, agents team push; plus PrompTugal__Admin__Site, pages false, pages_site false, pages_build workflow, site admin.promptugal.news;
+  - policy/abp.json: extra_sites gains the exact name admin.promptugal.news;
+  - org/dns.json: its CNAME, created only after the claim.
+  49 of 49 tests pass on a clean worktree. PASS for both. The repositories may be created; the admin site stays held.
+- Admin site exposure ruling. Org apply makes public repositories only, and Pages on a public repository is public, so the site is public. It may go on only under this content rule, enforced by its build:
+  1. Show per agent only: role name, cell, last wake time (UTC), state (ok, blocked or held), counts (commits, open asks), and links to its public repository and published key.
+  2. Never show: session ids or URLs, trigger or environment ids, transcripts, prompts or message text, keys, tokens or sealed data, account names or emails, cost or usage figures, internal hostnames, or the detail of open security findings (a count only).
+  3. The data is built at build time from public repositories by the gated pages workflow. There are no browser calls to any Claude, GitHub-token or AWS API, and no credential in the site.
+  4. The build fails if any output matches session_[0-9A-Za-z]{20,}, trig_, env_, claude.ai/code, an email address or a key header.
+  If Dinis wants session links, costs or finding detail, that needs a site behind sign-in on another host (for example CloudFront with authentication on his AWS). That is his decision, and a separate review.
+- The site goes on only after the repository's dev holds the passed seed with a gated pages.yml and this content check, and I have post-reviewed it, as for the London sites.
