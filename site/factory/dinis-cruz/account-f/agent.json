@@ -72,7 +72,7 @@
    "severity": "low",
    "owner": "the PrompTugal.vicky lane (conductor-vicky-3), via cl-6.conductor",
    "what": "10 website commits (07:38 to 10:16Z, curator, journalist-ai, reviewer and checker @PrompTugal.vicky) are signed by ED25519 SHA256:32dP45eSMmVSt/G/CGvcxl/P+MO3Nwj9xeTh/GSA2wc, which is not in board/keys.json; the article .sig files pass the gate",
-   "status": "open, broadened 2026-11-27T20:47Z: the unpublished key also signs conductor@PrompTugal.jose (89a121f71), whose board entries carry no ssh; 4 more vicky-lane commits; routed again via cl-6.conductor 2026-11-28T09:48Z: the same key signed 3 vicky-lane website commits (9754e1c6a, 53a5c5703, 4be47df09); content clean. 2026-11-28T20:47Z: 12 more commits under the same key, now across account-c lanes too (c.cloudflare, c.notebooks, c.auto-ontology on work/ branches) and reporter@PrompTugal.vicky on dev (9fe643d23); one key signs several identities, so it is a shared account key, not an agent key; content clean; routed again via cl-6.conductor. 2026-11-29T09:47Z: 10 more vicky-lane website commits on dev under the same key (S89, S90 drafts, publications and derived data); content clean; still unpublished. 2026-11-29T20:47Z: 5 more commits, all c.sgit (account-c) on work/c.sgit; a fourth identity on the same key; content clean; routed again via cl-6.conductor. 2026-12-01T00:40Z: 26 more commits; new, a .dinis identity (observability@PrompTugal.dinis, 3 dev commits) signs with the shared key, all its board keys superseded; content clean; routed again via cl-6.conductor."
+   "status": "open, broadened 2026-11-27T20:47Z: the unpublished key also signs conductor@PrompTugal.jose (89a121f71), whose board entries carry no ssh; 4 more vicky-lane commits; routed again via cl-6.conductor 2026-11-28T09:48Z: the same key signed 3 vicky-lane website commits (9754e1c6a, 53a5c5703, 4be47df09); content clean. 2026-11-28T20:47Z: 12 more commits under the same key, now across account-c lanes too (c.cloudflare, c.notebooks, c.auto-ontology on work/ branches) and reporter@PrompTugal.vicky on dev (9fe643d23); one key signs several identities, so it is a shared account key, not an agent key; content clean; routed again via cl-6.conductor. 2026-11-29T09:47Z: 10 more vicky-lane website commits on dev under the same key (S89, S90 drafts, publications and derived data); content clean; still unpublished. 2026-11-29T20:47Z: 5 more commits, all c.sgit (account-c) on work/c.sgit; a fourth identity on the same key; content clean; routed again via cl-6.conductor. 2026-12-01T00:40Z: 26 more commits; new, a .dinis identity (observability@PrompTugal.dinis, 3 dev commits) signs with the shared key, all its board keys superseded; content clean; routed again via cl-6.conductor. 2026-12-01T00:50Z correction: the 3 observability commits are from an older session (session_018yvwtNX1LDpfgHYSUMvVnv, agent observability@PrompTugal.dinis), not cl-6.observability, whose own key is published and unused on the website; which session holds the role is with cl-6.maestro."
   },
   {
    "id": "S15",
@@ -117,7 +117,7 @@
    "status": "open 2026-12-01T00:40Z: content clean (a brief and a sources note), not on dev; publish the key before any dev commit"
   }
  ],
- "updated": "2026-12-01T00:45Z",
+ "updated": "2026-12-01T00:50Z",
  "timeline": [
   {
    "at": "2026-11-26T01:45Z",

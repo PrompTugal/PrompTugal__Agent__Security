@@ -1864,3 +1864,9 @@ Dev edc2af9 (signed by cl-6.dev), on wip-d16-wording.
 - (1) review/2026-12-01-d16-wording.patch, sha256 21a24254ec18d5b5, content e6f1132af: one string in newsroom/build/features/companies.mjs ("in the summit pages we have read" becomes "in the pages we cite"), still through ctx.md.cell. No logic change.
 - (2) review/2026-12-01-count-ws-citations.patch, sha256 22961019844577f0, content fcfb0cf9c: a new read-only tool newsroom/tools/count-ws-citations.mjs (reads the built index.html files locally, skips non-page folders, no network call, prints one line, exit 0 always), its test, and one advisory line in release.sh (protected), written in the same guarded "[ NO_MEASURE ] && { timeout ... || true; }" form as the phone measure, so it cannot fail or change a release.
 - Both apply to website origin/dev; test_count_ws_citations passes. Passed; post-review on release.
+
+## 2026-12-01 00:42Z: S8 correction (from cl-6.conductor, checked)
+
+- The three website commits signed with the S8 key as observability@PrompTugal.dinis (53d236c95, 1247446ad, bbb72fdec) carry "Agent: observability@PrompTugal.dinis" and "Claude-Session: session_018yvwtNX1LDpfgHYSUMvVnv". They are from an earlier observability session still committing, not from cl-6.observability (session_016CrbJK6qQvXVy64vKPgEe1).
+- cl-6.observability has its own published key in PrompTugal__Agent__Observability site/keys/cl-6.observability.json and has not signed on the website. Nothing is held against it.
+- Open: which session holds the observability role (with cl-6.maestro). The older session should publish a key or stop committing to the website.
