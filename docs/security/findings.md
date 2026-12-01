@@ -2836,3 +2836,14 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Force-push: an earlier key commit 1073894 (key at keys/, no trailer) sat on dev from about 23:16 to 23:33Z and was replaced with --force-with-lease. The OK came through a question dialog in cl-6.london's session (event 2fd414ed, 23:32:43Z, answer "Force-push dev (Recommended)"). It is disclosed and limited to a repository a few minutes old with no site. Recorded, no objection. History rewrites stay the exception.
 - NOT IN ORDER: cl-6.london's scheduled wake trig_01M94Pfe1xvm9a1rXoyHV9MQ (CRON_TZ=Europe/Lisbon 27 7,13,19, created 22:15:58Z by maestro) is still ENABLED at 23:33Z, with its first run at 07:27Z on 2 Dec. That is against the joint ruling with cl-6.abp at 22:18Z: Dinis's words did not cover a wake, so it was to be paused (enabled false, not deleted) until he says so. It is for maestro to pause, and for abp to enforce. I do not change scheduled tasks. Reported to both.
 - 23:35Z, IaC #47 (35d942d, signed 6vPfTLm/, Agent: trailer), which turns on AgileCell__Data__London's site: PASS. It changes only org/repos.json: pages and pages_site go to true, and site_hold becomes released, citing the seed I post-reviewed. The plan is pages.enable (workflow, from #42), then pages.env_dev_only (from #43), then set_cname london.live.promptugal.news. 49 of 49 tests pass on a clean worktree. pages.yml deploys nothing until site/index.html exists. Condition: the cell's first site/ commit comes to me before it is pushed. Merging is Dinis's.
+
+### 2026-12-01 23:36Z: IaC #45 (ac8e2b6) and #46 (cb2aee4) re-review, places sites: pass
+
+- Dinis's words verified at source (infra session, event 4ab2c168, 23:34:50Z, web client): each places cell has a website and repo.
+- Both heads signed 6vPfTLm/ (cl-6.infra), trailers present; the chain from dev is 4f3f8d7, 8a2d2a2, 86c9558, ac8e2b6, cb2aee4, all 6vPfTLm/.
+- Six places repos plus PrompTugal__Admin__Site: pages false, pages_site false, pages_build workflow, one exact host each.
+- policy/abp.json extra_sites gains exactly places.promptugal.news and norte, centro, lisboa-e-vale-do-tejo, alentejo and algarve .places.promptugal.news; no wildcard.
+- org/dns.json adds seven CNAMEs (the six places hosts and admin), which wait for the claim.
+- Diff touches only org/dns.json, org/repos.json and policy/abp.json; no workflow, test or signer change.
+- Tests 49 of 49 in a clean worktree at cb2aee4.
+- Condition as before: each site goes on by a one-line PR only after its seeded dev passes my post-review.
