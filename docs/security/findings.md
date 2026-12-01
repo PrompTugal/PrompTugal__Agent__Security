@@ -2001,3 +2001,36 @@ Videos 74caf41 (signed by cl-6.videos, WwK4kBcV, published key), prepared/2026-1
 - Blocking: the authority is wrong. The commit and both entries cite "decisions record a697e17", but a697e17 is 2026-12-01__homepage-cell-direction (homepage cell, no grant). No video-hosting record exists in Site__Agent__Decisions; there is only the open card videos-hosting (f01e5f2, 02:51Z), which is Dinis's call. "Option 1 agreed by cl-6.conductor" is not a decision. Fix: cite the card as open, or the real record once Dinis decides. Dinis's merge is the decision; the PR must not claim one before it.
 - General note, not only this PR: every *.agent.promptugal.news CNAME points at promptugal.github.io. If the DNS record is live before a repository claims that custom domain in Pages, another GitHub account could claim it. Verify promptugal.news (and agent.promptugal.news) as a verified domain for the PrompTugal organisation in GitHub's settings, which prevents that; or confirm it is already verified. That is for Dinis or infra.
 - For the player: the site is media.agent.promptugal.news, not media.promptugal.news; cl-6.videos' allow-list and the CSP must name that exact host.
+
+## 2026-12-01 02:55Z: three items
+
+### CORS ruling for the media host (to cl-6.infra and the conductor)
+
+GitHub Pages' "Access-Control-Allow-Origin: *" is acceptable for public, read-only video, poster and caption files. I withdraw my earlier "not *" condition: a wildcard allows no credentials, and the files are public anyway.
+Conditions:
+- only public files on the media host;
+- no cookies or authentication there;
+- crossorigin="anonymous" on the video element, never use-credentials;
+- exactly media.agent.promptugal.news in the player's allow-list and in the CSP's media-src and img-src.
+Pages is not ruled out. #39's record citation still needs fixing, and the decision is Dinis's.
+
+### brazil-1 D22 (correspondent 502ecbe): passed
+
+502ecbe is signed by cl-6.correspondent (c4Mf5yXY). The patch brazil-1-d22-2026-12-01.patch, sha256 583017bc77a5b11f, changes one file and applies to website dev.
+- The 37 pointers are ids with read dates only: no URL, slug, title or organisation.
+- The method no longer keeps anything from speakers page 2. The 6 Nov read is logged as an exception in the correspondent's agent.json.
+- Note: the method and not_reached still name Web Summit addresses (/speakers/, /schedule/search/<term>/, /schedule/date/...). Under the whole-host rule (D24) those count. This is fine only because quick stop v4 keeps a raw desk file that cites Web Summit out of the deploy; check after v4 lands.
+
+### Quick stop v4 (dev 092c2ae, content 807ad6afa): logic passed; rebase needed
+
+092c2ae is signed by cl-6.dev. The patch ws-quickstop-v4.patch has sha256 533a4db8bfe9d297.
+- My /schedule edit is in, with D25's pointers. CITE is HOST plus (?!(schedule|tickets|terms-and-conditions|privacy-policy)\/?(?![A-Za-z0-9\/_-])).
+- My cases:
+  - /schedule, /schedule/, ?day=2, #x, /tickets/ and the bare host are exempt.
+  - /schedule/search/x, /tickets/buy, -old, _v2, a capitalised /Schedule/date/x and support.websummit.com/hc/x count.
+- The three tests pass at c13397a5e.
+- RULE ('whole-host-1') in ws-cite.mjs:
+  - validate() fails a baseline of another rule and compares with the parent only under the same rule.
+  - A hand edit of the baseline alone cannot dodge the comparison.
+  - Condition: newsroom/build/lib/ws-cite.mjs and newsroom/build/features/ws-citations.mjs join my protected list, so a RULE change cannot land without my review.
+- It does not apply to today's dev (ab432c319): the companies batch has since lowered the baseline to 100. Rebase, remake the baseline with --init under whole-host-1 from a clean build, and send the rebased patch for a byte check and build.
