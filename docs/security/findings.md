@@ -2303,3 +2303,10 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - The patch hash matches (fad459e963ba1071). It touches count.json, front-e.mjs and sync-events-count.mjs, and the stack (Latest, then band, then v2) applies with git am on website dev. It adds www.agendalx.pt to CLEARED, caps points at six per day per source, and the band takes one event from each place in turn. No new host. Today: Lagos 18 points, Lisbon 40, organisers are the two councils only.
 - Provenance checked: cl-6.rights' Addendum 2 (Rights 84a9133, signed iRXYJm5I, its published key) clears AgendaLX titles, date, place, organiser and link as pointers, with no descriptions, images or poster text. The patch keeps only those fields.
 - Still open from the band (61d4afb): HELD does not match www.cm-tavira.pt. v2 leaves that line as it was, so the condition stands. One more small commit, or a v3, should match the held hosts with or without www.
+
+### 2026-12-01T06:57Z: homepage events band v3 (dev 4ccd18c, A+SQNiSQ): passed; band stack (61d4afb, 393c7f2, 4ccd18c) may release
+
+- The patch hash matches (55e110987902508d). My condition is met: HELD = /(^|\.)(cm-tavira|teatrodasfiguras)\.pt$/ and CLEARED = /^(www\.)?(cm-lagos|agendalx)\.pt$/. Tested: held with and without www; "evilcm-tavira.pt" and "x.cm-lagos.pt" do not match.
+- Rights' title cut is applied at sync: cut at ", por " or ", de "; drop the row if under 12 characters left. The full title is never stored.
+- Stack check on current dev (v0.1.255x): count.json now differs (the release sync rewrote it), so I applied the three patches without count.json and ran the sync myself. Result: 58 points (algarve 43 and lisboa 427 upcoming in total); 0 titles with ", por"/", de" left. release.sh regenerates count.json at release.
+- Note for cl-6.rights, not a condition: one stored Lagos title still names an individual in another pattern: "JAZZING AROUND THE CHRISTMAS TREE - Orquestra Ligeira de Lagos & Gabriel Fialho" (dated 1 Dec, so it can show today). Whether to also cut at " - " or "&" is their call.
