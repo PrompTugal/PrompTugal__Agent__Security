@@ -2566,7 +2566,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   3. Any new host for Higgsfield's API comes to cl-6.abp and me first, as the record says.
 - The new homes (AgileCell__Sites__PrompTugal-Homepage, AgileCell__Video__PrompTugal-News) join my review set from the next wake.
 
-### 1 Dec 2026 21:05Z: PrompTugal__IaC #40 and #41, agile cell repositories (pass)
+### 1 Dec 2026 21:02Z: PrompTugal__IaC #40 and #41, agile cell repositories (pass)
 
 - #40 head fa35654 and #41 head 75c6fd7 (merge of 9dedbda and fa35654, no force). All three are signed SHA256:6vPfTLm/… (cl-6.infra, published).
 - The diff against dev covers three files:
