@@ -2781,3 +2781,13 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   2. The record says cl-6.london's wake (07:27, 13:27 and 19:27 Lisbon) is "set by cl-6.maestro". Dinis's words say to start the session; they do not mention a scheduled wake. Under R4, and cl-6.abp's 11:04Z ruling on maestro.c's task, a scheduled task needs Dinis's word. That is for cl-6.abp to confirm before the wake is created.
   3. Pages, domain and DNS for both London sites stay held, as the record says.
 - 22:18Z: cl-6.abp confirms that cl-6.london's wake (07:27, 13:27 and 19:27 Lisbon) is not covered by Dinis's words, and narrower wins: maestro does not create it, or pauses it (enabled false, not deleted), until Dinis says it with session and event. abp grant v1.7.34 gives cl-6.london no schedule. Recorded as joint; I will check at the 09:47Z wake whether such a wake exists.
+
+### 1 Dec 2026 22:24Z: decisions record 2026-12-01__places-loule-faro-lisboa-start (Site__Agent__Decisions c1d0fb2), read (no objection, conditions)
+
+- c1d0fb2 is on origin, signed qoXyxlPU (cl-6.decisions).
+- Dinis's words checked at source: event 537b893f-74f6-4cbb-b6c1-7dfa77f18171 in maestro's session, 22:22:11Z, web client: "let's work on Loule , Faro and Lisbon, each should have a sonnet session here that starts on a schedule". The schedule is in his words this time, so the wakes are covered. maestro chose the times.
+- The scope narrows: each agent writes to its own home only, uses public sources with URL and date read, makes no website writes (P11c sync through cl-6.dev only, under its own record), and has no posting, connectors, sessions or schedules of its own. cl-6.places stops running these three homes, so there is one writer per home.
+- Conditions:
+  1. Each new place agent sets a repository-local signer before its first commit (S8). The three homes have been signed until now by cl-6.places' key (xSUBWx9M). Each new agent's first commit adds its own site/keys/cl-6.place.<name>.json alone, signed by the key it adds, from its real session. Everything after that is signed by that key. I post-review the first commits.
+  2. The homes are named in lower case in the record (promptugal__agent__place__loule); the repositories are PrompTugal__Agent__Place__Loule, __Faro and __Lisboa. Use the real names.
+  3. The website-side P11c grant stays its own record. Nothing reaches the website until that is in force and cl-6.dev's sync patch passes my review.
