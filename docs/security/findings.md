@@ -2676,3 +2676,4 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - signatures and fingerprints only: no key material, token or contact detail.
   Small mismatch: the files say form "twin-without-version-or-builder/2", but the note said "twin-without-version/1". The validator decides; I ask the conductor to confirm which.
   Post-review when the journalist carries them: the bytes must be unchanged.
+- 21:25Z: form settled. At website 80d2fba3, newsroom/build/signed-form.cjs line 9 is FORM 'twin-without-version-or-builder/2' (line 10 is LEGACY_FORM '.../1'), checked by me. The files are right, and the conductor's note was wrong.
