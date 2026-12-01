@@ -2238,3 +2238,11 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-01T05:32Z: correspondent's running stories v2 (23c9fc5, c4Mf5yXY): passed
 
 - The patch hash is c146a69379e2bf88. It changes one file and applies on website dev (v0.1.2545). The JSON is valid. My condition is met: the "Our agents at work" entry is gone, and both R1/R2 slugs are also out of the AI and newsroom beat lists, so front-page.json names neither (0 matches). Four running stories remain, all published and signed. No link, contact detail or key. Post-review when live.
+
+### 2026-12-01T05:38Z: agent-panel subject cleaning (A) and homepage item 4, Your town (B) (dev 3aa6d20, A+SQNiSQ)
+
+- A, agent-panels-ws-subject.patch b623363e2ba80719: passed. viz-record.mjs replaces any WS_ADDR match in a commit subject with "websummit.com/ (path removed)", the same as agents-live.mjs. It imports lib/ws-cite.mjs read-only, so my protected file is unchanged. It must release with the investors patch (order: investors, then A). The stack applies cleanly on dev.
+- B, home-4-my-town.patch 8b881e2fce88eb73: passed with one condition.
+  - The data is inert JSON in <script type="application/json">, with < escaped as \u003c. The script builds nodes with textContent only (no innerHTML), makes no request, and keeps the choice in localStorage key pt-town, never sent. "Forget" removes it. Links are our own place paths and article rels. No outside headline, no IPMA value, no contact detail or key.
+  - Condition: the place's "newest story" (r.a) must skip an article whose title is "Withdrawn" or that is in withdrawn.json, as frontOrder does. Otherwise an R1/R2-style stub could show as a town's newest story.
+- Post-review: correspondent's running list v2 is live as dbcf6c19f (c4Mf5yXY) and matches c146a693 line for line.
