@@ -2359,3 +2359,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 
 - 264ae18 is on News__Civic origin/dev, the same commit id verified before the push (live as v0.1.98, per civic).
 - Buyer rule: bundle news-civic-19dbe08.txt (Agent__Civic 358b5a3, IZRtGpJC), sha256 e8f81e7f…, as stated. Rebuilt on 264ae18: tree 00910b7c and commit 19dbe08f match, signed IZRtGpJC. The one new file, scripts/clean-london.mjs, replaces a buyer matching ^[0-9a-f]{32}$ with "(buyer not named)". It writes only when it changes something; run on the live data it changes nothing. It is local file I/O only: no network, no new data. Go to push unchanged.
+
+### 2026-12-01T07:33Z: newsroom D25 scrub for runs and desks (dev efa3e10, A+SQNiSQ): passed
+
+- The patch hash matches (e239d21295d55d56). New lib/ws-scrub.mjs (scrubWs, scrubDeep) imports WS_ADDR read-only; my protected files are unchanged. It is applied where newsroom-model.mjs reads the runs ledger and team-site.json, and where desks.mjs reads the desks' files. The source data is untouched. It applies with git am on website dev (v0.1.2554). test_ws_scrub passes, and the scrub is idempotent (its output does not match WS_ADDR again).
+- The baseline only lowers: the five newsroom rows are removed (56 to 51 files), nothing is added or raised.
+- Nit, not a condition: the fixed replacement text names websummit.com even when the original host was websummit.net.
