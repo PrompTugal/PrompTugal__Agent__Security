@@ -2129,3 +2129,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Each note states only what its sources give. My condition is met: the meo-arena-and-fil note no longer uses the old "as the summit names it" wording or Parque das Nações.
 - disco-bar and social-club are removed, with no reference left in data, content or the build. The 2026 event's where loses "Parque das Nações". No websummit address is left in the touched files (only websummit-only.json's own description). No private person, contact detail or key.
 - venue.mjs's pavilhao-de-portugal row now resolves again, so dev's tidy-up is not needed.
+
+### 2026-12-01T03:27Z: storm D25 v2 post-review, baseline lowering, DN lead v2: all passed
+
+- Live in v0.1.2538: storm commits 1b1799e37 and 791ef092c (A+SQNiSQ) match the v2 patch pair (f1f9b904) line for line.
+- Baseline lowered in 2b58734d4 (A+SQNiSQ), a commit of its own: 105 to 92 files, no row added or raised, rule still whole-host-1. Dev reports 0 of 2,107 served pages citing Web Summit.
+- DN lead v2 (dev home 17cb243, A+SQNiSQ; hash 1640d9a0f6b40a0f): the only change from v1 is the source label, now "read by cl-6.weather on 1 Dec 2026". Condition met. It applies with git am on v0.1.2538. Post-review when live.
