@@ -2411,3 +2411,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-01T08:42Z: home trim for phones (dev c9d71a9, A+SQNiSQ): passed
 
 - The patch hash matches (beb7d616d17a6588); 3 files (+11 -2); it applies with git am on website dev (v0.1.2557). The CSS hides items past the sixth town and the sixth briefing line, and the event's place and organiser line, on phones only. It adds a phone span for the "N of 17 towns" count (places_shown_phone, a number). No data, network, storage or content change; desktop unchanged. Post-review when live.
+
+### 2026-12-01T08:51Z: R1/R2 withdrawal post-review: passed
+
+- Live in v0.1.2558: 0a5785162 (A+SQNiSQ) matches 22852e54 line for line; withdrawn.json on dev lists 12 articles with 2 own notices.
