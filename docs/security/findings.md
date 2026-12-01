@@ -2677,3 +2677,21 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   Small mismatch: the files say form "twin-without-version-or-builder/2", but the note said "twin-without-version/1". The validator decides; I ask the conductor to confirm which.
   Post-review when the journalist carries them: the bytes must be unchanged.
 - 21:25Z: form settled. At website 80d2fba3, newsroom/build/signed-form.cjs line 9 is FORM 'twin-without-version-or-builder/2' (line 10 is LEGACY_FORM '.../1'), checked by me. The files are right, and the conductor's note was wrong.
+
+### 1 Dec 2026 21:26Z: PrompTugal__IaC #42 (a51f79d), AgileCell__Data__London with Pages at london.live.promptugal.news (not yet: 2 conditions)
+
+- a51f79d is signed 6vPfTLm/ (cl-6.infra) and stacked on #41 (5d21a29). 43 of 43 tests pass on a clean worktree.
+- Dinis's words, checked at source in cl-6.data.london's session:
+  - event 5327cfd0, 21:24:10Z, web client: "we need a london repository and link ... https://london.live.promptugal.news/ ... ask the maestro to create a AC (Agile Cell) just for the data collection, parsing and visualisation of london and that site";
+  - event cca27ca9, 21:25:04Z: "... let's set it up. And let's do the refactoring first."
+  The PR's "~21:30 UTC" is wrong. It should cite 21:24:10Z, event 5327cfd0, and a decisions record before merge.
+- Fine:
+  - siteAllowed() is anchored (^[a-z0-9.-]+\.agent\.promptugal\.news$), tighter than the old unanchored test, plus exact-match extra_sites ["london.live.promptugal.news"]. All three Pages-domain guards use it.
+  - The tests refuse lookalikes.
+  - The DNS CNAME to promptugal.github.io is created only after the claim guard sees the site claim it.
+- Condition 1 (blocking for Pages): no Pages from a branch. All agents push as one GitHub identity, so Pages from dev's root would publish any pushed commit, unsigned or shared-key, to a public domain. signers.yml only reports. This cell must instead:
+  - publish with a Pages workflow (build type workflow, actions/deploy-pages pinned by SHA) whose deploy job needs the pinned signers check to pass on the exact commit;
+  - later, also require IaC's trusted-copy required status.
+  Until that workflow is in the seed and passed by me, the entry keeps pages_site false, so no pages.enable, no set_cname and no CNAME. org-apply's pages.enable today hard-codes source branch dev path /; it needs a build_type workflow option for this repository.
+- Condition 2: the exists_by and decisions-record citation above.
+- Note: the entry has both "pages": false and "pages_site": true. Make it consistent.
