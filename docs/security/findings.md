@@ -2437,3 +2437,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - The patch hash matches (8b8f6fdc2ecbbbb7). It is 4 files, stacked on 00d5ca8, and the pair applies with git am on website dev (v0.1.2560).
 - New features/running.mjs builds a list page only from the correspondent's "running" names and slugs. Each slug is regex-checked; isWithdrawnArticle, a "Withdrawn" title and unpublished articles are left out; links are our own articles only, and bracket characters are cleaned from link text. Today: 2 pages (coding-agents-and-review 5, portugal-s-ai-and-money 4). R1/R2 are absent.
 - Chips link to the list page with a count, or to the single article. The outside rows still show outlet name and count only, with no headline, the same https check and escaping. The town card's {name} goes in via textContent. No data, network or storage change. Post-review when live (00d5ca8, then d070bd4).
+
+### 2026-12-01T09:51Z: home v5 first phone screen, N20 (dev 7f083eb, A+SQNiSQ): passed
+
+- Patch sha256 3907451d21448837; 4 files; the stack 00d5ca8, then d070bd4, then 7f083eb applies with git am on website dev. JS: the Your town control and pop-up are built with createElement and textContent (no innerHTML or other HTML sinks found), Escape closes the pop-up, the choice stays in localStorage pt-town, and the list is the same inert JSON. more() only toggles a class. The weather chip carries the read time only (Date.parse-gated), with no IPMA value. No data, network or shell change. Post-review when live.
