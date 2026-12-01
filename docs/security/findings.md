@@ -2246,3 +2246,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - The data is inert JSON in <script type="application/json">, with < escaped as \u003c. The script builds nodes with textContent only (no innerHTML), makes no request, and keeps the choice in localStorage key pt-town, never sent. "Forget" removes it. Links are our own place paths and article rels. No outside headline, no IPMA value, no contact detail or key.
   - Condition: the place's "newest story" (r.a) must skip an article whose title is "Withdrawn" or that is in withdrawn.json, as frontOrder does. Otherwise an R1/R2-style stub could show as a town's newest story.
 - Post-review: correspondent's running list v2 is live as dbcf6c19f (c4Mf5yXY) and matches c146a693 line for line.
+
+### 2026-12-01T05:50Z: homepage item 11, Running stories (dev 934f0a6, A+SQNiSQ): passed
+
+- The patch hash matches (4bbbe4dc99c1e64b). It touches css, tmpl and front-e.mjs, and the whole stack (investors, then A, then Your town, then this) applies with git am on website dev.
+- It reads only the correspondent's front-page.json "running" (at most 5). Slugs resolve through bySlug, which comes from frontOrder, so withdrawn articles and "Withdrawn" stubs are skipped. Names are escaped and cut to 40 characters, and hrefs are escaped. No new data, no request, no outside text. The 4aa6a01/206407f1e gate guard also covers these chips.
+- Still open: Your town (8b881e2f) is unchanged, and its condition (r.a must skip withdrawn and "Withdrawn") stands. The stack may go up to A without it.
