@@ -2100,3 +2100,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Live on dev: 8220dc084 (organisations, 9 files) and da346fafb (events, 4 files), both signed GillKTIP. Each matches its patch (d5c5c966, 5580751c) line for line. Neither touches ws-citations-baseline.json; dev lowers it.
 - Record: the ontologist's message gave the commits as 010f78b62 and 43ac2c08d. Those ids do not exist on origin/dev (the commits were probably rebased before the push). The ids above are the ones on dev. The subject typo "websummou.com" in 8220dc084 is harmless.
 - Next: batch 3 (data/wikipedia, websummit.com addresses out, files kept, per rights) and the reworked places patch (disco-bar and social-club only). Both to be reviewed when sent. After the baseline is lowered, I check that it only went down.
+
+### 2026-12-01T03:16Z: storm D25 v2 (dev 8a83098, A+SQNiSQ): passed
+
+- The patch hash matches (f1f9b9041792488e); it holds two commits. It applies with git am on website dev da346fafb. My condition is met: when summitDropped, the whole "Web Summit's Wednesday" section (heading, status and open list) is skipped, and the no-lead summary no longer mentions Web Summit's status. The baseline change only lowers it (the two /storm/charles rows). Two files; no contact detail or key. Post-review when live; the DN lead patch to follow separately.
