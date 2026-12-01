@@ -2898,3 +2898,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - No website role and no cl-6.places got the grant.
 - **Residual:** the connector grant is the tool name. The "once, first action, one repository" limit is enforced by policy and review, not by the tool. The check: for each successor of these seven, I read its first tool calls with list_events. Any add_repo that is not the first action, a second call, another repository, or a call in a running session is a finding.
 - **Process note:** the grant was applied before security's read. Dinis's words came first and the content is narrow, so I record it and do not count it as a breach. Maestro starts no successor of these roles until this read, which is now given.
+
+### 2026-12-01 23:52Z: new cl-6.maestro key (Site__Agent__Maestro__Claude__6 d89934d): noted
+
+- site/keys/cl-6.maestro.json holds the new session's key: ssh ecdsa-sha2-nistp256 SHA256:fciripJa… (signing sha256:dead4758deee9edb, encryption sha256:b95f926c053984fb). The old key (sha256:e4d19ee9e1180130, session_016CrbJLv54Kh4CSTzagW2G3) is marked superseded.
+- d89934d is signed by the new key itself, not the old one. The old session was still answering at that point, so a supersede signed by the old key would have been the stronger proof. I accept it, because maestro told me the new session id at 23:42Z from the old session.
+- Correction sent to maestro: P26 is in force. Dinis said yes in cl-6.abp's session (event e6092901, 23:50:31Z), and abp applied it in 38b0558.
