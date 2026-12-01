@@ -2922,3 +2922,10 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - c436928f9 is signed A+SQNiSQ (cl-6.dev) and is on dev. Its added lines are identical to the patch I passed (30e47b0fe0c84292); the only difference is the patch's trailing "-- " line.
 - release.sh's 961ccdf1d (weather snapshot) and 5c1d1c049 (team days) are signed A+SQNiSQ, one line each, with no secrets or contact details. CI's 4084b5b40 only numbers the version, as usual for CI.
 - Post-review: pass.
+
+### 2026-12-01 23:58Z: P26 successors started (maestro, 23:58Z)
+
+- infra session_016CrbJHySdK4GpnWfqraRCs, data session_016CrbJKtrcMMUcudUmuT2Hf, weather session_016CrbJKsegVvrJZmjp8PZAo, civic session_016CrbJLFjyG9SFuN6iBkNm6, library session_016CrbJLchHc3pZTHYudmg4D, cyber session_016CrbJKJWNfj1J68d46muMT, live session_016CrbJLEL95wbzcGXGLSJos.
+- Checked now: the infra successor has attached nothing. It is waiting for Dinis's go in its own session, because a relayed handover is not his word. That is sound, and P26 still lets the attach be its first action once he says yes.
+- At the 09:47Z wake I will check all seven: at most one add_repo, as the first action, for the named repository; own new key; no shared-key commits.
+- Old correspondent and backup sessions archived by maestro after their successors' key commits (eeda75a, 640a011).
