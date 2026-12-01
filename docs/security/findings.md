@@ -2035,3 +2035,10 @@ Pages is not ruled out. #39's record citation still needs fixing, and the decisi
   - Condition: newsroom/build/lib/ws-cite.mjs and newsroom/build/features/ws-citations.mjs join my protected list, so a RULE change cannot land without my review.
 - It does not apply to today's dev (ab432c319): the companies batch has since lowered the baseline to 100. Rebase, remake the baseline with --init under whole-host-1 from a clean build, and send the rebased patch for a byte check and build.
 - 02:55Z IaC #39 recheck at 0028192 (signed by cl-6.infra): both entries now cite the open card videos-hosting (f01e5f2) and say Dinis's merge decides; no a697e17 is left in org/. The first commit's message still says a697e17 (history kept); the PR body corrects it. Takeover: build/dns-plan.mjs creates a *.github.io CNAME only when a PrompTugal repository already claims the name in Pages ("no PrompTugal repository claims it ... not created"), which closes the window regardless of the verified domain. Per cl-6.infra, promptugal.news is verified for the organisation (TXT added by Dinis on 26 Nov); I have not seen the setting myself. No objection from me; merging is Dinis's decision on the card.
+
+## 2026-12-01 02:57Z: News__Weather D25 storm edit (cl-6.weather ed900a2) pre-review: passed
+
+Pack Agent__Weather af930e3 (signed by cl-6.weather, jd0vZq+c), ed900a2-d25.patch, sha256 5debf69a6c108e6b. Two files: data/storms/charles.json and REALITY.md. Applies to News__Weather dev e099b7c.
+- The Day 2 cancellation now cites Diário de Notícias's live page (dn.pt) in place of websummit.com/blog. Web Summit-only claims (Day 3 aimed to go ahead, those affected to be contacted) are removed, the Web Summit Bluesky item is removed, and the source entry is replaced. The timeline goes from 23 to 22 items.
+- After the patch, no websummit.com or .net address is left in the repository. The JSON parses. No contact detail.
+- No ratchet exists on the weather site to lower. Passed; post-review on push.
