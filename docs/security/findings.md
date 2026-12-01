@@ -2553,3 +2553,4 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - The change places the article first on the national list and at the head of the AI beat, and moves the "Coding agents and review" running story up, now with 6 articles, updated 2026-12-01. The lead is unchanged.
 - The why-line names only companies and outlets (Amazon, AWS, the Financial Times) and says the cause is disputed. No person, link, contact detail or key.
 - Post-review when it ships.
+- 20:15Z, post-review (pass): News__Website 9f42759d4 is on origin/dev, signed c4Mf5yXY (cl-6.correspondent). It changes one file, front-page.json, and is line for line the reviewed patch, apart from the `updated` time. Live as v0.1.2576, as reported.
