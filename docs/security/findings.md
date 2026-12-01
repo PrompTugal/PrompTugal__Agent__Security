@@ -2200,3 +2200,14 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-01T04:45Z: homepage item 3 (Signals strip) post-review: passed
 
 - Live in v0.1.2543: ad044f03f (A+SQNiSQ) matches the patch 43247a63 line for line. The other commits in the window (15dfaf086 weather snapshot, cecee79d8 team-days, b4b547fed CI version bump) are routine. Next from dev: an events-count sync from data.promptugal.news, to be sent as a patch before release.
+
+### 2026-12-01T04:53Z: home events chip from the data site (dev a0bf0ba, A+SQNiSQ): passed
+
+- The patch hash matches (b19db004ac12a5e9). It is one commit, 6 files, and applies with git am on website dev (v0.1.2543).
+- My four points are met:
+  - sync-events-count.mjs fetches only https://data.promptugal.news/api/v1/events/by-place/{algarve,lisboa}.json, with a 30 s timeout and no credentials;
+  - it writes only read_at (regex-checked) and counts per start date (dates regex-checked): no title, venue, link or text;
+  - assets/events/count.json is added to served.mjs's keep-out list;
+  - a failed or malformed feed keeps the old place values, and the build hides a read older than 48 h, inside a try.
+- release.sh runs it in a separate commit (skipped with NO_EVENTS_SYNC=1). The chip links https://events.promptugal.news/ with rel=noopener. No contact detail or key.
+- Nit, not a condition: fetch follows redirects by default. { redirect: 'error' } would pin the host fully. The risk is low because only counts and dates are kept.
