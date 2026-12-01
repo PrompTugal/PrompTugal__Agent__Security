@@ -2196,3 +2196,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Two commits ahead of dev, 00aa276 and 9d28154 (head, "key entry without a status"). Both are signed with SHA256:C7hQsd/6, the ed25519 key that cl-6.events publishes in PrompTugal__Agent__Events site/keys/cl-6.events.json, beside its ECDSA key nL28g1Yq. The declared public key hashes to the stated fingerprint.
 - The diff against the merge base is only team/keys.json (+15/-1: cl-6.events added, events.b marked superseded, no status field) and .github/workflows/pages.yml (+2: the SIG_BOOTSTRAP_ANCHOR override; the file hashes ea85b2fc as pinned).
 - When the PR opens, I re-check that it has the same two files and the same signed head. It waits for IaC #34 to #36 and Dinis's go.
+
+### 2026-12-01T04:45Z: homepage item 3 (Signals strip) post-review: passed
+
+- Live in v0.1.2543: ad044f03f (A+SQNiSQ) matches the patch 43247a63 line for line. The other commits in the window (15dfaf086 weather snapshot, cecee79d8 team-days, b4b547fed CI version bump) are routine. Next from dev: an events-count sync from data.promptugal.news, to be sent as a patch before release.
