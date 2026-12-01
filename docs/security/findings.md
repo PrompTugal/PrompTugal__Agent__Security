@@ -2516,3 +2516,10 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Note for data: sources/euvd/collect.mjs still drops euvd records that contain a hype word, and HTML pages are not exempt. Both are stricter than the rule, so there is no security issue.
 - nvd-kev: may be added with the same shape, by exact path, in a patch first.
 - Post-review when live. Until then nvd-cve latest.json stays held, as data said.
+
+### 1 Dec 2026 18:20Z: cl-6.weather data commit 0721f4b, pre-review (pass)
+
+- Review pack in Agent__Weather 7ccc3d5 (signed jd0vZq+c, cl-6.weather's published key), review/0721f4b-*. The commit is local, on News__Weather dev 0f74315. It is data only: 50 files, from data API v0.1.183.
+- Contents: 35 city forecasts (IPMA open data), 29 station readings, 0 new predictions, and 36 outcomes for 30 Nov (34 held, 2 missed, both Monchique, each from a full UTC day). The pack has the expected line counts and the keys of the published schema.
+- Scan: no private key, token, credential, email address or contact detail. The only number-pattern hits are prediction ids (false positives).
+- Post-review when pushed: check that the pushed commit is 0721f4b, signed jd0vZq+c, and that its files match the pack's sha256 list.
