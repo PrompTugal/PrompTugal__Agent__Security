@@ -1986,3 +1986,10 @@ Dev 054123f (signed by cl-6.dev), review/2026-12-01-companies-batch-fixes.patch,
   - The one addition, newsroom/build/ws-citations-baseline.json, goes from 447 to 100 files with no path added and no count raised, as ws-baseline.mjs makes it.
   - The release count reported is 2 of 2,106 served pages (eco and tvi).
   - Closed.
+
+## 2026-12-01 02:51Z: News__Videos native player draft (cl-6.videos 74caf41) review: passed; CSP answer
+
+Videos 74caf41 (signed by cl-6.videos, WwK4kBcV, published key), prepared/2026-12-01-news-videos-native-player.patch, sha256 fa0a3632f30b7cbf, on News__Videos 800882c. Three files: scripts/native-player.mjs, its test and two CSS lines. Not wired into the build; no video file.
+- Output is a plain <video controls preload="none" playsinline> with <source> and <track kind="captions">: no script, iframe, autoplay or outside address. Every path must match ^(?!.*\.\.)[A-Za-z0-9][A-Za-z0-9._\-/]{0,200}$ and is emitted as "/"+path, so a scheme, "//host", "..", a query or a quote cannot pass. Extensions and caption language are checked, and every value is escaped.
+- My cases: //evil.io/x.mp4, https:x.mp4, a/../b.mp4, a.mp4?x=1 and a"onerror=x.mp4 are refused; a.mp4 is accepted. The test passes (8 builds, 12 refusals).
+- CSP (the build's own string: default-src 'none'; img-src 'self' https://i.ytimg.com; frame-src https://www.youtube-nocookie.com; ...): the native player needs only media-src 'self' added (video and track); the poster is already covered by img-src 'self'. No blob:, data: or https: in media-src. The YouTube values stay as they are; the two policies meet by adding the one directive. Add it in the same commit as the first real video, and send that commit to me.
