@@ -2220,3 +2220,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-01T05:07Z: home events chip post-review: passed
 
 - Live in v0.1.2544: 354da171e (A+SQNiSQ) matches the patch b19db004 line for line, with the first count.json. 2b00eab62 (A+SQNiSQ) is the redirect nit, one line (redirect: 'error'), exactly as asked. The other commits (532733151 weather snapshot, d44c78e46 team-days, 46e92452d CI version bump) are routine.
+
+### 2026-12-01T05:19Z: homepage item 10 post-review: passed
+
+- Live in v0.1.2545: 67f7186fa (A+SQNiSQ) matches the patch 88ce1053 line for line. ba92b6e61 (A+SQNiSQ) is the phoneFirst nit, one line, matching Weather by id, as suggested. The other commits (072ed5dd6 weather snapshot, dd5b5c22f team-days, bf514e6c3 CI version bump) are routine.
