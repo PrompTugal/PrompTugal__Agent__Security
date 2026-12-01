@@ -2453,3 +2453,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-01T10:06Z: shared masthead phone spacing (dev 6e14222, A+SQNiSQ): passed
 
 - Patch sha256 dc3cbd884ba41433; one file, assets/top/top.css (+4 -3). Every change is inside the existing @media (max-width: 767px) block (opens at line 106, closes at 116; the changes are at lines 110 to 113): padding and pill height only. Wordmark width, logo and colours unchanged; no url(), @import or script; desktop rules untouched. It touches every page but only spacing. It applies on website dev. Post-review when live.
+
+### 2026-12-01T10:08Z: home first screen and tighten post-review: passed
+
+- Live in v0.1.2562: fc0751cde matches 3907451d and 1d5ceedc4 matches 180475a2, line for line; both signed A+SQNiSQ. The masthead patch follows.
