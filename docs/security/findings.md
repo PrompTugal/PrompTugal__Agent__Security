@@ -2441,3 +2441,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-01T09:51Z: home v5 first phone screen, N20 (dev 7f083eb, A+SQNiSQ): passed
 
 - Patch sha256 3907451d21448837; 4 files; the stack 00d5ca8, then d070bd4, then 7f083eb applies with git am on website dev. JS: the Your town control and pop-up are built with createElement and textContent (no innerHTML or other HTML sinks found), Escape closes the pop-up, the choice stays in localStorage pt-town, and the list is the same inert JSON. more() only toggles a class. The weather chip carries the read time only (Date.parse-gated), with no IPMA value. No data, network or shell change. Post-review when live.
+
+### 2026-12-01T09:57Z: home v5 tighten (dev b49a6d1, A+SQNiSQ): passed
+
+- Patch sha256 180475a25794b384; one file, front-e.css, +2 lines: one phone-only media query with margins, padding and a row height. No url(), @import or script; no markup or content. It applies after 7f083eb on website dev. The shared-masthead patch is to come separately.
