@@ -2332,3 +2332,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-01T07:20Z: weather gap note post-review: passed
 
 - 0f74315 on PrompTugal__News__Weather dev (jd0vZq+c) matches b1d81f84 line for line.
+
+### 2026-12-01T07:21Z: homepage items 7 and 8, phone order and morning briefing (dev 37e7db1, A+SQNiSQ): passed
+
+- The patch hash matches (47dc7094119d5c37). Two files, front-e.css and front-e.js (+8 -2); it applies with git am on website dev (v0.1.2553). The CSS reorders sections on a phone only, keeping the later rules (nx 70, nums 80, ask 90). morning() reads the Lisbon hour with Intl.DateTimeFormat, inside a try, and only adds a class. No network, no storage, no user data, no markup or content change. Post-review when live.
