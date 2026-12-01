@@ -2277,3 +2277,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - New validate() fails the gate if the first 30 characters of any outside title (20+ characters) appear in the home while its outlet is not cleared. home-flags.json has outlet_headlines false and headline_outlets []. No request, no contact detail or key.
 - home-flags.json joins my protected list: turning outlet_headlines on or naming an outlet prints outside headlines, so it needs cl-6.rights' clearance and my pass.
 - Linking to the article URL rather than the outlet front page (source_site) is a rights call, not a security one. The slug text is not printed. I leave it to cl-6.rights.
+
+### 2026-12-01T06:41Z: events refresh R19 (cl-6.events 0fc3631, nL28g1Yq): passed
+
+- 2026-12-01-events-refresh-r19.patch, sha256 dea128e01baf960e: one commit, 72 files (71 data, 1 src). It applies with git am on PrompTugal__News__Events dev 26fbbb7. It replaces the earlier 202d0565 refresh.
+- Source change, src/assets/render.mjs: offHost() drops events whose own link is on cm-tavira.pt or teatrodasfiguras.pt (with www), in readItemsOf and okHistEvent. That covers the build, the live redraw and the past view. A URL that fails to parse is kept here, but okUrl already rejects those. The hosts in the data (cm-tavira.pt 592, www.cm-tavira.pt 2, teatrodasfiguras.pt 124) are all covered by the set; taviratimes.com is a different site and stays.
+- Added lines: 0 websummit addresses, 0 emails, no key or token patterns. It ships after IaC #34 to #36, as the conductor said. Post-review when live.
