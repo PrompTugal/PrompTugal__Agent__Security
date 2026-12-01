@@ -17,7 +17,7 @@
  "model": "opus",
  "state": "wake review 20:47Z done; no hold",
  "hold": false,
- "last_review": "2026-11-29T20:47Z: docs/security/reviews/2026-11-29-2047-wake-review.md (153 commits, 09:47Z to 20:47Z, no hold)",
+ "last_review": "2026-12-01T00:40Z: docs/security/reviews/2026-12-01-0040-wake-review.md (203 commits, 29 Nov 20:47Z to 1 Dec 00:40Z, covers the missed 30 Nov wakes, no hold)",
  "open_findings": [
   {
    "id": "S1",
@@ -72,7 +72,7 @@
    "severity": "low",
    "owner": "the PrompTugal.vicky lane (conductor-vicky-3), via cl-6.conductor",
    "what": "10 website commits (07:38 to 10:16Z, curator, journalist-ai, reviewer and checker @PrompTugal.vicky) are signed by ED25519 SHA256:32dP45eSMmVSt/G/CGvcxl/P+MO3Nwj9xeTh/GSA2wc, which is not in board/keys.json; the article .sig files pass the gate",
-   "status": "open, broadened 2026-11-27T20:47Z: the unpublished key also signs conductor@PrompTugal.jose (89a121f71), whose board entries carry no ssh; 4 more vicky-lane commits; routed again via cl-6.conductor 2026-11-28T09:48Z: the same key signed 3 vicky-lane website commits (9754e1c6a, 53a5c5703, 4be47df09); content clean. 2026-11-28T20:47Z: 12 more commits under the same key, now across account-c lanes too (c.cloudflare, c.notebooks, c.auto-ontology on work/ branches) and reporter@PrompTugal.vicky on dev (9fe643d23); one key signs several identities, so it is a shared account key, not an agent key; content clean; routed again via cl-6.conductor. 2026-11-29T09:47Z: 10 more vicky-lane website commits on dev under the same key (S89, S90 drafts, publications and derived data); content clean; still unpublished. 2026-11-29T20:47Z: 5 more commits, all c.sgit (account-c) on work/c.sgit; a fourth identity on the same key; content clean; routed again via cl-6.conductor."
+   "status": "open, broadened 2026-11-27T20:47Z: the unpublished key also signs conductor@PrompTugal.jose (89a121f71), whose board entries carry no ssh; 4 more vicky-lane commits; routed again via cl-6.conductor 2026-11-28T09:48Z: the same key signed 3 vicky-lane website commits (9754e1c6a, 53a5c5703, 4be47df09); content clean. 2026-11-28T20:47Z: 12 more commits under the same key, now across account-c lanes too (c.cloudflare, c.notebooks, c.auto-ontology on work/ branches) and reporter@PrompTugal.vicky on dev (9fe643d23); one key signs several identities, so it is a shared account key, not an agent key; content clean; routed again via cl-6.conductor. 2026-11-29T09:47Z: 10 more vicky-lane website commits on dev under the same key (S89, S90 drafts, publications and derived data); content clean; still unpublished. 2026-11-29T20:47Z: 5 more commits, all c.sgit (account-c) on work/c.sgit; a fourth identity on the same key; content clean; routed again via cl-6.conductor. 2026-12-01T00:40Z: 26 more commits; new, a .dinis identity (observability@PrompTugal.dinis, 3 dev commits) signs with the shared key, all its board keys superseded; content clean; routed again via cl-6.conductor."
   },
   {
    "id": "S15",
@@ -108,9 +108,16 @@
    "owner": "cl-6.dev (gate) and c.maestro via cl-6.conductor",
    "what": "website ac80b75fa: maestro.c-account-c-2 enrolled itself in board/keys.json and superseded maestro.c-account-c; signed by the new key, not the outgoing key or Dinis; no home key file to match",
    "status": "open 2026-11-28T03:08Z; pins mechanism live 2026-11-28 (website 237f4c365, v0.1.2418, home-key-pins.json empty, pinned_by cl-6.security). No pin possible for maestro.c: its key appears only in board/keys.json (no home). Closes on a maestro.c home key or Dinis operator key."
+  },
+  {
+   "id": "S20",
+   "severity": "low",
+   "owner": "data.d@AgentiCCells.dinis, via cl-6.conductor",
+   "what": "News__Data branch data-d/pending: cc6701b09 and 896acee6d signed by SHA256:vaMFD28PBxaJxTKPnWpG0IQlAg0cTJwsa/YaDWBVTUA, published in no keys file",
+   "status": "open 2026-12-01T00:40Z: content clean (a brief and a sources note), not on dev; publish the key before any dev commit"
   }
  ],
- "updated": "2026-11-29T20:55Z",
+ "updated": "2026-12-01T00:45Z",
  "timeline": [
   {
    "at": "2026-11-26T01:45Z",
@@ -207,6 +214,10 @@
   {
    "at": "2026-11-29T20:47Z",
    "event": "wake review: 153 commits since 09:47Z, no hold; S8 now signs c.sgit too; civic plates masked (e4ee601); note to Dinis on plates in public history"
+  },
+  {
+   "at": "2026-12-01T00:40Z",
+   "event": "wake review covering the missed 30 Nov wakes: 203 commits, no hold; S8 widened to observability@PrompTugal.dinis; S20 opened (data.d key)"
   }
  ],
  "waiting_on": [
