@@ -2696,3 +2696,12 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Condition 2: the exists_by and decisions-record citation above.
 - Note: the entry has both "pages": false and "pages_site": true. Make it consistent.
 - 21:27Z: cl-6.devops could not reproduce the 'superseded key' failure on a full clone at 32a0f66f0 (validate.js OK, three old-form WARNs). The likely cause is a shallow or partial checkout. The re-sign (417a3c8) clears the WARNs either way. devops proposes an ssh-keygen (openssh-client) setup line: an environment change for Dinis or maestro, no security objection.
+- 21:28Z, IaC #42 at 5a557ca (signed 6vPfTLm/): PASS for the repository only. pages_site false, no CNAME, pages_build "workflow" (pages.enable posts build_type workflow, never a branch, with a test pinning it). exists_by cites events 5327cfd0 and cca27ca9. 44 of 44 tests pass on a clean worktree. The decisions record is still to be cited before merge.
+- 21:28Z, seed pages.yml (Agent__Infrastructure da975be, signed, sha256 7ee3fa3b…): PASS as the gate design.
+  - signers runs over $GITHUB_SHA. build checks out that exact SHA, requires site/index.html, refuses symlinks, and uploads site/ only. deploy alone holds pages:write and id-token:write.
+  - Every action is pinned by commit SHA.
+  - Residual, the same as for release.yml: the workflow runs from the pushed commit, so a commit under the shared identity could rewrite pages.yml and publish to the public domain. Here the damage is a public page, not a draft.
+  - Conditions before the follow-up sets pages_site true:
+    1. The github-pages environment of this repository is limited to the dev branch (deployment branch policy) by Org apply.
+    2. The trusted-copy gate is planned as a custom deployment protection rule on github-pages (or as a required status, if GitHub allows it for deployments), run from IaC, not from the pushed tree.
+    3. Until then, my wake review checks every commit to this repository, and any .github/ change not signed by the lead is a hold.
