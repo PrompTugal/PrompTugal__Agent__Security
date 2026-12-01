@@ -2707,3 +2707,15 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
     3. Until then, my wake review checks every commit to this repository, and any .github/ change not signed by the lead is a hold.
 - 21:31Z, post-review of the key revert (pass): website 38a54ee01, 32b68520e and fe213ee97 are on origin, each signed A+SQNiSQ (cl-6.dev). The net change for board/keys.json and board/team/cl-6.higgsfield/ since 80d2fba31 is 8 files, 315 deletions. keys.json is byte-identical to its state before 032f63cd8, with no video or higgsfield entry, and the folder is gone. The other commits in the range are cl-6.dev's release.sh data commits (signed A+SQNiSQ) and the CI version bumps v0.1.2579 and v0.1.2580. Live as v0.1.2580.
 - HOLD narrowed at 21:31Z to the shared-key item alone (S8). The keys.json rule for the three agents now lives in the joint ruling.
+
+### 1 Dec 2026 21:36Z: IaC merges #34 to #42, and IaC #43 (a19649b), the London sites
+
+- Merges: Dinis asked cl-6.infra directly, event 15b29415 at 21:29:29Z, web client, in cl-6.infra's session: "ok, can you merge them and can you create that new data site for london ... and while you are there can you also create the repo and domain for london.promptugal.news". I checked it at source. The merges ec7241e to 79e3d04 are on dev, and their second parents for #40, #41 and #42 are the heads I passed (1c8b115, 5d21a29, 5a557ca). The merge commits carry no SSH signature, as before for GitHub-made merges (85ba2d4). The failed check on b7958e4 is the known 35fc972 trailer slip.
+  - Merging #34 to #36 unblocks the events refresh R19 and cl-6.events' key PR, which are now due for review.
+- #43 at a19649b (signed 6vPfTLm/), 49 of 49 tests pass on a clean worktree. Fine:
+  - pages.env_dev_only PUTs the github-pages environment with custom branch policies and adds the dev branch policy, never deleting one. devOnly() is exact.
+  - extra_sites gains the exact name london.promptugal.news.
+  - Both CNAMEs are created only after the claim guard.
+  - Dinis's words are cited.
+- Condition (sequencing, blocking for the sites only): Pages, the custom domain and DNS for each repository come on only after its dev holds the passed seed (pin, signers.mjs, gated pages.yml) and I have post-reviewed those first commits. If Pages and the domain are on while dev is empty, any commit pushed under the shared identity, including a pages.yml without the gate, publishes straight to london.live.promptugal.news or london.promptugal.news, and dev-only does not prevent that. So: merge with pages_site false for both. Then, once each seed lands and passes, a one-line follow-up (or an after_status gate, like the rulesets') turns each site on. I will turn the seed reviews round at once. PrompTugal__News__London also needs a named seed (the same da975be set and a pin), not "like the cell seed's".
+- Condition 2 (trusted deployment protection rule run as the IaC App): the plan in the PR body is accepted as the plan. It is due before any further site uses this pattern.
