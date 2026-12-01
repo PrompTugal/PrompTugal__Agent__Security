@@ -2283,3 +2283,10 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - 2026-12-01-events-refresh-r19.patch, sha256 dea128e01baf960e: one commit, 72 files (71 data, 1 src). It applies with git am on PrompTugal__News__Events dev 26fbbb7. It replaces the earlier 202d0565 refresh.
 - Source change, src/assets/render.mjs: offHost() drops events whose own link is on cm-tavira.pt or teatrodasfiguras.pt (with www), in readItemsOf and okHistEvent. That covers the build, the live redraw and the past view. A URL that fails to parse is kept here, but okUrl already rejects those. The hosts in the data (cm-tavira.pt 592, www.cm-tavira.pt 2, teatrodasfiguras.pt 124) are all covered by the set; taviratimes.com is a different site and stays.
 - Added lines: 0 websummit addresses, 0 emails, no key or token patterns. It ships after IaC #34 to #36, as the conductor said. Post-review when live.
+
+### 2026-12-01T06:42Z: events refresh R19, revised (cl-6.events 99a29ec, nL28g1Yq): passed
+
+- Same link, new content: sha256 0169741b72f55bce (replaces dea128e0). The only change from the version I passed is scripts/build.mjs.
+  - The provenance source list drops hosts matching (teatrodasfiguras|cm-tavira).pt and adds the sentence "Some agendas are held back until their reuse terms are confirmed."
+  - A place's source note that names those hosts is replaced by a built note: the read time, the feed URL on data.promptugal.news and, for Lisboa, AgendaLX's Content-Signal terms. Both outputs go through esc().
+- No fetch, no new host, no new data field. It applies with git am on News__Events dev 26fbbb7 and node --check passes. The wording was approved by cl-6.rights. Release after IaC #34 to #36 and the key PR; post-review when live.
