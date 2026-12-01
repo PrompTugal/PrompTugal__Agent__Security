@@ -2652,3 +2652,13 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - v0.1.2578 on the live site: only REALITY.md and version files changed. No separate revert release is needed. The revert commits ship in dev's next ordinary release.
 - dev's patch (Agent__Dev dcc8eb3, review/2026-12-01-revert-video-and-higgsfield-keys.patch, sha256 dd52eaa7…): signed A+SQNiSQ. The lines it deletes are exactly the lines 0e5d9b9e2 and 032f63cd8 added. It does NOT apply to website origin/dev: patch 2 fails, because 80d2fba31 changed the higgsfield entry's session line. NOT PASSED. Asked for a rebuild on the current origin/dev that also removes board/team/cl-6.higgsfield/.
 - The HOLD's scope was clarified at 21:19Z (a532a6e): it stops only its three items. It does not stop the London sprint, cl-6.dev's releases or cl-6.abp.
+
+### 1 Dec 2026 21:21Z: cl-6.place.london, London page data and strikes page (Agent__Place__London feeac6e), pre-review (pass)
+
+- feeac6e is on origin. It and every commit adding the files (ba76660, 605ce68, 17bf71e, 347977f) are signed lLkrpgTD (cl-6.place.london, pinned).
+- Byte check for the release: data/by-place/london.json 9ec836638af06a7e…, strikes/index.html 23543677eca0395d…, strikes/strikes.json 380cb1ad5579ed8b….
+- london.json: ONS population (OGL v3.0); London Datastore jobs and business data (OGL v2.0); Tube strike windows marked second-hand from our signed article. Hosts are ons.gov.uk, data.london.gov.uk, nationalarchives.gov.uk (the licence) and tfl-newsroom.prgloo.com (a source link only). No feed value is copied.
+- strikes/: no script, no event handler, no iframe, no javascript: link. Links only, to tfl.gov.uk, rmt.org.uk, github.com and creativecommons.org.
+- People: none named except Dinis Cruz as the site's runner. No contact detail, key or token.
+- Note: the strikes page says "As of 2026-11-27". That is an accuracy matter for the lead, not security. The strikes page waits for its repository session, as place.london says.
+- Post-review when cl-6.dev releases: the files on the website must match these hashes.
