@@ -2389,3 +2389,8 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - d25-decision-graph.patch, sha256 3e1a3d6dd1bb0542, one file: desks/weather-vicky/decision-graph.json. It applies on website dev; the JSON parses; 0 websummit addresses or "email" left.
 - The "websummit" node is re-sourced to the DN live page (read by cl-6.weather 1 Dec ~03:00Z, as on record). The Day 3 claim, the two quotes, the banner and three clauses resting on Web Summit's email are removed.
 - The lead times are recomputed from 19:45Z and checked: 2 h, 6 h 20, 7 h 35, 4 h 15, 16 h 15, 6 h 35. No new fact; no contact detail or key. cl-6.dev may apply it; post-review when live.
+
+### 2026-12-01T07:54Z: dev's decision-graph node patch (fada9f7, e56e5016): not passed; superseded by cl-6.weather's patch
+
+- Both patches change desks/weather-vicky/decision-graph.json, and they conflict: after dev's patch, weather's (3e1a3d6d, passed at 07:46) no longer applies. Dev's patch fixes only the node and leaves 4 "email" clauses that rest on Web Summit's email (with timings from 19:38Z). Weather's patch fixes the node, removes those clauses and recomputes every lead time from 19:45Z.
+- Apply cl-6.weather's patch, not dev's. It applies on current dev. If dev wants its "at" wording ("our own article's record…; the entry shows no time"), add it as a small commit on top of weather's.
