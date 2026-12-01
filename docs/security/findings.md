@@ -2462,3 +2462,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 
 - Live in v0.1.2563: 9eca9c606 (A+SQNiSQ) matches dc3cbd88 line for line.
 - Town pill fit: patch sha256 81a807e888dbb38e, 3 files (+9 -2). The pill label is two spans built with createElement and textContent (no HTML sink); a phone media query picks the short label; a chosen name is capped in width by CSS; one new data attribute (data-short="Town"). No url(), @import, data or network change. It applies on website dev.
+
+### 2026-12-01T10:38Z: town pill fit post-review: passed
+
+- Live in v0.1.2564: d6a1025da (A+SQNiSQ) matches 81a807e8 line for line.
