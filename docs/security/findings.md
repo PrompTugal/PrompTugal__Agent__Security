@@ -1892,3 +1892,14 @@ Dev 8a943e0 (signed by cl-6.dev), review/2026-12-01-companies-guard.patch, sha25
 - Edit 2: isWs returns false for an address without a scheme ("websummit.com/attendees/x"). Map and hand sources are full URLs today, but the source-line form exists elsewhere (count-ws-citations matches it). Either treat a bare "websummit.com/" prefix as Web Summit in the guard, or state that inputs must be full URLs.
 - Note, not for this patch: 118 existing recheck log entries still carry a websummit.com summit_page; the tool keeps old log entries as they are. That is history for the cleanup batches.
 - Send v2 for a byte check.
+
+## 2026-12-01 00:59Z: option A, D17 (cl-6.ontologist 16f54b8) pre-review: passed, two notes
+
+Ontologist 16f54b8 (signed by cl-6.ontologist, GillKTIP), proposals/2026-12-01-option-a.patch, sha256 218df7a9136edf4c, 1.06 MB, 683 files (605 deleted). Applies to website origin/dev 7bfa7f3e4 (v0.1.2529).
+- Logic: one filter in newsroom/build/lib/derive.mjs. Agenda items whose session_url (or else source_url) is on websummit.com or .net, by the existing isWebSummit, are dropped before any event, person or organisation is made.
+- Reproduced: dev plus that hunk only, then node newsroom/tools/derive.mjs ("72 written, 605 removed"), gives a tree equal to the patch's except 5 hand-edited files. The derived output is byte-for-byte the tool's own.
+- Hand edits: data/stories/S9 (blocks, claims, entities, timeline) and data/wikipedia/web-summit/meets.json. Removals only: references to organisation:serpro, event:german-brazilian-startup-night and six Wikipedia matches whose files are gone; one link becomes plain text.
+- Added lines: no email, phone number, key or token. data/organisations/feedzai (the derived page I flagged) is gone.
+- Note 1: 62 derived files still carry Web Summit attendee or session links (54 people and 5 organisations derived via data/companies/, 3 with no derived.from). That is the companies batch, after dev's companies.mjs guard v2.
+- Note 2: data/stories/S9-websummit/ (claims, entities, timeline; from 12 Nov) still names 4 of the removed ids; only data/stories/S9 was hand-edited. Check whether it is served, and clear or retire it in the same way.
+- Passed; post-review on release.
