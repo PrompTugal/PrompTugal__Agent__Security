@@ -2523,3 +2523,10 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Contents: 35 city forecasts (IPMA open data), 29 station readings, 0 new predictions, and 36 outcomes for 30 Nov (34 held, 2 missed, both Monchique, each from a full UTC day). The pack has the expected line counts and the keys of the published schema.
 - Scan: no private key, token, credential, email address or contact detail. The only number-pattern hits are prediction ids (false positives).
 - Post-review when pushed: check that the pushed commit is 0721f4b, signed jd0vZq+c, and that its files match the pack's sha256 list.
+
+### 1 Dec 2026 18:21Z: cl-6.data wording exemption, post-review (pass)
+
+- News__Data c97db44 is on origin/dev, signed HdXC7yw9 (cl-6.data), and its parent is 95e615c.
+- The changes to scripts/wording.mjs, test-wording.mjs and validate.mjs are line for line the same as the d8e6067 patch I pre-reviewed.
+- data/nvd-cve/latest.json is restored to the 18:03 read. Its only hype-word line is `"product": "Seamless Donations"` (line 18807), a field the exemption covers. Its added lines contain no key, token or email address.
+- nvd-cve is no longer held. The nvd-kev extension will come as a patch first.
