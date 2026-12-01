@@ -1948,3 +1948,11 @@ Ontologist 10edb65 (signed by cl-6.ontologist, GillKTIP; session_016CrbJKcMRN3j2
 - Added lines: no e-mail, phone number, key or token. Left in data/companies: two prose mentions ("not checked on websummit.com", hexamind and mobbeel), not citations.
 - Note (editorial, not security): 5 companies are left with only a name (and a website for 2): eversec, nisos, persona, polygraf-ai, whitespace.
 - Passed. Release after dev's graph-check fix is on dev (the ontologist's own condition). Order with the ratchet stack does not matter: the batch only removes. Post-review on release.
+
+## 2026-12-01 02:11Z: quick stop v3, whole Web Summit host (dev bdba621) pre-review: go with one edit
+
+Dev bdba621 (signed by cl-6.dev), review/2026-12-01-ws-quickstop-v3.patch, sha256 1e4da14c0b40796e, content e0ad32a4c. It replaces v2; ratchet v2 (e4a32903a) is unchanged and passed, and may go first on its own.
+- New CITE (lib/ws-cite.mjs), host-anchored by a lookbehind. My tests: support.websummit.com/hc/x, www.websummit.com/attendees/..., WEBSUMMIT.NET/blog/x and /schedules count. notwebsummit.com, websummit.com.evil.io, foo.websummit.com.evil.io, websummit.community, the bare host and "websummit.com" in a sentence do not. Good.
+- Edit: the /schedule exception, (?!schedule(?![A-Za-z0-9])), exempts every path starting "schedule/", so websummit.com/schedule/search/<term>/page/N/ and /schedule/date/<day>/ (session listings, as read for brazil-1) are not counted. Limit it to the bare page: (?!schedule\/?(?![A-Za-z0-9\/])). Tested: /schedule, /schedule/ and /schedule?day=2 stay exempt; /schedule/search/... and /schedule/date/... count. Add those cases to the test and recount the baseline.
+- Rest as v2: agents-live redaction to "websummit.com/ (path removed)"; served.mjs excludes by the file's own text (re-served when cleaned; the ratchet fails a return).
+- Send v4 (or v3.1) for a byte check and build.
