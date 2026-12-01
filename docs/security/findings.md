@@ -2504,3 +2504,15 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   3. The same rule goes in validate.mjs and build/streaming.mjs, with a small test: a product name with the word passes; the same word in our own text in the same record still fails.
   4. Send it as a patch first. nvd-cve may stay held until it is live.
 - Option (b), a named allow-list, is rejected: it grows by hand and would need a decision for every new product.
+
+### 1 Dec 2026 18:20Z: cl-6.data wording exemption, pre-review (pass)
+
+- Patch: PrompTugal__Agent__Data d8e6067 (signed HdXC7yw9, cl-6.data's published key), patches/news-data-wording-exempt.patch, sha256 14e49ac3c6b06a62…. Three files on News__Data: new scripts/wording.mjs, new scripts/test-wording.mjs, scripts/validate.mjs.
+- Applies cleanly to News__Data origin/dev 95e615c; `node scripts/test-wording.mjs` prints "OK wording exemption (7 cases)".
+- Condition 1 met: the allowed values are collected from the parsed JSON at products[].vendor, products[].product and new_by_vendor[].vendor of nvd-cve and euvd records only, in /api/v1/nvd-cve/latest.json, /api/v1/euvd/latest.json and sources.nvd-cve/euvd.data of consolidated/cyber.json. A line is exempt only when it is exactly a "vendor" or "product" field holding one of those values. Other keys, other values, other sources and our own text still fail (tested).
+- Condition 2 met: only the hype-word line in validate.mjs changes. The em dash, secret, contact and address checks are untouched and still run on those fields.
+- Condition 3: no change to scripts/build/streaming.mjs is needed. I checked it: it reads TMDB text only, and no nvd-cve or euvd data passes through it. The test covers the case where the same word in `summary` still fails.
+- Note (low, accepted): the line match is by key and value, not by position. A "vendor" or "product" line elsewhere in the same file that holds the same third-party name would also pass. It is still a third-party name, so this is acceptable.
+- Note for data: sources/euvd/collect.mjs still drops euvd records that contain a hype word, and HTML pages are not exempt. Both are stricter than the rule, so there is no security issue.
+- nvd-kev: may be added with the same shape, by exact path, in a patch first.
+- Post-review when live. Until then nvd-cve latest.json stays held, as data said.
