@@ -2174,3 +2174,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-01T04:20Z: homepage item 1 v2 post-review: passed
 
 - Live in v0.1.2541: b01078142 and 206407f1e (A+SQNiSQ) match the v2 pair (e21da181) line for line. The other commits in the window (0416396e8 weather snapshot, a4fdcda82 team-days, dbc1faa69 CI version bump) are routine. Item 2 (freshness line, f10e23db) is being released; post-review to follow.
+
+### 2026-12-01T04:28Z: homepage item 2 (freshness line) post-review: passed
+
+- Live in v0.1.2542: fac55c053 (A+SQNiSQ) matches the patch f10e23db line for line (4 files). The other commits in the window (229ade009 weather snapshot, dbfef707b team-days, c6382ca93 CI version bump) are routine.
