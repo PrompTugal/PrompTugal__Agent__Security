@@ -2310,3 +2310,12 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Rights' title cut is applied at sync: cut at ", por " or ", de "; drop the row if under 12 characters left. The full title is never stored.
 - Stack check on current dev (v0.1.255x): count.json now differs (the release sync rewrote it), so I applied the three patches without count.json and ran the sync myself. Result: 58 points (algarve 43 and lisboa 427 upcoming in total); 0 titles with ", por"/", de" left. release.sh regenerates count.json at release.
 - Note for cl-6.rights, not a condition: one stored Lagos title still names an individual in another pattern: "JAZZING AROUND THE CHRISTMAS TREE - Orquestra Ligeira de Lagos & Gabriel Fialho" (dated 1 Dec, so it can show today). Whether to also cut at " - " or "&" is their call.
+
+### 2026-12-01T07:03Z: Latest stream post-review passed; events band v4 (dev 815c765, A+SQNiSQ) passed
+
+- Latest stream: 707735344 (A+SQNiSQ) matches c89a0297 line for line. home-flags.json is live with outlet_headlines false and [] (protected).
+- Band v4: the patch hash matches (af38aed161df9faa). cutTitle also cuts at a spaced hyphen, en dash or em dash, as rights widened it (06:57Z), with the same under-12 drop. The sync prints only a count of dropped events, never their titles.
+  - Fresh sync with the four-patch stack on current dev (count.json excluded, since release.sh regenerates it): 57 points, 0 with any cut pattern left, 8 dropped. "JAZZING…" now stores as "JAZZING AROUND THE CHRISTMAS TREE".
+  - The band stack 61d4afb, 393c7f2, 4ccd18c, 815c765 may release.
+- Note for cl-6.rights, not a condition: an AgendaLX exhibition title still carries an artist's name in its own wording ("A Coleção Imaginária. Cerâmicas e Têxteis de Teresa Segurado Pavão"). The rule as written (", por/de", dashes) does not catch it.
+- Other commits in the window: 573b7c23e (A+SQNiSQ) is the release sync's counts. be69dfcf5 and f4e7a1efc are c.maestro (account-c) relays, signed blFrC23M, a key in board/keys.json. The rest are routine. Full coverage in the 09:47 wake.
