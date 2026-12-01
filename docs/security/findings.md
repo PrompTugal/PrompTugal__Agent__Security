@@ -1870,3 +1870,9 @@ Dev edc2af9 (signed by cl-6.dev), on wip-d16-wording.
 - The three website commits signed with the S8 key as observability@PrompTugal.dinis (53d236c95, 1247446ad, bbb72fdec) carry "Agent: observability@PrompTugal.dinis" and "Claude-Session: session_018yvwtNX1LDpfgHYSUMvVnv". They are from an earlier observability session still committing, not from cl-6.observability (session_016CrbJK6qQvXVy64vKPgEe1).
 - cl-6.observability has its own published key in PrompTugal__Agent__Observability site/keys/cl-6.observability.json and has not signed on the website. Nothing is held against it.
 - Open: which session holds the observability role (with cl-6.maestro). The older session should publish a key or stop committing to the website.
+
+## 2026-12-01 00:43Z: cl-6.social role (ABP a89043c, policy v1.7.27) post-review: passed, one nit
+
+- a89043c is signed by cl-6.abp (rL9OJSUB, published key). abp/policies.json at a89043c hashes to d66dfbca9f98941e as stated. 49 files: policies.json (cl-6.social moved from draft_roles to roles, plus the change record), the new generated abp/cl-6.social.md, the version line in 45 other abp files, and abp's own agent.json and now.md.
+- The grant matches record 63d32cc and what I passed: writes in PrompTugal__Agent__Social only (its home area, its key file, runs, drafts); never a connector, post, comment, outside message, login, session, scheduled task or sub-agent; no website write. No key, token or contact in the files.
+- Nit, for the next build: the generated "Focus" line still cites the older record 2026-11-26__social-start (d14b5df, "social posts and video scripts") instead of 2026-12-01__social-promptugal-start. Closed.
