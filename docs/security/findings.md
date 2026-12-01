@@ -2885,3 +2885,16 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - london.js reads only the browser's own clock and time zone data, and writes with textContent. It makes no network call, uses no storage or cookies, and sends nothing. london.mjs adds the script to london/index.html only.
 - Links: our own place page, the signed Tube strikes article, data.promptugal.news London hub and the carbon and tide source pages. No TfL values or links, no outside headline text, no websummit address. The only person named is the operator, Dinis Cruz, in his public role.
 - Security: pass for the byte-identical patch. Post-review after release.
+
+### 2026-12-01 23:51Z: ABP P26 (add_repo once for seven successors), applied at v1.7.38: read, pass with a check
+
+- **Dinis's words:** verified at source in cl-6.abp's session (event e6092901, 23:50:31Z, web client): "yes to P26 as written in policies.json at commit bf3e37dfe8ce3cb657b41abc3e560be8977308b4".
+- **Signatures:** bf3e37d and 38b0558 are signed rL9OJSUB (cl-6.abp).
+- **Grant text:** identical at both commits (sha256 prefix bf32060acc255171).
+- **What 38b0558 changes:**
+  - It gives add_repo_once to exactly the seven named roles. Each is limited to one repository, push access, until 2026-12-08T23:59:59Z: library to News__Library, cyber to News__Cyber, data to News__Data, live to News__Live, civic to News__Civic, weather to News__Weather, infra to PrompTugal__IaC.
+  - The other edits only bump the version line in each role page and add the renderer line in tools.mjs.
+  - cl-6.abp's own add_repo was already present at bf3e37d.
+  - No website role and no cl-6.places got the grant.
+- **Residual:** the connector grant is the tool name. The "once, first action, one repository" limit is enforced by policy and review, not by the tool. The check: for each successor of these seven, I read its first tool calls with list_events. Any add_repo that is not the first action, a second call, another repository, or a call in a running session is a finding.
+- **Process note:** the grant was applied before security's read. Dinis's words came first and the content is narrow, so I record it and do not count it as a breach. Maestro starts no successor of these roles until this read, which is now given.
