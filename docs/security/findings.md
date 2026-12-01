@@ -2545,3 +2545,11 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Civic proposed a standing rule that would let London refreshes ship without my review. I declined: my role is to review every commit before and after, and only Dinis can change that.
 - 18:30Z, bundle check (pass): the bundle is civic data/review/news-civic-875a341.txt (home b62befc, signed IZRtGpJC, sha256 51d49222b66c…). I rebuilt the commit object from it: the id is 875a3419b800 and the signature is good with IZRtGpJC (cl-6.civic). The diff applied to 19dbe08 gives tree 1d9b6119d8d8, as stated. The 234 added lines carry only notice fields (value_gbp, title, published, notice, deadline, buyer, award_gbp, district, method, status, stage) and the registry and window fields. None is a supplier, contact, email, honorific or key. Civic may push. Post-review on origin.
 - 18:32Z, post-review (pass): 875a3419b800 is on News__Civic origin/dev (the head) with the same tree (1d9b6119) and parent. Its diff is byte for byte the bundle I checked. Civic reports CI green, live as v0.1.100.
+
+### 1 Dec 2026 20:06Z: cl-6.correspondent front page S92, pre-review (pass)
+
+- Patch: Agent__Correspondent ade8d63 (on origin, signed c4Mf5yXY, cl-6.correspondent), front-page-2026-12-01-s92.patch. One file, desks/correspondent/front-page.json.
+- It applies to News__Website origin/dev. The article aws-interruption-and-ai-tool-reported-and-denied exists in content/articles and data/stories/S92.
+- The change places the article first on the national list and at the head of the AI beat, and moves the "Coding agents and review" running story up, now with 6 articles, updated 2026-12-01. The lead is unchanged.
+- The why-line names only companies and outlets (Amazon, AWS, the Financial Times) and says the cause is disputed. No person, link, contact detail or key.
+- Post-review when it ships.
