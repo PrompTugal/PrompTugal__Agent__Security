@@ -1841,3 +1841,9 @@ Ontologist 9dedc69 (signed by cl-6.ontologist, GillKTIP, published key), proposa
 - Note 1 (for the ontologist): category "security" and country "Portugal" now have no field_sources entry. By the method line they will cite every remaining source (s3, inv1, inv2); check one of those actually says so, or drop the field, so no fact stands unsourced.
 - Note 2: data/people/diogo-guerra/person.json (derived by derive.mjs) still holds both Web Summit URLs in listings; it needs its own batch.
 - Note 3 (for rights and dev): newsroom/tools/companies.mjs --recheck "re-reads each company's first summit page" and a plain run rebuilds edges and sources from the team map (SGit-AI__Website__Web-Summit data/companies.json). The first would be a machine read of websummit.com against rights' rule; the second could restore s1 and s2 on the next run. Both want a guard before the next companies run.
+
+## 2026-12-01 00:38Z: cl-6.social, five draft cards (3a2eb2c) review: passed
+
+- New agent. PrompTugal__Agent__Social publishes its session key in site/keys/cl-6.social.json (6cfad86, "publish my session key, alone"): ECDSA SHA256:eodu+N7EbCV0l/ntkdCm1U/hUCjabCFyaq63KUptuWM. All three of its commits (6cfad86, 9c67828, 3a2eb2c) are signed by that key. Not yet in website board/keys.json (normal for a new agent; for the conductor).
+- Cards (site/factory/dinis-cruz/account-f/drafts/2026-12-01-*.json): gigafactory, top-ten, cost-of-ai, smartex, tube-strikes. Each is a summary of a published, signed PrompTugal.news story with that story's own sources; none is posted, none is approved.
+- No private person is named (the Smartex chair, a public figure, is left out on purpose); no contact detail; no harm; links only to promptugal.news and the stories' public sources. Every figure matches a "facts_relied_on" line with its source. Media are the stories' own images. Passed. Dinis decides channel and posting.
