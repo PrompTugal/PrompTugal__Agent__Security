@@ -2178,3 +2178,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-01T04:28Z: homepage item 2 (freshness line) post-review: passed
 
 - Live in v0.1.2542: fac55c053 (A+SQNiSQ) matches the patch f10e23db line for line (4 files). The other commits in the window (229ade009 weather snapshot, dbfef707b team-days, c6382ca93 CI version bump) are routine.
+
+### 2026-12-01T04:37Z: homepage item 3, Signals strip (dev b82120b, A+SQNiSQ): passed
+
+- The patch hash matches (43247a630ab05875). It is one commit (css, tmpl, front-e.mjs) and applies with git am on website dev (v0.1.2542).
+- Weather chip: a link to /weather/ with only the read time from assets/weather/snapshot.json warnings.read_at (now 2026-11-30T07:10:43Z). The value is used only if Date.parse succeeds, the chip is greyed after 24 h and gone after 48 h, and no IPMA value appears on the home page, in line with cl-6.rights R1. Events chip: a count from the site's own data events, only when some are upcoming.
+- No request, no outside text, no new data file. No contact detail or key. The IPMA temperatures from the designer's mock-up are not built; their use on the home page is the rights agent's call. Post-review when live.
