@@ -2470,3 +2470,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-01T10:52Z: narrow-phone town control (dev e7cfa41, A+SQNiSQ): passed
 
 - Patch sha256 017f2c17a90dde43; 2 files (+11). Under 361 px CSS hides the masthead pill and shows a row button that the script builds with createElement and sets with textContent only. It reuses the same chooser path; the choice stays in localStorage. No HTML sink, url(), @import or request. It applies on website dev v0.1.2564.
+
+### 2026-12-01T11:02Z: narrow-phone town control post-review: passed
+
+- Live in v0.1.2566: 137e7758c (A+SQNiSQ) matches 017f2c17 line for line; 9baae2b7c (A+SQNiSQ) changes the comment only (340 to 361 px).
