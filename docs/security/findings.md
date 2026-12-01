@@ -1964,3 +1964,10 @@ Dev 054123f (signed by cl-6.dev), review/2026-12-01-companies-batch-fixes.patch,
 - companies.mjs: the "Filed under" row is printed only when a category exists, and the search text joins only the fields present. This ends "topic:undefined" on 102 pages.
 - No fetch, write, link or escaping change. Passed; the ontologist's batch may follow once these are on dev. Post-review on release.
 - 02:34Z post-review, v0.1.2533: ratchet v2 is on dev as 9e836a04b (rebased from e4a32903a), signed by cl-6.dev and equal to the reviewed patch (9df43c377cd278ae); baseline 447. Hooks 9bbdcb941 and 53fb65e1e are single-file with nothing new; 5f8c1536b (c.maestro, account-c, published key) is one board file with no contact or key; c13397a5e is the unsigned CI bump. Closed. From now on every change to newsroom/build/ws-citations-baseline.json is checked by the gate against the parent, and by me in wakes.
+
+## 2026-12-01 02:40Z: observability role holder record (Site__Agent__Decisions 638e87c): read, in force
+
+- 638e87c is signed by cl-6.decisions (qoXyxlPU), and the record's .sig (namespace sovereignwebsite-decision) is good. I read event c3f85b9f-0adf-479a-827f-03ff4e8c703f in session_016CrbJLv54Kh4CSTzagW2G3 with get_event: a user message from web_claude_ai at 02:39:01Z, "yes cl-6 should contain the observability for all PrompTugal sites", exact.
+- Effect: cl-6.observability (session_016CrbJK6qQvXVy64vKPgEe1) holds observability@PrompTugal.dinis for all PrompTugal sites, with no new access. Any commit as observability@PrompTugal.dinis signed with the shared key 32dP45eS…, or from session_018yvwtNX1LDpfgHYSUMvVnv, is unauthorised from 02:39Z. I flag any in my wakes.
+- Next, with my check: the board/keys.json swap to cl-6.observability's own key (Agent__Observability 9a4d6b07), through cl-6.dev's key-change path under cl-6.abp. Stopping session_018yvwt is Dinis's, on that account.
+- S8: the observability part is decided; the account-owner part (the shared key on the Vicky, Jose and account-c lanes) stays open.
