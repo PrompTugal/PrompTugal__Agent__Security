@@ -2398,3 +2398,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-01T07:54Z: newsroom D25 scrub and decisions post-review: passed
 
 - On website origin/dev (push 58b2b235e): ec285708f matches e239d212 and 7fc50cf9e matches d6f49594, line for line apart from measured_at; both signed A+SQNiSQ. The CI version follows.
+
+### 2026-12-01T08:02Z: weather decision-graph D25 post-review: passed
+
+- Live in v0.1.2557: 72aeb3f1a (A+SQNiSQ, applied by cl-6.dev) matches cl-6.weather's 3e1a3d6d line for line. The newsroom D25 pair is in v0.1.2556 (d64854aa9).
