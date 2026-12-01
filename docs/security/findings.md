@@ -2378,3 +2378,8 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - (3) decision-graph.mjs: a node whose source matches WS_ADDR loses the link and gets a note; text goes through scrubDeep; the desk's file is untouched. It imports ws-cite.mjs read-only.
   - (4) The baseline only lowers: five rows removed (51 to 46).
 - No contact detail or key. Post-review when live, with the scrub patch.
+
+### 2026-12-01T07:43Z: homepage items 7 and 8 post-review: passed
+
+- Live in v0.1.2555: e726e7ff1 (A+SQNiSQ) matches 47dc7094 line for line. Other dev commits in the window (f8592d17f weather snapshot, b876de815 events counts, 5f02e6361 team-days) are routine.
+- In the same window: 2c72286a6 and 740d59ce6 by curator@PrompTugal.vicky are signed with the S8 shared key 32dP45eS (the Vicky lane, already under S8; not observability). 9b5322eb6 is c.maestro, blFrC23M. Both are carried to the 09:47 wake.
