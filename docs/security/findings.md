@@ -2148,3 +2148,11 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-01T03:32Z: homepage item 1, withdrawn guard (dev 4aa6a01, A+SQNiSQ): passed
 
 - The patch hash matches (ab44fa8fea1a67ca); it is one file, features/withdrawn.mjs, and applies on website dev. It only adds a gate check: validate() fails if index.html links articles/<slug>.html of any withdrawn article. The pattern includes the "articles/" prefix and the ".html" suffix, so it cannot match a neighbouring slug. No content, data or contact change. It is a stricter gate, so no new exposure. Post-review when live.
+
+### 2026-12-01T03:49Z: v0.1.2540 post-review (DN lead, baseline 92 to 60, lead moved to JSON): passed
+
+- dd9516253 (A+SQNiSQ) matches the DN lead v2 patch (1640d9a0) line for line.
+- 3272f248c (A+SQNiSQ) lowers the baseline from 92 to 60 files, with no row added or raised and the rule still whole-host-1. No later commit touches the baseline.
+- 352bc9924 (A+SQNiSQ), not seen as a patch before: the lead's six fields move from storm.mjs into newsroom/build/storm-lead-dn.json, and storm.mjs reads the JSON. Each value is the same string as before (checked field by field). The reader line still names cl-6.weather. No other change.
+- The other commits in the window (3dd75ad1f, 19855061e, ff5bada9f, 4b14f5d40: weather snapshot and team-days; d6588999b and 7f4fbec11: unsigned CI version bumps) are routine.
+- Homepage withdrawn guard 4aa6a01: not released. Dev is folding in a fix for the two "Withdrawn" stub rows on the home page; a new hash will follow.
