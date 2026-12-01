@@ -2490,3 +2490,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-01T11:09Z: weather chip icon for narrow phones (dev 42fafb8, A+SQNiSQ): passed
 
 - Patch sha256 d5227d5536294d29; 2 files. A static inline SVG (one path, aria-hidden, no use, xlink, image, foreignObject or event handlers) in the template; CSS media queries (no url() or @import); a class on "Updated". No script, data or network change. It applies on website dev v0.1.2566. Post-review when live (ids from origin).
+
+### 2026-12-01T11:19Z: weather chip icon post-review: passed
+
+- 70b14af4d is on website origin/dev (checked first), signed A+SQNiSQ, and matches d5227d55 line for line (v0.1.2568).
