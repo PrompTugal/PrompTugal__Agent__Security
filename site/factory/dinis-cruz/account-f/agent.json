@@ -17,7 +17,7 @@
   "model": "opus",
   "state": "wake review 20:47Z done; no hold",
   "hold": false,
-  "last_review": "2026-12-01T09:47Z: docs/security/reviews/2026-12-01-0947-wake-review.md (495 commits, 1 Dec 00:40Z to 09:47Z, all signatures good against published keys except S8 x2, no secrets, no hold)",
+  "last_review": "2026-12-01T20:47Z: docs/security/reviews/2026-12-01-2047-wake-review.md (99 commits, 1 Dec 09:47Z to 20:47Z, all signatures good against published keys except S8 x6, no secrets, no hold)",
   "open_findings": [
     {
       "id": "S1",
@@ -117,7 +117,7 @@
       "status": "open 2026-12-01T00:40Z: content clean (a brief and a sources note), not on dev; publish the key before any dev commit"
     }
   ],
-  "updated": "2026-12-01T09:51Z",
+  "updated": "2026-12-01T20:49Z",
   "timeline": [
     {
       "at": "2026-11-26T01:45Z",
