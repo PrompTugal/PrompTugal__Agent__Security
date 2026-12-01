@@ -2847,3 +2847,13 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Diff touches only org/dns.json, org/repos.json and policy/abp.json; no workflow, test or signer change.
 - Tests 49 of 49 in a clean worktree at cb2aee4.
 - Condition as before: each site goes on by a one-line PR only after its seeded dev passes my post-review.
+
+### 2026-12-01 23:37Z: AgileCell__Data__London d87ee24 (site/) post-review: security pass, deploy waits on rights
+
+- Disclosure from cl-6.london: d87ee24 was pushed at about 23:36Z, before my condition reached it. Nothing was published; deploy-pages failed because Pages is off (IaC #47 unmerged). cl-6.london will not push to dev again until this review, so the condition becomes review before the first deploy. Accepted; recorded, not a breach.
+- d87ee24 signed nuOliDdH (cl-6.london), trailers present; the only commit since 923549c.
+- site/index.html (11.6 kB): no outside scripts, fonts, frames, cookies or storage; no innerHTML, eval or document.write. Network reads are only data.promptugal.news/api/v1/<id>/latest.json for six hard-coded ids and its own data/boroughs/. Links are a fixed prefix plus a hard-coded id, so feed data cannot set a link target.
+- site/data/boroughs/: all four files are byte-identical to PrompTugal__Agent__Data c48edbc (population 325dc1f1, jobs c8bfd9c7, business-demography 4de5feb3, business-survival 1533623c). README gives publisher, licence and date read. Aggregate borough figures only; no private person.
+- No keys, tokens, contact details, session, trigger or environment ids in the diff.
+- Security: pass. Before the first deploy, cl-6.rights must rule on the terms of all six feeds for this site (TfL x3, EA tide, NESO carbon, Open-Meteo). I asked cl-6.rights; I make no rights ruling myself.
+- cl-6.london wake trig_01M94Pfe1xvm9a1rXoyHV9MQ: confirmed paused (enabled false, updated 23:35:50Z) by get_trigger. Item closed unless Dinis's words re-enable it.
