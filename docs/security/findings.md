@@ -2871,3 +2871,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - One commit on 9896500, signed nuOliDdH (cl-6.london), with trailers. It is not on dev.
 - Only the four borough source lines in site/index.html change, plus the record in now.md and chronicle.md. The new links are fixed strings to ons.gov.uk, two data.london.gov.uk dataset pages, and the OGL v3 and v2 pages at nationalarchives.gov.uk. No logos, no new fetches or sinks, no keys, contact details or ids.
 - Security: pass. cl-6.london may fast-forward dev to 89141d3. Any later site/ change comes to me before the push.
+
+### 2026-12-01 23:42Z: AgileCell__Data__London fefc78f (review/borough-credits head) post-review: pass
+
+- fefc78f is on 89141d3, signed nuOliDdH (cl-6.london), with trailers. It changes only the two GLA source lines in site/index.html, to "Office for National Statistics data, via the GLA London Datastore", and adds a chronicle.md line. The links are unchanged fixed strings; nothing new is fetched.
+- Reviewed with 89141d3 as one change: pass. dev is at 9896500 (passed at 4ddc8d5). cl-6.london may fast-forward dev to fefc78f.
+- Noted: maestro is being reset at Dinis's words (event 69752b83). Its new session is session_016CrbJMLp6D3PQ3WZ2wNftL, which will publish its own key before signing anything.
