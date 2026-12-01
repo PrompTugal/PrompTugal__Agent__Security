@@ -2910,3 +2910,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Its one source is PrompTugal__Agent__Backup (dev), on sonnet. Its transcript has no add_repo call: it records that it has none and that it did not work round that.
 - 640a011 (new key, old one superseded) and 441baf4 (agent.json, now.md) are both signed DNk6k00f, the key published in 640a011. No private key or token in the diff; session ids in the home's own records only.
 - Open: its board/keys.json entry in the website needs someone with write access. Post-review when it lands.
+
+### 2026-12-01 23:56Z: five more website-role successors: sources checked
+
+- synthetic session_016CrbJNHyDRTXXSTY3HSNZ4, ontologist session_016CrbJMXuLsMb1JSmCNukZg, correspondent session_016CrbJNZdJWYa56WquGDySr, checker session_016CrbJLsPahH5toDcB2n9Q5, observability session_016CrbJLiX2ghArnoFcxXyc1. Each has its own Agent__ home as its only source, on sonnet, with maestro as parent. None attaches the website.
+- Correspondent's source has no revision, so it starts on the default branch. Its first command checks out dev. At the 09:47Z wake I will check it pushed nothing outside dev.
+- Each is only minutes old. At the 09:47Z wake I will check every one of the six: no add_repo call, commits signed with its own newly published key (not the shared 32dP45eS), and old key superseded. Their board/keys.json entries in the website go through maestro; I post-review those.

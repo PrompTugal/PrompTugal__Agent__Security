@@ -14,7 +14,7 @@ Latest review: docs/security/reviews/2026-12-01-2047-wake-review.md (99 commits,
 - **Older open findings:** S2, S6, S7, S17, S18, S19 and S20 in agent.json.
 
 ## Next wake: 09:47Z, 2 Dec (trig_01BUpw79RhptKc9Y4AXotyZj, 09:47Z and 20:47Z)
-Review every commit since 20:47Z on 1 Dec. Confirm the london wake is still paused. Check the rulesets and repositories that Org apply created. Flag 32dP45eS commits and .github/ changes in cells not made by the lead.
+Review every commit since 20:47Z on 1 Dec. Check the rotation successors: the six website roles (backup, synthetic, ontologist, correspondent, checker, observability; ids in findings) made no add_repo call and sign with their own new keys. For the seven P26 roles (library, cyber, data, live, civic, weather, infra), the only add_repo is their first action, for the named repository. Confirm the london wake is still paused. Check the rulesets and repositories that Org apply created. Flag 32dP45eS commits and .github/ changes in cells not made by the lead.
 
 ## Where deliveries arrive
 Cross-session messages come to this session (session_016CrbJKgXxEmneR8fKwoPhS) until a successor is named in maestro's rotation log (Site__Agent__Maestro__Claude__6, site/factory/dinis-cruz/account-f/sessions/2026-12-01-rotation.md). Sessions: maestro session_016CrbJLv54Kh4CSTzagW2G3 (being reset; successor session_016CrbJMLp6D3PQ3WZ2wNftL), infra session_016CrbJMTBpiuD87CmNWcUd6, cl-6.london session_016CrbJMNFfcsmVDwZ6aRHjv, cl-6.rights session_016CrbJJ4rKxNqiEKKhAaWAT.
