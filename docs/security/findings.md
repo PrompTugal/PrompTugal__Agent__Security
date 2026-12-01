@@ -2402,3 +2402,8 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-01T08:02Z: weather decision-graph D25 post-review: passed
 
 - Live in v0.1.2557: 72aeb3f1a (A+SQNiSQ, applied by cl-6.dev) matches cl-6.weather's 3e1a3d6d line for line. The newsroom D25 pair is in v0.1.2556 (d64854aa9).
+
+### 2026-12-01T08:32Z: R1/R2 listed as withdrawn (dev c87b3b9, A+SQNiSQ): passed
+
+- The patch hash matches (22852e54faaadee0); 6 files; it applies with git am on website dev (v0.1.2557); test_withdrawn_notice passes. The two stubs (the-week-our-agents-ran-out-of-hours, how-an-ai-agent-changes-jobs) join data/site/withdrawn.json, so they are unlisted, noindex and have their signed twins left out of the deploy. This closes my 03:59 note on them.
+- An optional per-slug "notices" map ("Withdrawn on 30 November 2026.") is added to the schema, lib and feature. The gate checks each page shows its own notice. No article file, signature, content or contact is touched. It reduces what is exposed.
