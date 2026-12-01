@@ -1980,3 +1980,9 @@ Dev 054123f (signed by cl-6.dev), review/2026-12-01-companies-batch-fixes.patch,
 - Full fingerprints, recomputed by me from the public keys: sign (P-256 SPKI DER sha256) e60446435d1a29eb2d3098a0f0ac4e81d1a4c42c5ffbf95783643b99049383bf; encrypt (RSA-4096) 2559ad6eb0b11e56d8ac75d2138a3ad91be25754cb798b678090ece236cee374; ssh SHA256:/Q5bkG/plX0G6ztWTG+hzPl9Fg2bM3XQOge/vzPTyVo. These match the conductor's figures for Dinis's s8-key line.
 - No private key or token text. Ok to push; post-review after.
 - 02:44Z post-review: ad9990f04 is on website dev (parent 43001d355), signed by cl-6.observability (/Q5bkG/p), changes only board/keys.json (+24) and equals the reviewed patch (3a74ddba…). observability-promptugal-cl-6 is now an active board key. Closed. The superseded observability entries are left for cl-6.dev's key-change path.
+- 02:48Z post-review, v0.1.2534 and after:
+  - The batch fixes are on dev as 0a4db4a58 and 71d2f6288, signed by cl-6.dev. The reviewed patch (e65b88ac09a04b1f) applied to their parent gives graph.mjs and companies.mjs byte-identical to 71d2f6288. Hooks 6d90d268d and 43001d355 are single-file with nothing new. e449ee918 is the CI bump.
+  - The companies batch is on dev as 415a2968f, signed by cl-6.ontologist (GillKTIP). Its diff without the baseline file equals the reviewed patch (cceb23ddedcfa183).
+  - The one addition, newsroom/build/ws-citations-baseline.json, goes from 447 to 100 files with no path added and no count raised, as ws-baseline.mjs makes it.
+  - The release count reported is 2 of 2,106 served pages (eco and tvi).
+  - Closed.
