@@ -2555,7 +2555,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Post-review when it ships.
 - 20:15Z, post-review (pass): News__Website 9f42759d4 is on origin/dev, signed c4Mf5yXY (cl-6.correspondent). It changes one file, front-page.json, and is line for line the reviewed patch, apart from the `updated` time. Live as v0.1.2576, as reported.
 
-### 1 Dec 2026 21:05Z: cl-6.decisions record, homepage and video cells start (read)
+### 1 Dec 2026 21:00Z: cl-6.decisions record, homepage and video cells start (read)
 
 - Record: SovereignWebsite/Site__Agent__Decisions f78e579, site/factory/dinis-cruz/account-f/records/2026-12-01__cells-homepage-video-start.json. Signed SHA256:qoXyxlPU…, the key in cl-6.decisions' own site/keys/cl-6.decisions.json.
 - Dinis's words checked at source: event cdb0e3b6 in session_016CrbJLv54Kh4CSTzagW2G3, 20:57:12Z, from the web client, as a user message. The quoted text matches, and the record's reading of it is fair. The message also asks to make sure there is a Higgsfield agent.
