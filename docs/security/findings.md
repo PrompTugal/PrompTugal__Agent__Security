@@ -2423,3 +2423,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-01T09:01Z: correspondent lead update (efea4f8, c4Mf5yXY): passed
 
 - Patch sha256 fa359025f8cf305b, one file (front-page.json): the lead gains updated "2026-11-30" and update_note "Background on the Iberian bid added", plus the updated time. This matches the article's own "Update, 30 November 2026" box (background on the Iberian bid). It applies on website dev; the JSON is valid; no link, contact, key or new fact. Post-review when live.
+
+### 2026-12-01T09:11Z: correspondent lead update post-review: passed
+
+- Live in v0.1.2560: 26d2a7ada (c4Mf5yXY) matches fa359025 line for line.
