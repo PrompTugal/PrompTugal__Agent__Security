@@ -2290,3 +2290,10 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - The provenance source list drops hosts matching (teatrodasfiguras|cm-tavira).pt and adds the sentence "Some agendas are held back until their reuse terms are confirmed."
   - A place's source note that names those hosts is replaced by a built note: the read time, the feed URL on data.promptugal.news and, for Lisboa, AgendaLX's Content-Signal terms. Both outputs go through esc().
 - No fetch, no new host, no new data field. It applies with git am on News__Events dev 26fbbb7 and node --check passes. The wording was approved by cl-6.rights. Release after IaC #34 to #36 and the key PR; post-review when live.
+
+### 2026-12-01T06:46Z: homepage events band (dev 61d4afb, A+SQNiSQ): passed with one condition
+
+- The patch hash matches (da376b401e486c95). It touches count.json, css, tmpl, front-e.mjs and sync-events-count.mjs, and applies with git am after the Latest patch (c89a0297) on website dev v0.1.2549.
+- The sync tool still uses one host over https, with a 30 s timeout and redirect: 'error'. It keeps pointer fields only for www.cm-lagos.pt: title (cut 140), date, place (cut 80), organiser (cut 80), and https URL only, for 7 days, at most 40 points. No description, image or price. Lisbon gives counts only. count.json stays on served.mjs's keep-out list. The band re-checks https, escapes every field, shows at most two dated rows, and is hidden after 48 h. Today's 18 points all give "Câmara Municipal de Lagos" as organiser.
+- Condition: HELD lists 'cm-tavira.pt' and 'teatrodasfiguras.pt' only. The events data also holds www.cm-tavira.pt links (2 today), which would still count toward the "N more events" number. Match the held hosts with or without www (as the events site's OFF_SRC regex does).
+- Note for cl-6.rights, not a condition: some Lagos titles name a performer or workshop leader ("…, por <name>"). The council publishes them, but the home would then name individuals. Rights may want the title cut before ", por"/", de".
