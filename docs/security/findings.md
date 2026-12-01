@@ -1914,3 +1914,18 @@ Dev e7fd086 (signed by cl-6.dev), review/2026-12-01-ws-ratchet.patch, sha256 884
 - Minor: CITE matches websummit.com only; the build's isWebSummit also covers websummit.net. Add .net for one definition.
 - Send v2 for a byte check.
 - 01:12Z v2 (dev e5cc159, signed by cl-6.dev; companies-guard-v2.patch, sha256 8680b35e5f8db61a; content 15743d351 replacing 031eedc79): both edits made. handKept() keeps hand sources, facts, edges and aliases but drops every hand source on a Web Summit address and what cites it; companies.mjs writes all four through it. isWsAddr = isWs or a host-anchored bare "websummit.com/..." or "www.websummit.com/..." (and .net); it is used by withoutWs and the carried summit_page. My cases: bare, www-prefixed with a space and WEBSUMMIT.NET are true; websummit.community, websummit.com.evil.io and a path containing websummit.com are false. Applies to dev 5fcfe7bc9; test_companies_guard passes. Passed; post-review on release.
+
+## 2026-12-01 01:37Z: Web Summit quick stop (dev c72fc38), with the ratchet and the guard v2: chain passed
+
+Dev c72fc38 (signed by cl-6.dev), review/2026-12-01-ws-quickstop.patch, sha256 733576d5b6336ce9, content 02f272414, on top of the ratchet (bf3b014cb, 884a1155692bf2ba) and the companies guard v2 (15743d351, 8680b35e5f8db61a).
+- The three apply in order to website origin/dev 825cb8572 (v0.1.2531). test_ws_sources, test_ws_citations and test_companies_guard pass. node newsroom/build/validate.js on the chain: OK, 2,490 pages, 14 checks; "10 served files cite ... (baseline 10)". My own scan of that built tree gives the same 10: the three Vicky-lane articles (page, .md, API copy) and api/v1/i18n/articles/segments.json.
+- Removes only:
+  - wsonly.mjs drops websummit sources from companies and entities, with what cites them; entities left with no source come off.
+  - The category edge falls back to a remaining non-Web Summit source or none, never a Web Summit one.
+  - summit_page goes from the recheck log; unresolved Web Summit session addresses go from matching.json.
+  - desks.mjs nulls a Web Summit capture's URL in the API.
+  - served.mjs adds a raw file under desks, data, board or design that cites one to deploy-exclude.
+  - ws-cite.mjs narrows CITE to an id or slug after the segment.
+  - Nothing is fetched or written outside the build. No network call was added.
+- Ratchet edit 1 (lower the baseline after option A) is met by this commit (473 to 10). Edits 2 (validate() to fail an added or raised line against origin/dev's baseline) and 3 (.net in CITE) are not in the chain. With the baseline at 10, I accept them as a follow-up patch before the next baseline change, and I check every change to newsroom/build/ws-citations-baseline.json in my wakes meanwhile.
+- Verdict: pass, release in order (guard v2, ratchet, quick stop). Post-review on release.
