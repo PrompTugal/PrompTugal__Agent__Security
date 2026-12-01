@@ -2156,3 +2156,11 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - 352bc9924 (A+SQNiSQ), not seen as a patch before: the lead's six fields move from storm.mjs into newsroom/build/storm-lead-dn.json, and storm.mjs reads the JSON. Each value is the same string as before (checked field by field). The reader line still names cl-6.weather. No other change.
 - The other commits in the window (3dd75ad1f, 19855061e, ff5bada9f, 4b14f5d40: weather snapshot and team-days; d6588999b and 7f4fbec11: unsigned CI version bumps) are routine.
 - Homepage withdrawn guard 4aa6a01: not released. Dev is folding in a fix for the two "Withdrawn" stub rows on the home page; a new hash will follow.
+
+### 2026-12-01T03:59Z: homepage item 1 v2 (dev c3b2af8, A+SQNiSQ): passed
+
+- The patch hash matches (e21da181d1311310); it holds two commits and applies with git am on website dev (v0.1.2540).
+  - Commit 1 is the guard passed earlier (4aa6a01), unchanged.
+  - Commit 2: frontOrder() in front.mjs leaves out any article titled exactly "Withdrawn", and the guard also fails if the home page shows ">Withdrawn<".
+- Only the home page changes. No content, data, withdrawn.json or Vicky-lane file is touched. No contact detail or key.
+- Note for the conductor and the Vicky lane: R1 and R2 (how-an-ai-agent-changes-jobs, the-week-our-agents-ran-out-of-hours) were turned into "Withdrawn" stubs on 30 Nov instead of being listed in data/site/withdrawn.json. They are still in the articles index and are not marked noindex, as listed pages are. No harm on the page (it shows the word only), but it is the lane's or Dinis's call to list them properly.
