@@ -2252,3 +2252,8 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - The patch hash matches (4bbbe4dc99c1e64b). It touches css, tmpl and front-e.mjs, and the whole stack (investors, then A, then Your town, then this) applies with git am on website dev.
 - It reads only the correspondent's front-page.json "running" (at most 5). Slugs resolve through bySlug, which comes from frontOrder, so withdrawn articles and "Withdrawn" stubs are skipped. Names are escaped and cut to 40 characters, and hrefs are escaped. No new data, no request, no outside text. The 4aa6a01/206407f1e gate guard also covers these chips.
 - Still open: Your town (8b881e2f) is unchanged, and its condition (r.a must skip withdrawn and "Withdrawn") stands. The stack may go up to A without it.
+
+### 2026-12-01T05:58Z: investors patch and agent-panel cleaning post-review: passed; Your town condition confirmed met
+
+- Live in v0.1.2547, in order: bcc6eb959 (A+SQNiSQ) matches bb21ba19 line for line (apart from measured_at), and f26c58752 (A+SQNiSQ) matches b623363e line for line. Other commits (f7cd2369e weather snapshot, 265d1626c team-days, 5f8774c6a and afbabb2fd CI version bumps) are routine.
+- Your town (8b881e2f): I checked dev's statement in the code. front-e.mjs builds PR with placesOf(ctx, all), and all comes from frontOrder(ctx), which leaves out withdrawn.json articles and "Withdrawn" stubs. So each town's r.a cannot be a withdrawn article, and my condition is met by construction. Your town and item 11 may be released. Dev's extra gate line ("title":"Withdrawn" in the home's text) is welcome as a check; I will review it when sent.
