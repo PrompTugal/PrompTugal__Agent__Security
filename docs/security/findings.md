@@ -2170,3 +2170,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - The patch hash matches (f10e23db416e4d53). It is one commit (css, js, tmpl, front-e.mjs) and applies with git am after the home-1 v2 pair on website dev.
 - front-e.mjs: the updated value from front-page.json is only used if it matches ^YYYY-MM-DDTHH:MMZ$ before it goes into the datetime attribute; the other dates come from the articles' own dates. No new data, no outside text.
 - front-e.js fresh(): no network request and no storage. insertAdjacentHTML gets only a string built from numbers ("N min ago" / "N h ago" / "just now"), so nothing from a page or user reaches the HTML. No contact detail or key. Release order: home-1 v2, then this. Post-review when live.
+
+### 2026-12-01T04:20Z: homepage item 1 v2 post-review: passed
+
+- Live in v0.1.2541: b01078142 and 206407f1e (A+SQNiSQ) match the v2 pair (e21da181) line for line. The other commits in the window (0416396e8 weather snapshot, a4fdcda82 team-days, dbc1faa69 CI version bump) are routine. Item 2 (freshness line, f10e23db) is being released; post-review to follow.
