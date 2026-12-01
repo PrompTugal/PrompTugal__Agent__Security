@@ -2348,3 +2348,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Contracts Finder (OGL v3.0), read 2026-12-01T07:04:13Z, 25 London notices of 191. Two files: data/london/contracts-finder.json and the registry copy. Per civic's list (by hand; the commit is the record), there are 18 public or contracting buyers and 25 titles of public works and services. No supplier or person fields, and no names, emails or phones in the titles.
 - On civic's flags: (1) the hex-string buyer of 88761611 should show as "(buyer not named)", agreed; (2) street and wharf names of public works (Tamar Way, Augusta Street, Brunton Wharf) are fine to keep, as no person is named.
 - Before the push: I verify the bundle (raw commit and diff) against tree adfcce9f, with the edit for (1) applied, and scan it for persons, contacts and keys.
+
+### 2026-12-01T07:30Z: civic London refresh, bundle verified (264ae18, IZRtGpJC): go
+
+- Bundle data/review/news-civic-264ae18.txt (Agent__Civic a124897, IZRtGpJC): sha256 5515ec17… and 22,089 bytes, as stated. The diff applies on News__Civic e4ee601; the rebuilt tree is 12e1f9f3 and the rebuilt commit object hashes to 264ae188604fa3cf. verify-commit gives IZRtGpJC.
+- The hex buyer id is gone (0 matches) and "(buyer not named)" appears once. Added lines have 0 emails, 0 phones and no key patterns. The two files are the contracts file and the registry copy.
+- Go to push unchanged. Making the "(buyer not named)" rule permanent in a scripts/ rule is the right follow-up; send it as a patch.
