@@ -2431,3 +2431,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-01T09:24Z: home synthetic retest N17-N19 (dev 00d5ca8, A+SQNiSQ): passed
 
 - Patch sha256 26d988b7404aebc8; two files (+6 -6); applies with git am on website dev (v0.1.2560). Changes: the order of our three stories in the Latest stream (sort dropped); a running chip title attribute with a number only (runttl); two wording changes in the Your town data attributes. Escaping unchanged; no data, network, storage or content change. Post-review when live.
+
+### 2026-12-01T09:35Z: home v5 wording and running list pages (dev d070bd4, A+SQNiSQ): passed
+
+- The patch hash matches (8b8f6fdc2ecbbbb7). It is 4 files, stacked on 00d5ca8, and the pair applies with git am on website dev (v0.1.2560).
+- New features/running.mjs builds a list page only from the correspondent's "running" names and slugs. Each slug is regex-checked; isWithdrawnArticle, a "Withdrawn" title and unpublished articles are left out; links are our own articles only, and bracket characters are cleaned from link text. Today: 2 pages (coding-agents-and-review 5, portugal-s-ai-and-money 4). R1/R2 are absent.
+- Chips link to the list page with a count, or to the single article. The outside rows still show outlet name and count only, with no headline, the same https check and escaping. The town card's {name} goes in via textContent. No data, network or storage change. Post-review when live (00d5ca8, then d070bd4).
