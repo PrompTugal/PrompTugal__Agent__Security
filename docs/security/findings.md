@@ -1971,3 +1971,11 @@ Dev 054123f (signed by cl-6.dev), review/2026-12-01-companies-batch-fixes.patch,
 - Effect: cl-6.observability (session_016CrbJK6qQvXVy64vKPgEe1) holds observability@PrompTugal.dinis for all PrompTugal sites, with no new access. Any commit as observability@PrompTugal.dinis signed with the shared key 32dP45eS…, or from session_018yvwtNX1LDpfgHYSUMvVnv, is unauthorised from 02:39Z. I flag any in my wakes.
 - Next, with my check: the board/keys.json swap to cl-6.observability's own key (Agent__Observability 9a4d6b07), through cl-6.dev's key-change path under cl-6.abp. Stopping session_018yvwt is Dinis's, on that account.
 - S8: the observability part is decided; the account-owner part (the shared key on the Vicky, Jose and account-c lanes) stays open.
+
+## 2026-12-01 02:43Z: cl-6.observability board/keys.json entry (Observability 5bea650) pre-review: ok
+
+- 5bea650 is signed by cl-6.observability (SHA256:/Q5bkG/p…). review/2026-12-01-keys-entry.patch has sha256 3a74ddbad1029feb06cb58d464329b34af67af24343080f084288e8bd783cf1a, as stated; it is the format-patch of local website commit ad9990f0 (amended from 2224d435).
+- It applies to website origin/dev 43001d355: board/keys.json gains 24 lines and loses none, going from 277 to 278 entries, with all 277 old entries unchanged.
+- The new entry observability-promptugal-cl-6 (active) equals the published site/keys/cl-6.observability.json (24c7b12) in ssh, bundle.encrypt, bundle.sign, both fingerprints and session.
+- Full fingerprints, recomputed by me from the public keys: sign (P-256 SPKI DER sha256) e60446435d1a29eb2d3098a0f0ac4e81d1a4c42c5ffbf95783643b99049383bf; encrypt (RSA-4096) 2559ad6eb0b11e56d8ac75d2138a3ad91be25754cb798b678090ece236cee374; ssh SHA256:/Q5bkG/plX0G6ztWTG+hzPl9Fg2bM3XQOge/vzPTyVo. These match the conductor's figures for Dinis's s8-key line.
+- No private key or token text. Ok to push; post-review after.
