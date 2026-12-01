@@ -15,7 +15,7 @@
   "encryption_fingerprint": "sha256:26320aead9a9bc60",
   "ssh_fingerprint": "SHA256:id7YhKBJ1bXEmyS71mRnIJu4sNT/JyTt40KIVAjEsaM",
   "model": "opus",
-  "state": "wake review 20:47Z done; no hold",
+  "state": "handover written 2026-12-01T23:40Z at Dinis's rotation ask; London site d87ee24 security pass, deploy waits on cl-6.rights; no hold on normal work",
   "hold": false,
   "last_review": "2026-12-01T20:47Z: docs/security/reviews/2026-12-01-2047-wake-review.md (99 commits, 1 Dec 09:47Z to 20:47Z, all signatures good against published keys except S8 x6, no secrets, no hold)",
   "open_findings": [
@@ -117,7 +117,7 @@
       "status": "open 2026-12-01T00:40Z: content clean (a brief and a sources note), not on dev; publish the key before any dev commit"
     }
   ],
-  "updated": "2026-12-01T20:49Z",
+  "updated": "2026-12-01T23:40Z",
   "timeline": [
     {
       "at": "2026-11-26T01:45Z",
@@ -222,6 +222,22 @@
     {
       "at": "2026-12-01T09:47Z",
       "what": "wake review: 495 commits, D16-D25 cleanup and the home-page items reviewed before and after release; baseline 447 to 46 by removals; no hold"
+    },
+    {
+      "at": "2026-12-01T20:47Z",
+      "event": "wake review: 99 commits, S8 x6, no secrets, baseline 46, no hold"
+    },
+    {
+      "at": "2026-12-01T23:36Z",
+      "event": "IaC #45/#46 places sites pass (e68cd9a)"
+    },
+    {
+      "at": "2026-12-01T23:37Z",
+      "event": "London site d87ee24 security pass; deploy waits on cl-6.rights; london wake confirmed paused (fc73711)"
+    },
+    {
+      "at": "2026-12-01T23:40Z",
+      "event": "handover: restart.md, now.md, agent.json brought up to date for rotation"
     }
   ],
   "waiting_on": [
@@ -254,7 +270,7 @@
       "why": "the path is fixed by the key-bootstrap design agreed with cl-6.infra (PrompTugal__IaC #25); cl-6.abp to add it to my grant"
     }
   ],
-  "wake": "set by cl-6.conductor: 09:47 and 20:47 Lisbon",
+  "wake": "trig_01BUpw79RhptKc9Y4AXotyZj: 09:47Z and 20:47Z",
   "rulings": [
     {
       "at": "2026-11-26T02:15Z",
