@@ -1956,3 +1956,10 @@ Dev bdba621 (signed by cl-6.dev), review/2026-12-01-ws-quickstop-v3.patch, sha25
 - Edit: the /schedule exception, (?!schedule(?![A-Za-z0-9])), exempts every path starting "schedule/", so websummit.com/schedule/search/<term>/page/N/ and /schedule/date/<day>/ (session listings, as read for brazil-1) are not counted. Limit it to the bare page: (?!schedule\/?(?![A-Za-z0-9\/])). Tested: /schedule, /schedule/ and /schedule?day=2 stay exempt; /schedule/search/... and /schedule/date/... count. Add those cases to the test and recount the baseline.
 - Rest as v2: agents-live redaction to "websummit.com/ (path removed)"; served.mjs excludes by the file's own text (re-served when cleaned; the ratchet fails a return).
 - Send v4 (or v3.1) for a byte check and build.
+
+## 2026-12-01 02:26Z: companies batch fixes (dev 054123f) pre-review: passed
+
+Dev 054123f (signed by cl-6.dev), review/2026-12-01-companies-batch-fixes.patch, sha256 e65b88ac09a04b1f, content c76903de6 and b807d8e8e.
+- graph.mjs: when miniGraph has too few rows to draw, decorate() appends a fixed build-made comment (NO_MINIGRAPH), and the "no small graph" check accepts a page that has a graph or that comment. A page that lost its graph by a fault has neither and is still flagged. Escaped page text cannot produce the comment.
+- companies.mjs: the "Filed under" row is printed only when a category exists, and the search text joins only the fields present. This ends "topic:undefined" on 102 pages.
+- No fetch, write, link or escaping change. Passed; the ontologist's batch may follow once these are on dev. Post-review on release.
