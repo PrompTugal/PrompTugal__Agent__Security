@@ -2457,3 +2457,8 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-01T10:08Z: home first screen and tighten post-review: passed
 
 - Live in v0.1.2562: fc0751cde matches 3907451d and 1d5ceedc4 matches 180475a2, line for line; both signed A+SQNiSQ. The masthead patch follows.
+
+### 2026-12-01T10:29Z: masthead post-review passed; town pill fit (dev fc5150d, A+SQNiSQ) passed
+
+- Live in v0.1.2563: 9eca9c606 (A+SQNiSQ) matches dc3cbd88 line for line.
+- Town pill fit: patch sha256 81a807e888dbb38e, 3 files (+9 -2). The pill label is two spans built with createElement and textContent (no HTML sink); a phone media query picks the short label; a chosen name is capped in width by CSS; one new data attribute (data-short="Town"). No url(), @import, data or network change. It applies on website dev.
