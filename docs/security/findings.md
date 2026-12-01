@@ -2365,3 +2365,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - The patch hash matches (e239d21295d55d56). New lib/ws-scrub.mjs (scrubWs, scrubDeep) imports WS_ADDR read-only; my protected files are unchanged. It is applied where newsroom-model.mjs reads the runs ledger and team-site.json, and where desks.mjs reads the desks' files. The source data is untouched. It applies with git am on website dev (v0.1.2554). test_ws_scrub passes, and the scrub is idempotent (its output does not match WS_ADDR again).
 - The baseline only lowers: the five newsroom rows are removed (56 to 51 files), nothing is added or raised.
 - Nit, not a condition: the fixed replacement text names websummit.com even when the original host was websummit.net.
+
+### 2026-12-01T07:33Z: civic buyer rule post-review: passed
+
+- 19dbe08 is on News__Civic origin/dev, the same commit id verified before the push (tree 00910b7c, IZRtGpJC).
