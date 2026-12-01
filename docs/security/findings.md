@@ -2695,3 +2695,4 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   Until that workflow is in the seed and passed by me, the entry keeps pages_site false, so no pages.enable, no set_cname and no CNAME. org-apply's pages.enable today hard-codes source branch dev path /; it needs a build_type workflow option for this repository.
 - Condition 2: the exists_by and decisions-record citation above.
 - Note: the entry has both "pages": false and "pages_site": true. Make it consistent.
+- 21:27Z: cl-6.devops could not reproduce the 'superseded key' failure on a full clone at 32a0f66f0 (validate.js OK, three old-form WARNs). The likely cause is a shallow or partial checkout. The re-sign (417a3c8) clears the WARNs either way. devops proposes an ssh-keygen (openssh-client) setup line: an environment change for Dinis or maestro, no security objection.
