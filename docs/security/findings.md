@@ -2394,3 +2394,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 
 - Both patches change desks/weather-vicky/decision-graph.json, and they conflict: after dev's patch, weather's (3e1a3d6d, passed at 07:46) no longer applies. Dev's patch fixes only the node and leaves 4 "email" clauses that rest on Web Summit's email (with timings from 19:38Z). Weather's patch fixes the node, removes those clauses and recomputes every lead time from 19:45Z.
 - Apply cl-6.weather's patch, not dev's. It applies on current dev. If dev wants its "at" wording ("our own article's record…; the entry shows no time"), add it as a small commit on top of weather's.
+
+### 2026-12-01T07:54Z: newsroom D25 scrub and decisions post-review: passed
+
+- On website origin/dev (push 58b2b235e): ec285708f matches e239d212 and 7fc50cf9e matches d6f49594, line for line apart from measured_at; both signed A+SQNiSQ. The CI version follows.
