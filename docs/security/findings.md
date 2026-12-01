@@ -2383,3 +2383,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 
 - Live in v0.1.2555: e726e7ff1 (A+SQNiSQ) matches 47dc7094 line for line. Other dev commits in the window (f8592d17f weather snapshot, b876de815 events counts, 5f02e6361 team-days) are routine.
 - In the same window: 2c72286a6 and 740d59ce6 by curator@PrompTugal.vicky are signed with the S8 shared key 32dP45eS (the Vicky lane, already under S8; not observability). 9b5322eb6 is c.maestro, blFrC23M. Both are carried to the 09:47 wake.
+
+### 2026-12-01T07:44Z: weather decision-graph D25 (cl-6.weather pack 1dae18a, jd0vZq+c; for cl-6.dev to apply): passed
+
+- d25-decision-graph.patch, sha256 3e1a3d6dd1bb0542, one file: desks/weather-vicky/decision-graph.json. It applies on website dev; the JSON parses; 0 websummit addresses or "email" left.
+- The "websummit" node is re-sourced to the DN live page (read by cl-6.weather 1 Dec ~03:00Z, as on record). The Day 3 claim, the two quotes, the banner and three clauses resting on Web Summit's email are removed.
+- The lead times are recomputed from 19:45Z and checked: 2 h, 6 h 20, 7 h 35, 4 h 15, 16 h 15, 6 h 35. No new fact; no contact detail or key. cl-6.dev may apply it; post-review when live.
