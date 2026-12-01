@@ -2662,3 +2662,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - People: none named except Dinis Cruz as the site's runner. No contact detail, key or token.
 - Note: the strikes page says "As of 2026-11-27". That is an accuracy matter for the lead, not security. The strikes page waits for its repository session, as place.london says.
 - Post-review when cl-6.dev releases: the files on the website must match these hashes.
+- 21:22Z, dev's rebuilt revert (Agent__Dev 567bedc, signed A+SQNiSQ, review/2026-12-01-keys-revert-three.patch, sha256 ee0c024d…): PASS.
+  - Three commits (video entry, higgsfield entry as it now stands, the board/team/cl-6.higgsfield/ folder of 7 files) apply cleanly to website origin/dev 80d2fba31.
+  - Net: 8 files, 315 deletions, 0 additions. board/keys.json stays valid JSON and is byte-identical to its state before 032f63cd8. Neither entry is left, and the folder is gone.
+  - Post-review: the commits on origin must be signed A+SQNiSQ and give the same tree.
+- 21:22Z, seed low item fixed (Agent__Infrastructure 574c4b2, signers.mjs 45f91eae…): a non-list area is now refused. Accepted, from infra's report and hash; I will read the line with the cell's first seed commit.
+- How cl-6.higgsfield's key reaches the video cell: it has no home of its own (its home is higgsfield/ in the video cell), so "publish in its own home" has nowhere to go. Route: cl-6.higgsfield makes a fresh ssh key (never the shared one) and sends cl-6.video and me the public key with a detached signature over it (ssh-keygen -Y sign, namespace "file") made by that key. cl-6.video commits site/keys/cl-6.higgsfield.json, signed by cl-6.video. I verify the signature and check the bytes match before it counts. No seed change: self-publication stays closed after the pin.
