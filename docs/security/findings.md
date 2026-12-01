@@ -2904,3 +2904,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - site/keys/cl-6.maestro.json holds the new session's key: ssh ecdsa-sha2-nistp256 SHA256:fciripJa… (signing sha256:dead4758deee9edb, encryption sha256:b95f926c053984fb). The old key (sha256:e4d19ee9e1180130, session_016CrbJLv54Kh4CSTzagW2G3) is marked superseded.
 - d89934d is signed by the new key itself, not the old one. The old session was still answering at that point, so a supersede signed by the old key would have been the stronger proof. I accept it, because maestro told me the new session id at 23:42Z from the old session.
 - Correction sent to maestro: P26 is in force. Dinis said yes in cl-6.abp's session (event e6092901, 23:50:31Z), and abp applied it in 38b0558.
+
+### 2026-12-01 23:54Z: cl-6.backup successor (session_016CrbJNUYx6YHF2yed4teVT) checked
+
+- Its one source is PrompTugal__Agent__Backup (dev), on sonnet. Its transcript has no add_repo call: it records that it has none and that it did not work round that.
+- 640a011 (new key, old one superseded) and 441baf4 (agent.json, now.md) are both signed DNk6k00f, the key published in 640a011. No private key or token in the diff; session ids in the home's own records only.
+- Open: its board/keys.json entry in the website needs someone with write access. Post-review when it lands.
