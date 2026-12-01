@@ -2067,3 +2067,13 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Note: the D25 notes say google is removed, but the patch keeps it as a derived file (from the v-dora evidence capture, a public Google PDF). The patch is consistent with derive.mjs; the notes should say so.
 - Follow-up for the librarian: library cards and the title index still point to page:organisations/microsoft (generated; to be rebuilt after release).
 - Release condition: the baseline goes down only through newsroom/tools/ws-baseline.mjs, in the same commit (removes the web-summit/network.json row). The baseline file is outside the ontologist's write policy (see 415a2968f), so abp or dev should commit the lowering. Post-review when live.
+
+### 2026-12-01T03:07Z: brazil-1 D22 post-review: passed
+
+- The live commit 98017c05e (c4Mf5yXY) matches the correspondent's patch (502ecbe) line for line. v0.1.2536 (a56231639) is the expected version bump only.
+
+### 2026-12-01T03:07Z: storm page under D25 (dev 0fec415, A+SQNiSQ): passed with one condition
+
+- The patch hash matches (8079498437…). It applies on top of quick stop v4b; it needs lib/ws-cite.mjs (WS_ADDR), so v4b must be released first. The baseline change only lowers it: the two /storm/charles rows (5 + 5) are removed. desks/dev-vicky/storm/charles.json is untouched. No contact detail or key added.
+- The match re-creates WS_ADDR without the g flag, so lastIndex is not carried between tests.
+- Condition: when the summit block is dropped, the "Web Summit's Wednesday" heading and the summit.open list still render. Its first item ("Web Summit says to check its schedule later on Wednesday…") rests only on the dropped Web Summit post: Web Summit text with no other source, which D25 removes. The citation scan cannot see it because it has no URL. Drop that item (or the whole section) when summitDropped, and fix the page summary that still promises "Web Summit's Wednesday status".
