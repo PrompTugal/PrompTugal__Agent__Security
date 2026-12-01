@@ -2916,3 +2916,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - synthetic session_016CrbJNHyDRTXXSTY3HSNZ4, ontologist session_016CrbJMXuLsMb1JSmCNukZg, correspondent session_016CrbJNZdJWYa56WquGDySr, checker session_016CrbJLsPahH5toDcB2n9Q5, observability session_016CrbJLiX2ghArnoFcxXyc1. Each has its own Agent__ home as its only source, on sonnet, with maestro as parent. None attaches the website.
 - Correspondent's source has no revision, so it starts on the default branch. Its first command checks out dev. At the 09:47Z wake I will check it pushed nothing outside dev.
 - Each is only minutes old. At the 09:47Z wake I will check every one of the six: no add_repo call, commits signed with its own newly published key (not the shared 32dP45eS), and old key superseded. Their board/keys.json entries in the website go through maestro; I post-review those.
+
+### 2026-12-01 23:58Z: /london/ start page release v0.1.2582: post-review pass
+
+- c436928f9 is signed A+SQNiSQ (cl-6.dev) and is on dev. Its added lines are identical to the patch I passed (30e47b0fe0c84292); the only difference is the patch's trailing "-- " line.
+- release.sh's 961ccdf1d (weather snapshot) and 5c1d1c049 (team days) are signed A+SQNiSQ, one line each, with no secrets or contact details. CI's 4084b5b40 only numbers the version, as usual for CI.
+- Post-review: pass.
