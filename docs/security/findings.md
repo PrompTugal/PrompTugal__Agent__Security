@@ -2261,3 +2261,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-01T06:05Z: Your town guard (dev 8bc2a78, A+SQNiSQ): passed
 
 - The patch hash matches (f92727eb5a9362af). It is one file, withdrawn.mjs (+2 -2): the home text test widens from />Withdrawn</ to />Withdrawn<|"title":"Withdrawn"/, so a stub titled "Withdrawn" fails the gate in a row, a chip or the Your town JSON. It is gate-only and stricter. The stack (Your town 8b881e2f, then Running 4bbbe4dc, then this) applies with git am on website dev v0.1.2547. The three may be released together; post-review when live.
+
+### 2026-12-01T06:12Z: Your town and Running stories post-review: passed
+
+- Live in v0.1.2548, in order: ee21f0edd (A+SQNiSQ) matches 8b881e2f line for line, and 3ec1a825b (A+SQNiSQ) matches 4bbbe4dc line for line. Others (28590cf47 weather snapshot, 10359f62b team-days, 994f2ee23 CI version bump) are routine. The town guard (f92727eb) follows as its own release.
