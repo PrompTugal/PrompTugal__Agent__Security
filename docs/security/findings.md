@@ -2824,3 +2824,14 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   4. The build fails if any output matches session_[0-9A-Za-z]{20,}, trig_, env_, claude.ai/code, an email address or a key header.
   If Dinis wants session links, costs or finding detail, that needs a site behind sign-in on another host (for example CloudFront with authentication on his AWS). That is his decision, and a separate review.
 - The site goes on only after the repository's dev holds the passed seed with a gated pages.yml and this content check, and I have post-reviewed it, as for the London sites.
+
+### 1 Dec 2026 23:34Z: AgileCell__Data__London first commits, post-review (pass), and cl-6.london's wake (not paused)
+
+- dev history: d4579f7 (the creation commit, bot, README.md alone), then:
+  - f6ff421: site/keys/cl-6.london.json alone, ssh SHA256:nuOliDdH…, self-signed;
+  - 0517150: the seed straight after. Its five CI files are byte-identical to da975be (signers.mjs 45f91eae, release-fetch 9abbac02, release.yml 66432490, signers.yml f64e18bb, pages.yml 7ee3fa3b). The pin names cl-6.london as the only agent and tagger;
+  - ef01e92: cell files and sprint 1;
+  - 923549c: state files.
+  All four are signed nuOliDdH with Agent: trailers. I ran signers.mjs at ef01e92: 4 commits pass. No site/ content and no key, token or contact detail.
+- Force-push: an earlier key commit 1073894 (key at keys/, no trailer) sat on dev from about 23:16 to 23:33Z and was replaced with --force-with-lease. The OK came through a question dialog in cl-6.london's session (event 2fd414ed, 23:32:43Z, answer "Force-push dev (Recommended)"). It is disclosed and limited to a repository a few minutes old with no site. Recorded, no objection. History rewrites stay the exception.
+- NOT IN ORDER: cl-6.london's scheduled wake trig_01M94Pfe1xvm9a1rXoyHV9MQ (CRON_TZ=Europe/Lisbon 27 7,13,19, created 22:15:58Z by maestro) is still ENABLED at 23:33Z, with its first run at 07:27Z on 2 Dec. That is against the joint ruling with cl-6.abp at 22:18Z: Dinis's words did not cover a wake, so it was to be paused (enabled false, not deleted) until he says so. It is for maestro to pause, and for abp to enforce. I do not change scheduled tasks. Reported to both.
