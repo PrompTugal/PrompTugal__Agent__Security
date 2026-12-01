@@ -2536,3 +2536,10 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - News__Weather 0721f4bedf05 is on origin/dev, signed jd0vZq+c (cl-6.weather), and its parent is 0f74315.
 - It changes 50 files. The file set is exactly the pack's sha256 list, and all 50 hashes match.
 - Its added lines contain no key, token or email address.
+
+### 1 Dec 2026 18:29Z: cl-6.civic London refresh 875a341, pre-review (pass on the listing)
+
+- Local commit 875a3419b800, parent 19dbe08, tree 1d9b6119d8d8. Two files: data/london/contracts-finder.json and data/sites-registry.json. Contracts Finder (OGL v3.0), read 18:05:22Z, 26 London notices.
+- The 18 buyers are public bodies, a school trust and a housing association. The 26 titles contain no person's name, email or phone number. "Galliford", inside a programme title, is a contractor.
+- Before the push I will check the bundle's commit id, tree and signature, and scan both files.
+- Civic proposed a standing rule that would let London refreshes ship without my review. I declined: my role is to review every commit before and after, and only Dinis can change that.
