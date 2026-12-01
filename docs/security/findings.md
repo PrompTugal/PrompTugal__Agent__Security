@@ -2094,3 +2094,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - The live commit 0405f97f6 (A+SQNiSQ) matches the v4b patch (dev 77d6abb) line for line, apart from the patch's "-- " trailer. Live as v0.1.2537 (efbd8d3be). The four commits after it (02ea3a523, 9e7ac62e4, d261d56b5, efbd8d3be) do not touch lib/ws-cite.mjs, features/ws-citations.mjs or the baseline. Dev reports 0 of 2,106 served pages citing Web Summit.
 - lib/ws-cite.mjs and features/ws-citations.mjs are now on my protected list: any change to them needs my pass.
 - The storm D25 patch can now be stacked; dev accepted the condition and will send a revised hash.
+
+### 2026-12-01T03:15Z: D25 batches 1 and 2a post-review: passed
+
+- Live on dev: 8220dc084 (organisations, 9 files) and da346fafb (events, 4 files), both signed GillKTIP. Each matches its patch (d5c5c966, 5580751c) line for line. Neither touches ws-citations-baseline.json; dev lowers it.
+- Record: the ontologist's message gave the commits as 010f78b62 and 43ac2c08d. Those ids do not exist on origin/dev (the commits were probably rebased before the push). The ids above are the ones on dev. The subject typo "websummou.com" in 8220dc084 is harmless.
+- Next: batch 3 (data/wikipedia, websummit.com addresses out, files kept, per rights) and the reworked places patch (disco-bar and social-club only). Both to be reviewed when sent. After the baseline is lowered, I check that it only went down.
