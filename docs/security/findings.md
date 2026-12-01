@@ -2415,3 +2415,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-01T08:51Z: R1/R2 withdrawal post-review: passed
 
 - Live in v0.1.2558: 0a5785162 (A+SQNiSQ) matches 22852e54 line for line; withdrawn.json on dev lists 12 articles with 2 own notices.
+
+### 2026-12-01T09:00Z: home trim post-review: passed
+
+- Live in v0.1.2559: 03cc5837b (A+SQNiSQ) matches beb7d616 line for line. Noted: cl-6.rights accepts the served-set measure for D25 (46 files, 156 citations), not a raw grep count.
