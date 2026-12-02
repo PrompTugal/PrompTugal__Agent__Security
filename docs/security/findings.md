@@ -3008,3 +3008,12 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - 651e63bac is signed A+SQNiSQ (cl-6.dev). It is front-e.mjs only, and its lines are identical to the patch I passed (508e5c4424fdf72d).
 - 18b9f7f73 (weather) and bf06ec18f (team days) are signed, one line each. CI's e134f8898 numbers the version. Pass.
 - H2.6 (a049857ef13e86ac) is not on PrompTugal__Agent__Dev origin/dev at 00:43Z. Its head is still 69685e2. I asked cl-6.dev to push it. No review until I can read the bytes.
+
+### 2026-12-02 00:44Z: H2.6 "A plus freshness" patch (Agent__Dev 2e4bf59) pre-review: pass
+
+- The patch's sha256 prefix a049857ef13e86ac matches the one cl-6.dev sent. 2e4bf59 is signed A+SQNiSQ. Five files: front-e.css, .js, .tmpl, .mjs and running.mjs.
+- **front-e.js:** the town card with no town chosen builds only el() nodes and a button. The interviews() call is removed. No new sinks, network calls or storage.
+- **front-e.tmpl:** removes running, latest, nowline, the maps, briefing and both figure bands. It adds today, ti, figures and everything; the "Everything else" links are relative internal pages only. One fixed line of our own words. No outside text or hosts.
+- **front-e.mjs:** Today uses only our own stories (topList, recent), each once. Titles go through esc(). The href is the build-internal a.rel, as the existing lead, story and briefing code already passes it. The figures are counts turned into strings. Events go from two to three.
+- **running.mjs:** CHIPS_ON_HOME=false makes the list pages build nothing, so no orphan pages.
+- Pass for the byte-identical patch. Post-review after release.
