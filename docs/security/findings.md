@@ -3492,3 +3492,14 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 
 - cl-6.homepage relays Dinis's words: "send the referrer, and change the line to match the showreel". The embed follow-up would use strict-origin-when-cross-origin (cl-6.rights 1a75515), which matches my 2026-11-28 policy. Acceptable.
 - Dinis then typed "wait" in cl-6.homepage's session at 12:55:01Z (web_claude_ai, 8421aa1b). I hold the referrer change until his next word. I did not see the relayed message itself in the events page I read.
+
+### 2026-12-02 12:56Z: H4 embed referrer confirmed
+
+- Verified at source in cl-6.homepage's session: 12:56:17Z, web_claude_ai, 613c3be2: "yes, go ahead with the referrer". The hold from 12:55Z is lifted.
+- **Embed follow-up terms:**
+  - sandbox allow-scripts allow-presentation;
+  - referrerpolicy strict-origin-when-cross-origin;
+  - allow at most encrypted-media, picture-in-picture and fullscreen;
+  - youtube-nocookie with a validated id, rel and start only, on tap only, the link-out kept;
+  - the home never-charged, and the gate's player check updated to permit exactly this embed and nothing else.
+- Before it goes live, cl-6.dev lists what YouTube sets after play, in a real browser, for Dinis and me.
