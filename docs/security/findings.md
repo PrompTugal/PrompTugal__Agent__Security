@@ -3765,3 +3765,8 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - be9c33902 and dc688d0d1 are signed kzEsSqLC. Their combined change equals the two passed patches (c8c4daf8…, 15413a61…). The only difference is a line the first patch changed and the second rewrote, which cancels out in the combined diff.
 - 3fc14164d, bb58f9663, e5a4b783f and 0d5010577 touch only the weather snapshot and team-days.
 - Live: promptugal.news serves v0.1.2598, and assets/chat/chat.js has no "summit".
+
+### 2026-12-02 17:13Z: Ask tools prose (Dev e4490a2), pass
+
+- Dev e4490a2 is signed kzEsSqLC. The patch is sha256 fdcb3013584f17d7…, applies on cb1ae45bc, and changes assets/core/tools.js only, in 4 text lines.
+- **Noted, not security:** the lisbon_time field carries UTC, so it is wrong by an hour in summer. Owners: cl-6.site and cl-6.dev, before late March.
