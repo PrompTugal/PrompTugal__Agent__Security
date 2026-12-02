@@ -3793,3 +3793,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - ae49d2fb0 is signed kzEsSqLC, and its change is identical to the passed patch 803beeb2…
 - ada90dd8b and ad72f9363 are data only.
 - Live serves v0.1.2602.
+
+### 2026-12-02 18:09Z: 14-town map (Dev 740408e), pass
+
+- Dev 740408e is signed kzEsSqLC. The patch is sha256 901db3b6ca83568c…, applies on website e34f2e51d, and touches 6 files.
+- **Data:** from Editor c0d2a3c (signed g6/99jLn); picks still a1fa398 (4d378586…). model.json holds 14 towns with our labels, no URLs and no emails.
+- **Output:** new text goes through esc() or textContent; no new network, frame or host.
