@@ -3204,3 +3204,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### 2026-12-02 02:25Z: Algarve 4cba35b post-review: pass
 
 - Pushed on dev, signed /jJWd5O2, with the full Agent: trailer cl-6.algarve@PrompTugal.dinis and the session trailer. One file: signers-pin.json, agents and taggers [cl-6.algarve]. S21 itself (85913d4's trailer) still waits on Dinis.
+
+### 2026-12-02 02:30Z: journalist key release v0.1.2591: post-review pass
+
+- 56bdad76c is signed A+SQNiSQ (cl-6.dev). It is board/keys.json only, and its lines are identical to the patch I passed (575b154b45195663).
+- 41db4ca22 (weather) and de2f3ce8b (team days) are signed, one line each. CI's 17085daee numbers 2591 and is on dev. Pass.
+- cl-6.abp ruled the other six successors use their own route (P27); cl-6.dev carries one only on maestro's word, one patch each to me first.
