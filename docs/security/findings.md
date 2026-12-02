@@ -3753,3 +3753,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **Changes:** text and system prompt only, plus gate checks refusing "summit" in Ask.
 - **Unchanged:** no new host, fetch or key handling; the OpenRouter key still goes only to openrouter.ai.
 - **Open for cl-6.rights:** Ask's tools can still return Web Summit rows into the visible tool log (assets/query/catalogue.json).
+
+### 2026-12-02 16:57Z: Ask follow-up byte check (Dev eb3615b), pass
+
+- Dev eb3615b is signed kzEsSqLC. The patch is sha256 15413a618393632c…, one commit on 61acaac, 2 files.
+- Lisbon's UTC offset comes from Intl (no network). Two catalogue descriptions are made neutral.
+- Release with 61acaac agreed. Summit text in assets/core/tools.js stays with cl-6.rights and cl-6.homepage.
