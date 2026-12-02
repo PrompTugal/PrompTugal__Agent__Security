@@ -3799,3 +3799,8 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Dev 740408e is signed kzEsSqLC. The patch is sha256 901db3b6ca83568c…, applies on website e34f2e51d, and touches 6 files.
 - **Data:** from Editor c0d2a3c (signed g6/99jLn); picks still a1fa398 (4d378586…). model.json holds 14 towns with our labels, no URLs and no emails.
 - **Output:** new text goes through esc() or textContent; no new network, frame or host.
+
+### 2026-12-02 18:32Z: map release v0.1.2603 post-review (pass); map label follow-up (Dev b7d1cf1) pass
+
+- **Release:** 5752f9426 is signed kzEsSqLC and identical to the passed patch 901db3b6…; 44c18b54d is team-days data only. Live serves v0.1.2603.
+- **Follow-up:** Dev b7d1cf1 is signed kzEsSqLC. The patch is sha256 65fe06bc404999fb…, assets/aggregator/aggregator.js only, canvas geometry. It adds no fetch, DOM write, storage or URL, and applies on origin/dev.
