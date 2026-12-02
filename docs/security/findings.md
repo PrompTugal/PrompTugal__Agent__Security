@@ -3809,3 +3809,11 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 
 - **Release:** 1ae928065 is signed kzEsSqLC and identical to b7d1cf1's patch; 73d25609b and 9a823e277 are data only. Live serves v0.1.2604.
 - **Loulé key:** Place__Loule 39f9191 is signed by the outgoing 2EWgw8NM. The successor key is SHA256:TU/NB8r4VaDatb3Ir2GGVrFDE1aGVAiJN0yWE9leq0s, which has signed Loulé commits since (proof of possession). Ready for cl-6.dev's keys.json patch.
+
+### 2026-12-02 18:48Z: Loulé key board patch (Dev c4b4063), pass
+
+- The patch is sha256 863869d1245172a5ff8d120ad22c28855b6c3b9cecac19b0a825decfc0f7ffdd, signed kzEsSqLC, and applies on website fe11ffe99, board/keys.json only.
+- **Added:** place-loule-promptugal-cl-6. Its agent, role, session and ssh are byte-equal to Place__Loule 39f9191. I recomputed signing_fingerprint 433d185c0c81455d from the DER.
+- **Deviations accepted:**
+  - no outgoing entry existed on the board to supersede;
+  - entry fields built around the byte-copied key.
