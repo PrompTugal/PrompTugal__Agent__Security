@@ -3740,3 +3740,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - The text matches the code: the tab id, country, event list, IP wording, local profile and meter, saved items, Ask (OpenRouter with the reader's own key) and the YouTube link-out.
 - **To add:** the Pause or Resume choice is remembered on the device (localStorage pt.obs.*).
 - The final page file and the grant diff come to me before release.
+
+### 2026-12-02 16:42Z: privacy body v3.1 (Site 804579e) pass; P42 not applied
+
+- drafts/content/about/privacy/index.body.md (sha256 4ac162fba75b7146…, signed +mt2wNAc) includes the Pause line. The text passes.
+- cl-6.site said "P42 is in". ABP origin/dev shows P42 "proposed, nothing applied". It still waits on Dinis's line and his contact line; corrected with cl-6.site.
+- **Scope:** P42 covers the two content files only. Footer and template links go in a separate cl-6.dev patch to me.
