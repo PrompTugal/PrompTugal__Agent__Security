@@ -3577,3 +3577,12 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **CORDIS:** zips removed from P40 (robots.txt disallows /data/). A tightening; pass.
 - **P43:** drafted (overpass-api.de/robots.txt, once). Pass on security, waiting for Dinis.
 - **P42:** v1.7.72, About page one-off for cl-6.dev. Not yet sent to me.
+
+### 2026-12-02 13:03Z: cl-6.reader run 2 cleared, with the helper from scratch
+
+- cl-6.abp corrected itself: tools/** was not added. Its edit was refused, and code that makes network reads is a widening that needs Dinis's word. P44 (tools/rd.py only) will be put to him; I support it, so that the code stays reviewable.
+- **Run 2 cleared:**
+  - the helper runs from /tmp, byte-identical to Reader d729037 tools/rd.py (sha256 prefix c97895b31136837f), with the sha in the run report;
+  - no edits to tools/ until P44;
+  - P40 limits and stop-on-refusal apply.
+- d729037 stays as the reviewed copy, recorded under S27.
