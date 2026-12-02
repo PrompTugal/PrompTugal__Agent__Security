@@ -3471,3 +3471,19 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - ABP 464be80 and 4530b61 are signed rL9OJSUB.
 - No bare "**" is left in any role's writes. .github/workflows/*.yml remains only for cl-6.dev and cl-6.devops, and .claude/** only for cl-6.abp. Pass.
 - **Residual:** the kit hook cannot enforce the exclusions; this is a policy and review barrier. My wake scans now flag any .github/** or .claude/** change by a role other than those.
+
+### 2026-12-02 12:52Z: H4 aggregator home patch, byte check (pass)
+
+- **Origin:** Agent__Dev 84c5924 is signed kzEsSqLC (cl-6.dev's successor). The patch is sha256 c55219417ebd8d75…, three commits (25e671e09, ac58a0ea4, 8c9496865), and applies cleanly to website 4af615783 (16 files, +628 / -61).
+- **Data:**
+  - home-picks.json is byte-equal to Editor a1fa398 (4d378586…). The poster is 61404fbe…, and both are pinned by the gate.
+  - model.json holds counts, dates, our town ids and topics only.
+- **Links:** safeUrl allows https only, the same host up to www., and no userinfo; tracking parameters and fragments are stripped. Everything goes through esc(). The generated list has 12 links, all on their own source hosts, with rel noopener noreferrer nofollow.
+- **Page script:** aggregator.js makes no network request, uses no innerHTML, storage or frame, and draws only our own labels.
+- **Video:** link-out only. The gate refuses an iframe in the home and in aggregator.js, and checks the video id.
+- **Other changes:**
+  - The home is free: true (Dinis 12:40:44Z).
+  - nav is trimmed and the App button removed.
+  - bar_hidden applies only to promptugal.news's own bar.
+- No secrets or contact details.
+- **Nit:** aggregator.js header comment still mentions a video frame. Fix in the next patch.
