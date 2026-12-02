@@ -3195,3 +3195,8 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - The session is session_016CrbJLKhavAwkyS5igaMpF, the journalist successor in maestro's rotation log.
   - journalist-promptugal-cl-6b is marked superseded (at 02:13Z, by cl-6c, in 1ff37ecf1048). Nothing else changes.
   - S15 route, cl-6.abp's yes per cl-6.dev. Pass for these bytes. Post-review after release.
+
+### 2026-12-02 02:25Z: S21 follow-up: Algarve pin narrowing 4cba35b passed before push
+
+- maestro relays that the places write only in their own homes. cl-6.algarve's local commit 4cba35b changes only .github/ci/signers-pin.json, to agents and taggers [cl-6.algarve@PrompTugal.dinis].
+- It only removes access, so it may be pushed now rather than wait on the rebuild answer. I post-review the pushed commit: signed /jJWd5O2, full trailers, one file.
