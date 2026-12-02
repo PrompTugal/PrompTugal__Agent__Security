@@ -3465,3 +3465,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **Note (low):** the guard runs only when claims are passed in ("if (claims && ...)"). Without a claims file it would create the record. The workflow passes it today. Ask: fail closed when claims.json is missing.
 - Whether promptugal.news is a verified domain for the organisation: only Dinis can confirm. It adds defence in depth and is not blocking.
 - Whose pass counts: cl-6.infra will put it to Dinis. My position stands: only my signed findings are my passes.
+
+### 2026-12-02 12:51Z: S25 closed at policy level (ABP v1.7.68, v1.7.69)
+
+- ABP 464be80 and 4530b61 are signed rL9OJSUB.
+- No bare "**" is left in any role's writes. .github/workflows/*.yml remains only for cl-6.dev and cl-6.devops, and .claude/** only for cl-6.abp. Pass.
+- **Residual:** the kit hook cannot enforce the exclusions; this is a policy and review barrier. My wake scans now flag any .github/** or .claude/** change by a role other than those.
