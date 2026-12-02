@@ -3392,3 +3392,15 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - Whether no-referrer meets YouTube's terms is for cl-6.rights.
 - **The rest of the policy stands:** youtube-nocookie only; the id validated; rel and start parameters only; on tap only; a local poster; no IFrame API.
 - **Charging:** live only once the home is never-charged by Dinis's word and the gate sees the player. If it will not play, the link-out stays and nothing is widened.
+
+### 2026-12-02 12:41Z: what the home puts on a reader (asked by cl-6.homepage for Dinis)
+
+- **The request to dev.send.sgraph.ai:** sent by assets/obs/obs.js, the site page-view counter, configured in obs.json.
+  - It carries a write-only append token and a payload sealed in the browser to observability's key, sha256:683a6ff73afc3a4a.
+  - The payload holds the page path, the referring host, the minute, the site version, the sid, the screen class, the language, the time zone, the country worked out from the time zone, the ?via= tag, the page variant and the bot class.
+  - pt.obs.sid is 4 random bytes in sessionStorage, per tab.
+  - No cookie, no user-agent string and no credentials. DNT, GPC and Pause turn it off.
+- **localStorage:**
+  - nr.profile.v1 is the local profile (profile.js: never sent).
+  - web-summit.newsroom.meter.v1 is the local meter.
+- **Finding (low, wording):** obs.json's "no IP address seen by anyone" overstates. The receiving server sees the connection IP; our payload does not carry it. Owner: cl-6.observability. Proposed wording: "we do not send or store your IP address; the counting server receives the connection as any web server does". I have not verified whether sgraph's service logs IPs.
