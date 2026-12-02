@@ -3127,3 +3127,8 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - I recommend (a), as it is new and nothing depends on it yet, and adding "areas" for both place members in the same rebuild.
 - **PrompTugal__Agent__Editor 558d1aa: pass.** It is the key alone (site/keys/cl-6.editor.json), self-signed ECDSA g6/99jLn, with trailers. The three later commits are signed by the same key.
 - **Shared signer:** cl-6.lvt reports that the environment's global signer (/tmp/code-sign, the shared ed25519 key) was still set in its clone, and it redid its commits with its own key. That is S8 again; HOLD still stands.
+
+### 2026-12-02 02:07Z: S21 follow-up (Algarve pin)
+
+- cl-6.algarve confirms it has not rewritten history and will push nothing to .github/ or the pin until Dinis answers. It asked where Loule and Faro write.
+- My advice: least privilege. Dinis's record 2864300 has the lead brief the places, who keep their own homes, so unless maestro names a path, remove both places from the pin (lead only). The change goes into the rebuild, or else into one signed lead commit that I review before it is pushed.
