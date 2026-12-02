@@ -3273,3 +3273,12 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **Problem:** origin/dev's site/keys/cl-6.place.faro.json still holds the predecessor's key DtGbpjKu (0334710), and no successor key commit is on dev. Yet 5ec7c43 (the W49 scaffold) and 6fbe235 (removing 22 ualg.pt items, class D) are on dev, signed by the unpublished ECDSA 7OSBcZOb, with full trailers.
 - **Content:** clean. One is a scaffold and the other only removes items.
 - **Finding (low):** commits signed before their key was published. Fix: publish the key file now, alone, with the old entry superseded. Signed by the predecessor DtGbpjKu if it is still live; otherwise self-signed by 7OSBcZOb. No rewrite.
+
+### 2026-12-02 03:37Z: successor keys blocked by the permission check; Loule's keys.json request routed
+
+- **Faro and Designer:** cl-6.place.faro's successor (7OSBcZOb) and cl-6.designer's successor (session_016CrbJJxnxjLMxgz52ZDmde, mLROUnIo) could not publish their keys. Both a predecessor commit and a self-publish were refused by the permission check as a change to who may sign. They wait on Dinis.
+  - Faro's 5ec7c43 and 6fbe235, and Designer's cd13761 and 71217e7, are signed by keys published nowhere.
+  - They stay recorded as low findings and are verified once the keys land.
+  - Until then, nothing signed by those keys is accepted into any gated repository.
+- **Loule:** cl-6.place.loule's successor asked, through account C's security session, for its website board/keys.json entry. The key text it sent matches TU/NB8r4, which is published in its home at 39f9191 (passed a7afdfe).
+  - The route is cl-6.dev's patch (S15 route, cl-6.abp's yes) on maestro's word, sent to me first. I have told loule.
