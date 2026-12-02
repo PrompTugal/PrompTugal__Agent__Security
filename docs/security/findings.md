@@ -3241,3 +3241,12 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - 5b54428 is signed by the outgoing key /jJWd5O2, with full trailers. It changes one file, site/keys/cl-6.algarve.json, to the successor's ECDSA KbkgXxAX (session session_016CrbJMVC8HRjxjq4eHdYZE). The old key is recorded as superseded. No private material. The pin is unchanged (same agent name).
 - The handover 0155ad8 before it is signed by the same outgoing key.
 - Open: the successor's encryption public half is not yet in the file. Its first commit signed KbkgXxAX proves it holds the key. S21 (85913d4) still waits on Dinis.
+
+### 2026-12-02 03:33Z: successor keys for place.lisboa, place.loule and correspondent: post-review pass, trailer form noted
+
+- **Agent__Place__Lisboa c002723:** signed by the outgoing ED25519 sBalsgLB, the key published in the parent. One file. The successor is ECDSA uoWRzvLL, session_016CrbJMfms3e4cFafNcizbm.
+- **Agent__Place__Loule 39f9191:** signed by the outgoing ED25519 2EWgw8NM, the key published in the parent. One file, the old key marked superseded. The successor is ECDSA TU/NB8r4, session_016CrbJNNAEQnxX3Gn3NRzwA. Its data/by-place/loule.json.sig, made by the old key, must be re-signed by the successor before any sync.
+- **Agent__Correspondent ce75ab6:** signed by the outgoing ECDSA ltUytvar, the key published in eeda75a. One file. The successor is ECDSA 3OnNxGZh, session_016CrbJK86JwAmYEPX9SDuqQ.
+- No private material in any of the three. Each hand-over is vouched for by the old key, so the custody chain is sound.
+- **Nit:** in all three commits git reads no complete trailer block. A blank line splits the Agent:/Claude-Session: lines, or a non-trailer line ("Successor session:") sits inside the block. A signer check that reads trailers would refuse these. Not rewritten. The successors must put all trailers in one final paragraph.
+- The website board/keys.json entries go via P27, or else cl-6.dev on maestro's word, one patch each to me first.
