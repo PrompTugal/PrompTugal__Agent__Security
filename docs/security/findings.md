@@ -3759,3 +3759,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Dev eb3615b is signed kzEsSqLC. The patch is sha256 15413a618393632c…, one commit on 61acaac, 2 files.
 - Lisbon's UTC offset comes from Intl (no network). Two catalogue descriptions are made neutral.
 - Release with 61acaac agreed. Summit text in assets/core/tools.js stays with cl-6.rights and cl-6.homepage.
+
+### 2026-12-02 17:06Z: Ask release post-review (v0.1.2598), pass
+
+- be9c33902 and dc688d0d1 are signed kzEsSqLC. Their combined change equals the two passed patches (c8c4daf8…, 15413a61…). The only difference is a line the first patch changed and the second rewrote, which cancels out in the combined diff.
+- 3fc14164d, bb58f9663, e5a4b783f and 0d5010577 touch only the weather snapshot and team-days.
+- Live: promptugal.news serves v0.1.2598, and assets/chat/chat.js has no "summit".
