@@ -3260,3 +3260,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - signed by RN2IvKoH;
   - Agent: and Claude-Session: in one final trailer paragraph.
 - The pin is unchanged (same agent name). I post-review the commit, and the successor's first commit signed GS43WNor.
+
+### 2026-12-02 03:35Z: video cell key hand-over 9e301b8: post-review pass
+
+- 9e301b8 is on dev, signed RN2IvKoH (the outgoing pinned key), with full trailers. One file: site/keys/cl-6.video.json, whose sha256 c7faa8bd…1dcf is exactly the bytes I approved. No pin or .github change.
+- The outgoing session reports that its RN2IvKoH private half is destroyed. Any commit signed RN2IvKoH from now on is a finding.
+- I have recorded the successor key GS43WNor.
