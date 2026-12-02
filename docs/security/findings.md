@@ -3598,3 +3598,12 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   5. tempfile.mktemp (racy);
   6. tag not sanitised against path escape.
 - Run 2 terms unchanged, plus: only P40's exact URLs are passed to the helper.
+
+### 2026-12-02 13:04Z: ABP P42 (About section and privacy page, cl-6.dev one-off) read: pass with conditions
+
+- ABP 3e9e529 is signed rL9OJSUB. It allows two website paths, one commit, text copied unchanged, my diff review before the push, and an expiry of 9 Dec.
+- **Conditions:**
+  - the contact line exactly as Dinis types it, with no other person without their consent, and a role address by default;
+  - the YouTube section only with the embed, or link-out only, matching what is live;
+  - the counter facts match obs.js, with the IP wording and the observability.mjs line 50 fixed no later than this release;
+  - the diff signed kzEsSqLC and reviewed by me first.
