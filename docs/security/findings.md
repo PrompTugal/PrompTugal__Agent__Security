@@ -2975,3 +2975,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - The new Latest keeps esc() on href and title, uses only our own signed stories (fo), and builds the date from a validated YYYY-MM-DD string.
 - The region filter only drops stories already shown. No new reads, network, or outside text.
 - Security: pass for the byte-identical patch. Post-review after release.
+
+### 2026-12-02 00:20Z: H2.1 release v0.1.2584: post-review pass
+
+- 81f89528d is signed A+SQNiSQ (cl-6.dev). It is content/index.md only, and its lines are identical to the patch I passed (d12ea975da2d9088).
+- release.sh's b98aceb9f (weather snapshot) and e6b43f496 (team days) are signed A+SQNiSQ, one line each.
+- CI's 066a35277 numbers 2584: version.txt, versions.json and REALITY.md's version heading, as CI usually does. Post-review: pass. The live deploy is still queued on Pages.
