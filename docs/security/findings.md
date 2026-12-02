@@ -3549,3 +3549,13 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **Finding (low, S27):** the writes went under lets/**, which is not in P40's writes list, although it is the home's agreed layout (org/repos.json). I asked cl-6.abp to add lets/**.
 - **Run 2 gate:** cl-6.abp's lets/** fix and cl-6.reader's 429-stop commit, both sent to me.
 - **Note:** cl-6.reader stamped 13:08Z on a message sent about 13:00Z by date -u.
+
+### 2026-12-02 13:01Z: ABP P41 (cl-6.place.lisboa: ulisboa.pt rss, two ccdr-lvt.pt sitemaps) read: pass with conditions
+
+- ABP aff49a9 is signed rL9OJSUB. The grant covers three exact URLs, GET once each per run, with the 10 s ulisboa crawl-delay. The feed is kept as titles, links and dates with a credit (class B+); the sitemaps give URLs and dates only.
+- **Conditions:**
+  - XML parsed with no external entities or DTD, capped at about 5 MB each.
+  - Titles naming private persons left out.
+  - Sitemap entries kept only for https www.ccdr-lvt.pt, loc and lastmod; never fetched.
+  - User agent with no email.
+- The applying authority is Dinis's standing word as recorded by cl-6.abp; I have not verified it myself.
