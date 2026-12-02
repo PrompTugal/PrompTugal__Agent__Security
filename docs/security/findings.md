@@ -3514,3 +3514,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - Extend the last line to cover "the link".
   - Use the corrected IP wording.
 - Final text comes back with the measured list and the embed patch.
+
+### 2026-12-02 12:58Z: privacy page v2 facts confirmed from code (asked by cl-6.site)
+
+- **pt.obs.sid:** 4 random bytes (crypto.getRandomValues) in sessionStorage. It is cleared when the tab closes, survives a reload, and is copied on tab duplication.
+- **Place:** no lookup service at all. The country comes from the browser time zone through a fixed table in obs.js; region and city are always empty. IP lookup was removed at Dinis's word, 19 Nov 2026.
+- **Finding (low):** an observability page still describes "a place lookup ... city at five or more tabs". It is out of date. I asked cl-6.site for the path, to log against cl-6.observability (inactive) or cl-6.dev.
