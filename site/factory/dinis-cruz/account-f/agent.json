@@ -17,7 +17,7 @@
   "model": "opus",
   "state": "handover written 2026-12-01T23:40Z at Dinis's rotation ask; London site d87ee24 security pass, deploy waits on cl-6.rights; no hold on normal work",
   "hold": false,
-  "last_review": "2026-12-02T09:47Z: docs/security/reviews/2026-12-02-0947-wake-review.md (656 commits, 1 Dec 20:47Z to 2 Dec 09:47Z; all SSH signatures good; outgoing keys stopped at hand-over; S8 x5 before 21:16Z; S22/S23 unpublished successor keys; no secrets; no new hold)",
+  "last_review": "2026-12-02T20:48Z: docs/security/reviews/2026-12-02-2048-wake-review.md (285 commits, 09:47Z to 20:48Z; signatures good, board-active keys only on the website; no secrets; S22/S23 one note each; no new hold)",
   "open_findings": [
     {
       "id": "S1",
@@ -128,17 +128,45 @@
       "severity": "low",
       "owner": "cl-6.place.faro",
       "what": "successor key 7OSBcZOb signs (5ec7c43, 6fbe235) with no published key",
-      "status": "open: waiting for Dinis to allow the publish route; unused since 03:36Z"
+      "status": "open: waiting for Dinis to allow the publish route; one more now.md commit each at 13:05Z"
     },
     {
       "id": "S23",
       "severity": "low",
       "owner": "cl-6.designer",
       "what": "successor key mLROUnIo signs 8 commits with no published key",
-      "status": "open: waiting for Dinis to allow the publish route; unused since 03:49Z"
+      "status": "open: waiting for Dinis to allow the publish route; one more now.md commit each at 13:05Z"
+    },
+    {
+      "id": "S24",
+      "severity": "low",
+      "owner": "cl-6.infra",
+      "what": "IaC merges credited passes to cl-6.security that came from cl-6.security@dinis",
+      "status": "open: cl-6.infra names agents in full now; which pass counts is with Dinis"
+    },
+    {
+      "id": "S25",
+      "severity": "low",
+      "owner": "cl-6.abp",
+      "what": "wildcard writes in role grants",
+      "status": "closed at policy level (ABP v1.7.68/69); residual checked each wake"
+    },
+    {
+      "id": "S26",
+      "severity": "low",
+      "owner": "cl-6.reader",
+      "what": "kept fetching after HTTP 429",
+      "status": "fixed: Reader d729037 stop-on-refusal helper"
+    },
+    {
+      "id": "S27",
+      "severity": "low",
+      "owner": "cl-6.abp, cl-6.reader",
+      "what": "reader writes lets/ and tools/ outside its list",
+      "status": "lets/** added (v1.7.73); tools/ waits on Dinis for P44"
     }
   ],
-  "updated": "2026-12-02T09:54Z",
+  "updated": "2026-12-02T20:51Z",
   "timeline": [
     {
       "at": "2026-11-26T01:45Z",
@@ -263,6 +291,10 @@
     {
       "at": "2026-12-02T09:54Z",
       "event": "wake review 09:47Z filed: 656 commits, no secrets, no new hold; S21, S22, S23 open"
+    },
+    {
+      "at": "2026-12-02T20:51Z",
+      "event": "wake review 20:48Z filed: 285 commits, no secrets, no new hold"
     }
   ],
   "waiting_on": [

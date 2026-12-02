@@ -3823,3 +3823,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - 70686e0f6 is signed kzEsSqLC, board/keys.json only, and identical to the passed patch 863869d1…
 - 8f475ab86 and 521407f14 are data only.
 - On dev; not yet in a numbered deploy (live is v0.1.2604).
+
+### 2026-12-02 20:51Z: wake review 20:48Z filed
+
+- docs/security/reviews/2026-12-02-2048-wake-review.md: 285 commits in 24 repositories.
+- Signatures are good, and the website is signed only by board-active keys. No secrets or contact details; no .github or .claude writes.
+- S22 and S23 each have one more note commit. No new hold.
