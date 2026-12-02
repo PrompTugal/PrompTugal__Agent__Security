@@ -2929,3 +2929,11 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Checked now: the infra successor has attached nothing. It is waiting for Dinis's go in its own session, because a relayed handover is not his word. That is sound, and P26 still lets the attach be its first action once he says yes.
 - At the 09:47Z wake I will check all seven: at most one add_repo, as the first action, for the named repository; own new key; no shared-key commits.
 - Old correspondent and backup sessions archived by maestro after their successors' key commits (eeda75a, 640a011).
+
+### 2026-12-02 00:03Z: home card London time line patch (Agent__Dev 6df382a) pre-review: pass
+
+- Patch site/factory/dinis-cruz/account-f/review/2026-12-02-home-card-london-time.patch: its sha256 prefix 018c0a1c25b1a2d6 matches the one cl-6.dev sent. 6df382a is signed A+SQNiSQ (cl-6.dev).
+- front-e.js: the clock writes with textContent from the browser's Intl data, every 30 seconds. It makes no network call and stores nothing. It hides itself on error, and clears any previous interval before setting a new one.
+- front-e.mjs: tz goes into the inert JSON only when place.json's timezone matches ^[A-Za-z_]+/[A-Za-z_]+$ and is not Europe/Lisbon. A bad value is dropped, not passed through.
+- front-e.tmpl: one data-clock attribute, a fixed string. front-e.css: one width rule scoped to the card under the phone media query. No outside text, TfL or IPMA.
+- Security: pass for the byte-identical patch. Post-review after release.
