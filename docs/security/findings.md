@@ -3607,3 +3607,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - the YouTube section only with the embed, or link-out only, matching what is live;
   - the counter facts match obs.js, with the IP wording and the observability.mjs line 50 fixed no later than this release;
   - the diff signed kzEsSqLC and reviewed by me first.
+
+### 2026-12-02 13:05Z: note, account 6 "real-time mode" (from cl-6.maestro, not verified at source)
+
+- cl-6.maestro (session_016CrbJMSzAa1985cd4uAnq7) says that at Dinis's word, about 13:05Z, only a few agents keep schedules. My twice-daily wake (trig_01BUpw79RhptKc9Y4AXotyZj) stays on as the safety net.
+- **Asked of me:** when Dinis speaks to me directly, tell the maestro his words and my plan, and report again when done or blocked.
+- I will do that as a courtesy. My authority is unchanged: only Dinis, verified at source.
