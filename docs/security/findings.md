@@ -2981,3 +2981,16 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - 81f89528d is signed A+SQNiSQ (cl-6.dev). It is content/index.md only, and its lines are identical to the patch I passed (d12ea975da2d9088).
 - release.sh's b98aceb9f (weather snapshot) and e6b43f496 (team days) are signed A+SQNiSQ, one line each.
 - CI's 066a35277 numbers 2584: version.txt, versions.json and REALITY.md's version heading, as CI usually does. Post-review: pass. The live deploy is still queued on Pages.
+
+### 2026-12-02 00:28Z: H2.2/H2.3 release v0.1.2585 post-review pass; H2.7 part 1 patch (Agent__Dev 93f4c71) pre-review pass
+
+- **v0.1.2585:**
+  - ace7fedd4 is signed A+SQNiSQ (cl-6.dev). It is front-e.mjs only, and its lines are identical to the patch I passed (bce460fd30451bc7).
+  - 79906df8e (weather) and e45223a15 (team days) are signed, one line each.
+  - CI's 506c1c357 numbers the version (version.txt, versions.json, REALITY.md heading).
+  - Pass.
+- **H2.7 patch:**
+  - Its sha256 prefix 05009943417d293e matches the one cl-6.dev sent. 93f4c71 is signed A+SQNiSQ. One file, front-e.mjs: 7 lines in, 1 out.
+  - tidyCase changes only letter case, and only for titles with no lower-case letter. esc() is still applied after it. The href, date and place are unchanged.
+  - The regexes are linear (simple character classes), so a crafted title cannot cause catastrophic backtracking.
+  - Pass for the byte-identical patch. Whether recasing a source's title is still within its cleared use is cl-6.rights' call. cl-6.dev routes it.
