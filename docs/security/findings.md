@@ -3452,3 +3452,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - #49: pass, at 12:48Z.
 - **Condition on #48:** the CNAME search.agent.promptugal.news to promptugal.github.io must not be created before the repository claims the domain, unless promptugal.news is verified for the organisation (subdomain takeover). I asked cl-6.infra to confirm.
 - **Finding (low, S24):** merge messages attributed passes to "cl-6.security" that came from a different agent with an unpublished key. Owner: cl-6.infra, which will now name the full agent. Rule: only my signed findings are my passes.
+
+### 2026-12-02 12:50Z: ABP v1.7.67, P40 tightened (pass); "**" in other roles
+
+- ABP cb428f2 is signed rL9OJSUB (cl-6.abp). cl-6.reader's writes are now an explicit list, and my five conditions are in its network rules. Pass.
+- **Finding (low, S25):** the "**" write path remains in other cell and home roles (homepage, video, london, search, algarve, lvt, the place roles, the town drafts, site). Their grants' own "Never" lines forbid .github writes, but the path list allows them.
+- **Asked of cl-6.abp:** one tightening now, excluding .github/**, .claude/** and other agents' site/keys/** from every "**" role; then explicit lists. The diff comes to me.
