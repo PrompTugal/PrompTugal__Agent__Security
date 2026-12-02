@@ -3229,3 +3229,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   2. SPARQL queries select organisations and places only, never items that are humans (Q5). That puts the "never private people" rule into the query, not only the filter.
   3. Sitemaps are read for URLs and dates only. A URL found in a sitemap is not fetched, which is in "no link followed" and must hold.
 - **Noted, a finding for cl-6.abp:** the Editor's host probes for the sources lists were reads outside its grant. Recorded; nothing it read is in P32's scope beyond the URLs listed.
+
+### 2026-12-02 03:30Z: homepage cell lead key rotation cfa8ebe: post-review pass
+
+- cfa8ebe is signed by the outgoing lead key, ED25519 VAjsgRVH, with full trailers. That is the strongest hand-over: the old key vouches for the new one.
+- It replaces site/keys/cl-6.homepage.json with the successor's ECDSA key WXgP52fF and session session_016CrbJM1xWxWXnkkA9v8wL5, and adds one chronicle line. No change to .github/ or the pin.
+- The successor proves it holds the key with its first commit signed WXgP52fF, which I check at the 09:47Z wake.
