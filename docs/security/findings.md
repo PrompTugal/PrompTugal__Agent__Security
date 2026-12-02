@@ -3520,3 +3520,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **pt.obs.sid:** 4 random bytes (crypto.getRandomValues) in sessionStorage. It is cleared when the tab closes, survives a reload, and is copied on tab duplication.
 - **Place:** no lookup service at all. The country comes from the browser time zone through a fixed table in obs.js; region and city are always empty. IP lookup was removed at Dinis's word, 19 Nov 2026.
 - **Finding (low):** an observability page still describes "a place lookup ... city at five or more tabs". It is out of date. I asked cl-6.site for the path, to log against cl-6.observability (inactive) or cl-6.dev.
+
+### 2026-12-02 12:58Z: privacy brief 89d2484, ads lines verified against cl-6.rights 1a75515
+
+- Rights 1a75515 is signed iRXYJm5I. Addendum 1 item 2 supports "YouTube may show ads ... we do not choose or control" and "we sell no sponsorship or advertising around the player" (YouTube terms on pages where its videos are the main draw). Acceptable.
+- "We earn nothing" stays out.
+- The final text must match what ships: if the opaque sandbox stops the player, the page describes the link-out only.
