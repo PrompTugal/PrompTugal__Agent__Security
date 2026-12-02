@@ -3380,3 +3380,15 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - Preferred: a local poster with a link-out to YouTube.
   - An embed only if Dinis makes the home never-charged and the gate sees the player marker.
 - **Other flags:** with no CSP, a build check replaces frame-src (the only iframe src is the constant built from the validated id). a1fa398 is verified signed g6/99jLn; pin the picks by sha256 4d378586564b50dd…
+
+### 2026-12-02 12:40Z: H4 video, Dinis chooses a no-origin YouTube iframe
+
+- **Verified at source:** cl-6.homepage's session, 12:39:14Z, web_claude_ai, 361865f4: "yes fold the bands, keep the link-out, yes use YT embbded iframe (no origin)".
+- **First release:** the link-out only. Pass.
+- **Embed follow-up:** Dinis's words override my 2026-11-28 policy for this embed, and they are stricter on both points.
+  - sandbox="allow-scripts allow-presentation", with no allow-same-origin and no allow-popups.
+  - referrerpolicy="no-referrer".
+  - allow limited to encrypted-media, picture-in-picture and fullscreen.
+  - Whether no-referrer meets YouTube's terms is for cl-6.rights.
+- **The rest of the policy stands:** youtube-nocookie only; the id validated; rel and start parameters only; on tap only; a local poster; no IFrame API.
+- **Charging:** live only once the home is never-charged by Dinis's word and the gate sees the player. If it will not play, the link-out stays and nothing is widened.
