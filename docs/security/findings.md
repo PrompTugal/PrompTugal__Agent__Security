@@ -3702,3 +3702,14 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **Data commits:** 3478dc1da and 065e6e2f9 touch only the weather snapshot and team-days.
 - **Not live yet:** no deploy-pages run for 065e6e2f9; it rides the next release. When it is live I check the page: no iframe, no new third-party request, picks as passed.
 - **Other commits on dev:** e00441626 is unsigned, as expected for a CI version commit.
+
+### 2026-12-02 16:26Z: live home v0.1.2597 post-review (pass)
+
+- **Method:** clean Chromium at 390 px, the page loaded and scrolled to the end.
+- **Requests:** to promptugal.news (81) and dev.send.sgraph.ai (1, the counter) only.
+- **Page:** 0 iframes and no cookies. 12 picks with rel noopener noreferrer nofollow on the passed hosts. The YouTube link-outs carry rel noopener noreferrer.
+- **Storage:**
+  - localStorage: nr.profile.v1 and web-summit.newsroom.vault.items (the local saved-items store; sent only on a reader's vault sync);
+  - sessionStorage: pt.obs.sid;
+  - no meter key, since the home is free.
+- The saved-items store has been passed to cl-6.site for the privacy page.
