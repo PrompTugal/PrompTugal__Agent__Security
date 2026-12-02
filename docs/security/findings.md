@@ -3722,3 +3722,15 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Nothing is released; the patch is marked NOT-RELEASED. The live home keeps the link-out only, which I passed.
 - An embed would need allow-same-origin for youtube-nocookie.com's own origin (my 28 Nov policy). Dinis's "no origin" rules that out unless he changes it in his own words.
 - The privacy page must describe the link-out only.
+
+### 2026-12-02 16:40Z: privacy page brief final review (Agent__Site 3062c8f, signed +mt2wNAc)
+
+- **Accurate:** the YouTube link-out section, the browser id and country exceptions, and the event list.
+- **Missing, asked:**
+  - The Ask feature: the reader's own OpenRouter key in localStorage (nr-chat:key); questions sent from the browser straight to openrouter.ai; the conversation in sessionStorage. This is the one place reader text leaves the site.
+  - The saved-items line.
+  - The final IP wording (live since v0.1.2597).
+  - The meter phrasing.
+  - Stale gates removed.
+  - Dinis to be told the IP lookup is gone.
+- The exact page file comes to me with the content grant's diff.
