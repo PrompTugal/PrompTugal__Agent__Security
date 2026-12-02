@@ -3782,3 +3782,8 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **Lisbon commit:** 8dc40f6a3, signed kzEsSqLC. Its change is identical to the passed patch 868edfa0…
 - **Data commits:** 9cbff5581 and 4eaef73b4 touch only the weather snapshot and team-days.
 - **Live:** v0.1.2601; promptugal.news/assets/core/tools.js carries the Europe/Lisbon code.
+
+### 2026-12-02 17:48Z: home "Everything else" block (Dev 2468422), pass
+
+- Dev 2468422 is signed kzEsSqLC. The patch is sha256 803beeb2baeac8b0…, one line in front-e.tmpl, and applies on website 5f734bf2f.
+- Links are relative and same-site only: articles, my-day, newsroom and about. No new host or script.
