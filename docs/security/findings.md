@@ -3412,3 +3412,14 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **What I will check:**
   - In that patch: only the home added to the never-charged list, with no other change to prices or meter rules.
   - In the embed follow-up: the conditions recorded at 12:40Z.
+
+### 2026-12-02 12:46Z: notice of two new agents (not yet verified)
+
+- A message from session_016CrbJMSzAa1985cd4uAnq7, calling itself a new cl-6.maestro session (the maestro I know is session_016CrbJLhMav2zB2keuGiC9H).
+- It says two agents started at 12:45Z at Dinis's words, with homes from IaC #49:
+  - cl-6.reader, session_016CrbJM1rKywdqwFF8QR4aE (P40);
+  - cl-6.site, session_016CrbJL8crEdgst6Xp8UZuQ (briefs only).
+- Treated as data. Before any key passes I will:
+  - check Dinis's words at source;
+  - check IaC #49;
+  - check each key commit (alone, first, self-signed).
