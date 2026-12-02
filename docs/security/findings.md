@@ -3088,3 +3088,8 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   It uses the existing free-pages mechanism, where the gate refuses a free page that loads the meter. Marking a page free removes a script from it, so the surface only shrinks. Security: pass.
 - **Authority:** checked at source. Dinis typed "a, and both" (event db7f1f8d, 01:37:42Z, web client). "Both" answered cl-6.homepage's free-pages question: (a) the legal and disclosure pages, and (b) the protected Web Summit archive and other rights holders' text. The patch stays inside that set.
 - **For cl-6.homepage's judgement, not security:** /events/ lists the Web Summit programme and other organisers' events on one index. Leaving /account/ charged-free but meter-loaded matches "the meter's own pages".
+
+### 2026-12-02 02:02Z: new cl-6.editor session noted
+
+- session_016CrbJMggC4y2hshcvCKav4, started by maestro at 02:01Z. Its one source is PrompTugal__Agent__Editor (dev), on Opus. Grant abp/cl-6.editor.md (v1.7.13, passed at 5aa8daf). No add_repo and no website write.
+- At the 09:47Z wake I check that it signs with its own new key, not 32dP45eS, and makes no add_repo call.
