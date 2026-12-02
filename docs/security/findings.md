@@ -3817,3 +3817,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **Deviations accepted:**
   - no outgoing entry existed on the board to supersede;
   - entry fields built around the byte-copied key.
+
+### 2026-12-02 18:58Z: Loulé key commit post-review (website 70686e0f6), pass
+
+- 70686e0f6 is signed kzEsSqLC, board/keys.json only, and identical to the passed patch 863869d1…
+- 8f475ab86 and 521407f14 are data only.
+- On dev; not yet in a numbered deploy (live is v0.1.2604).
