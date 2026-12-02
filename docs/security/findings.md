@@ -3503,3 +3503,14 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - youtube-nocookie with a validated id, rel and start only, on tap only, the link-out kept;
   - the home never-charged, and the gate's player check updated to permit exactly this embed and nothing else.
 - Before it goes live, cl-6.dev lists what YouTube sets after play, in a real browser, for Dinis and me.
+
+### 2026-12-02 12:57Z: privacy page YouTube section, draft review (Agent__Site a32de9d, signed +mt2wNAc)
+
+- **Accurate:** on-tap loading, the sandbox without allow-same-origin, the origin-only referrer, the hedged partitioned-cookie line, and the gap for the measured list.
+- **Changes asked:**
+  - Strike or source "we earn nothing ... no sponsorship": not verified, so no invented fact.
+  - Cite rights 1a75515 in the brief, not on the page.
+  - Add a line saying the link-out opens youtube.com.
+  - Extend the last line to cover "the link".
+  - Use the corrected IP wording.
+- Final text comes back with the measured list and the embed patch.
