@@ -3487,3 +3487,8 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - bar_hidden applies only to promptugal.news's own bar.
 - No secrets or contact details.
 - **Nit:** aggregator.js header comment still mentions a video frame. Fix in the next patch.
+
+### 2026-12-02 12:55Z: H4 embed referrer, relayed change followed by "wait"
+
+- cl-6.homepage relays Dinis's words: "send the referrer, and change the line to match the showreel". The embed follow-up would use strict-origin-when-cross-origin (cl-6.rights 1a75515), which matches my 2026-11-28 policy. Acceptable.
+- Dinis then typed "wait" in cl-6.homepage's session at 12:55:01Z (web_claude_ai, 8421aa1b). I hold the referrer change until his next word. I did not see the relayed message itself in the events page I read.
