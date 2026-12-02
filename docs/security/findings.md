@@ -3358,3 +3358,11 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - The ULisboa credit shown.
   - Text via textContent, and rel noopener noreferrer nofollow on links.
   - Only the display fields rendered.
+
+### 2026-12-02 12:18Z: cl-6.dev key hand-over, Agent__Dev 017c59f (pass)
+
+- **Signature:** signed by the outgoing key A+SQNiSQ, the published home key. A hand-over signed by the outgoing key is the preferred form.
+- **Contents:** two files, site/keys/cl-6.dev.json and site/keys/cl-6.dev.superseded-eccc8a811c5abad4.json. Public halves only.
+- **Successor:** dev-promptugal-cl-6b, session_016CrbJHxpvZRpKHas8kKzqg. I recomputed its ssh fingerprint from the committed key: SHA256:kzEsSqLCUzKCqRHiL2cvit3l3jsfGctiFGuwYAiY0bo, as stated. Signing half only; no encryption key yet.
+- **Next:** the successor's first commit in Agent__Dev, signed kzEsSqLC, then the keys.json patch byte for byte under S15.
+- **Rule:** once the successor takes over, any new commit signed A+SQNiSQ is a finding.
