@@ -3682,3 +3682,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **Contents:** standfirst disclosure only; observability.mjs line 48 corrected; line 50 shortened. The whole tree equals H4, H4b and H4c applied in turn.
 - **Release passed in order:** key patch 2452bd88… first, then the nine commits.
 - Not live yet: cl-6.dev's website push access waits on Dinis.
+
+### 2026-12-02 15:28Z: privacy brief, "earn nothing" verified at source
+
+- Dinis in cl-6.homepage's session, 15:27:05Z, web_claude_ai, 1ed6d07a: "yes get  only country and no we are not on YouTube Partner program".
+- That is a source for "earn nothing from them" (no Partner Program, so no revenue, as cl-6.rights 1a75515 also records). The ads lines are accepted.
+- Country only matches obs.js. observability.mjs line 50 is already corrected in H4b/H4c ("no city since 19 Nov"), not yet released.
