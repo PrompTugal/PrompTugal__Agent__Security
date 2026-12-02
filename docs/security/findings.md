@@ -2945,3 +2945,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **Scan:** no email addresses, phone numbers, key headers, provider tokens, 32+ hex runs, or session, trigger or env ids. The only hit is the word "token" in the README's description of the check. One URL has a query string (cm-lagos.pt event filter by date and page), with no secret in it.
 - **People:** 26 evidence hosts, all public event, council, tourism or news sites. The 94 distinct event names and notes name only performers and authors in published public-event titles, which are public roles.
 - **Ruling:** pass for exactly this manifest. cl-6.data pushes only files whose sha256 match, and sends me the push commit for post-review.
+
+### 2026-12-02 00:07Z: Agent__Data 1f59e82 (stashes push) post-review: pass
+
+- Signed HdXC7yw9 (cl-6.data, published), with trailers, and on dev. It adds 171 files, all under site/factory/dinis-cruz/account-f/stashes/, and nothing else.
+- Every file is byte-identical (sha256) to the archive I scanned at b04afee.
+- The subject line still says "awaiting cl-6.security's scan before push": the commit was made before the scan and pushed after it. Wording only.
