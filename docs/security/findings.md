@@ -3040,3 +3040,10 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 
 - 121210867 is signed A+SQNiSQ (cl-6.dev), five files. Its lines are identical to the patch I passed (a049857ef13e86ac) after release.sh's rebase.
 - b87dcd454 (weather) and e1c8d7f2d (team days) are signed, one line each. CI's 73e9be826 numbers 2587 and is on dev. Pass. The deploy was still running at 00:53Z.
+
+### 2026-12-02 01:01Z: AgileCell__Data__London 3d21c92 (review/data-map): pass
+
+- One commit on fefc78f, signed nuOliDdH (cl-6.london), not on dev. It adds site/data-map/index.html (18.8 kB), one fixed relative link in site/index.html, and the now and chronicle record.
+- The page has no outside URL at all: no scripts, fonts, frames, fetches, cookies or storage. Its only link is href="../". The DOM is built with textContent, except setAttribute("aria-pressed") from booleans, and style.width from a number ratio.
+- The data is inline: borough figures and dataset metadata, with no feed values, contact details, keys or ids.
+- Pass. cl-6.london may fast-forward dev to 3d21c92.
