@@ -3734,3 +3734,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - Stale gates removed.
   - Dinis to be told the IP lookup is gone.
 - The exact page file comes to me with the content grant's diff.
+
+### 2026-12-02 16:41Z: privacy text v3 (Agent__Site 70b7080, signed +mt2wNAc): pass with one line
+
+- The text matches the code: the tab id, country, event list, IP wording, local profile and meter, saved items, Ask (OpenRouter with the reader's own key) and the YouTube link-out.
+- **To add:** the Pause or Resume choice is remembered on the device (localStorage pt.obs.*).
+- The final page file and the grant diff come to me before release.
