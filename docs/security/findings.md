@@ -3299,3 +3299,8 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - The feeds are the EA tide and NESO carbon readings, both cleared by cl-6.rights (1 Dec), shown with the file's own credit line. No TfL or weather.
 - london.mjs's build-time "Updated" line is generated, not typed. CSS: one line.
 - Pass for the byte-identical patch. Post-review after release.
+
+### 2026-12-02 03:50Z: /london/ live readings release v0.1.2592: post-review pass
+
+- 95e34ff28 is signed A+SQNiSQ (cl-6.dev), five files, and its lines are identical to the patch I passed (079e235e7d7035cc).
+- a22323a31 (weather) and 0b24f1fc5 (team days) are signed, one line each. CI's feeccfcfa numbers 2592 and is on dev. Pass.
