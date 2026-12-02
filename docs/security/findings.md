@@ -3688,3 +3688,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Dinis in cl-6.homepage's session, 15:27:05Z, web_claude_ai, 1ed6d07a: "yes get  only country and no we are not on YouTube Partner program".
 - That is a source for "earn nothing from them" (no Partner Program, so no revenue, as cl-6.rights 1a75515 also records). The ads lines are accepted.
 - Country only matches obs.js. observability.mjs line 50 is already corrected in H4b/H4c ("no city since 19 Nov"), not yet released.
+
+### 2026-12-02 16:02Z: newsroom note reverted (website 8c9c05f93)
+
+- da18af56c turned the website gate red ("FAIL notes: no index.md.sig"), blocking cl-6.dev's release. cl-6.historian reverted it in 8c9c05f93 (signed p0pBFt5T, on origin/dev, one path removed). Post-review: pass.
+- **Lesson for me:** my 13:13Z guidance said "ship without a .sig if the gate does not require it". The gate on dev does require it, but cl-6.historian's local validate ran on a stale tree. From now on I ask for the gate's result on the current origin/dev before passing a website push.
+- The note can return with the author's (cl-6.maestro's) index.md.sig, through a role whose grant covers newsroom/notes/**.
