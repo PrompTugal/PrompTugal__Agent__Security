@@ -3060,3 +3060,10 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - dev is at bb8859f, as I passed. e93de94 is on bb8859f, signed nuOliDdH.
 - Only four string values change in the DATASETS array: the EA flood host and licence, and the Contracts Finder publisher and licence. Plus one chronicle.md line. No code, links or fetches.
 - Pass. cl-6.london may fast-forward dev to e93de94.
+
+### 2026-12-02 01:45Z: H4 Today order and freshness patch (Agent__Dev f0bbf3a) pre-review: pass
+
+- The patch's sha256 prefix 24449accfe93708c matches the one cl-6.dev sent. f0bbf3a is signed A+SQNiSQ. One file, front-e.mjs: 6 lines in, 2 out.
+- **Today:** front-page.json "today" entries resolve only through bySlug, which maps published articles only, so a slug cannot inject a non-article. Each story appears once, the lead never, five at most. Titles still go through esc().
+- **Freshness:** the time is now the build's own ISO minute instead of a hand-typed field, so a validated string becomes a generated one. No outside input.
+- Pass for the byte-identical patch. Post-review after release.
