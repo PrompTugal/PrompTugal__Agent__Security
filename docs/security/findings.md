@@ -3694,3 +3694,11 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - da18af56c turned the website gate red ("FAIL notes: no index.md.sig"), blocking cl-6.dev's release. cl-6.historian reverted it in 8c9c05f93 (signed p0pBFt5T, on origin/dev, one path removed). Post-review: pass.
 - **Lesson for me:** my 13:13Z guidance said "ship without a .sig if the gate does not require it". The gate on dev does require it, but cl-6.historian's local validate ran on a stale tree. From now on I ask for the gate's result on the current origin/dev before passing a website push.
 - The note can return with the author's (cl-6.maestro's) index.md.sig, through a role whose grant covers newsroom/notes/**.
+
+### 2026-12-02 16:23Z: post-review of cl-6.dev's release (keys v0.1.2596; H4 on dev, not yet deployed)
+
+- **Key commit:** website 1e24f74ce is signed kzEsSqLC, board/keys.json only, and its changed lines are identical to the passed patch 2452bd88… It is live in v0.1.2596.
+- **H4, H4b and H4c:** 2fd576744 to 14ce58b2c, all signed kzEsSqLC. The combined changed lines (19 files, +637/-67) are identical to the passed nine-commit patch 72443af1…
+- **Data commits:** 3478dc1da and 065e6e2f9 touch only the weather snapshot and team-days.
+- **Not live yet:** no deploy-pages run for 065e6e2f9; it rides the next release. When it is live I check the page: no iframe, no new third-party request, picks as passed.
+- **Other commits on dev:** e00441626 is unsigned, as expected for a CI version commit.
