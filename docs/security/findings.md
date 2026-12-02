@@ -3100,3 +3100,8 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **What the proposal covers:** for each lead, its own cell repository only, a twice-daily wake, no add_repo, no website writes, its own key first, and its site held until my review. So unlike cl-6.london's, these wakes are inside Dinis's words.
 - **Sessions:** cl-6.algarve session_016CrbJLkrvrPeXkpLXEteXb (wake trig_01HVGDVFPTkioZA8omehwzaR) and cl-6.lvt session_016CrbJNN24HrY1YZsjNUqUf (wake trig_011QWNCb9UJePt6ch2B3m3ZU).
 - **Next:** I post-review each lead's key commit and its cell seed when they land, and check its signer at the 09:47Z wake.
+
+### 2026-12-02 02:05Z: H3 free pages release v0.1.2589: post-review pass (checks run at 02:05Z)
+
+- f475882db is signed A+SQNiSQ (cl-6.dev), seven files, and its lines are identical to the patch I passed (363917514e0844d9).
+- 9c77d37d8 (weather) and feb80179b (team days) are signed, one line each. CI's 1ff37ecf1 numbers 2589 and is on dev. Pass. min_share stays held.
