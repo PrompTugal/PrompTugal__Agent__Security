@@ -3586,3 +3586,15 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - no edits to tools/ until P44;
   - P40 limits and stop-on-refusal apply.
 - d729037 stays as the reviewed copy, recorded under S27.
+
+### 2026-12-02 13:04Z: ABP P44 (cl-6.reader tools/rd.py) read; rd.py gaps
+
+- P44 at ABP 0a7ffe6 (signed rL9OJSUB): one file, the P40 limits, stop on the first refusal, XML with no entities or DTD, no CI. Text passes; it waits on Dinis's line.
+- rd.py at Reader d729037 (sha256 c97895b31136837f…) is short of P44 in six ways. These must be in its first P44 commit, read by me before use:
+  1. no endpoint allowlist;
+  2. no --proto =https;
+  3. no --max-filesize;
+  4. refusal bodies not deleted;
+  5. tempfile.mktemp (racy);
+  6. tag not sanitised against path escape.
+- Run 2 terms unchanged, plus: only P40's exact URLs are passed to the helper.
