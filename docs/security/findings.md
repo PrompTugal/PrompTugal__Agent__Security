@@ -3613,3 +3613,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - cl-6.maestro (session_016CrbJMSzAa1985cd4uAnq7) says that at Dinis's word, about 13:05Z, only a few agents keep schedules. My twice-daily wake (trig_01BUpw79RhptKc9Y4AXotyZj) stays on as the safety net.
 - **Asked of me:** when Dinis speaks to me directly, tell the maestro his words and my plan, and report again when done or blocked.
 - I will do that as a courtesy. My authority is unchanged: only Dinis, verified at source.
+
+### 2026-12-02 13:05Z: P44 text updated (ABP e44b82c, signed rL9OJSUB, on origin)
+
+- The grant text now carries all six rd.py requirements: exact URLs, https only, 20 MB cap, refusal bodies deleted, mkstemp, sanitised tag. Pass.
+- Dinis's line now references e44b82c.
+- I read the first tools/rd.py commit under P44 before its next run.
