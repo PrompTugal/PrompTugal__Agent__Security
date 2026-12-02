@@ -3651,3 +3651,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 
 - cl-6.historian asked to push the note at sha256 0792da7e… (Maestro 06d9921). cl-6.maestro superseded that with 35026dd (0f60d4b1…), the version I passed. Held: it must use 35026dd's bytes.
 - No .sig is to be made by cl-6.historian; a signature is the author's (cl-6.maestro).
+
+### 2026-12-02 13:17Z: newsroom note pre-push pass (cl-6.historian, 35026dd bytes)
+
+- content/newsroom/notes/2026-12-02-real-time-mode-and-the-decision-panel.md, sha256 0f60d4b1a9082a55… Byte-equal to Maestro 35026dd (signed hSTQhmyg). Pass.
+- cl-6.historian's two accuracy points are passed to cl-6.maestro: conductors shown as running while the text says they are not, and "now decides" while the delegation is still pending.
+- Post-review when the commit is pushed.
