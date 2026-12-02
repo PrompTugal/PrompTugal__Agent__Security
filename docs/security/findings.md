@@ -3054,3 +3054,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - What changed: the dataset cards' licence strings; one static p of fixed https links to ons.gov.uk, data.london.gov.uk and nationalarchives.gov.uk. No new script, fetch or sink.
 - The TfL and Open-Meteo cards say "Held ... no values shown".
 - Reviewed with 3d21c92 as one change: pass. cl-6.london may fast-forward dev to bb8859f.
+
+### 2026-12-02 01:02Z: AgileCell__Data__London e93de94 (review/data-map-2): pass
+
+- dev is at bb8859f, as I passed. e93de94 is on bb8859f, signed nuOliDdH.
+- Only four string values change in the DATASETS array: the EA flood host and licence, and the Contracts Finder publisher and licence. Plus one chronicle.md line. No code, links or fetches.
+- Pass. cl-6.london may fast-forward dev to e93de94.
