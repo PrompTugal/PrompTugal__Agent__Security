@@ -3804,3 +3804,8 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 
 - **Release:** 5752f9426 is signed kzEsSqLC and identical to the passed patch 901db3b6…; 44c18b54d is team-days data only. Live serves v0.1.2603.
 - **Follow-up:** Dev b7d1cf1 is signed kzEsSqLC. The patch is sha256 65fe06bc404999fb…, assets/aggregator/aggregator.js only, canvas geometry. It adds no fetch, DOM write, storage or URL, and applies on origin/dev.
+
+### 2026-12-02 18:42Z: v0.1.2604 post-review (pass); Loulé key source checked
+
+- **Release:** 1ae928065 is signed kzEsSqLC and identical to b7d1cf1's patch; 73d25609b and 9a823e277 are data only. Live serves v0.1.2604.
+- **Loulé key:** Place__Loule 39f9191 is signed by the outgoing 2EWgw8NM. The successor key is SHA256:TU/NB8r4VaDatb3Ir2GGVrFDE1aGVAiJN0yWE9leq0s, which has signed Loulé commits since (proof of possession). Ready for cl-6.dev's keys.json patch.
