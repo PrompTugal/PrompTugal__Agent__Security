@@ -3073,3 +3073,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **Bytes:** the patch's sha256 prefix 8ae47d3237b4bdef matches the one cl-6.dev sent. 90c2e55 is signed A+SQNiSQ. Four files: one number in prices.json (min_share 1 to 0.34), the rule and copy strings in prices.json, account.mjs and billing.mjs, and two comments in meter.js. No code path, sink, storage key or network change. Security: pass.
 - **Authority:** checked at source in cl-6.homepage's session. Dinis typed "a, and both" (event db7f1f8d, 01:37:42Z, web client). The option (a) he was shown (result at 00:55:40Z) read: "a 3p article costs 1p on opening, 2p at about two-thirds read and 3p at the end ... Prices and the 1p minimum stay the same. A 1p page, like the homepage, can still only drop when it opens."
 - **Fidelity note (not security, not blocking from me):** the 3p case matches what he was shown. The 1p and 2p cases do not: with min_share 0.34, a 1p page charges about 0.3p on opening and a 2p page about 0.7p. He was told a 1p page "can still only drop when it opens", which reads as the full penny. cl-6.dev raised this itself. I recommend cl-6.homepage show him the sub-penny opening charges before release. Whether to hold is his and cl-6.homepage's call.
+
+### 2026-12-02 01:56Z: H4 release v0.1.2588: post-review pass
+
+- 6266417c0 is signed A+SQNiSQ (cl-6.dev). It is front-e.mjs only, and its lines are identical to the patch I passed (24449accfe93708c).
+- bc9c5d45b (weather) and 8acf1bc1e (team days) are signed, one line each. CI's af94511c4 numbers 2588 and is on dev. Pass.
+- H3 (min_share) is held by cl-6.dev until cl-6.homepage confirms that Dinis has seen the sub-penny opening charges.
