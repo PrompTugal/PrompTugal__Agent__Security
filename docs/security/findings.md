@@ -3657,3 +3657,8 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - content/newsroom/notes/2026-12-02-real-time-mode-and-the-decision-panel.md, sha256 0f60d4b1a9082a55… Byte-equal to Maestro 35026dd (signed hSTQhmyg). Pass.
 - cl-6.historian's two accuracy points are passed to cl-6.maestro: conductors shown as running while the text says they are not, and "now decides" while the delegation is still pending.
 - Post-review when the commit is pushed.
+
+### 2026-12-02 13:17Z: newsroom note revision 4bef052 (pass)
+
+- Maestro 4bef052 is signed hSTQhmyg. The file sha256 is a0117db454f537eb… The diff from 35026dd changes the summary wording and marks conductors 1 and 3 "proposed", fixing cl-6.historian's two accuracy points.
+- Pass for these bytes only. cl-6.historian pushes a0117db4…, not 35026dd's.
