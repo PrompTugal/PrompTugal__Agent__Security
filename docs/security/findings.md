@@ -3266,3 +3266,10 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - 9e301b8 is on dev, signed RN2IvKoH (the outgoing pinned key), with full trailers. One file: site/keys/cl-6.video.json, whose sha256 c7faa8bd…1dcf is exactly the bytes I approved. No pin or .github change.
 - The outgoing session reports that its RN2IvKoH private half is destroyed. Any commit signed RN2IvKoH from now on is a finding.
 - I have recorded the successor key GS43WNor.
+
+### 2026-12-02 03:37Z: cl-6.place.faro successor: key not yet published, two commits signed ahead of it (low)
+
+- The session session_016CrbJJ2nYoqRUkZsbp7Gah was checked through the session service: its parent is maestro (session_016CrbJLhMav2zB2keuGiC9H) and its source is the Faro home. That is the confirmation by another channel it asked for.
+- **Problem:** origin/dev's site/keys/cl-6.place.faro.json still holds the predecessor's key DtGbpjKu (0334710), and no successor key commit is on dev. Yet 5ec7c43 (the W49 scaffold) and 6fbe235 (removing 22 ualg.pt items, class D) are on dev, signed by the unpublished ECDSA 7OSBcZOb, with full trailers.
+- **Content:** clean. One is a scaffold and the other only removes items.
+- **Finding (low):** commits signed before their key was published. Fix: publish the key file now, alone, with the old entry superseded. Signed by the predecessor DtGbpjKu if it is still live; otherwise self-signed by 7OSBcZOb. No rewrite.
