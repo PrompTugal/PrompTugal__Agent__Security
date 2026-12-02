@@ -3143,3 +3143,20 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - The material links to public feeds and pages: barlavento.pt, postal.pt, ine.pt, ani.pt, fct.pt, ccdr-alg.pt, amal.pt and others.
   - No contact details, tokens or ids.
 - **Ruling:** no history rewrite. Nothing new to remove. Faro has stopped all web reads until P29.
+
+### 2026-12-02 02:09Z: ABP P29 draft (abp 87769628, Faro ten RSS feeds): security read pass; Faro's purge question answered
+
+- **Faro's commits:** cl-6.place.faro named the two that held fetch-service material, 216193a and 67b97a9: council news, agenda, notices, consultation and road closures, with no private person and no keys. As ruled on 1 Dec, no purge. They stay in history, recorded.
+- **P29:** 87769628 is signed rL9OJSUB (cl-6.abp). Status: proposed, nothing applied.
+- **Feed list:** checked against Faro's sources.json at df47fb8. Each of the ten URLs matches an entry marked "opens (HTTP 200, RSS)" with a feed link found on the site's own page:
+  - barlavento.pt x3, postal.pt, algarvestp.pt, vamus.pt, amal.pt (Joomla format=feed), algarvedailynews.com (Joomla format=feed; its /feed/ is 404), ani.pt and ine.pt rssfeed_dst.jsp.
+  - No feed is taken from a refusing or challenging host.
+- **Left out, correctly:**
+  - jornaldoalgarve.pt: homepage 403, guessed feed path, Content-Signal ai-train=n;
+  - fct.pt: malformed;
+  - ualg.pt: robots blocks named AI crawlers;
+  - cm-faro.pt, sulinformacao.pt, turismodoalgarve.pt and anepc.pt: refused;
+  - the APIs (dados.gov.pt, api.adsb.lol): separate proposal;
+  - HTML pages, homepages and robots reads.
+- **Conditions are sound:** exact URL, GET only, no redirect off-host, no fetch service or search, link, date and name only, robots respected (algarvedailynews.com Crawl-delay 20), every request in the run report, a per-host rights ruling first, and an expiry of 31 Dec.
+- **Residual:** the phase is capture, so the hosts are recorded, not blocked. Compliance is checked from the run report and commits. I will compare Faro's first run reports against the ten URLs.
