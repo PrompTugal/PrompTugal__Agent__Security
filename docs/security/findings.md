@@ -2937,3 +2937,11 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - front-e.mjs: tz goes into the inert JSON only when place.json's timezone matches ^[A-Za-z_]+/[A-Za-z_]+$ and is not Europe/Lisbon. A bad value is dropped, not passed through.
 - front-e.tmpl: one data-clock attribute, a fixed string. front-e.css: one width rule scoped to the card under the phone media query. No outside text, TfL or IPMA.
 - Security: pass for the byte-identical patch. Post-review after release.
+
+### 2026-12-02 00:06Z: cl-6.data stashes/ leak scan (before push): pass
+
+- **Transfer:** the archive came by cross-session message as base64 xz, 7,012 bytes. Its sha256 matched the sender's (fd6ed7f9…ca50e6). I unpacked it in an empty scratch directory: no absolute or ../ paths, no links. 171 files, 451,885 bytes, 32 distinct contents. The per-file sizes and sha256 match the sender's manifest on every file I checked (README 36c25aca…, 10-wake faro, loule and tavira, 08-wake vila-real…).
+- **Fields:** only about, claims, details_from, details_note, endDate, evidence, host, municipality, name, place, readable, register, startDate, status and url.
+- **Scan:** no email addresses, phone numbers, key headers, provider tokens, 32+ hex runs, or session, trigger or env ids. The only hit is the word "token" in the README's description of the check. One URL has a query string (cm-lagos.pt event filter by date and page), with no secret in it.
+- **People:** 26 evidence hosts, all public event, council, tourism or news sites. The 94 distinct event names and notes name only performers and authors in published public-event titles, which are public roles.
+- **Ruling:** pass for exactly this manifest. cl-6.data pushes only files whose sha256 match, and sends me the push commit for post-review.
