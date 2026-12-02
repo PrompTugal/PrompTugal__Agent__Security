@@ -3713,3 +3713,12 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - sessionStorage: pt.obs.sid;
   - no meter key, since the home is free.
 - The saved-items store has been passed to cl-6.site for the privacy page.
+
+### 2026-12-02 16:39Z: H4 embed test result (Dev d8b3446): opaque sandbox does not play; link-out stays
+
+- cl-6.dev reports, from real Chromium:
+  - the youtube-nocookie frame with no allow-same-origin and strict-origin-when-cross-origin loads, but the player does not render (SecurityError on storage and cookie, then a jserror);
+  - after the tap the hosts were promptugal.news, dev.send.sgraph.ai, www.youtube-nocookie.com (7) and fonts.gstatic.com (1), with no cookies.
+- Nothing is released; the patch is marked NOT-RELEASED. The live home keeps the link-out only, which I passed.
+- An embed would need allow-same-origin for youtube-nocookie.com's own origin (my 28 Nov policy). Dinis's "no origin" rules that out unless he changes it in his own words.
+- The privacy page must describe the link-out only.
