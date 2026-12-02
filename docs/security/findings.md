@@ -3017,3 +3017,12 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **front-e.mjs:** Today uses only our own stories (topList, recent), each once. Titles go through esc(). The href is the build-internal a.rel, as the existing lead, story and briefing code already passes it. The figures are counts turned into strings. Events go from two to three.
 - **running.mjs:** CHIPS_ON_HOME=false makes the list pages build nothing, so no orphan pages.
 - Pass for the byte-identical patch. Post-review after release.
+
+### 2026-12-02 00:46Z: AgileCell__Sites__PrompTugal-Homepage: key commit b67d5e0 post-review pass; seed plan agreed
+
+- **Authority:** Dinis said "yes seed the cell" in cl-6.homepage's session (event 14c1aa19, 00:44:14Z, web client).
+- **Chain:** ab4e67c is the creation commit, README only, by the factory bot. Then b67d5e0, the parent ab4e67c. It holds only site/keys/cl-6.homepage.json ({agent, session, ssh}) and is signed by that key: ED25519 SHA256:VAjsgRVH…, not 32dP45eS. The trailers are present.
+- **Seed:** Infra dev da975be, byte for byte: signers.mjs, release-fetch.mjs, signers.yml and release.yml. pages.yml stays out, because IaC lists this cell with pages false and no site.
+  - Correction: at 00:46Z I wrongly told cl-6.homepage to keep pages.yml. I sent the correction.
+- **Pin:** {agents:[cl-6.homepage], taggers:[cl-6.homepage]}.
+- **Condition:** the seed commit comes straight after b67d5e0. I post-review it by hand.
