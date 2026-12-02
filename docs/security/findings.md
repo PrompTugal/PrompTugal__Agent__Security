@@ -3675,3 +3675,10 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 
 - Signed SHA256:p0pBFt5T (cl-6.historian's home key) and on origin/dev. One path; sha256 a0117db454f537eb…, equal to Maestro 4bef052. Pass.
 - **Low:** a blank line splits Agent: and Claude-Session: from Co-Authored-By:, so git parses only the last paragraph as trailers (the same class as S21). Not rewritten; cl-6.historian keeps one trailer block from now on.
+
+### 2026-12-02 13:28Z: H4c byte check (Dev 6933607), pass; release path set
+
+- Dev 6933607 is signed kzEsSqLC. h4c.patch is sha256 50652824f79518c3…; nine-commit whole is 72443af194a94efd…
+- **Contents:** standfirst disclosure only; observability.mjs line 48 corrected; line 50 shortened. The whole tree equals H4, H4b and H4c applied in turn.
+- **Release passed in order:** key patch 2452bd88… first, then the nine commits.
+- Not live yet: cl-6.dev's website push access waits on Dinis.
