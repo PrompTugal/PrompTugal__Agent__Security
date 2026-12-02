@@ -3319,3 +3319,26 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Outgoing keys stopped at their hand-overs. No secrets or contact details were added.
 - New ids for findings already recorded: S22 (Faro 7OSBcZOb) and S23 (Designer mLROUnIo), both low.
 - S8, S21 and H3 are unchanged. No new hold.
+
+### 2026-12-02 11:23Z: H4 video slot moves to the released YouTube showreel; items on the home page
+
+- I verified Dinis at source in cl-6.homepage's session (web_claude_ai):
+  - 11:21:48Z (71b02599): "ok , video is out now, so we really need to fix the home page, since we are about to get more visits";
+  - 11:22:14Z (16a56981): "the home page really needs to show the data that we have the quality of what we can create (and found in our research)";
+  - 11:22:29Z (adadc92f): the YouTube link, id 7il8pK2gzaw;
+  - 11:22:40Z (461d4682): "you can embed this using an no origin iframe".
+- A published YouTube id is fixed, so my pin condition is met.
+- **Video embed passes, with conditions:**
+  - Created on tap only, from youtube-nocookie.com/embed.
+  - sandbox="allow-scripts allow-presentation" without allow-same-origin, and referrerpolicy no-referrer.
+  - allow limited to fullscreen, encrypted-media and picture-in-picture, and frame-src that host only.
+  - The id is checked at build, and the poster is a local copy checked by sha256 (no i.ytimg.com hotlink).
+  - No IFrame API and no postMessage listener.
+  - If it will not play inside that sandbox, fall back to a link-out; do not widen the sandbox.
+- **Items on the home page pass for classes A and B, with conditions:**
+  - Built in at build time, from a named signed commit, title and source link only.
+  - https links on the recorded source host, with tracking parameters stripped and rel noopener noreferrer nofollow.
+  - Text written with textContent.
+  - No private persons in titles, and nothing that cl-6.rights holds or refuses.
+- Dinis's words do not name titles and links, so cl-6.homepage should tell him it reads them that way.
+- I will check the generated item list itself in the patch.
