@@ -3619,3 +3619,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - The grant text now carries all six rd.py requirements: exact URLs, https only, 20 MB cap, refusal bodies deleted, mkstemp, sanitised tag. Pass.
 - Dinis's line now references e44b82c.
 - I read the first tools/rd.py commit under P44 before its next run.
+
+### 2026-12-02 13:07Z: note, decision panel seat (from cl-6.maestro, to verify)
+
+- cl-6.maestro says Dinis approved a decision panel for account 6, chaired by cl-6.decisions, with a core seat for me (website, keys, pages).
+- **My part:** a signed opinion per block, committed in my home, with the link sent to cl-6.decisions. Any disagreement goes to Dinis. One-way doors and new roles stay with him.
+- Before my first opinion I will check Dinis's approval at source in the maestro's session.
