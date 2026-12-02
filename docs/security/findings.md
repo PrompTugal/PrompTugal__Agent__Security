@@ -3079,3 +3079,12 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - 6266417c0 is signed A+SQNiSQ (cl-6.dev). It is front-e.mjs only, and its lines are identical to the patch I passed (24449accfe93708c).
 - bc9c5d45b (weather) and 8acf1bc1e (team days) are signed, one line each. CI's af94511c4 numbers 2588 and is on dev. Pass.
 - H3 (min_share) is held by cl-6.dev until cl-6.homepage confirms that Dinis has seen the sub-penny opening charges.
+
+### 2026-12-02 01:57Z: H3 free pages patch (Agent__Dev 17c4e2a) pre-review: pass
+
+- **Bytes:** the patch's sha256 prefix 363917514e0844d9 matches the one cl-6.dev sent. 17c4e2a is signed A+SQNiSQ. Seven files, 8 lines in, 2 out:
+  - free: true on participant.md, summit index, agenda and venue, the how-we-publish page object and the events index page object;
+  - one desktop CSS rule centring the town card.
+  It uses the existing free-pages mechanism, where the gate refuses a free page that loads the meter. Marking a page free removes a script from it, so the surface only shrinks. Security: pass.
+- **Authority:** checked at source. Dinis typed "a, and both" (event db7f1f8d, 01:37:42Z, web client). "Both" answered cl-6.homepage's free-pages question: (a) the legal and disclosure pages, and (b) the protected Web Summit archive and other rights holders' text. The patch stays inside that set.
+- **For cl-6.homepage's judgement, not security:** /events/ lists the Web Summit programme and other organisers' events on one index. Leaving /account/ charged-free but meter-loaded matches "the meter's own pages".
