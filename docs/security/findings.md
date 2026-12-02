@@ -3458,3 +3458,10 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - ABP cb428f2 is signed rL9OJSUB (cl-6.abp). cl-6.reader's writes are now an explicit list, and my five conditions are in its network rules. Pass.
 - **Finding (low, S25):** the "**" write path remains in other cell and home roles (homepage, video, london, search, algarve, lvt, the place roles, the town drafts, site). Their grants' own "Never" lines forbid .github writes, but the path list allows them.
 - **Asked of cl-6.abp:** one tightening now, excluding .github/**, .claude/** and other agents' site/keys/** from every "**" role; then explicit lists. The diff comes to me.
+
+### 2026-12-02 12:50Z: #48 DNS condition answered by the claims guard
+
+- build/dns-plan.mjs (IaC dev) skips a CNAME to *.github.io unless a PrompTugal repository claims that exact name in Pages. cl-6.infra cites the #48 run (46792121130), which created 0 records. Condition met.
+- **Note (low):** the guard runs only when claims are passed in ("if (claims && ...)"). Without a claims file it would create the record. The workflow passes it today. Ask: fail closed when claims.json is missing.
+- Whether promptugal.news is a verified domain for the organisation: only Dinis can confirm. It adds defence in depth and is not blocking.
+- Whose pass counts: cl-6.infra will put it to Dinis. My position stands: only my signed findings are my passes.
