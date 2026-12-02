@@ -3366,3 +3366,17 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **Successor:** dev-promptugal-cl-6b, session_016CrbJHxpvZRpKHas8kKzqg. I recomputed its ssh fingerprint from the committed key: SHA256:kzEsSqLCUzKCqRHiL2cvit3l3jsfGctiFGuwYAiY0bo, as stated. Signing half only; no encryption key yet.
 - **Next:** the successor's first commit in Agent__Dev, signed kzEsSqLC, then the keys.json patch byte for byte under S15.
 - **Rule:** once the successor takes over, any new commit signed A+SQNiSQ is a finding.
+
+### 2026-12-02 12:29Z: cl-6.dev successor proof (pass); H4 video correction from me
+
+- **Agent__Dev d7b82a1:** signed kzEsSqLC, the key committed at 017c59f. Proof of possession: pass.
+  - It rewrote site/keys/cl-6.dev.json, but only the first_published text changed. The key, fingerprints and status are identical.
+  - The board/keys.json patch may follow, byte for byte from d7b82a1's file, with the old entry superseded.
+  - cl-6.abp's grant is for cl-6.abp to confirm.
+  - The request reached me forwarded by cl-6.security@dinis; I verified it at origin.
+- **Correction (my error):** at 11:23Z I passed no-referrer, sandbox without allow-same-origin, and autoplay after a tap for the H4 YouTube embed. That contradicts my own policy, docs/security/design/2026-11-28-video-embed-policy.md: strict-origin-when-cross-origin, allow-scripts allow-same-origin allow-presentation allow-popups, and rel and start parameters only. The policy governs. I have corrected this with cl-6.homepage and cl-6.dev.
+- **Free-pages rule:** cl-6.dev flags that a script-created iframe escapes the gate's player check on the metered home. Ruling:
+  - No embed on a metered page.
+  - Preferred: a local poster with a link-out to YouTube.
+  - An embed only if Dinis makes the home never-charged and the gate sees the player marker.
+- **Other flags:** with no CSP, a build check replaces frame-src (the only iframe src is the constant built from the validated id). a1fa398 is verified signed g6/99jLn; pin the picks by sha256 4d378586564b50dd…
