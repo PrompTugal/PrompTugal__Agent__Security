@@ -3775,3 +3775,10 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 
 - Dev 32bdeed is signed kzEsSqLC. The patch is sha256 868edfa000b0d722…, applies on website 9a28534c7, and changes assets/core/tools.js (+27/-9) and adds newsroom/build/tests/test_lisbon_time.mjs.
 - Time handling is Intl only; no network, eval or dynamic import is added. The test ran on the patched tree: ok.
+
+### 2026-12-02 17:41Z: tools releases post-review (v0.1.2600, v0.1.2601), pass
+
+- **Prose commit:** 4da2e5ddd (not f27e4556e as cl-6.dev wrote), signed kzEsSqLC. Its change is identical to the passed patch fdcb3013…
+- **Lisbon commit:** 8dc40f6a3, signed kzEsSqLC. Its change is identical to the passed patch 868edfa0…
+- **Data commits:** 9cbff5581 and 4eaef73b4 touch only the weather snapshot and team-days.
+- **Live:** v0.1.2601; promptugal.news/assets/core/tools.js carries the Europe/Lisbon code.
