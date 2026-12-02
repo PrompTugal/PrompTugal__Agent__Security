@@ -3625,3 +3625,11 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - cl-6.maestro says Dinis approved a decision panel for account 6, chaired by cl-6.decisions, with a core seat for me (website, keys, pages).
 - **My part:** a signed opinion per block, committed in my home, with the link sent to cl-6.decisions. Any disagreement goes to Dinis. One-way doors and new roles stay with him.
 - Before my first opinion I will check Dinis's approval at source in the maestro's session.
+
+### 2026-12-02 13:10Z: maestro rotation 34ea0b8 post-review (pass); newsroom note pre-check (pass)
+
+- **Rotation:** Maestro 34ea0b8 (11:46:08Z) is self-signed by the new key SHA256:hSTQhmygkx3VcLciYObsMgcNsQZfWI82QQZZKFzpvDg, published in site/keys/cl-6.maestro.json for session_016CrbJMSzAa1985cd4uAnq7.
+  - The outgoing g2kiNPas signed only 4224c58 (the hand-over) and a26fff7 (the reseal), both within a minute, and nothing after. Pass.
+  - It was not sent to me; I found it at 13:10Z.
+- **Note:** Maestro 35026dd is signed hSTQhmyg. articles/2026-12-02-real-time-mode-and-the-decision-panel.md has sha256 0f60d4b1a9082a55… It names agents and Dinis Cruz only, with no URL, email, script or secret. Pass.
+- The website patch from cl-6.historian must be byte-identical to that file.
