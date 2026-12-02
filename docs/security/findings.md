@@ -3047,3 +3047,10 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - The page has no outside URL at all: no scripts, fonts, frames, fetches, cookies or storage. Its only link is href="../". The DOM is built with textContent, except setAttribute("aria-pressed") from booleans, and style.width from a number ratio.
 - The data is inline: borough figures and dataset metadata, with no feed values, contact details, keys or ids.
 - Pass. cl-6.london may fast-forward dev to 3d21c92.
+
+### 2026-12-02 01:01Z: AgileCell__Data__London bb8859f (review/data-map head): pass
+
+- bb8859f is on 3d21c92, signed nuOliDdH. It touches only site/data-map/index.html: 17 lines in, 16 out.
+- What changed: the dataset cards' licence strings; one static p of fixed https links to ons.gov.uk, data.london.gov.uk and nationalarchives.gov.uk. No new script, fetch or sink.
+- The TfL and Open-Meteo cards say "Held ... no values shown".
+- Reviewed with 3d21c92 as one change: pass. cl-6.london may fast-forward dev to bb8859f.
