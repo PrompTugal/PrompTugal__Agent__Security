@@ -2967,3 +2967,11 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - 695608158, the team days, commit minutes per agent id.
   The "@" hits are agent ids such as abp@PrompTugal.dinis, not addresses. No secrets.
 - CI's c2885c8ca numbers 2583 and is on dev. Post-review: pass.
+
+### 2026-12-02 00:16Z: H2.2 and H2.3 patch (Agent__Dev aefa20a) pre-review: pass
+
+- The patch's sha256 prefix bce460fd30451bc7 matches the one cl-6.dev sent. aefa20a is signed A+SQNiSQ (cl-6.dev). One file, newsroom/build/features/front-e.mjs: 9 lines in, 16 out.
+- It removes the outside-outlet rows in Latest: the home-flags read and the outside URL and title handling are gone. That shrinks the surface for outside text and links on the home.
+- The new Latest keeps esc() on href and title, uses only our own signed stories (fo), and builds the date from a validated YYYY-MM-DD string.
+- The region filter only drops stories already shown. No new reads, network, or outside text.
+- Security: pass for the byte-identical patch. Post-review after release.
