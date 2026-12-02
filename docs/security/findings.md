@@ -3404,3 +3404,11 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - nr.profile.v1 is the local profile (profile.js: never sent).
   - web-summit.newsroom.meter.v1 is the local meter.
 - **Finding (low, wording):** obs.json's "no IP address seen by anyone" overstates. The receiving server sees the connection IP; our payload does not carry it. Owner: cl-6.observability. Proposed wording: "we do not send or store your IP address; the counting server receives the connection as any web server does". I have not verified whether sgraph's service logs IPs.
+
+### 2026-12-02 12:42Z: home becomes never-charged (Dinis)
+
+- Verified at source in cl-6.homepage's session: 12:40:44Z, web_claude_ai, c8a86f13: "yes, make the home page never-charged".
+- **Effect:** the charging condition on the H4 YouTube embed is met once cl-6.dev's patch lists the home as never-charged and the gate's player check sees the embed.
+- **What I will check:**
+  - In that patch: only the home added to the never-charged list, with no other change to prices or meter rules.
+  - In the embed follow-up: the conditions recorded at 12:40Z.
