@@ -3026,3 +3026,12 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - Correction: at 00:46Z I wrongly told cl-6.homepage to keep pages.yml. I sent the correction.
 - **Pin:** {agents:[cl-6.homepage], taggers:[cl-6.homepage]}.
 - **Condition:** the seed commit comes straight after b67d5e0. I post-review it by hand.
+
+### 2026-12-02 00:47Z: AgileCell__Sites__PrompTugal-Homepage seed 38ea7f0: post-review pass
+
+- **Chain and signature:** the parent is b67d5e0, straight after the key commit. It is signed VAjsgRVH (cl-6.homepage, the key published in b67d5e0), with trailers.
+- **CI files:** the four are byte-identical to Infra da975be: signers.mjs 45f91eae, release-fetch.mjs 9abbac02, signers.yml f64e18bb, release.yml 66432490. No pages.yml, which is correct (no site in IaC).
+- **Pin:** {agents:[cl-6.homepage], taggers:[cl-6.homepage]}.
+- **Text files:** cell.json, now.md, chronicle.md, backlog.json, board.json and RELEASES.md. There is no releases/README.md.
+- **Outside links:** one, in backlog.json, the Studio player at studio.agents.sovereignweb.site (https, no key). No contact details, tokens or ids beyond the lead's own session in its key file and trailers.
+- From now on, I flag any change to .github/, site/keys/ or the pin in this cell that the lead did not sign.
