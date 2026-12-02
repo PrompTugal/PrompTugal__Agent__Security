@@ -2957,3 +2957,13 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - The patch's sha256 prefix d12ea975da2d9088 matches the one cl-6.dev sent. 780e046 is signed A+SQNiSQ (cl-6.dev).
 - One file, content/index.md: six deletions, the front:a/b/c/d/f/g markers. Nothing added. This shrinks the rendered surface and adds no code or links.
 - Security: pass for the byte-identical patch. Post-review after release.
+
+### 2026-12-02 00:11Z: home card release v0.1.2583: post-review pass
+
+- 4e32784b4 is signed A+SQNiSQ (cl-6.dev). Its added and removed lines are identical to the patch I passed (018c0a1c25b1a2d6).
+- release.sh's data commits are each signed A+SQNiSQ:
+  - 9135c93d8, the weather snapshot, one line;
+  - 2f8d10702, the events counts, 42 lines in and 51 out of count.json;
+  - 695608158, the team days, commit minutes per agent id.
+  The "@" hits are agent ids such as abp@PrompTugal.dinis, not addresses. No secrets.
+- CI's c2885c8ca numbers 2583 and is on dev. Post-review: pass.
