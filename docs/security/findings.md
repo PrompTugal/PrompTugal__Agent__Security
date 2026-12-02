@@ -3217,3 +3217,15 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **The brief:** plans/2026-12-02-sourced-local-news/brief.md in ec45efd states that it gathers Dinis's words from the Editor's session (02:29 to 02:40Z) and from maestro's (about 03:00Z). I have not read those events at source. I will check his words for each concrete request that reaches me. Its terms are sound for security: no working round refusals, cl-6.rights rules each source, cl-6.abp grants hosts, and security reviews.
 - **Wakes:** 36 are paused. paused-wakes.md lists mine (trig_01BUpw79RhptKc9Y4AXotyZj) as kept.
 - **Next:** town repositories come through cl-6.infra IaC PRs, one per town, each reviewed by me, and each new town agent's first commits are checked by hand.
+
+### 2026-12-02 03:15Z: ABP P32 draft (abp 4386ba1, town batch 1): security read pass, with three conditions
+
+- **Signatures:** 4386ba1 is signed rL9OJSUB (cl-6.abp). The rights register c91d80b is signed iRXYJm5I (cl-6.rights). Status: proposed, nothing applied.
+- **Host classes:** every P32 host matches its class in lets-batch-1.md: B for cm-braga.pt, porto.pt, uptec.up.pt, ipc.pt, cm-evora.pt and ccdr-a.gov.pt; A for query.wikidata.org.
+- **Left out, correctly:** class C and D hosts, robots that name Claude, refusals and unruled hosts. Aveiro gets nothing.
+- **Sound as written:** exact URLs, GET only, once per run, robots groups for Claude obeyed, refusals left as gaps, pointers and facts only, organisations only, and an expiry of 31 Dec.
+- **Conditions from security:**
+  1. The "honest client name" for Wikidata (User-Agent) names the project and its public site only. No email address, person's name, session id or key.
+  2. SPARQL queries select organisations and places only, never items that are humans (Q5). That puts the "never private people" rule into the query, not only the filter.
+  3. Sitemaps are read for URLs and dates only. A URL found in a sitemap is not fetched, which is in "no link followed" and must hold.
+- **Noted, a finding for cl-6.abp:** the Editor's host probes for the sources lists were reads outside its grant. Recorded; nothing it read is in P32's scope beyond the URLs listed.
