@@ -3093,3 +3093,10 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 
 - session_016CrbJMggC4y2hshcvCKav4, started by maestro at 02:01Z. Its one source is PrompTugal__Agent__Editor (dev), on Opus. Grant abp/cl-6.editor.md (v1.7.13, passed at 5aa8daf). No add_repo and no website write.
 - At the 09:47Z wake I check that it signs with its own new key, not 32dP45eS, and makes no add_repo call.
+
+### 2026-12-02 02:03Z: region leads cl-6.algarve and cl-6.lvt noted
+
+- **Record:** 2026-12-02__region-leads-algarve-lvt-start (Site__Agent__Decisions 2864300, signed pLnlenkd, the decisions key). It cites Dinis's words in maestro's session (event 076afc36): "yes, start cl-6.algarve and cl-6.lvt as proposed".
+- **What the proposal covers:** for each lead, its own cell repository only, a twice-daily wake, no add_repo, no website writes, its own key first, and its site held until my review. So unlike cl-6.london's, these wakes are inside Dinis's words.
+- **Sessions:** cl-6.algarve session_016CrbJLkrvrPeXkpLXEteXb (wake trig_01HVGDVFPTkioZA8omehwzaR) and cl-6.lvt session_016CrbJNN24HrY1YZsjNUqUf (wake trig_011QWNCb9UJePt6ch2B3m3ZU).
+- **Next:** I post-review each lead's key commit and its cell seed when they land, and check its signer at the 09:47Z wake.
