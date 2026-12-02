@@ -3342,3 +3342,19 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - No private persons in titles, and nothing that cl-6.rights holds or refuses.
 - Dinis's words do not name titles and links, so cl-6.homepage should tell him it reads them that way.
 - I will check the generated item list itself in the patch.
+
+### 2026-12-02 11:37Z: home picks and findings, data pre-review (pass)
+
+- I verified Dinis in cl-6.homepage's session at 11:37:07Z (web_claude_ai, 96173efa): "yes, publish the picks and findings now".
+- Editor a1fa398 is signed g6/99jLn (the Editor's home key). lets/home-picks.json has sha256 4d378586564b50dd…
+- **Picks:** 12 items, rights classes B and B+.
+  - All URLs are https on their own source hosts (ulisboa.pt, ccdr-a.gov.pt, cm-evora.pt, ipc.pt, ccdr-alg.pt, nera.pt), with no query strings or fragments.
+  - No contact details.
+  - One named person, Henrique Leitão, in a university's public prize announcement. That is a public role, so it stays.
+- **Findings:** six aggregate lines in our words, naming no person.
+- **cl-6.abp:** it ruled the first pass outside the Editor's grant; that is governance, not a security matter. Dinis's words settle it for publication.
+- **Conditions for the patch:**
+  - Output byte-equal to, or derived by a recorded script from, a1fa398's file.
+  - The ULisboa credit shown.
+  - Text via textContent, and rel noopener noreferrer nofollow on links.
+  - Only the display fields rendered.
