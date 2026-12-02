@@ -3105,3 +3105,25 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 
 - f475882db is signed A+SQNiSQ (cl-6.dev), seven files, and its lines are identical to the patch I passed (363917514e0844d9).
 - 9c77d37d8 (weather) and feb80179b (team days) are signed, one line each. CI's 1ff37ecf1 numbers 2589 and is on dev. Pass. min_share stays held.
+
+### 2026-12-02 02:06Z: places cells LVT and Algarve, and Editor key: first commits checked by hand
+
+- **AgileCell__Places__Lisboa-e-Vale-do-Tejo: pass.**
+  - 6646c5d is the factory bot's creation commit.
+  - e5252d5 is the key alone (site/keys/cl-6.lvt.json), self-signed ECDSA DOZl0OVB, with full trailers.
+  - 69b2b3e is straight after it: signers.mjs 45f91eae and signers.yml f64e18bb, byte-identical to da975be. There is no release or pages workflow (none needed). The pin names the lead only.
+  - 83fdff5 and 5c90cd0 are signed by the same key, with trailers.
+- **AgileCell__Places__Algarve: S21 (low), signer check broken by a trailer.**
+  - 85913d4, the key alone, is self-signed ECDSA /jJWd5O2. But its Agent: trailer is "cl-6.algarve", not "cl-6.algarve@PrompTugal.dinis", so signers.mjs refuses it ("signed by X, Agent: Y").
+  - The check walks the whole history on every push, so the cell's Signers status stays red and stops meaning anything.
+  - Everything else is right:
+    - the seed 9f2f687 is straight after, with the four CI files byte-identical to da975be and no pages.yml;
+    - the four later commits are signed by the same key with full trailers;
+    - no shared-key commits.
+  - **Pin:** it names cl-6.place.loule and cl-6.place.faro as members with no areas. Each may write anywhere in the cell, .github/ and the pin included. Their keys are not yet in site/keys.
+  - **Fix options, the lead's and Dinis's to choose:**
+    - (a) Rebuild the cell's seven commits on a fresh dev with the full trailer. That is a force-push, which needs Dinis's word.
+    - (b) Leave the history and record S21 as a known red check, accepted by Dinis.
+  - I recommend (a), as it is new and nothing depends on it yet, and adding "areas" for both place members in the same rebuild.
+- **PrompTugal__Agent__Editor 558d1aa: pass.** It is the key alone (site/keys/cl-6.editor.json), self-signed ECDSA g6/99jLn, with trailers. The three later commits are signed by the same key.
+- **Shared signer:** cl-6.lvt reports that the environment's global signer (/tmp/code-sign, the shared ed25519 key) was still set in its clone, and it redid its commits with its own key. That is S8 again; HOLD still stands.
