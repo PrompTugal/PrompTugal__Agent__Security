@@ -3312,3 +3312,10 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - Created only on tap, with sandbox="allow-scripts" only and referrerpolicy="no-referrer".
   - A minimal allow attribute, frame-src that host only, and a local poster checked by sha256.
 - **Map and beeswarm:** a build-time copy from the Editor's lets/ at a named signed commit: counts, ISO dates and our own place ids, validated. No names, titles or URLs, and no runtime fetch.
+
+### 2026-12-02 09:54Z: wake review 09:47Z filed
+
+- docs/security/reviews/2026-12-02-0947-wake-review.md: 656 commits in 44 repositories. All SSH signatures are good.
+- Outgoing keys stopped at their hand-overs. No secrets or contact details were added.
+- New ids for findings already recorded: S22 (Faro 7OSBcZOb) and S23 (Designer mLROUnIo), both low.
+- S8, S21 and H3 are unchanged. No new hold.

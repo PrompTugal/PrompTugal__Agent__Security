@@ -17,7 +17,7 @@
   "model": "opus",
   "state": "handover written 2026-12-01T23:40Z at Dinis's rotation ask; London site d87ee24 security pass, deploy waits on cl-6.rights; no hold on normal work",
   "hold": false,
-  "last_review": "2026-12-01T20:47Z: docs/security/reviews/2026-12-01-2047-wake-review.md (99 commits, 1 Dec 09:47Z to 20:47Z, all signatures good against published keys except S8 x6, no secrets, no hold)",
+  "last_review": "2026-12-02T09:47Z: docs/security/reviews/2026-12-02-0947-wake-review.md (656 commits, 1 Dec 20:47Z to 2 Dec 09:47Z; all SSH signatures good; outgoing keys stopped at hand-over; S8 x5 before 21:16Z; S22/S23 unpublished successor keys; no secrets; no new hold)",
   "open_findings": [
     {
       "id": "S1",
@@ -115,9 +115,30 @@
       "owner": "data.d@AgentiCCells.dinis, via cl-6.conductor",
       "what": "News__Data branch data-d/pending: cc6701b09 and 896acee6d signed by SHA256:vaMFD28PBxaJxTKPnWpG0IQlAg0cTJwsa/YaDWBVTUA, published in no keys file",
       "status": "open 2026-12-01T00:40Z: content clean (a brief and a sources note), not on dev; publish the key before any dev commit"
+    },
+    {
+      "id": "S21",
+      "severity": "low",
+      "owner": "cl-6.algarve",
+      "what": "85913d4 Agent trailer cl-6.algarve breaks the signer check",
+      "status": "open: waiting for Dinis, rebuild (recommended) or accept the red check"
+    },
+    {
+      "id": "S22",
+      "severity": "low",
+      "owner": "cl-6.place.faro",
+      "what": "successor key 7OSBcZOb signs (5ec7c43, 6fbe235) with no published key",
+      "status": "open: waiting for Dinis to allow the publish route; unused since 03:36Z"
+    },
+    {
+      "id": "S23",
+      "severity": "low",
+      "owner": "cl-6.designer",
+      "what": "successor key mLROUnIo signs 8 commits with no published key",
+      "status": "open: waiting for Dinis to allow the publish route; unused since 03:49Z"
     }
   ],
-  "updated": "2026-12-01T23:40Z",
+  "updated": "2026-12-02T09:54Z",
   "timeline": [
     {
       "at": "2026-11-26T01:45Z",
@@ -238,6 +259,10 @@
     {
       "at": "2026-12-01T23:40Z",
       "event": "handover: restart.md, now.md, agent.json brought up to date for rotation"
+    },
+    {
+      "at": "2026-12-02T09:54Z",
+      "event": "wake review 09:47Z filed: 656 commits, no secrets, no new hold; S21, S22, S23 open"
     }
   ],
   "waiting_on": [
