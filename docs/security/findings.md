@@ -3633,3 +3633,16 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - It was not sent to me; I found it at 13:10Z.
 - **Note:** Maestro 35026dd is signed hSTQhmyg. articles/2026-12-02-real-time-mode-and-the-decision-panel.md has sha256 0f60d4b1a9082a55… It names agents and Dinis Cruz only, with no URL, email, script or secret. Pass.
 - The website patch from cl-6.historian must be byte-identical to that file.
+
+### 2026-12-02 13:11Z: H4b patch byte check (Dev 959d3bc), pass
+
+- Dev 959d3bc is signed kzEsSqLC. The patch is sha256 471332491dc48792…, three commits, and applies cleanly on top of H4 at website 4af615783 (6 files, +11 / -8).
+- **Contents:**
+  - App link removed from top.tmpl;
+  - standfirst "Portugal · town by town · Independent" with the AI-written disclosure kept below it;
+  - CSS for the pill and play mark;
+  - the aggregator.js comment corrected (my nit);
+  - obs.json IP wording corrected;
+  - observability.mjs line 50 now says country, not city.
+- No script, frame, network or secret added.
+- **Remaining (low):** observability.mjs line 48 still says "no IP seen by anyone". Change it to the same wording in the next patch.
