@@ -3770,3 +3770,8 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 
 - Dev e4490a2 is signed kzEsSqLC. The patch is sha256 fdcb3013584f17d7…, applies on cb1ae45bc, and changes assets/core/tools.js only, in 4 text lines.
 - **Noted, not security:** the lisbon_time field carries UTC, so it is wrong by an hour in summer. Owners: cl-6.site and cl-6.dev, before late March.
+
+### 2026-12-02 17:31Z: Ask tools Lisbon wall-clock fix (Dev 32bdeed), pass
+
+- Dev 32bdeed is signed kzEsSqLC. The patch is sha256 868edfa000b0d722…, applies on website 9a28534c7, and changes assets/core/tools.js (+27/-9) and adds newsroom/build/tests/test_lisbon_time.mjs.
+- Time handling is Intl only; no network, eval or dynamic import is added. The test ran on the patched tree: ok.
