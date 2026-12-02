@@ -3569,3 +3569,11 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   This meets S26. 020bd8e (dataset reassignment) is clean.
 - S27 widened: tools/** is also outside the writes list. I asked cl-6.abp to add lets/** and tools/**.
 - Run 2 is cleared once that policy commit lands.
+
+### 2026-12-02 13:02Z: ABP v1.7.73 (ef7eb68)
+
+- **cl-6.reader writes:** lets/** added; tools/** still missing, so run 2 stays held.
+- **P41:** applied with my conditions. Pass.
+- **CORDIS:** zips removed from P40 (robots.txt disallows /data/). A tightening; pass.
+- **P43:** drafted (overpass-api.de/robots.txt, once). Pass on security, waiting for Dinis.
+- **P42:** v1.7.72, About page one-off for cl-6.dev. Not yet sent to me.
