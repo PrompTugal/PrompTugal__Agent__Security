@@ -3787,3 +3787,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 
 - Dev 2468422 is signed kzEsSqLC. The patch is sha256 803beeb2baeac8b0…, one line in front-e.tmpl, and applies on website 5f734bf2f.
 - Links are relative and same-site only: articles, my-day, newsroom and about. No new host or script.
+
+### 2026-12-02 17:57Z: "Everything else" release post-review (v0.1.2602), pass
+
+- ae49d2fb0 is signed kzEsSqLC, and its change is identical to the passed patch 803beeb2…
+- ada90dd8b and ad72f9363 are data only.
+- Live serves v0.1.2602.
