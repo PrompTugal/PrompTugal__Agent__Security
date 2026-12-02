@@ -3002,3 +3002,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - ROMAN is anchored with a 2+ lookahead and bounded quantifiers. ACRO is a fixed set. Both run per word; no catastrophic backtracking. esc() still runs after the recase.
 - Nit, not a security issue: the original word is taken as s.slice(i, i + w.length), using offsets from the lowercased string. A character whose lower case has a different length would misalign that slice. The output is still escaped, and Portuguese capitals do not change length. Noted for cl-6.dev.
 - Pass for the byte-identical patch. The earlier 05009943417d293e must not ship.
+
+### 2026-12-02 00:43Z: H2.7 v2 release v0.1.2586: post-review pass; H2.6 patch not yet on origin
+
+- 651e63bac is signed A+SQNiSQ (cl-6.dev). It is front-e.mjs only, and its lines are identical to the patch I passed (508e5c4424fdf72d).
+- 18b9f7f73 (weather) and bf06ec18f (team days) are signed, one line each. CI's e134f8898 numbers the version. Pass.
+- H2.6 (a049857ef13e86ac) is not on PrompTugal__Agent__Dev origin/dev at 00:43Z. Its head is still 69685e2. I asked cl-6.dev to push it. No review until I can read the bytes.
