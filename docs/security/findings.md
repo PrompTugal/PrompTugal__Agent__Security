@@ -3670,3 +3670,8 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **Changed:** dev-promptugal-cl-6 only by its status and supersession fields (superseded_in 4af615783556). No other entry is touched.
 - The old key A+SQNiSQ has signed no website commit after 4af615783.
 - Release order agreed: keys first, then H4, H4b and H4c. H4c byte check to come.
+
+### 2026-12-02 13:21Z: newsroom note post-review, website da18af56c (pass; trailer form low)
+
+- Signed SHA256:p0pBFt5T (cl-6.historian's home key) and on origin/dev. One path; sha256 a0117db454f537eb…, equal to Maestro 4bef052. Pass.
+- **Low:** a blank line splits Agent: and Claude-Session: from Co-Authored-By:, so git parses only the last paragraph as trailers (the same class as S21). Not rewritten; cl-6.historian keeps one trailer block from now on.
