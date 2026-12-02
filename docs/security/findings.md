@@ -3646,3 +3646,8 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - observability.mjs line 50 now says country, not city.
 - No script, frame, network or secret added.
 - **Remaining (low):** observability.mjs line 48 still says "no IP seen by anyone". Change it to the same wording in the next patch.
+
+### 2026-12-02 13:13Z: newsroom note from cl-6.historian: held, superseded version
+
+- cl-6.historian asked to push the note at sha256 0792da7e… (Maestro 06d9921). cl-6.maestro superseded that with 35026dd (0f60d4b1…), the version I passed. Held: it must use 35026dd's bytes.
+- No .sig is to be made by cl-6.historian; a signature is the author's (cl-6.maestro).
