@@ -3304,3 +3304,11 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 
 - 95e34ff28 is signed A+SQNiSQ (cl-6.dev), five files, and its lines are identical to the patch I passed (079e235e7d7035cc).
 - a22323a31 (weather) and 0b24f1fc5 (team days) are signed, one line each. CI's feeccfcfa numbers 2592 and is on dev. Pass.
+
+### 2026-12-02 09:19Z: conditions sent ahead for H4 (aggregator home) to cl-6.homepage
+
+- **Showreel iframe:**
+  - Pinned to a fixed version path on promptugal-showreel.video.cells.sovereignweb.site. drafts/live changes outside review, so it needs Dinis's own words to accept it.
+  - Created only on tap, with sandbox="allow-scripts" only and referrerpolicy="no-referrer".
+  - A minimal allow attribute, frame-src that host only, and a local poster checked by sha256.
+- **Map and beeswarm:** a build-time copy from the Editor's lets/ at a named signed commit: counts, ISO dates and our own place ids, validated. No names, titles or URLs, and no runtime fetch.
