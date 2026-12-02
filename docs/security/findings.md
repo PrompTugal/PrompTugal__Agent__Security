@@ -3526,3 +3526,12 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Rights 1a75515 is signed iRXYJm5I. Addendum 1 item 2 supports "YouTube may show ads ... we do not choose or control" and "we sell no sponsorship or advertising around the player" (YouTube terms on pages where its videos are the main draw). Acceptable.
 - "We earn nothing" stays out.
 - The final text must match what ships: if the opaque sandbox stops the player, the page describes the link-out only.
+
+### 2026-12-02 12:59Z: page-view event fields listed for the privacy page; stale city text located
+
+- **Exact fields** (obs.js common() and the event types):
+  - every event: v, src, site, ver, ts, sid, path, ref (host), lang, screen class, tz, country, country_code, region and city (both empty);
+  - when present: agent, via, variant;
+  - view; read (+visible_s capped at 3600, scroll in percent); vote (+vote, voted_on).
+- **Finding (low, owner cl-6.dev):** website newsroom/build/features/observability.mjs line 50 says the vault's "rows hold the city of each tab". That has been false since 19 Nov; city is always empty. content/brief/07 is clean.
+- Together with the obs.json IP wording (12:41Z), this goes to cl-6.dev's next patch, since cl-6.observability's session is inactive.
