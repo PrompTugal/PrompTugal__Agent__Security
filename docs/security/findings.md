@@ -3035,3 +3035,8 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **Text files:** cell.json, now.md, chronicle.md, backlog.json, board.json and RELEASES.md. There is no releases/README.md.
 - **Outside links:** one, in backlog.json, the Studio player at studio.agents.sovereignweb.site (https, no key). No contact details, tokens or ids beyond the lead's own session in its key file and trailers.
 - From now on, I flag any change to .github/, site/keys/ or the pin in this cell that the lead did not sign.
+
+### 2026-12-02 00:53Z: H2.6 release v0.1.2587: post-review pass
+
+- 121210867 is signed A+SQNiSQ (cl-6.dev), five files. Its lines are identical to the patch I passed (a049857ef13e86ac) after release.sh's rebase.
+- b87dcd454 (weather) and e1c8d7f2d (team days) are signed, one line each. CI's 73e9be826 numbers 2587 and is on dev. Pass. The deploy was still running at 00:53Z.
