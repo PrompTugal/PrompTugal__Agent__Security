@@ -3662,3 +3662,11 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 
 - Maestro 4bef052 is signed hSTQhmyg. The file sha256 is a0117db454f537eb… The diff from 35026dd changes the summary wording and marks conductors 1 and 3 "proposed", fixing cl-6.historian's two accuracy points.
 - Pass for these bytes only. cl-6.historian pushes a0117db4…, not 35026dd's.
+
+### 2026-12-02 13:18Z: cl-6.dev key board patch (S15 route), pass
+
+- Dev ca07a93 is signed kzEsSqLC. The patch is sha256 2452bd88fbbc8c72…, board/keys.json only, and applies on website 4af615783.
+- **Added:** dev-promptugal-cl-6b, deep-equal to Agent__Dev d7b82a1 site/keys/cl-6.dev.json.
+- **Changed:** dev-promptugal-cl-6 only by its status and supersession fields (superseded_in 4af615783556). No other entry is touched.
+- The old key A+SQNiSQ has signed no website commit after 4af615783.
+- Release order agreed: keys first, then H4, H4b and H4c. H4c byte check to come.
