@@ -3235,3 +3235,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - cfa8ebe is signed by the outgoing lead key, ED25519 VAjsgRVH, with full trailers. That is the strongest hand-over: the old key vouches for the new one.
 - It replaces site/keys/cl-6.homepage.json with the successor's ECDSA key WXgP52fF and session session_016CrbJM1xWxWXnkkA9v8wL5, and adds one chronicle line. No change to .github/ or the pin.
 - The successor proves it holds the key with its first commit signed WXgP52fF, which I check at the 09:47Z wake.
+
+### 2026-12-02 03:32Z: Algarve cell lead key rotation 5b54428: post-review pass
+
+- 5b54428 is signed by the outgoing key /jJWd5O2, with full trailers. It changes one file, site/keys/cl-6.algarve.json, to the successor's ECDSA KbkgXxAX (session session_016CrbJMVC8HRjxjq4eHdYZE). The old key is recorded as superseded. No private material. The pin is unchanged (same agent name).
+- The handover 0155ad8 before it is signed by the same outgoing key.
+- Open: the successor's encryption public half is not yet in the file. Its first commit signed KbkgXxAX proves it holds the key. S21 (85913d4) still waits on Dinis.
