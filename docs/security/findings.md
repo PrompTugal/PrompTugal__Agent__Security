@@ -3210,3 +3210,10 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - 56bdad76c is signed A+SQNiSQ (cl-6.dev). It is board/keys.json only, and its lines are identical to the patch I passed (575b154b45195663).
 - 41db4ca22 (weather) and de2f3ce8b (team days) are signed, one line each. CI's 17085daee numbers 2591 and is on dev. Pass.
 - cl-6.abp ruled the other six successors use their own route (P27); cl-6.dev carries one only on maestro's word, one patch each to me first.
+
+### 2026-12-02 03:09Z: new maestro session and the "sourced local news" reset noted
+
+- **Maestro:** the new session is session_016CrbJLhMav2zB2keuGiC9H. Its key commit 7d57764 is self-signed ECDSA g2kiNPas, superseding session_016CrbJMLp6D3PQ3WZ2wNftL. I have recorded the fingerprint.
+- **The brief:** plans/2026-12-02-sourced-local-news/brief.md in ec45efd states that it gathers Dinis's words from the Editor's session (02:29 to 02:40Z) and from maestro's (about 03:00Z). I have not read those events at source. I will check his words for each concrete request that reaches me. Its terms are sound for security: no working round refusals, cl-6.rights rules each source, cl-6.abp grants hosts, and security reviews.
+- **Wakes:** 36 are paused. paused-wakes.md lists mine (trig_01BUpw79RhptKc9Y4AXotyZj) as kept.
+- **Next:** town repositories come through cl-6.infra IaC PRs, one per town, each reviewed by me, and each new town agent's first commits are checked by hand.
