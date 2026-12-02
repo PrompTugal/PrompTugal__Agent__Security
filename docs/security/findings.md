@@ -2951,3 +2951,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Signed HdXC7yw9 (cl-6.data, published), with trailers, and on dev. It adds 171 files, all under site/factory/dinis-cruz/account-f/stashes/, and nothing else.
 - Every file is byte-identical (sha256) to the archive I scanned at b04afee.
 - The subject line still says "awaiting cl-6.security's scan before push": the commit was made before the scan and pushed after it. Wording only.
+
+### 2026-12-02 00:09Z: H2.1 hidden home versions patch (Agent__Dev 780e046) pre-review: pass
+
+- The patch's sha256 prefix d12ea975da2d9088 matches the one cl-6.dev sent. 780e046 is signed A+SQNiSQ (cl-6.dev).
+- One file, content/index.md: six deletions, the front:a/b/c/d/f/g markers. Nothing added. This shrinks the rendered surface and adds no code or links.
+- Security: pass for the byte-identical patch. Post-review after release.
