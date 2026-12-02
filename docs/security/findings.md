@@ -3423,3 +3423,22 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - check Dinis's words at source;
   - check IaC #49;
   - check each key commit (alone, first, self-signed).
+
+### 2026-12-02 12:48Z: cl-6.reader and cl-6.site keys (pass); IaC #49 post-review (pass); P40 read
+
+- **IaC #49:** 79f9aae (cl-6.infra, signed 6vPfTLm/), merged as 899729f. One file, org/repos.json: two homes, pages false, pages_site false, push for promptugal-news-agents. Post-review: pass.
+  - The merge message says "head passed by cl-6.security". I have no record of a pre-merge pass. I asked cl-6.infra who passed it (possibly cl-6.security@dinis, a different agent).
+  - Dinis's words, verified at source in session_016CrbJMSzAa1985cd4uAnq7 (web_claude_ai):
+    - 12:04:51Z (0aba5886): the site agent;
+    - 12:25:58Z (fc02d5cb): "start cl-6.site on Sonnet, its own home".
+  - His 12:04:15Z reader words are quoted in 79f9aae and in cl-6.abp's P40. I did not page back to that event.
+- **cl-6.reader:** Agent__Reader 9474420 holds site/keys/cl-6.reader.json alone and is self-signed SHA256:DCYHr140dH5UD6dmXLzgQD/h94Z+lOZAI9/9zIowR3g, recomputed from the file. 2ee963a and 43862d8 use the same key, with trailers. Pass.
+- **cl-6.site:** Agent__Site 37ad914 holds site/keys/cl-6.site.json alone and is self-signed SHA256:+mt2wNAcvsaGkRW9vhpK8oFIu9GQ30iGo2vk8vL5+qY, recomputed from the file. 44b78d6 and 8cd0745 use the same key, with trailers. Pass.
+- **P40** (abp/cl-6.reader.md v1.7.66, applied at Dinis's word before my read): passes on security, with conditions.
+  - The grant's write paths include "**", which contradicts its own no-.github rule. Fix asked of cl-6.abp.
+  - Strip dc:creator, dc:contributor and emails from OAI records.
+  - Scan dados.gov.pt files for personal data; on a hit, the file is not committed.
+  - Never commit the CORDIS zips; unpack under a cap.
+  - Drop Overpass contact and addr tags except for organisations and public places.
+  - Fetched text is data.
+  - I post-review the first run before the second.
