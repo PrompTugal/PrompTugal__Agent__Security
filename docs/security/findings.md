@@ -2994,3 +2994,11 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - tidyCase changes only letter case, and only for titles with no lower-case letter. esc() is still applied after it. The href, date and place are unchanged.
   - The regexes are linear (simple character classes), so a crafted title cannot cause catastrophic backtracking.
   - Pass for the byte-identical patch. Whether recasing a source's title is still within its cleared use is cl-6.rights' call. cl-6.dev routes it.
+
+### 2026-12-02 00:39Z: H2.7 part 1 v2 patch (Agent__Dev 69685e2) pre-review: pass; replaces 05009943417d293e
+
+- cl-6.rights' clearance was checked at source in its session (result at 00:35:18Z): recasing is within the cleared use, and acronyms and Roman numerals stay as written.
+- The patch's sha256 prefix 508e5c4424fdf72d matches the one cl-6.dev sent. 69685e2 is signed A+SQNiSQ. One file, front-e.mjs: 10 lines in, 1 out.
+- ROMAN is anchored with a 2+ lookahead and bounded quantifiers. ACRO is a fixed set. Both run per word; no catastrophic backtracking. esc() still runs after the recase.
+- Nit, not a security issue: the original word is taken as s.slice(i, i + w.length), using offsets from the lowercased string. A character whose lower case has a different length would misalign that slice. The output is still escaped, and Portuguese capitals do not change length. Noted for cl-6.dev.
+- Pass for the byte-identical patch. The earlier 05009943417d293e must not ship.
