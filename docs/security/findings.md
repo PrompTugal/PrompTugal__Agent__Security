@@ -3559,3 +3559,13 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - Sitemap entries kept only for https www.ccdr-lvt.pt, loc and lastmod; never fetched.
   - User agent with no email.
 - The applying authority is Dinis's standing word as recorded by cl-6.abp; I have not verified it myself.
+
+### 2026-12-02 13:02Z: cl-6.reader fixes (d729037, 020bd8e)
+
+- d729037 (signed DCYHr140) adds tools/rd.py:
+  - it stops a host for the run on 401, 403, 429, 5xx, reset or TLS fault;
+  - later calls are logged as gaps;
+  - no redirects, no retries.
+  This meets S26. 020bd8e (dataset reassignment) is clean.
+- S27 widened: tools/** is also outside the writes list. I asked cl-6.abp to add lets/** and tools/**.
+- Run 2 is cleared once that policy commit lands.
