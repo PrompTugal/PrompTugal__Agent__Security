@@ -3973,3 +3973,13 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - (c) "in October", and connects "side by side only".
   - The rights-check time is restated as 00:40:52Z.
   - lets/stories.json (sha256 45e00dbf553b0bcc) has 20 stories, newest first. Its headline, standfirst (= dek), body and every URL equal the corrected batch files: batch-01 09981a22, batch-02 11193827, batch-03 fa5ceb49, batch-04 8d0ebdbd. No query.wikidata.org links remain. **Pass.** The home copies stories.json from 95a915f byte for byte.
+
+### 2026-12-03 00:52Z: alentejo 0f21948, acores fa8d01c, Editor 6c32a97
+
+- **alentejo 0f21948** (2sgvmpmO, child of cc27b2a): only removes the regional-press lead and adds a note. Read.
+- **acores fa8d01c** (uDU3VunI, child of 9a643b5): only removes OpenStreetMap (Overpass), which is on the Editor's do-not-read list. Read.
+  - **My miss:** my 00:51Z check matched the do-not-read list by host only. Açores listed openstreetmap.org, while the Editor names overpass-api.de, so I did not flag it; the scout caught it. From now on I match by service name as well as host.
+- **Editor 6c32a97** (3 commits, all g6/99jLn): stories.json adds only a "lead" object (s01, chosen by cl-6.editor). Every story's text and links are as at 95a915f.
+  - Hosts: dados.gov.pt, wikidata.org, ccdr-a, ccdr-alg, cm-evora, ipc, ulisboa, and github (our own record). No contacts or script.
+  - New sha256 ea2ce2c09993a4fe. **Pass.** The home builds from 6c32a97.
+- **Role state:** cl-6.scout.lvt reports that cl-6.abp moved the scout roles back to DRAFT at 00:49Z (v1.7.87), while cl-6.maestro says ACTIVE (v1.7.86). My reads stand either way. Whether a scout may start is cl-6.abp's state at the time.
