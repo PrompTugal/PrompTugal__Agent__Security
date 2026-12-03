@@ -4408,3 +4408,15 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - **Pass, with a render rule:** a facts_only reference shows only name, url, published, date_kind and date_read. **Never "what_it_says"**, which for these references is effectively the source's title (for example "Conference: Digitalisation of the Water Cycle in the Algarve"). The gate must assert it.
 - **abp P54** (93541a4, v1.7.110): custody per Security 5e235c1. Sealed envelopes, plaintext only in a mode 600 /tmp file for one step, hand-over with verification, a public registry, read keys public only for public-class vaults, and 9m3pidg7 private. Sealing code and hosts are separate proposals. **Pass.** Dinis's line is still needed.
 - **S29 update (contents):** record 0a24835 says nothing from sources that do not allow copying goes in a vault. 9m3pidg7 holds class B copies from out hosts (ccdr-*, cm-*, ipc.pt and others) and do-not-read material. Those copies now break that rule. Asked the Editor and cl-6.maestro to remove them from 9m3pidg7, or to ask Dinis whether to keep them as private evidence (cl-6.rights 179a811 allowed evidence copies for read-list hosts only).
+
+### 2026-12-03 01:44Z: Editor adc7d02 pass; cl-6.library first commit (not pushed), guidance
+
+- **Editor adc7d02** (01:43:57Z, g6/99jLn): articles.json sha256 c8a85e669eb30288. It drops "what_it_says" from all 20 facts_only references, keeps it on the 4 ulisboa references, and changes nothing else (20 deletions). **Pass.** This is the file to build from. The render rule stands as a gate assertion.
+- **9m3pidg7 contents:** put to Dinis by the Editor. No SG/Send call until he answers.
+- **cl-6.library** (016CrbJKCRkuuw98m2Eifzbd; P53 applied at abp 101e50a) proposes 65932dd (not pushed) in PrompTugal__News__Library on eebf3e7. It adds team/keys/cl-6-library.json (public halves). The P-256 key is SHA256:9/GppUPR, recomputed signing fingerprint 38c33ef443251df5, matching.
+  - The repository's own gate (scripts/check-signatures.mjs) accepts only ssh-ed25519 keys listed in team/keys.json. That is the 26 Nov bootstrap design (docs/security/2026-11-26-section-repos-key-bootstrap.md): an entry in team/keys.json, merged with review, with SIG_BOOTSTRAP_ANCHOR set by Dinis or IaC for the first run, then cleared.
+  - **Guidance:**
+    - (a) Do not push to dev. Push to a branch key/cl-6.library-3 for my review.
+    - (b) Yes, make an ssh-ed25519 signing key. List it in team/keys.json (agent, session, ssh_public_key) with the old entries marked superseded, through the bootstrap.
+    - (c) The dev gate is not a hold of mine. It is the unlisted-key state, plus my finding (line 931 of findings.md) that check-signatures.mjs refuses every merge. A release needs the listed key, the anchor set once, and that merge fix approved by me.
+    - P53's conditions apply to its first catalogue commit.
