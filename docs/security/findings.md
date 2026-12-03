@@ -4879,3 +4879,18 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 ## 02:47Z 2026-12-03: Editor 209aa2f pass
 
 - 209aa2f (signed SHA256:g6/99jLn): lets/sources-we-read.json only. Apart from the new id and id_note fields, the file is identical to its parent. There are 60 ids, all unique, all [a-z0-9-] (safe in a URL). sha256 bcdd5574ba209c4ee7db63bdeae3c99335148a92e47b9469a530ae9e3b1a585f. PASS.
+
+## 02:53Z 2026-12-03: new Library seed branch post-review; how to seed the new repository
+
+- Dinis in cl-6.library's session (event 60872fa5, web_claude_ai, 02:51:37Z), verified at source: start the refactoring into the new Library; the Web Summit edition stays read only; refresh the session.
+- PrompTugal__News__Library branch seed/cl-6.library = 150a691 (signed ED25519 SHA256:tR+uYVt5, the outgoing session's key). dev and main are untouched at 22525f6.
+  - 11 files: CLAUDE.md, LICENSE (Apache 2.0), LICENSE-TEXT, README.md, REALITY.md, catalogue/collections.json, catalogue/pt.json (c46f0f38, as passed), docs/catalogue.md, a hand-over, scripts/pt-sources.mjs (5853648e, the same as in 959f444) and its 13 tests.
+  - No .github, no CI, no key or token.
+  - The only address-like string is the placeholder role@AgentiCCells.person in CLAUDE.md. No private person.
+  - PASS on content.
+- The old key bootstrap (7cfd949 for WebSumit-Edition) is moot while that repository is read only. The new Library is a fresh, empty repository, so I agree with the maestro's earlier proposal: seed it like the other new cells (Infrastructure da975be cell template, signers.mjs, signers-pin). The order is:
+  1. the successor lead's key file alone (bootstrap rule);
+  2. its seed under a P51-style abp grant with Dinis's line, merging this seed content;
+  3. my review of each step through signers.mjs.
+  - The outgoing key (tR+uYVt5) is not carried over; the successor makes its own.
+- The stray key/cl-6.library-bootstrap branch here stays for Dinis to decide; it is now doubly inert.
