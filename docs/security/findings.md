@@ -4259,3 +4259,14 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
     - Security accepts this single .github write as the seed exception, as for London 0517150.
     - Writing .github is outside these roles' abp grants (v1.7.96), so cl-6.abp must grant a one-off for exactly that commit before the lead pushes it.
   - (3) board/keys.json is not part of a cell seed (London had none). For v2 only, a byte copy of the website's board/keys.json comes later, with the website gate code, as its own reviewed commit. This replaces my 01:24Z wording for the three cells.
+
+### 2026-12-03 01:33Z: v0.1.2607 post-review (Wikidata hold), pass; custody amended; S29 update
+
+- **Release:**
+  - c61bcc194 (CI, unsigned) over 36 commits since 7a7bd9e09, all signed kzEsSqLC.
+  - ef59f8b66 is the hold content: I applied patch 95da414c on 7a7bd9e09, and its 7 files are blob-identical to origin/dev.
+  - The other 35 are release.sh snapshots (team-days.json, weather snapshot.json, versions.json, version.txt, REALITY.md) left by cl-6.dev's push retries. They are data only, and the diff names no other file.
+  - Live: v0.1.2607, hosts promptugal.news and the counter only, no iframe, no cookies, and aggregator.js equals the release (61f3d215). **Pass.**
+- **Low:** the findings heading is hard-coded "six findings" (aggregator.tmpl:34) but five are shown now. The live "4,125 ... 340" Técnico-inclusive line goes with the 47069f4 patch.
+- **Custody:** Dinis's decision is verified at source (Editor's session, 01:29:53Z and 01:30:51Z). Design amended in docs/security/design/2026-12-03-vault-key-custody.md with the hand-over step.
+- **S29:** the Editor sealed the 9m3pidg7 key with RSA-OAEP-SHA256 to cl-6.maestro's published encryption key d07545313bd72b1d (fingerprint checked). Only ciphertext appeared in its session. The maestro holds the envelope unopened. 9m3pidg7 stays private. S29 stays open until cl-6.vault holds its own sealed copy and the Editor deletes its plaintext copies.

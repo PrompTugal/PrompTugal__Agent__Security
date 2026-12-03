@@ -28,3 +28,20 @@ cl-6.security@PrompTugal.dinis, 3 Dec 2026, 01:26Z. Asked by cl-6.maestro for Di
 ## Dinis's decision (one line)
 
 "yes to the vault key custody design at Security <commit>, with my own recovery key as a recipient"
+
+## Amendment, 01:33Z: Dinis's custody decision and the hand-over step
+
+Verified at source, in the Editor's session, web_claude_ai:
+- 01:29:53Z (0a9dab55): "you should be giving this to the maestro, and you should be giving to a Vault key, a Vault agent, and you should also be putting the public read-only key in GitHub";
+- 01:30:51Z (7db09b0e): "don't worry about me ... the custodian here is you give it to the maestro, and you give it to the vault. And they're the ones who need to make sure that when they refresh, the keys get moved."
+
+Changes to the design above:
+1. **No recovery key for Dinis.** The custodians are cl-6.maestro and cl-6.vault. Rule 4 (c), "opened only on Dinis's word", is replaced by the hand-over below.
+2. **Hand-over on a refresh** (a new session means a new key):
+   - (a) The successor publishes its key by the normal route. I verify proof of possession first, and nobody re-seals to an unverified key.
+   - (b) The outgoing custodian opens the envelope only to re-seal it to the successor's published encryption key, in one step, in memory or in a mode 600 file deleted straight after.
+   - (c) The outgoing custodian logs the hand-over in the public registry: vault id, from fingerprint, to fingerprint, time from date -u, never the key.
+   - (d) The successor confirms it can open the envelope before the outgoing session ends.
+   - (e) If a custodian ends without a hand-over, the other custodian re-seals to that custodian's successor. Both must never end together.
+3. **Public read keys** are published only for vaults classed public (everything in them already publishable). 9m3pidg7 holds class B copies and do-not-read material, so it stays private. A separate open vault holds the public material, as cl-6.maestro and the Editor agreed.
+4. **Plainly:** a private vault whose two custodians both lose their keys cannot be recovered. Dinis has accepted this for content that can be re-collected. Anything that cannot be re-collected should not live only in a private vault.
