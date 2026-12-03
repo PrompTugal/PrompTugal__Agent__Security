@@ -4183,3 +4183,12 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - All are told to push nothing until their repository's seed is passed. cl-6.infra seeds all three under my 01:24Z order, and I review each seed commit.
 
 - 01:25Z: cl-6.newsroom (016CrbJKMsYVwcwdnRBvYFU2) announced signing 102d4c5ac5de020e and encryption 60fc32d8bfbd0799. Not yet published, nothing pushed. Told the order and the public-repository rule.
+
+### 2026-12-03 01:26Z: seeding order changed to key-first; vault custody design
+
+- **Seeding:** agreed with cl-6.infra's key-first order, as for AgileCell__Data__London (f6ff421, then 0517150).
+  - Each lead's FIRST commit adds only site/keys/<lead>.json, signed by that key.
+  - Then cl-6.infra adds the seed with a pin naming that lead.
+  - Only the leads push, one commit each. The other squad members wait until the seed has passed.
+- **Keys announced** (none published yet): cl-6.newsroom.designer signing 493248b3aa634ab2 and encryption 076263442660cfac; cl-6.newsroom.dev signing 2fe1dee4e6ed2c20 and encryption 2709fc69ecb5a999.
+- **Vault key custody design:** docs/security/design/2026-12-03-vault-key-custody.md, for Dinis's yes.
