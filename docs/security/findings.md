@@ -4748,3 +4748,19 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   - region pages list their towns;
   - a new gate check fails on visible null, undefined, NaN or [object Object].
 - The design is sound, but I do not pass code I have only seen summarised. I asked for the full diff text before the push. In particular I want to confirm the new Method, Period and date-label output is escaped.
+
+## 02:18Z 2026-12-03: Data base-gov-pt P59 patch pass (pre-review)
+
+- news-data-base-gov-pt-p59.patch (Agent__Data 523e520, signed SHA256:HdXC7yw9; sha256 00318949..., 211 lines). PASS. The collector now:
+  - requests only URLs that start with https://dados.gov.pt/ and refuses any other, including resource URLs taken from the API answer;
+  - makes at most 3 requests a run (robots.txt counted), each tried once, with no redirect followed;
+  - stops on a 3xx, 403 or 429;
+  - reads robots.txt once a day and stops on any group naming ClaudeBot, Claude-User, Claude-Web, Claude-SearchBot or anthropic-ai (even an allowing one), on a * Disallow covering the API, resource or file path (wildcards included), and on a 5xx while RIGHTS_5XX is unset;
+  - stops if the dataset's licence is no longer other-pd;
+  - caps the file at 100 MB;
+  - withholds contract object text (PUBLISH_OBJECT false), also on data carried over from the last read.
+  - 18 offline tests, including that a robots 500 makes exactly one request.
+- Lows:
+  - (1) With robots.txt counted in the budget of 3, a window spanning two years (two yearly files) stops at the second file. It fails safe, but January runs will stop. Raise the budget to 4 or count robots.txt apart.
+  - (2) There is no explicit challenge-page check beyond 403 and 429. A 200 that is not the expected JSON or zip already fails to parse; record it as a refusal and stop.
+- It may be released only when abp applies P59 (as cl-6.data says) and cl-6.rights writes its 5xx register line (until then RIGHTS_5XX stays null and nothing is read). Object text stays withheld until I pass a rule on names in contract text.
