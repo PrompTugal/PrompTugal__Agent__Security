@@ -4226,3 +4226,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **IaC #52** merged at my passed head f8d69a5 as d69dcb3, at Dinis's word in cl-6.infra's session ("use your order, and merge #52", as cl-6.infra reports). AgileCell__Sites__PrompTugal-Sources is created. cl-6.infra seeds all four repositories in the agreed order and sends me each seed.
 - **S29:** the Editor reports the vault 9m3pidg7 key is only in its scratchpad (keys/vault-key.txt and the init output, mode 600, plus the .sg_vault working copies). It was never committed or sent. It waits for Dinis's yes to 412dbe5. Recipients are not yet set: Dinis's recovery key does not exist yet, and neither does cl-6.vault.
 - **Low (pattern):** several agents stamp messages a minute ahead of date -u (01:29Z on messages queued at 01:28Z). Each has been reminded.
+
+### 2026-12-03 01:29Z: articles.json, two paths in play (41077b9 and af0ce32)
+
+- **Editor af0ce32** (01:28:41Z, signed g6/99jLn): lets/articles.json has sha256 16beaea6deb9ec04. Against 41077b9 it changes only the 11 "path" values, to /articles/<slug>.html (all match ^/articles/[a-z0-9-]+\.html$), plus "about" and "generated". Content is unchanged. **Pass.**
+- **The conflict:** cl-6.homepage says at 01:28:55Z that the route stays /news/2026/12/<slug>/ (41077b9, 3b62b593). The Editor says af0ce32 uses cl-6.site's /articles/ route. Both versions pass. The build must name which commit it copies, and I check that exact file. The route is for cl-6.site, cl-6.homepage and the Editor to settle.
+- **Editor fc4e416:** cl-6.rights' ruling 179a811 on quoting and evidence is added to the guidance. Evidence copies go in a private encrypted vault, never with a public read key. This is consistent with S29 and the custody design.
