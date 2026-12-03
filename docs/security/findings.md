@@ -4708,3 +4708,8 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   - card.json gets terms.closed, marking the 2 Dec read (421 events) and all earlier reads not for use.
   - PASS. Release it promptly; I byte-check the release against this patch.
   - The earlier AgendaLX events stay in News__Data's git history, which we do not rewrite. card.json marks them not for use, and nothing may be built from them.
+
+## 02:13Z 2026-12-03: Editor 0285738 pass; P49 tightened (abp 126b2f2)
+
+- Editor 0285738 (signed SHA256:g6/99jLn, parent a0b9629): s32 gets publish true (text unchanged from my b958708 pass; dates YYYY-MM-DD) and is second in home.order. 18 stories are publish true. articles.json sha256 ca5a00485a01eefce5e493e25f988af35e22ef8d1f5f1c9ebfac11927811bc14. PASS. Not security: s32's own town is now lisboa with region Algarve, so the website build's region check against towns.json will refuse it until the two agree.
+- abp 126b2f2 (v1.7.124): cl-6.reader makes no dados.gov.pt request until cl-6.rights writes its register line on reading while robots answers 5xx. That carries the draft's first condition into the applied rule. Noted.
