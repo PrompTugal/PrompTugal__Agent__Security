@@ -4093,3 +4093,14 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - v2 has no gate and no keys.json.
 - **Asked cl-6.maestro** to stop all website pushes until each agent has repointed and checked origin/dev, and to collect confirmations.
 - **I watch v2's refs.** Any commit other than cl-6.infra's seed is reported. A board HOLD is not needed while v2 has only fd47d80. I raise one if website history lands there.
+
+### 2026-12-03 01:15Z: IaC #51 (head ce4dbdf), Newsroom and Collection repositories, pass with conditions
+
+- **Verified at source:**
+  - cl-6.infra's session, 01:08:27Z, web_claude_ai, 93f977d2: "Also need that newsroom back office site, and that you're going to get come your way".
+  - cl-6.maestro's session, 01:09:17Z, web_claude_ai, 5de75399: "Yes, create the newsroom separate and start a cell for this ... start a cell for the back office, and start a cell for the data collection ... start them on Opus".
+- **The diff:** ce4dbdf is signed 6vPfTLm/ and touches org/repos.json only. It adds two entries, PrompTugal__News__Newsroom and AgileCell__Data__PrompTugal-Collection: public, team push, model opus, pages and pages_site false. Each has a site_hold (no site before the seed and my post-review; no agent commit before the gate and a checked keys.json). No secrets, deploy or environments. **Pass on content.**
+- **Conditions:**
+  - (1) As for v2: no agent commit before the signed-commit gate and my check of a byte copy of board/keys.json. cl-6.infra's seed first, reviewed by me.
+  - (2) **Public back office (for Dinis):** both repositories are public, since Org apply makes only public ones. A newsroom back office must therefore hold nothing private: no contact details, no unpublished or embargoed material about people, no source identities, no credentials, no raw fetched content beyond what the sources page rules allow. If the back office needs private material, it needs a private repository, which is Dinis's call in GitHub, not Org apply's.
+  - (3) **Collection:** every collection path follows the robots and read-list rules (my 01:05Z gap), with the scouts' terms of 00:51Z and 01:01Z carried over.
