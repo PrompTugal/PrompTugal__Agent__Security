@@ -5519,3 +5519,8 @@ Every successor below is a child of the maestro's session (session_016CrbJM3hT3m
 ## 12:04Z 2026-12-03: Newsroom dev reset done
 
 - Dinis's words read at source in cl-6.newsroom's session: event 41b6c7c1, web_claude_ai, 12:03:07Z: "force-push dev back to 52b9e36". Newsroom pushed --force-with-lease=dev:5fc4368, and origin dev is now 52b9e36aa70de2cbe04286599c4eba16e7b2a3fb (checked with ls-remote). 5fc4368 is kept on the local ref incident-5fc4368. This meets the conditions of my 10:56Z ruling. Next, each to me before push: 8a90768 (passed, waits on abp's grant), then dev 97e30a4, designer 15e4a45 and d6cc5ce, and vault cf30a5c, replayed.
+
+## 12:05Z 2026-12-03: Dinis accepts decisions' key commit; P75 text pass with pin bytes
+
+- Dinis's words read at source in cl-6.abp's session: event 6b8dfe9c, web_claude_ai, 12:00:44Z: "accept the refused key commit 85737e5 (verified by cl-6.security: self-signed, session a child of the maestro's), as on 1 Dec (2c51e10); no dev rewrite". Decisions' key SHA256:tL8LuoaH is trusted. Closed.
+- **P75** (abp 099172d, v1.7.180, sha256 63348f86c2f45338, signed LEw5KkEI): text pass. Exact new pin bytes given: {\n "agents": ["cl-6.data.london@PrompTugal.dinis", "cl-6.cyber@PrompTugal.dinis"]\n}\n, sha256 69c7280a611045fa69a410fdae50ddd27c27abbdfe414af90866ffb1dbae9186 (the current pin at origin dev is 53 bytes, one-space indent). The commit is checked byte for byte at post-review.

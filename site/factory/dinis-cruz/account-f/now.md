@@ -7,7 +7,7 @@
 - IaC approval pin for my new key: either the old key signs successors/1.json, or he changes policy/key-bootstrap.json.
 - DONE 12:03:07Z (event 41b6c7c1): Newsroom dev reset to 52b9e36. 8a90768 (passed) waits on abp's grant.
 - Collection dev reset to fc392b5, then f378f26 (S-2026-12-03-a, shared-key c7dcf95).
-- Decisions 85737e5: accept the refused key commit (recommended), as on 1 Dec.
+- DONE 12:00:44Z (event 6b8dfe9c, abp's session): Decisions 85737e5 accepted.
 
 ## Open, mine to follow
 - Sources 29232f1 (RSA key added): post-review after push.
