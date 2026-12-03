@@ -4629,3 +4629,14 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - PASS on text. I check the blobs after the push. The poster file itself comes to me before it is committed.
 - **Showreel vault rs7tarlj** (account B, per cl-6.video from the public repository; unverified): its cell.json names it as the cell's working-media vault. The film carries third-party material (Suno music sourced via SoundCloud, Higgsfield AI clips, IPMA data). Not shown to be only our own material, so it is NOT classed public. Our vaults page lists no key for it. That account B's repository already publishes a read key to it is a rights and custody question for that account and cl-6.rights. I raise it with the maestro.
 - **Editor f090913** (s32, superseding 10369ea): still HOLD on the route, because the data came via the dados.gov.pt API while its robots.txt answers 500. Content changes noted.
+
+## 02:08Z 2026-12-03: Library 7c92990 post-review pass; bootstrap head 7cfd949 checked
+
+- key/cl-6.library-3 = 7c92990 (fast-forward of 959f444, ED25519 SHA256:tR+uYVt5). The patch 959f444..7c92990 hashes to 1537be57..., as the author corrected (the id 0a1d0d9 in my a603efb was its misreport). The diff: build.mjs shows PT sources by region, town and open source. Every HTML value goes through esc(), the host is plain text, and there is no link, script or style. A REALITY line. PASS. dev is untouched at eebf3e7.
+- The bootstrap head 7cfd949 (local, branch key/cl-6.library-bootstrap-3, parent eebf3e7) changes exactly three files, each matching what I passed:
+  - pages.yml 2c6ed950, my pin;
+  - check-signatures.mjs ec8337b2, identical to 3e10af5's file;
+  - team/keys.json a492f07c, identical to 03e8a95's file.
+  - Diff sha256 26eb36cd.
+- This is the head to use; 7ac9dc6 is dropped. The PR opens only after IaC #55 merges and the key is published in PrompTugal__Agent__Library. I then add check-signatures.mjs (ec8337b2...) to approvals/pins/PrompTugal__News__Library.json, re-sign it, and sign the PR approval for its head and API diff.
+- Editor: s33 (Eurostat, held, publish false) and the events-pt and social sources will be ruled on once cl-6.data records each route: host, path and robots status at read time.
