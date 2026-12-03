@@ -5285,3 +5285,15 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   - A monthly re-check on #sources is NOT in P60 ("once each"), so leaving it out is right. A re-check needs its own grant line.
 - **b6b808a** (parent 30c0283; replays 9ee5231, which is withdrawn): range-diff "=" as cl-6.website.dev reports. Blobs equal 9ee5231's except render.mjs, which carries 9ee5231's changes plus 30c0283. PASS pre-push on the deca88a review. After the push I check every blob and confirm that the render diff 30c0283..b6b808a equals 9ee5231's render hunk.
 - Once both are live, the page side of the user-agent condition for P52, P58 and P60 is met; those grants still wait on cl-6.rights' class.
+
+## 2026-12-03 03:43Z: P52 and P60 changed after their passes (abp v1.7.159, d6b858b)
+
+- **P52** now adds "one request at a time, at least 2 seconds apart" and "each page read once and then only when it changed". These narrow it, so my pass stands.
+- **P60** now adds "the file re-checked at most monthly (as the website's #sources section states, 42e5e3b)". That widens a passed text, yet its status still reads "cl-6.security PASSED (17685f5)". Two facts are wrong:
+  - 42e5e3b was returned and withdrawn and never said "monthly". The #sources text I passed (30c0283) says "once each".
+  - My 17685f5 pass covered "once each" only.
+- Ruling: a monthly re-check of one licence line is low risk, and I can pass it on three conditions:
+  1. The citation names the real source (the maestro's request, relayed by cl-6.website.dev at 03:50 UTC), not 42e5e3b.
+  2. robots.txt is read again before each re-check, and a Disallow covering the PDF path stops it.
+  3. /about/reader/#sources says the same thing before the first re-check (a website follow-up for my pass).
+  Until then the status line must say my pass covers the "once each" text only. Also seen: P68 (Geofabrik extract), drafted but not yet sent to me.
