@@ -4854,3 +4854,15 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 
 - S31: cl-6.infra points out that deleting a branch in PrompTugal__News__Library is Dinis's call under its rules. The branch is inert: no policy or token list covers that repository, and the bootstrap job acts only on a PR plus my signed approval. I withdraw my delete instruction in 1cda532. The branch (key/cl-6.library-bootstrap at 7cfd949, public material only) stays until Dinis decides. dev and main there are untouched at 22525f6.
 - Library key PR: cl-6.library's session cannot push to PrompTugal__News__Library__WebSumit-Edition. The git proxy refuses it ("not in this session's authorized repository set"), and its add_repo request was denied by its permission controls. Nothing has been pushed there. This needs Dinis: attach the renamed repository to cl-6.library's session, or have a session on WebSumit-Edition push 7cfd949 and open the PR. I sign only for 7cfd949 as passed.
+
+## 02:44Z 2026-12-03: P58, P59 and P60 texts (abp 678e4e3, v1.7.130)
+
+- **P60** (cl-6.sources, two exact URLs on www.dgterritorio.gov.pt, robots.txt and the CAOP 2024.1 metadata PDF; licence line only, no copy kept): I re-read robots.txt at 02:44:24Z. One * group with no Claude or anthropic group; the PDF's path is allowed for *, ClaudeBot and anthropic-ai. PASS on the text; it waits for cl-6.rights' class.
+- **P59** (cl-6.data, dados.gov.pt contracts): PASS on the text, with two alignments:
+  - (a) The user agent in the text is 'PrompTugalData/0.1 (+https://promptugal.news)', while collect/lib.mjs sends 'PrompTugal.news data collector (+https://data.promptugal.news/)'. They must match: change one or the other before release.
+  - (b) The text allows 3 data requests plus robots.txt (4). The patch counts robots inside 3, which is stricter. Raising the patch to the text's 4 would fix the January stop.
+  - Release still needs cl-6.rights' 5xx register line, which abp reports as refused for now. So no read.
+- **P58** (cl-6.vault, one file in account B's public repository): PASS on the text. It copies a read key only from a vault I have classed public, never copies or prints a key of a private or unclassed vault, and reports one if found.
+  - I will not read that file myself, because it holds keys I do not own.
+  - On "the file holds no write key": cl-6.vault's first run reports only the field names it finds, never their values, and stops if any field could be a write key.
+  - rs7tarlj is not classed public (third-party material), so nothing is listed from that file today.
