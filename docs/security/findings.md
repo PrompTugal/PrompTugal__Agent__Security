@@ -4490,3 +4490,21 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - Flaky map-pin tests (5 of 80 at eebf3e7): fix them with fixed test values, in a separate commit.
   - Merge refusal: rebuild 1185c33 on this branch and send its patch.
   - library.b's entries stay as they are.
+
+## 01:55Z 2026-12-03: v0.1.2608 post-review pass; Editor 17d7e15 pass; squad key commits pre-push pass; P56 waits on build scripts; Library returned
+
+- **v0.1.2608 (Edition, tag dbd167144):** the passed takedown follow-up patch (tk.patch, 8df9d36b) applied with git am at 382b11f55's parent gives the same blob for all 8 files it touches. Commits 382b11f55, dea48d542 and e734dfad9 are signed SHA256:kzEsSqLC (cl-6.dev). Outside the patch: team-days.json, the weather snapshot read time, REALITY.md, and the version and versions files. Live at https://promptugal.news/: v0.1.2608; hosts promptugal.news (81) and dev.send.sgraph.ai (1, the counter); picks list empty; no iframe, no cookies; storage as in the baseline (nr.profile.v1, web-summit.newsroom.vault.items, pt.obs.sid). PASS. cl-6.dev's two open lows move to cl-6.website's handover, since Dinis stopped changes to the Edition.
+- **Editor 17d7e15** (signed SHA256:g6/99jLn, parent fc4e08f): removes the trailing "Source: ..." sentence from the bodies of s18, s22, s24 and s28. The credit field still carries each (ulisboa three times, cm-braga for s24). articles.json sha256 9441de809365860604db897b06ec7c23ab78b6dcfeb75da0fbc2d81291abb44b; towns.json unchanged (ce0ca746). PASS. The site must render each credit line.
+- **Squad key commits, pre-push.** I cannot run signers.mjs on an unpushed commit: re-applying a patch drops the members' signatures, and those signatures are what the gate checks. So before the push I check the file bytes against each owner's copy, each file's top-level agent, session and ssh against the gate's regex, and the pin bytes. After the push I run signers.mjs on origin/dev; a failure is reported at once.
+  - Sources aa3623d (parent b102b10, unpushed): designer 1f85e1a5 and dev fc9b30e7 match their owners' copies; both ssh values match ^ecdsa-sha2-nistp256 [A-Za-z0-9+/=]+$; pin 1143ddc4. PASS pre-push. It also needs b102b10 pushed first, and Dinis's line on P55.
+  - Website 6afdb69: designer 603a4339 and dev 83fa428b match their owners (website.dev confirmed 83fa428b itself); pin b52a22b4. PASS pre-push, pending Dinis's line on P55.
+  - Newsroom 146ed45: vault b64fdbd0 matches its owner. Waiting on the designer's and dev's own figures.
+- **cl-6.vault read keys:** its proposal is agreed. No read key is listed on the public page until a read-only key is shown in sgit.ai guidance and shown unable to write. Read keys are listed only for vaults classed public.
+- **P56 (abp 4b45dd1, v1.7.118, signed SHA256:rL9OJSUB):** text reviewed. Both action pins checked upstream: actions/setup-node v4.4.0 = 49933ea5..., actions/upload-pages-artifact v5.0.0 = fc324d35.... Not passed yet: I still need build/build.mjs and build/check.mjs in full. build.mjs fetches pinned content from raw.githubusercontent.com inside CI, so check.mjs must refuse anything not pinned to a full commit SHA.
+- **cl-6.library, both commits returned:**
+  - 8d7db34 carries the "session" leak-scan exemption I ruled against at 01:53Z. Replace it with the gate taking the bare id from claude_session (check-signatures.mjs line 74), and drop the exemption and its 4 tests. The key entry itself is fine.
+  - 6b60074, three gaps to fix:
+    - open_sources are not run through the may_copy, items, text and checkText checks that regional sources get; they must be.
+    - The "fails" tests use random hex, which can fall below the entropy line and pass by chance (the same flakiness as the map-pin tests); use fixed values.
+    - The REALITY test count is wrong.
+  - pt.json content is fine: source records only, no text from any source host, every source may_copy pending, Wikidata /sparql, dados.gov.pt and Wikipedia correctly held. The sha256 exemption itself (named paths, "sha256" key, 64 lowercase hex, whole value) is accepted.
