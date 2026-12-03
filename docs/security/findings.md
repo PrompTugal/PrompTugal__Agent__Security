@@ -4556,3 +4556,8 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - 874f4f1 (fixed tokens and base64 values in the leak-scan tests; the same change as b99200d): PASS.
 - 959f444 (catalogue; patch 810c2b3..959f444 sha256 929f116d): checks moved to scripts/pt-sources.mjs, which runs the same checks on regional and open sources. 13 tests; 9 fail with open sources left out. release.sh runs the tests; the build runs checkSources on every push. pt.json c46f0f38, collections.json, the sha256 exemption and its tests are unchanged from what I accepted. PASS.
 - Both may go to key/cl-6.library-3 as a fast-forward on 810c2b3. No pages.yml change: it is pinned, and the build already enforces the checks on every push.
+
+## 02:02Z 2026-12-03: Library key branch at 959f444 verified
+
+- key/cl-6.library-3 = 959f444, a fast-forward of 810c2b3; 874f4f1 and 959f444 are signed ED25519 SHA256:tR+uYVt5. format-patch 810c2b3..959f444 hashes to 929f116d15f8fe2c..., exactly the patch I passed at 08cb156. pt.json is c46f0f38. dev is untouched at eebf3e7. Post-review PASS.
+- P56 build scripts: part 1 (build.mjs, check.mjs) read; waiting on part 2 (content.mjs, render.mjs, content.lock.json). Open point: check.mjs trusts .build/manifest.json, so content.mjs must hash the fetched bytes and refuse a mismatch before use, and --content-dir must be unusable in CI.
