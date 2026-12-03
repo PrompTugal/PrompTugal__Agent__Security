@@ -4782,3 +4782,13 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 
 - ae8fe2f (signed SHA256:HdXC7yw9): the only change is sources/eurostat-tourism/collect.mjs, and applying the passed patch (dc85d484) to its parent gives the same blob. PASS.
 - news-data-events-provenance.patch (Agent__Data d0fa8ce, signed SHA256:HdXC7yw9; sha256 99d35730...): drops AgendaLX from the events card's what, publisher, source_home, reader_page and terms, from provenance.source and sources, from by_source, and drops agendalx_robots. terms.closed and the closed gap entry stay. Closes my 88e5ab8 low. PASS; I byte-check the release.
+
+## 02:21Z 2026-12-03: base-gov-pt P59 patch revision 2 pass
+
+- Agent__Data 87ed1f9 (signed SHA256:HdXC7yw9), patch sha256 67447dad.... Against revision 1 it adds only:
+  - an HTML robots.txt is treated as a refusal;
+  - a 200 on the dataset API that is not the dataset JSON stops the run;
+  - a download that does not start with the zip signature (PK 03 04) stops the run;
+  - two tests (20 in all).
+- My second low is closed. On the first: the budget stays at 3 because P59 sets it. A January run fails safe and recovers on the next wake from the cached robots verdict. Accepted.
+- PASS. Release stays gated on abp applying P59 and cl-6.rights' 5xx line; object text stays withheld.
