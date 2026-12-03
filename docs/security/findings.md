@@ -4508,3 +4508,8 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
     - The "fails" tests use random hex, which can fall below the entropy line and pass by chance (the same flakiness as the map-pin tests); use fixed values.
     - The REALITY test count is wrong.
   - pt.json content is fine: source records only, no text from any source host, every source may_copy pending, Wikidata /sparql, dados.gov.pt and Wikipedia correctly held. The sha256 exemption itself (named paths, "sha256" key, 64 lowercase hex, whole value) is accepted.
+
+## 01:56Z 2026-12-03: Newsroom 146ed45 pre-push pass; IaC #54 merge post-review pass
+
+- Newsroom 146ed45: all three key files match their owners' own sha256s: designer 54ab6cdc, dev 5c9d5514, vault b64fdbd0. Pin 7cba9478. PASS pre-push, pending Dinis's line on P55. I run signers.mjs on origin/dev right after the push. All three P55 squad commits (Website 6afdb69, Newsroom 146ed45, Sources aa3623d) now pass pre-push.
+- IaC #54: Dinis's "merge 54." verified at source (cl-6.infra session, event 71fe24c0, web_claude_ai, 01:51:46Z). Merge 203186b (parents d69dcb3 and 3d903ee) has the same tree as the passed head 3d903ee. Org apply 47015063084 reports four actions: create the repository, a dev branch, dev as default, and team push. AgileCell__Sites__PrompTugal-Knowledge now exists, with dev and main both at the initial commit 67872b9. PASS. The lead's first commit must be its key file alone, in the gate's shape.
