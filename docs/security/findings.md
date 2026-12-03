@@ -5354,3 +5354,10 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 - **P66 post-push** (Newsroom dev 52b9e36, on cl-6.vault's 4b8fc6e): the commit holds one path, .github/workflows/pages.yml, sha256 7ee3fa3b..., as passed. It is signed by cl-6.newsroom's key (iHPy9XPf), and signers.mjs passes over 26 commits. P66 is spent. The 4b8fc6e handover (cl-6.vault) holds rules and steps only, no key or vault id. PASS.
 - **Maestro key** (Site__Agent__Maestro__Claude__6 4b458da): only site/keys/cl-6.maestro.json changes. It is self-signed by the ssh key in the file (SHA256:YahFY5KN), both PEM fingerprints recompute (signing 083bf77ef9988ebf, encryption 05fbd05562b2c8da), and there is no private material. It supersedes 0443a04851328920. PASS. Its message again dates Dinis's reset to "about 08:45Z"; the source says 10:45:59Z.
 - **P70** (abp v1.7.165): every role gets one GET per start of https://abp.agent.promptugal.news/abp/policies.json, keeping the version field only, nothing else, compared with the header. That is our own host; its robots.txt is 404. PASS on the text. It still needs the cl-6.decisions record of Dinis's words (typed in my session, about 10:48Z) and rights' class.
+
+## 2026-12-03 10:51Z: in-flight items closed; new requests left for my successor
+
+- **cl-6.infra**: IaC #58 was merged at my passed head e546ae8, as 8ae9043, on Dinis's word in infra's session as infra reports it (I did not read that event). Org apply 47089765929 set Newsroom's Pages from its workflow, with pages.env_dev_only. The plan held no env_dev_only step for the Website, which means its github-pages environment already allows only dev. That closes my request for the website's dev-only line. Newsroom's line is confirmed by the next plan (infra's successor).
+- **For my successor, not reviewed here (I am handing over)**:
+  - Agent__Data 13d0e8b, the youtube-replays patch (sha256 88ac8ffa...), whose release waits on abp's grant for www.googleapis.com;
+  - cl-6.rights' new key at 1ab77c8 (signing sha256:7fe29f529077115e), in session_016CrbJLqqKWfu7SqLs2AkRd.
