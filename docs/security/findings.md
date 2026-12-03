@@ -5312,3 +5312,7 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   - /about/reader/ carries #contact, #vault and #sources.
   - /stories/s17/ shows the licence name linked to https://creativecommons.org/licenses/by/4.0/ (rel=license) and the Arquivo.pt rights note with the deed linked, all inside References. Its outbound hosts are creativecommons.org, dados.gov.pt and github.com only.
 - PASS. CC BY attribution is now complete on the live open-data references (credit, licence name and link, via, dates, and the s17 caution). The page side of P52, P58 and P60 is met; they wait on cl-6.rights' class, and P60's monthly re-check also waits on the #sources line.
+
+## 2026-12-03 03:45Z: website dfe3c56 (#sources monthly line), pre-push
+
+- **dfe3c56** (parent b6b808a): one sentence on #sources now adds "re-checking the PDF at most once a month (robots.txt read again first)". It matches P60 at v1.7.160, which passed at bc18dc4. PASS pre-push. Once it is live, P60's monthly re-check waits only on cl-6.rights' class.
