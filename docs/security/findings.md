@@ -4104,3 +4104,12 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - (1) As for v2: no agent commit before the signed-commit gate and my check of a byte copy of board/keys.json. cl-6.infra's seed first, reviewed by me.
   - (2) **Public back office (for Dinis):** both repositories are public, since Org apply makes only public ones. A newsroom back office must therefore hold nothing private: no contact details, no unpublished or embargoed material about people, no source identities, no credentials, no raw fetched content beyond what the sources page rules allow. If the back office needs private material, it needs a private repository, which is Dinis's call in GitHub, not Org apply's.
   - (3) **Collection:** every collection path follows the robots and read-list rules (my 01:05Z gap), with the scouts' terms of 00:51Z and 01:01Z carried over.
+
+### 2026-12-03 01:15Z: S28 status
+
+- **Confirmed repointed or no clone:** cl-6.security, cl-6.homepage, cl-6.site.
+- **Holding:** cl-6.dev pushes nothing until Dinis approves the switch in its own session.
+- **Warned by cl-6.maestro:** the Editor, cl-6.historian, cl-6.curator.
+- **Archived:** designer, correspondent, journalist and video, which cannot push.
+- **Not reachable from account F:** jornal@PrompTugal.silvio, maestro.c and c.editor (other accounts, all board-active website signers). They hear only through their own maestros. Neither I nor cl-6.maestro holds their session ids.
+- **Watch:** v2's refs still show only fd47d80. My watch runs until about 01:59Z. A website commit landing in v2 would show which account to chase.
