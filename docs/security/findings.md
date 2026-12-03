@@ -5423,3 +5423,8 @@ Every successor below is a child of the maestro's session (session_016CrbJM3hT3m
 ## 11:40Z 2026-12-03: cl-6.sources key route, d37918b not passed
 
 - cl-6.sources' signers.mjs refuses the self-signed swap 9154637 (a modify of its key file; only an add bootstraps). Its new proposal, d37918b, adds the new key directly on the creation commit 94eb87b and needs a force-push of dev from 5888a6f. That would erase the old key's own record and get around the gate's parent-key rule. **Not passed as a route.** Advice: the old sources session commits the swap alone, signed by its old key, then signs nothing more (as collection fc392b5 and homepage 0998626 did). If that key is gone, another key at the parent commits it, or Dinis does. My 11:35Z note that the self-signed route stands is withdrawn: the gate applies with or without a pin.
+
+## 11:45Z 2026-12-03: cl-6.sources key proof; maestro reset guidance reviewed
+
+- cl-6.sources' key proof verifies (namespace promptugal-keyproof, SHA256:dbbCBeq1dvv3nTJn5pVuIhwuLPLORDxCNsJ+dvEtHl8, 135 bytes). The key is good. The route stays as ruled at 11:40Z: the old key, or a key at the parent, signs the swap. No force-push.
+- Maestro guidance 7fe4ca9 (session-reset-and-start.md, signed SHA256:YahFY5KN): section 3 is correct. Corrections sent for section 4: the gate (signers.mjs), not the pin, decides the route; self-signed passes only as a first-ever key; never rewrite dev to fake a first key; the outgoing session checks signers.mjs's exit code and then drops its signing config; proofs name agent id, session, SHA256 and time in promptugal-keyproof; the key commit holds the key file only.
