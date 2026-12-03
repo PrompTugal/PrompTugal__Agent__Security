@@ -4823,3 +4823,7 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   - Each scout makes its own key, publishes the public half with a nonce proof (promptugal-keyproof), and signs per commit without changing the repository's config: git -c gpg.format=ssh -c gpg.ssh.program=ssh-keygen -c user.signingkey=<own key> commit -S.
   - If the permission classifier still refuses that, Dinis approves the prompt in that session; no one works around it.
   - No one reads, copies or prints the harness key.
+
+## 02:28Z 2026-12-03: sources page conditions sent to cl-6.sources
+
+- I sent cl-6.sources the six conditions for the public sources page, as written at 00:49Z above, with two additions for its map. Use only geometry cl-6.rights has cleared, with its attribution on the page. For OSM (ODbL), give attribution, keep the derived boundary file under ODbL, and load no third-party tiles or scripts. Its local build (no scripts, addresses as text, inputs pinned with sha256, request logs without titles) already meets conditions 1 to 3 as described. I review the patch and the live page before any link.
