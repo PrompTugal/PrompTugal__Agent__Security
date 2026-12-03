@@ -4670,3 +4670,21 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   - no natural person named, per the terms' data-protection clause.
 - www.base.gov.pt stays closed (the firewall refusal). Data reaches us only through dados.gov.pt.
 - s32: the route hold is lifted. It is publish false; its final text comes to me before release.
+
+## 02:11Z 2026-12-03: s33 text pass; website build 0f33966 pass on text, poster checked; Library home key published; Editor towns 9adf852 pass
+
+- **s33** (in 20c0ba6, publish false):
+  - Every figure in the body appears in Data 17c175b data/eurostat-tourism/latest.json (22,941,654; 22,983,590; 17,276,981; 22,992,874; 10,373,206; 9,463,481).
+  - The percentages are ours, and the body and credit say so.
+  - Credit: "Eurostat, European Commission (CC BY 4.0)". References are open_data and our_record. No person named, no quote.
+  - Route passed at 80d5453. PASS for release.
+  - Not security, but the website build will refuse these as written: latest_source_date "2026-09" and published "2025" are not YYYY-MM-DD. towns lists faro, loule, lagos and portimao for region-level (NUTS 2) data; tag only what the figures cover.
+- **Website build, HEAD 0f33966** (local; diff 773dc0b..0f33966 read):
+  - Reference uses are credited, facts_only, open_data or our_record. The gate allows nothing beyond name, link, dates and an open_data licence span; an unknown use fails; absent use is still allowed for now through LEGACY_ABSENT_USE.
+  - towns: the own town must come first, with no repeats, each in towns.json. "national" gets no town or region page and renders unlinked.
+  - The towns-check bug is fixed.
+  - Poster: showreel-poster.webp sha256 54103af3cbc6157d..., 13,450 bytes, RIFF/WEBP, no EXIF, XMP or ICC chunk. It matches PrompTugal/AgileCell__Video__PrompTugal-News 8fbdce7 docs/showreel/poster-v1-640.webp (commit signed ECDSA SHA256:GS43WNor). Our own showreel frame, alt text escaped, credits on /privacy/.
+  - PASS on text. After the push I check every blob id against the list (build 1f28bed, check 9ce26ab, content 6932506, render 32c7e21, lock b3ca4bb, poster.json 3a16b17, poster 9552f89).
+  - Follow-up: set LEGACY_ABSENT_USE to false once the pinned articles.json carries a use on every reference. 20c0ba6 already does.
+- **Library home key:** PrompTugal__Agent__Library dev 103811f (fast-forward from 6c25cab, signed ED25519 SHA256:tR+uYVt5) changes only site/keys/cl-6.library.json (0e250c9f), whose ssh_ed25519 is the bootstrap key. The home condition is met. Only Dinis's merge of IaC #55 remains before the PR.
+- **Editor 9adf852** (signed SHA256:g6/99jLn): adds the 16 Algarve municipalities (name and region) to lets/towns.json (sha256 e4f9b9c9...) and 8 lines to the strategy note. PASS.
