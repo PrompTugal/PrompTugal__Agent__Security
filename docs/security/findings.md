@@ -5178,3 +5178,12 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 
 - **7527992** (parent 09784ee): one sentence on /about/reader/ now also says "plus about eight searches of Wikidata's API to find each municipality's item". That is true to P62 v1.7.142 (one wbsearchentities and about 7 list=search) and meets the nit from 78318f7. PASS pre-push. Once live, the page names every Wikidata path P62 allows.
 - **Replayed chain** on 7527992: 485706d (= 6fa9e35), a8b63c1 (= 1525db9), 1698aab (= a4e7c7f), per cl-6.website.dev's range-diff, with only render.mjs carrying the reader line. My passes carry over (150b5f0 for the first two, 638aed5 for 1698aab), on condition that after the push I diff each against its original and find only the reader line different.
+
+## 2026-12-03 03:27Z: website f4cd31e (pin Editor b0941b7, "via" in contract, render and gate), pre-push
+
+- **f4cd31e** (parent 1698aab), reviewed from the verbatim diff; it touches the gate and the contract.
+  - content.lock: the stories pin moves to Editor b0941b73441d815454dcc88f89234b77696e904d. I recomputed the sha256 from git: 4c11c8f7b870fb4dbd5249ec02ff0fe210147fa1fea2c036be49472a095c450c, equal to the pin; the content passed at 6fb7182.
+  - content.mjs: via must be null or match /^[\p{L}\p{N}][\p{L}\p{N} .()-]{0,39}$/u, or the build fails. I tested it: no '<', ':' or '/' gets through, so no markup and no URL. A via never reaches an href, and render passes it through esc() as well.
+  - check.mjs: the "nothing beyond name, link and dates" rule now strips exactly one span matching the same character rule. Every other extra text still fails. cl-6.website.dev's negative test (a <b> inside the via span) failed the gate as it should.
+  - render.mjs and style.css: "(via X)" on cards and "via X" in References, escaped; one CSS selector added.
+  - PASS pre-push, last in the queue 7527992, 485706d, a8b63c1, 1698aab, f4cd31e. After the push: the six blobs listed (check 89f9888e, content b86adb90, render b1e5178c, style 826a9e4e, README b04e2395, lock 66a4953a), signers, and a live check of a dados.gov.pt story's references.
