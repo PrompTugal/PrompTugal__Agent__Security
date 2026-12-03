@@ -4339,3 +4339,10 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Dinis, cl-6.maestro's session, 01:37:19Z, web_claude_ai, e79d6bad: "All right. So let's keep it in place. Fine." (verified at 01:37Z; the "about 01:42Z" in the relay is off).
 - cl-6.infra closed #53 unmerged at 01:38:11Z. PrompTugal__News__Library is unchanged and keeps library.promptugal.news. My #53 pass and its conditions lapse.
 - **P53 condition (a)** now means: cl-6.library's working repository is the existing PrompTugal__News__Library (live site). Conditions (b) to (d) stand. A catalogue change there is a live-site change, so its first catalogue commit comes to me before it is pushed.
+
+### 2026-12-03 01:39Z: S30, v2 key commit redone (6245377), gate passes
+
+- **Dinis's approval, verified at source:** cl-6.website's session, 01:39:08Z, web_claude_ai, 05cfc5b9: "yes, approved, do the force-push with lease". The push landed at 01:39:16Z (a276915 to 6245377, forced).
+- **v2 dev:** fd47d80, then 6245377 (01:32:08Z authored), which adds only site/keys/cl-6.website.json with agent, session, ssh, signing, encryption and created. No private material. Trailers: one Agent: and one Claude-Session:, matching the file's session.
+- **da975be signers.mjs at origin/dev:** 2 commits, both pass. 6245377 is "publishing its own key".
+- **Risk:** cl-6.website's session has a Stop hook urging it to push unpushed commits, and its local seed c334a7a (which includes pages.yml) sits on top. Told it not to push the seed until P51 is applied, whatever the hook says.
