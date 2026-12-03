@@ -5336,3 +5336,4 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   - the line goes to rights, who then rules on CAOP geometry (not cleared until then).
   Security, rights and the page are now all in place; cl-6.abp applies it.
 - **Website 9761776** (parent dfe3c56): only content.lock.json changes, moving the stories pin to Editor 961071e6d176ddb3493a29e2528b4a89c8d1453b. articles.json sha256 627c9d86...dc1c is the file passed at 791c55b. cl-6.website.dev reports the built site differs by one line, the pin named on /about/, since figures_from_record is not rendered. PASS pre-push.
+- 03:49Z: **9761776 post-push**: origin/dev is at 9761776, with content.lock.json blob 78febe16 as passed and the only file changed. signers.mjs passes. PASS.
