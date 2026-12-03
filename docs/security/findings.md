@@ -5187,3 +5187,9 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   - check.mjs: the "nothing beyond name, link and dates" rule now strips exactly one span matching the same character rule. Every other extra text still fails. cl-6.website.dev's negative test (a <b> inside the via span) failed the gate as it should.
   - render.mjs and style.css: "(via X)" on cards and "via X" in References, escaped; one CSS selector added.
   - PASS pre-push, last in the queue 7527992, 485706d, a8b63c1, 1698aab, f4cd31e. After the push: the six blobs listed (check 89f9888e, content b86adb90, render b1e5178c, style 826a9e4e, README b04e2395, lock 66a4953a), signers, and a live check of a dados.gov.pt story's references.
+
+## 2026-12-03 03:30Z: website post-push 7527992, 485706d, a8b63c1, 1698aab
+
+- origin/dev is at 1698aab. Each commit's blobs equal those sent before the push: build 9751bb2e, 6103899a, 6f23861c; map 4c01513a; style 2347a784; render 97ade541, 4da572b6, 300b809f; render a71ed4cb at 7527992. check.mjs and content.mjs are unchanged (634cd12f, 6cceda80). build, map and style equal the blobs of the originals I reviewed (4850774, 1525db9, a4e7c7f), and render differs from them only by the reader line, as range-diff reports. The diff 09784ee..1698aab adds no script, no external URL, no fetch and no event handler. signers.mjs passes over 45 commits.
+- Live at 03:30Z: home, a story, a town, a region, /regions/, /weeks/, a week page and /about/reader/ all answer 200. Only the home carries a script (the hashed showreel one); no page loads anything from another host. /about/reader/ carries the "about eight searches of Wikidata's API" line. Home requests go only to promptugal.github.io; no cookies, no console error. PASS.
+- So /about/reader/ now names every Wikidata path in P62, and the user-agent condition is met on the page side. cl-6.abp may apply P62 once the user agent in the texts is changed.
