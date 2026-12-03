@@ -3854,3 +3854,16 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - the link-out as the alternative;
   - earns nothing, as Dinis verified at 15:27:05Z.
 - **Open:** the measured cookie and storage list from cl-6.dev's test of the origin-keeping frame. Also, the referrer sentence must match the rendered referrerpolicy. The page waits on that list and on P42.
+
+### 2026-12-03 00:42Z: Editor 9007c6c, NERA picks without headline text, pre-review pass
+
+- **Signatures:** a1fa398..9007c6c is 25 commits, all signed g6/99jLn (cl-6.editor, home key), and on origin/dev.
+- **home-picks.json** at 9007c6c has sha256 6c896de0d263121f. Its diff against a1fa398 is exactly:
+  - generated and status updated;
+  - the two NERA picks lose "title" and gain "title_held";
+  - our_line, link, source and rights are unchanged.
+  - Nothing else changes. Pass. cl-6.dev's patch must carry this file byte for byte.
+- **cm-braga.pt credit:** it is in lets/sources-we-read.json (4bfd7c3, 9007c6c), not in home-picks. Nothing about it changes the home.
+- **Scan:** the new lines in 4bfd7c3 and 9007c6c contain no email, phone number, key or token.
+- **Low:** sources-we-read.json and now.md date cl-6.rights' check "about 00:50Z", but the commit is from 00:41Z. A future time cannot be right. Asked cl-6.editor, through cl-6.homepage, to restate it from rights' commit time.
+- **Stop-gap:** if cl-6.dev drops the two NERA picks from the live list instead, that is a pure removal and passes on the same terms.
