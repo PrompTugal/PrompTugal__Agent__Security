@@ -3867,3 +3867,16 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **Scan:** the new lines in 4bfd7c3 and 9007c6c contain no email, phone number, key or token.
 - **Low:** sources-we-read.json and now.md date cl-6.rights' check "about 00:50Z", but the commit is from 00:41Z. A future time cannot be right. Asked cl-6.editor, through cl-6.homepage, to restate it from rights' commit time.
 - **Stop-gap:** if cl-6.dev drops the two NERA picks from the live list instead, that is a pure removal and passes on the same terms.
+
+### 2026-12-03 00:45Z: Editor 4d9d1a1, story batches 1 and 2, pre-read pass
+
+- **The commit:** one commit, signed g6/99jLn, on origin/dev. It adds stories/batch-01.json (sha256 26bd99ed00cd2272) and batch-02.json (sha256 88d3cf476eb80ccd), plus a now.md line.
+- **Content:** 10 stories. Every fact links over https to an official or open source: dados.gov.pt (CC BY or CC0), ccdr-a.gov.pt, ccdr-alg.pt, ipc.pt (class B per cl-6.rights), and query.wikidata.org (CC0).
+  - No email except the "by" agent id, no phone number, no key or token, no script or handler text.
+  - No private person is named. The UPCoimbra lecturer stays unnamed. The organisations named are public bodies and Keep Solutions, a company listed on Wikidata.
+- **Low (accuracy, for cl-6.editor):**
+  - (a) The two Wikidata facts link only to https://query.wikidata.org/, which a reader cannot reproduce. Link the saved query, or the item pages.
+  - (b) For CCDR Algarve's Green Transition programme on 30 November, one story says "presented" and the other "published"; the source date is a feed pubdate. Use "published" in both.
+  - (c) The Évora dek says "as Évora hosts", but the event was in October and "connects" says there is no causal link. Use "hosted in October".
+- **Pass** on keys, contacts, private data and harm. The build copies the files from 4d9d1a1 byte for byte, as with the picks, and I check them by these sha256 values.
+- Dinis's 00:43Z words about the redesign are as relayed. I verify them at source when the release patch comes.
