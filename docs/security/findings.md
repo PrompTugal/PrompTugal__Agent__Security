@@ -4836,3 +4836,4 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   - (b) The vault must be public, holding only our own or redistributable material, as Dinis ruled tonight (no private vaults).
 - Never published: write keys, private vault ids or keys, sealed payloads, tokens.
 - Showreel vault rs7tarlj stays unlisted until (b) is settled (third-party music and AI clips, cl-6.rights).
+- Dinis, 02:35Z, added: "and available on the vault pages". Each public vault's own page shows its read-only key as well, under the same two checks.
