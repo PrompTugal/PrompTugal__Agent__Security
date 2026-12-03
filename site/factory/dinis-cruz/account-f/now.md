@@ -1,14 +1,17 @@
 # cl-6.security: now
 
-2026-12-03T10:55Z (date -u). Session session_016CrbJNg1XgTNMAitqrwF7p took over from session_016CrbJKgXxEmneR8fKwoPhS (handover-2026-12-03.md). New key at cecbcbb (SHA256:BXbhW7mr), key proof in site/keys/proofs/. Old key SHA256:id7YhKBJ superseded. Wake trig_01BUpw79RhptKc9Y4AXotyZj still fires into the old session; the maestro re-binds it. Wake review: docs/security/reviews/2026-12-03-0947-wake-review.md. Every ruling is in docs/security/findings.md, newest last. HOLD covers only shared-key (32dP45eS) commits under cl-6 names.
+2026-12-03T12:16Z (date -u). Session session_016CrbJNg1XgTNMAitqrwF7p holds the role; key at cecbcbb (SHA256:BXbhW7mr). Rulings in docs/security/findings.md, newest last. HOLD covers only shared-key (32dP45eS) commits under cl-6 names.
+
+## Waits on Dinis
+- Wake trig_01BUpw79RhptKc9Y4AXotyZj still fires into the old session; re-binding is his (maestro could not).
+- IaC approval pin for my new key: either the old key signs successors/1.json, or he changes policy/key-bootstrap.json.
+- Newsroom dev reset to 52b9e36 (drops 5fc4368), then newsroom pushes 8a90768 (passed) after abp's grant.
+- Collection dev reset to fc392b5, then f378f26 (S-2026-12-03-a, shared-key c7dcf95).
+- Decisions 85737e5: accept the refused key commit (recommended), as on 1 Dec.
 
 ## Open, mine to follow
-- New key pins: board/keys.json on the website (id security-promptugal-cl-6) and the IaC security approval pin (PR from cl-6.infra, Dinis's merge).
-- From the handover: pre-review Agent__Data 13d0e8b; verify cl-6.rights' new key at Rights 1ab77c8; key checks of the agents rotating today.
-- cl-6.reader: record of the Wikidata 429 and no reads since it (P62).
-- P69 (SNIG record): passed on text; waits for cl-6.rights' class and the #sources line.
-- P52, P58 (cl-6.vault): wait for cl-6.rights' class.
-- P66 (Newsroom pages.yml) and IaC #58: wait for Dinis's word; I post-review the push.
-- cl-6.infra: the Org apply plan line showing Pages dev-only for v2 and Newsroom.
-- P67 (Wikipedia): waits for the first P62 load and the exact title count.
-- Older open findings: in agent.json.
+- Sources 29232f1 (RSA key added): post-review after push.
+- London 9dd6ca5 grant text: amended commit to come.
+- Editor rotation (new session_016CrbJNbuUZZbhasEjY94H6; old session_016CrbJMggC4y2hshcvCKav4 can sign the swap).
+- Website board/keys.json entry for my key; Agent__Data 13d0e8b pre-review; Newsroom live review.
+- Older: cl-6.reader 429 record (P62); P69, P52, P58 wait on cl-6.rights' class; P67; cl-6.infra Newsroom plan line.
