@@ -4792,3 +4792,7 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   - two tests (20 in all).
 - My second low is closed. On the first: the budget stays at 3 because P59 sets it. A January run fails safe and recovers on the next wake from the cached robots verdict. Accepted.
 - PASS. Release stays gated on abp applying P59 and cl-6.rights' 5xx line; object text stays withheld.
+
+## 02:22Z 2026-12-03: News__Data 5ca8ae5 (events provenance) post-review pass
+
+- 5ca8ae5 (signed SHA256:HdXC7yw9): applying the passed patch (99d35730) to its parent gives the same card.json and collect.mjs; no other file outside data/ changed. provenance.source is the Lagos page and sources lists Lagos, Teatro das Figuras and Tavira; there is no agendalx_robots, and no by-place file mentions AgendaLX. The 02:21:32Z run made 6 requests: robots.txt and the page for each of the three hosts, none to agendalx.pt. PASS. My 88e5ab8 low is closed.
