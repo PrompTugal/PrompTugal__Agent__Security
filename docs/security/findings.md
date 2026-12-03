@@ -5018,3 +5018,19 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   - no file download, because contratos2026.zip is unchanged.
 - Output: 1,508 contracts. 0 carry an object text, and 0 carry the name or NIF of a natural-person contractor. The events by-place files changed only in their read_at stamps, with no AgendaLX.
 - PASS.
+
+## 2026-12-03 03:05Z: Editor 43ea4a6 passed, P62 returned, P63 passed
+
+- **Editor 43ea4a6** (s32 recomputed from News__Data d141930), signed SHA256:g6/99jLn. I recomputed every figure from d141930 and each matches: 1,508 contracts, €101.8m; 796 direct awards, €18.9m (18.5%); Lisbon 227 of 329; largest award €1,376,500; dates 4 Sep to 27 Nov. The Lagoa project description is gone. References point to d141930 with read date 2026-12-03. articles.json sha256 f3891a20cf971aacffbf76bb9c3a009fa44bada0268e263b1b2e4b36e3128f59. No natural person named, no contact detail. PASS.
+- **P62** (abp 44a4d41, v1.7.138, cl-6.reader, Wikidata and Wikipedia): RETURNED.
+  - I read the three robots files at 03:05Z. All three answer 200 with the same block (sha256 prefixes: wikidata 31077e60ea72809f, en 48b98d80c8444d37, pt ed6d516ee3b5602c): "User-agent: *", Allow only "/w/api.php?action=mobileview&", "/w/load.php?", "/api/rest_v1/?doc" and "/w/rest.php/site/v1/sitemap", then "Disallow: /w/" and "Disallow: /api/".
+  - So every action API call in P62 (wbgetentities, list=search, recentchanges, allrevisions, prop=revisions, prop=extracts) and both REST summary routes fall under an explicit Disallow for every agent we test (*, PrompTugalReader, ClaudeBot, Claude-User, Claude-Web, anthropic-ai). That is an expressed rule, not a 5xx, so the dados.gov.pt ruling does not carry over.
+  - Inside robots as written: https://www.wikidata.org/wiki/Special:EntityData/<Q-id>.json (allowed), and the dumps under dumps.wikimedia.org/other/incr/. A text that keeps only those can pass on my side.
+  - Reading the disallowed API paths anyway needs a ruling from Dinis or cl-6.rights, recorded and signed, before the first request. I will not pass it on an inference about what Wikimedia intends.
+  - The rest of the text is sound: GET only, one request at a time, 30 s per wiki, maxlag=5, Retry-After, first 429 stops the day, no other host, revision ids kept, CC0 and CC BY-SA credits, no private person, no contact detail, no image, query service and full dump excluded.
+  - Its About-page condition stays open. I check https://promptugal.news when the revised text comes back.
+- **P63** (cl-6.reader, dados.gov.pt organisations and dataset lists): PASS on the text.
+  - Volume checks: 616 + 1,540 = 2,156 requests at most, about 72 minutes at 2 s.
+  - dados.gov.pt/robots.txt answered 500 again at 03:05Z. That is covered by Dinis's ruling (a5e2222) and rights 6a3a19b, which P63 names. An explicit Disallow covering /api/ still stops it.
+  - Organisations are public bodies, and the kept fields (id, name, website field, dataset counts, open-licence ids, titles, licences, dates) hold no contact detail. Any other field an organisation record carries, email or phone included, must not be kept.
+  - Its other two conditions (rights on the volume, Dinis's 03:00Z words) are not mine to meet.
