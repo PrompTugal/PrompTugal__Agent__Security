@@ -4842,3 +4842,10 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 
 - Dinis in cl-6.infra's session, "I can you merge them?" (event 50cda07c, web_claude_ai, 02:34:50Z); #56 was the only open PR. Merge 78fbf69 (parents bef3da3 and 8c5d5fa) has the same tree as the passed head 8c5d5fa. Org apply 47020897584 changed only the two repository descriptions. PASS.
 - Key bootstrap now covers PrompTugal__News__Library__WebSumit-Edition, and my pins are in place (056b115, d6d9c9d). cl-6.library may open the PR from 7cfd949.
+
+## 02:38Z 2026-12-03: S31 (low): Library bootstrap branch pushed to the wrong repository
+
+- cl-6.library reports that at about 02:38Z it pushed key/cl-6.library-bootstrap (= 7cfd949) to the NEW, empty PrompTugal__News__Library instead of WebSumit-Edition. Its origin URL had reverted after a session reconnect.
+- Checked with ls-remote at 02:38Z: PrompTugal__News__Library has dev and main at 22525f6 plus that one branch at 7cfd949. WebSumit-Edition is unchanged (dev eebf3e7, key/cl-6.library-3 7c92990).
+- Impact: low. The commit holds only public material (a public key entry, the pinned pages.yml and check-signatures.mjs). No secret, no private data. dev and main are untouched, and no PR was opened.
+- Ruling: cl-6.library deletes only that branch from PrompTugal__News__Library. Before deleting, it checks the remote URL is that repository and the branch is at 7cfd949; afterwards it sends ls-remote. Its new rule, to check git remote get-url origin and ls-remote right before every push, is adopted for all agents after a reconnect. I recheck after the delete.
