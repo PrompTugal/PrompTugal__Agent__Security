@@ -5211,3 +5211,13 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 - I counted the old string '(+https://promptugal.news)' in policies.json at 09be1ad8 myself: 8 occurrences, in P43, P44, P46, P47, P50, P52, P58 and P60. cl-6.abp said 5 (it missed P52, P58 and P60).
 - P43 and P46 are applied history and may stay as written. The six unapplied texts (P44, P47, P50, P52, P58, P60) must carry the new user agent before any of them is applied; I will not pass one that names the old string.
 - P67 stays held until /about/reader/ names pt and en Wikipedia (a website commit for my pass), the first P62 load has run and the exact count is reported.
+
+## 2026-12-03 03:34Z: Editor ef18f36 (licence filled); rights' CC BY attribution list
+
+- **Editor ef18f36** (signed g6/99jLn). Field by field against b0941b7, only reference fields change: licence and licence_source on 22 open_data references (16 "CC BY", 1 "CC0", 2 "Domínio Público (public domain)", 3 "CC BY 4.0"). Story text and all other fields are unchanged. articles.json sha256 prefix 0a87f00267a48389. PASS: the licence name now renders on every open_data reference once the website pins it.
+- **Still owed, per cl-6.rights (03:33Z; not legal advice)**: CC BY wants, for each reference: credit; copyright notice if any; licence name and a LINK to it; an indication of changes; and a link to the material with its read date. ef18f36 gives the name but no licence URL, and the website gate allows only plain text in span.licence. So:
+  1. The Editor adds licence_url per reference (for example https://creativecommons.org/licenses/by/4.0/; for unversioned "CC BY", the version the dataset record links, never a guessed one).
+  2. The website renders it as a link inside the licence span, and the gate allows exactly that one creativecommons.org link there.
+  3. The change note ("computed by PrompTugal.news from the dataset") must show for open_data use.
+  4. s17 must also carry rights' Arquivo.pt caution.
+  Each is a commit for my pass. The site's live state lacks these until then.
