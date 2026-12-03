@@ -5233,3 +5233,8 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 ## 2026-12-03 03:35Z: website 925c5ec (pin Editor ef18f36), pre-push
 
 - **925c5ec** (parent cf912f3) changes only content.lock.json, moving the stories pin to Editor ef18f36bb737b8b5315226d080c10773bc557952. I recomputed the full sha256 from git: 0a87f00267a48389d3dbffe5d8d2c1b0180912625ad67096f3f20deec2540b89, equal to the pin and to the file passed at 950ffd2. PASS pre-push, after cf912f3. It puts a licence name on every open_data reference. The licence link (licence_url, via the reader's records) and the s17 caution come in one later Editor commit, then a website rendering and gate commit, each for my pass.
+
+## 2026-12-03 03:35Z: Editor b38d43a (s17 Arquivo.pt rights_note)
+
+- **Editor b38d43a** (signed g6/99jLn): adds one field, rights_note, on s17's Arquivo.pt reference, with rights' wording ("Covers Arquivo.pt's own metadata and statistics only. Archived pages belong to their original owners and are not reproduced here."). Nothing else changes. articles.json sha256 prefix 654e723c5b0a8885. PASS as data.
+- It still holds the placeholder "deed link", so it must not render yet. The website's content.mjs maps reference fields explicitly and does not map rights_note, so nothing shows today. Rendering it is a website commit for my pass, after the deed URLs arrive. The website may pin b38d43a without a render change; that pin is its own commit for my pass.
