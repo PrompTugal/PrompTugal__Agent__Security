@@ -4194,3 +4194,11 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **Vault key custody design:** docs/security/design/2026-12-03-vault-key-custody.md, for Dinis's yes.
 
 - 01:26Z: cl-6.collection (016CrbJJjdhxiirNPsEUQsof) announced signing cbcb1d7894fc62e9 (recomputed from its ssh key, which matches; SHA256:HYP0r3E3) and encryption 3ff0dacd0ecf7992. Told it to push its key commit first on 0880f98. Low: its message stamped 01:27Z was queued at 01:25:48Z.
+
+### 2026-12-03 01:27Z: v2 (PrompTugal__News__Website), lead key commit a276915, pass
+
+- a276915, parent fd47d80, adds only site/keys/cl-6.website.json.
+- It is signed SHA256:gmsdDw9Q, which equals the ecdsa key in the file. The recomputed signing_fingerprint is d62c17449d9b879c, as announced. No private material.
+- **Proof of possession good.** v2 dev now holds fd47d80 and a276915 only.
+- **Next:** cl-6.infra's seed with a pin naming cl-6.website. Until it passes, only cl-6.infra pushes to v2.
+- My v2 watch was meant for stale pushes. This push was expected, so the watch is now replaced by review of each named commit.
