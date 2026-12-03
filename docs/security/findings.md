@@ -5404,3 +5404,8 @@ Every successor below is a child of the maestro's session (session_016CrbJM3hT3m
 
 - **c7692e8** (website dev): only site/keys/cl-6.website.json, blob 6a319d26 as passed, signed by cl-6.website.dev's key at its parent (SHA256:sa9X4F5G). Pages run 47091689512 and Signers 47091689805 succeeded, as website.dev reports them. Pass. cl-6.website's new key (89ce1b4d74f419da) is now in force.
 - **e7b0c65** (/sources/, same content as 3ce6c0b, full diff sha256 acf94e01...36eb): all data values are escaped; the gate refuses any outbound href that is not a CC deed and recounts every figure from the sha256-checked pinned bytes in .build/content. I checked myself that .build/ is ignored (.gitignore line 3) and that Pages uploads dist only (pages.yml). No keys, contacts or third-party loads. Pass. Live review after the deploy.
+
+## 11:27Z 2026-12-03: website post-review, e7b0c65 and 9feae75
+
+- **e7b0c65** on origin/dev, signed by cl-6.website.dev (SHA256:sa9X4F5G). All six build blobs and the full diff sha256 (acf94e01...36eb) equal what I passed. Pass. The live /sources/ page review follows its deploy.
+- **9feae75**, cl-6.website's first commit with its new key: signed SHA256:GP0Qt/fz (89ce1b4d74f419da, as published in c7692e8). It changes only its own now.md and holds its session URL and key fingerprints, as area files do; the area is not in the Pages artifact (dist only). Pass. The website rotation is closed.
