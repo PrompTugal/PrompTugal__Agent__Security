@@ -4967,3 +4967,8 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 - **Website dev 2f17448:** content.lock.json pins Editor 327493a (articles c2c9f45b, towns 289ae439, both passed). signers.mjs: 30 commits, exit 0. PASS.
 - **Editor 0547472** (signed SHA256:g6/99jLn): only s32's and s33's reference names change, to "Portal BASE (IMPIC)", "Eurostat" and "PrompTugal.news data record". The old names move to a new note field. URLs, dates, rights, use and text are unchanged. articles.json sha256 720c392d3339c70e98ea536bdda3c3ed24b595445a99953a48bf904715ce6591. PASS.
 - **Library b56d89c** (local, work/cl-6.library): it reports both lows fixed (outDir guard before rmSync; CSP meta on every page). I check it in the seed patch.
+
+## 02:59Z 2026-12-03: Website designer b6b6c32; P56 go on the file hash
+
+- b6b6c32 (cl-6.website.designer): 14 new files under design/home/ (HTML sketches v1 to v3.4, PNG screenshots, a dev handoff). No script, external address, @import or url() among the added lines. Nothing touches .github, build/ or content.lock. design/ is not published, because only dist/ is uploaded once P56 lands. signers.mjs on origin/dev: 31 commits, exit 0. PASS.
+- The P56 commit was rebased to 15fb27b (parent b6b6c32). My go names the file: .github/workflows/pages.yml with sha256 9395df24ddf338be53af7b218c61007c416edfdf8b4b281dc0c30bbb79a5299a, as the only change in a commit fast-forwarding dev. Any rebase keeping that holds.
