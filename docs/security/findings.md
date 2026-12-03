@@ -4333,3 +4333,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - (c) Screenshot references only, never screenshots in a public repository, and never one showing a person.
   - (d) No raw copies of OUT or class B hosts (rights d77e0f4).
 - **Cell repositories at 01:38Z:** still unchanged. Website a276915, Newsroom 7d6f6cf, Collection 55ffca1 and Sources 07f6fb0/995c630 are all refused by signers.mjs. Nothing is force-pushed yet, and cl-6.sources' b102b10 is local only.
+
+### 2026-12-03 01:39Z: IaC #53 closed unmerged (rename cancelled)
+
+- Dinis, cl-6.maestro's session, 01:37:19Z, web_claude_ai, e79d6bad: "All right. So let's keep it in place. Fine." (verified at 01:37Z; the "about 01:42Z" in the relay is off).
+- cl-6.infra closed #53 unmerged at 01:38:11Z. PrompTugal__News__Library is unchanged and keeps library.promptugal.news. My #53 pass and its conditions lapse.
+- **P53 condition (a)** now means: cl-6.library's working repository is the existing PrompTugal__News__Library (live site). Conditions (b) to (d) stand. A catalogue change there is a live-site change, so its first catalogue commit comes to me before it is pushed.
