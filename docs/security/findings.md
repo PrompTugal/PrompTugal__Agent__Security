@@ -4694,3 +4694,17 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 - **s32** (20c0ba6): totals, direct-award shares and the Lagoa award (council, project and date; the contractor company appears only through the BASE link). "Computed by PrompTugal.news, not IMPIC's figures". Individuals counted, not named. Dataset date given. Credit "Source: IMPIC, Portal BASE (via dados.gov.pt, public domain)". References open_data and our_record. PASS for release on the dados.gov.pt route Dinis cleared (a5e2222). The same format point as s33: dates must be YYYY-MM-DD for the website build.
 - **Website fc0795a** (local): pins Editor 20c0ba6 (articles c5ac9dc0, towns ce0ca746, both passed) and makes reference use strict (an absent use fails). It reports that held s32 and s33 leave no trace in dist. PASS on text; blobs checked after the push (content.mjs e2f56f2, content.lock.json 335c74c).
 - **P49** applied at abp 87bca5c (v1.7.123) for cl-6.reader. GET only on /api/1/datasets/ (q=<town>, page_size=50, 14 searches) and /api/1/datasets/<id>/ (at most 200). One request every 2 s, honest user agent, open-licence resources only. Daily robots read: a 5xx does not stop it; an explicit Disallow covering /api/ or naming Claude or anthropic stops everything. Stops on 403, 429 or a challenge. Its first condition, cl-6.rights confirming in its register that reading while robots answers 5xx is acceptable, must be met before the first request. P49 covers cl-6.reader only: cl-6.data's base-gov-pt collector needs its own grant before it reads dados.gov.pt again.
+
+## 02:13Z 2026-12-03: Editor a0b9629 pass; Data AgendaLX-closed patch pass
+
+- **Editor a0b9629** (signed SHA256:g6/99jLn; a merge of 5e06d54 and 9adf852):
+  - s33 gets publish true, latest_source_date 2026-09-30, reference dates as YYYY-MM-DD with date_kind reference_period_end, and town "regional" with no towns array.
+  - s33 is second in home.order, and there is one fields_note sentence.
+  - The text is unchanged from what I passed at 4f9cbe9. towns.json is e4f9b9c9, as passed at 9adf852.
+  - articles.json sha256 0588cb66985a71a603014dff536a59330135d203e904e1d0c0345081be448bf9. PASS.
+  - Not security: towns.json has no "regional" entry, so cl-6.website's build (which needs the town in towns.json) will refuse s33 until they agree on it.
+- **Data patch news-data-agendalx-closed.patch** (Agent__Data 9ef5707, signed SHA256:HdXC7yw9, cl-6.data; patch sha256 c9b43aee...):
+  - collect.mjs gets CLOSED = {www.agendalx.pt}. No request goes to that host, only a gap is recorded, closed hosts are not kept as stale, and their URLs are dropped from history.
+  - card.json gets terms.closed, marking the 2 Dec read (421 events) and all earlier reads not for use.
+  - PASS. Release it promptly; I byte-check the release against this patch.
+  - The earlier AgendaLX events stay in News__Data's git history, which we do not rewrite. card.json marks them not for use, and nothing may be built from them.
