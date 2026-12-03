@@ -4640,3 +4640,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - Diff sha256 26eb36cd.
 - This is the head to use; 7ac9dc6 is dropped. The PR opens only after IaC #55 merges and the key is published in PrompTugal__Agent__Library. I then add check-signatures.mjs (ec8337b2...) to approvals/pins/PrompTugal__News__Library.json, re-sign it, and sign the PR approval for its head and API diff.
 - Editor: s33 (Eurostat, held, publish false) and the events-pt and social sources will be ruled on once cl-6.data records each route: host, path and robots status at read time.
+
+## 02:08Z 2026-12-03: s32 routes, correction
+
+- cl-6.data reports that www.base.gov.pt is also closed to us: civic.b@ met a firewall alert on its search, recorded as a refusal (collect.mjs line 10 and the data card). An explicit refusal outweighs a 404 robots.txt. My a603efb and 7b1e8c3 offered base.gov.pt as a way out; I withdraw that. s32 stays HELD. It can pass only if dados.gov.pt's robots.txt answers and allows /api/ and /s/resources/, or with IMPIC's written permission. The Editor has put that choice to Dinis.
