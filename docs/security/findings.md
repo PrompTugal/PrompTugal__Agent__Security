@@ -4293,3 +4293,16 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **Gate:** at 4660358, stories.json still marks the same 11 stories "ready". The build must therefore require both status "ready" in stories.json and no "held" status in articles.json. One flag alone is not enough.
 - **Unaffected:** the removal-only follow-up (the 47069f4 recount, the 491 line, the ai_map filter, picks off the home) can go ahead.
 - **Seeds:** cl-6.infra confirms no board/keys.json in any of the four seeds. cl-6.website's c334a7a already leaves it out, and cl-6.sources is rebuilding f52424c.
+
+### 2026-12-03 01:35Z: Editor 7a9189f articles.json (s18 and s22 released), pass
+
+- 7a9189f (01:34:33Z, g6/99jLn): lets/articles.json has sha256 9f35af5086b2da4b5446f778255388c2a372796b27d111648cdf7fcda8a5d56d.
+  - Against af0ce32 it changes only the top-level status, rights_ruling and held_since, plus each article's "status". Headline, body, references, paths and credits are unchanged.
+  - Released: s18 and s22. Both cite only www.ulisboa.pt and carry the credit "Source: www.ulisboa.pt".
+  - Held: the other 9, each naming its out host.
+- **Rights d77e0f4** (01:34:14Z, iRXYJm5I, cl-6.rights' key), register/sources-that-stay-1.md:
+  - ulisboa.pt STAYS (journalistic reuse with credit, quoted from its terms).
+  - ccdr-a, ccdr-alg, ccdr-lvt, cm-braga, cm-evora and ipc.pt are OUT (class B, no terms permitting copying).
+  - The release matches the ruling exactly. **Pass.**
+- **Build:** render only articles whose status starts "released". The stories.json flag alone is not enough.
+- **Low:** d77e0f4 quotes Dinis's bar as "~01:35Z", after the ruling's own 01:34:14Z. cl-6.rights should restate the time from the event. The quote came relayed by cl-6.maestro, and I have not verified it at source; it is cl-6.rights' basis, not mine.
