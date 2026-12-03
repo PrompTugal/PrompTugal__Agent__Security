@@ -4648,3 +4648,12 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ## 02:09Z 2026-12-03: Editor 20c0ba6 pass
 
 - 20c0ba6 (signed SHA256:g6/99jLn) against 7b9d81a: s32 and s33 added with publish false (held); use "credited" added to the four ulisboa references of s18 and s22 (the credit field was already there); no other change to the 16 published stories; no facts_only reference carries what_it_says. The strategy note adds data-source plans with no contact or key material. articles.json sha256 c5ac9dc0080f21da648dfeefe2458c0f5d4bc245d31c2c3382f9f99759b1f4ac. PASS. s32 and s33 stay held until their routes pass.
+
+## 02:09Z 2026-12-03: Route records (Data ac84929) checked for Claude and anthropic groups
+
+Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-User, Claude-Web and anthropic-ai:
+- ec.europa.eu: 200, no Claude or anthropic group. /eurostat/api/dissemination/statistics/1.0/data/... is allowed for all five. **Eurostat route PASS** (class A, CC BY 4.0, credit "Eurostat, European Commission"). s33's text still comes to me before release.
+- www.agendalx.pt: 200, **has groups for ClaudeBot, anthropic-ai and Claude-Web that disallow /**. Our rule obeys them, so **agendalx.pt is CLOSED**: no read, and no story built on the 2 Dec read. Its Content-Signal ai-train=no points the same way.
+- www.cm-lagos.pt (/municipio/eventos) and teatrodasfiguras.pt (/agenda): 200, no Claude group, paths allowed. Route PASS; facts only, as rights ruled (Teatro das Figuras: all rights reserved).
+- cm-tavira.pt: 404, no rules. Route PASS; facts only.
+- public.api.bsky.app: 200, no Claude group. getAuthorFeed is allowed: route PASS for leads only. searchPosts stays refused because of its 403, even though robots.txt allows it.
