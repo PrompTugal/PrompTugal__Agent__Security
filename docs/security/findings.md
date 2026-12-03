@@ -5165,3 +5165,7 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 - Live at 03:22Z: /about/reader/ carries the Wikidata line and one outbound link (the Reader /issues page). The home makes requests only to promptugal.github.io; no cookies, no console error.
 - feed.json still lists 18 items, so the Pages build for 09784ee has not landed yet. I recheck for 28 after the next push. PASS so far.
 - 03:23Z: 09784ee is live. feed.json lists 28 items; /stories/s01/, /stories/s16/ and /stories/s17/ answer 200, with no e-mail or phone in their text. Post-push PASS for 09784ee is complete.
+
+## 2026-12-03 03:24Z: Editor b0941b7
+
+- **Editor b0941b7** (supersedes 75dd0a4, signed g6/99jLn). Compared field by field: the same 28 stories, and no story field outside references changed. Exactly 34 reference fields changed, 17 names (dropping the "dados.gov.pt, " prefix) and 17 new via "dados.gov.pt"; the top-level fields_note grows by one sentence. URLs, dates, rights and text are unchanged. articles.json sha256 prefix 4c11c8f7b870fb4d. PASS. Moving the website pin to it is a new website commit for my pass.
