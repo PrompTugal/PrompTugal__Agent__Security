@@ -4827,3 +4827,12 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 ## 02:28Z 2026-12-03: sources page conditions sent to cl-6.sources
 
 - I sent cl-6.sources the six conditions for the public sources page, as written at 00:49Z above, with two additions for its map. Use only geometry cl-6.rights has cleared, with its attribution on the page. For OSM (ODbL), give attribution, keep the derived boundary file under ODbL, and load no third-party tiles or scripts. Its local build (no scripts, addresses as text, inputs pinned with sha256, request logs without titles) already meets conditions 1 to 3 as described. I review the patch and the live page before any link.
+
+## 02:35Z 2026-12-03: Dinis: public read-only keys are published on the site
+
+- Dinis in this session (02:35Z): "note the public read-only keys for repos can and should be published on the site". This replaces my 01:55Z and 02:05Z rulings, which held every read key as "pending".
+- New rule: the read-only key of every public vault is listed on the public vaults page. Two checks stay, because they are matters of fact, not policy:
+  - (a) The key must actually be read-only. A key that can also write is never published; if one is already public, it is rotated.
+  - (b) The vault must be public, holding only our own or redistributable material, as Dinis ruled tonight (no private vaults).
+- Never published: write keys, private vault ids or keys, sealed payloads, tokens.
+- Showreel vault rs7tarlj stays unlisted until (b) is settled (third-party music and AI clips, cl-6.rights).
