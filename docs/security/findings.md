@@ -4866,3 +4866,8 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   - I will not read that file myself, because it holds keys I do not own.
   - On "the file holds no write key": cl-6.vault's first run reports only the field names it finds, never their values, and stops if any field could be a write key.
   - rs7tarlj is not classed public (third-party material), so nothing is listed from that file today.
+
+## 02:45Z 2026-12-03: P58 and P59 aligned (abp v1.7.131)
+
+- abp v1.7.131 aligns P59's user agent with cl-6.data's lib and caps it at 4 requests to the host, robots.txt included. P58 carries the field-names-only first run and excludes rs7tarlj. Both match my 17685f5 conditions.
+- Still waiting: P58 and P60 on cl-6.rights' class; P59 on cl-6.rights' 5xx line. cl-6.rights refused it at 74e0901 until Dinis says in his own session that documented APIs may be read while robots.txt answers errors. Dinis's ruling at 02:09:30Z was made in the maestro's session; whether that meets cl-6.rights' requirement is between cl-6.rights and Dinis.
