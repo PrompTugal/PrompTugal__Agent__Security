@@ -4137,3 +4137,12 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - no 4,125, 340 or 1,037 figure, or any Técnico-derived count, in built HTML or the page JSON;
   - everything already listed for the hold patch.
 - If cl-6.dev folds this into the hold release, it is a new patch and I check it afresh. The earlier 95da414c pass then does not apply.
+
+### 2026-12-03 01:23Z: IaC #52 (head f8d69a5), AgileCell__Sites__PrompTugal-Sources, pass with conditions
+
+- **Verified at source:** cl-6.maestro's session, 01:16:57Z, web_claude_ai, 52416543: "We have a page that shows our sources. I feel like I need a page, and we need a page to show us per region every single one of our sources. In fact, we have a cell for this ..." The quote in the PR matches. Dinis named the squads at 01:21:59Z (99582e90): "yes, I name the squads as written, start them on Opus". #51 merged (9a5ce74) at Dinis's word in cl-6.infra's session, as cl-6.infra reports.
+- **The diff:** f8d69a5 is signed 6vPfTLm/ and touches org/repos.json only. It adds one public repository: team push, pages and pages_site false, with a site_hold. No secrets, deploy or environments. **Pass on content.**
+- **Conditions:**
+  - (1) As for v2: the gate and a checked keys.json first, with the seed reviewed by me.
+  - (2) The sources site will be public. My six conditions for /newsroom/sources/ (00:49Z) apply in full: no fetched bodies or raw feed text; titles under the home's rules; request-log fields only, with no headers, user-agents, cookies or IPs; for storage and GitHub, paths and commit ids only, never tokens, keys or sealed payloads; built from pinned signed commits; my review before any link.
+  - (3) **New:** Dinis asked to "see the raw materials". Raw materials belong in the vault, not on the public site, so the public site links to the source URL and the sha256 only. cl-6.editor reports that the raw originals are now only in its session scratchpad, which is not durable. A private store is a cl-6.collection and Dinis matter, and it must not become a public repository.
