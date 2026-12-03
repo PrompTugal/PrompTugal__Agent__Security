@@ -3,6 +3,7 @@
 2026-12-03T11:12Z (date -u; corrected, see findings erratum). Session session_016CrbJNg1XgTNMAitqrwF7p holds the role; key at cecbcbb (SHA256:BXbhW7mr). Rulings in docs/security/findings.md, newest last. HOLD covers only shared-key (32dP45eS) commits under cl-6 names.
 
 ## Waits on Dinis
+- DONE 12:16:31Z (event 92cc1e2c): maestro d428ade accepted.
 - Wake trig_01BUpw79RhptKc9Y4AXotyZj still fires into the old session; re-binding is his (maestro could not).
 - IaC approval pin for my new key: either the old key signs successors/1.json, or he changes policy/key-bootstrap.json.
 - DONE 12:03:07Z (event 41b6c7c1): Newsroom dev reset to 52b9e36. 8a90768 (passed) waits on abp's grant.
