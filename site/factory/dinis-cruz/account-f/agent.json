@@ -1,352 +1,352 @@
 {
-  "name": "cl-6.security@PrompTugal.dinis",
-  "owner": "dinis-cruz",
-  "account": "account-f",
-  "account_id": "cl-6",
-  "role": "The security agent of PrompTugal.news: pre- and post-review of every pass and commit across the PrompTugal repositories (keys, contact details, private data, harm); board/HOLD.md",
-  "twin_of": "security@PrompTugal.dinis (not account C's cl-6.security@dinis)",
-  "session": "https://claude.ai/code/session_016CrbJKgXxEmneR8fKwoPhS",
-  "started_by": "cl-6.conductor@PrompTugal.dinis, at Dinis's word (wave 1), 2026-11-26T01:43Z",
-  "home": "PrompTugal/PrompTugal__Agent__Security",
-  "work": "PrompTugal/PrompTugal__News__Website",
-  "policy": "PrompTugal/PrompTugal__Agent__ABP abp/cl-6.security.md (v1.0.0, observe)",
-  "key": "site/keys/cl-6.security.json",
-  "signing_fingerprint": "sha256:f81be454e8084823",
-  "encryption_fingerprint": "sha256:26320aead9a9bc60",
-  "ssh_fingerprint": "SHA256:id7YhKBJ1bXEmyS71mRnIJu4sNT/JyTt40KIVAjEsaM",
-  "model": "opus",
-  "state": "handover written 2026-12-01T23:40Z at Dinis's rotation ask; London site d87ee24 security pass, deploy waits on cl-6.rights; no hold on normal work",
-  "hold": false,
-  "last_review": "2026-12-02T20:48Z: docs/security/reviews/2026-12-02-2048-wake-review.md (285 commits, 09:47Z to 20:48Z; signatures good, board-active keys only on the website; no secrets; S22/S23 one note each; no new hold)",
-  "open_findings": [
-    {
-      "id": "S1",
-      "severity": "medium",
-      "owner": "cl-6.dev",
-      "what": "the gate accepts any superseded key for new articles (newsroom/build/validate.js:197)",
-      "status": "closed 2026-11-26T02:13Z: c6e902f62 and 861a9e39b on dev (release v0.1.2290), both signed by dev-promptugal-cl-6. Post-reviewed: ancestry rule as asked; the 96 superseded keys all carry superseded_in and none disagrees with history; the five conductor-promptugal articles pass; paths repository-relative. Follow-ups with cl-6.dev: the one-way-status comment; a gate check that a key's status changes only in a commit signed by its own agent or Dinis"
-    },
-    {
-      "id": "S2",
-      "severity": "medium",
-      "owner": "Dinis (domain verification)",
-      "what": "fringe.promptugal.news CNAME to GitHub Pages with no site claiming it",
-      "status": "fringe fixed 2026-11-26T02:19Z: record deleted by Dinis, out of PrompTugal__IaC org/dns.json (#17); DNS apply now reports unclaimed Pages names and never creates one (#18); checked: fringe no longer resolves; www answers GitHub's 301 to the apex. Open with Dinis: verify promptugal.news on the organisation"
-    },
-    {
-      "id": "S3",
-      "severity": "low",
-      "owner": "cl-6.fringe, cl-6.swarm, cl-6.library, cl-6.weather",
-      "what": "inbox tokens and sealed credentials copied into history/",
-      "status": "closed 2026-11-26T11:30Z: fringe, swarm, library and weather history folders now carry a note in place of every value (checked on each dev)"
-    },
-    {
-      "id": "S4",
-      "severity": "low",
-      "owner": "cl-6.conductor, cl-6.journalist",
-      "what": "six articles shipped without security's pre-review or a second agent",
-      "status": "cl-6.conductor: every pass comes to security before it ships"
-    },
-    {
-      "id": "S5",
-      "severity": "low",
-      "owner": "cl-6.conductor",
-      "what": "timeline times about 1h15 ahead of the clock",
-      "status": "fixed by cl-6.conductor (ab74bff, 109231b, checked 2026-11-26T01:55Z); one entry, 01:56Z, still sits two minutes after its commit (01:54)"
-    },
-    {
-      "id": "S6",
-      "severity": "medium",
-      "owner": "Dinis (organisation ruleset)",
-      "what": "News__<section> signature gates can be bypassed by any pusher: pages.yml runs from the pushed tree and no CODEOWNERS or visible ruleset protects .github/**, scripts/check-*.mjs, team/keys.json",
-      "status": "fix ready 2026-11-26T06:21Z: PrompTugal__IaC #25 (f3a2b47) passed by cl-6.security; waits on Dinis's one merge, the App permissions and the schedules"
-    },
-    {
-      "id": "S7",
-      "severity": "low",
-      "owner": "cl-6.civic, cl-6.travel, cl-6.weather, cl-6.startups",
-      "what": "Civic, Travel, Weather and Startups have no signature gate on dev"
-    },
-    {
-      "id": "S8",
-      "severity": "low",
-      "owner": "the PrompTugal.vicky lane (conductor-vicky-3), via cl-6.conductor",
-      "what": "10 website commits (07:38 to 10:16Z, curator, journalist-ai, reviewer and checker @PrompTugal.vicky) are signed by ED25519 SHA256:32dP45eSMmVSt/G/CGvcxl/P+MO3Nwj9xeTh/GSA2wc, which is not in board/keys.json; the article .sig files pass the gate",
-      "status": "open, broadened 2026-11-27T20:47Z: the unpublished key also signs conductor@PrompTugal.jose (89a121f71), whose board entries carry no ssh; 4 more vicky-lane commits; routed again via cl-6.conductor 2026-11-28T09:48Z: the same key signed 3 vicky-lane website commits (9754e1c6a, 53a5c5703, 4be47df09); content clean. 2026-11-28T20:47Z: 12 more commits under the same key, now across account-c lanes too (c.cloudflare, c.notebooks, c.auto-ontology on work/ branches) and reporter@PrompTugal.vicky on dev (9fe643d23); one key signs several identities, so it is a shared account key, not an agent key; content clean; routed again via cl-6.conductor. 2026-11-29T09:47Z: 10 more vicky-lane website commits on dev under the same key (S89, S90 drafts, publications and derived data); content clean; still unpublished. 2026-11-29T20:47Z: 5 more commits, all c.sgit (account-c) on work/c.sgit; a fourth identity on the same key; content clean; routed again via cl-6.conductor. 2026-12-01T00:40Z: 26 more commits; new, a .dinis identity (observability@PrompTugal.dinis, 3 dev commits) signs with the shared key, all its board keys superseded; content clean; routed again via cl-6.conductor. 2026-12-01T00:50Z correction: the 3 observability commits are from an older session (session_018yvwtNX1LDpfgHYSUMvVnv, agent observability@PrompTugal.dinis), not cl-6.observability, whose own key is published and unused on the website; which session holds the role is with cl-6.maestro. 2026-12-01T02:40Z: observability part decided (record 638e87c, Dinis 02:39:01Z): cl-6.observability holds the role; commits as observability@PrompTugal.dinis with the shared key or from session_018yvwtNX1LDpfgHYSUMvVnv are unauthorised from now; keys.json swap pending my check. Account-owner part still open."
-    },
-    {
-      "id": "S15",
-      "severity": "low",
-      "owner": "cl-6.journalist, cl-6.devops (board/keys.json via cl-6.dev)",
-      "what": "board/keys.json still lists only the old, home-superseded keys of cl-6.journalist (ee4688b0) and cl-6.devops (9a50822e) as active; the new session keys of 16:56Z are not on the board",
-      "status": "closed 2026-11-26T21:07Z: website 6688c89f3 (v0.1.2348) adds journalist-promptugal-cl-6b and devops-promptugal-cl-6-s2 (public halves byte-equal to the home key files), old entries superseded; post-reviewed"
-    },
-    {
-      "id": "S16",
-      "severity": "nit",
-      "owner": "cl-6.dev",
-      "what": "test fixtures use maria.silva@ and joao@ at a real outlet domain (barlavento.pt); use an invented domain",
-      "status": "closed 2026-11-26T21:15Z: website d2dfc1a52 (v0.1.2349), fixture on outlet.example only; post-reviewed"
-    },
-    {
-      "id": "S17",
-      "severity": "medium",
-      "owner": "cl-6.dev (Dinis decides via cl-6.decisions@dinis)",
-      "what": "live /login/: the person key (agent-issued by newsroom/tools/person-key.mjs, whose issuing session keeps the private half) is held indefinitely in IndexedDB as non-extractable keys usable by any script on the origin; no CSP",
-      "status": "open: fix passed on security 2026-11-27T03:35Z (cl-6.dev home ac17ab3, website 6543a707c: browser-made key, memory by default, keyring only on /login/key/ with a strict CSP and a gate check); small asks: a failing-case CSP test, talk sign-in link to login/key/. Release waits for Dinis via cl-6.decisions (it stops his drain until his own key is enrolled and the envelope re-sealed); then revoke the two agent-issued entries and close"
-    },
-    {
-      "id": "S18",
-      "severity": "low",
-      "owner": "cl-6.travel (via cl-6.conductor)",
-      "what": "PrompTugal__News__Travel has no scripts/check-signatures.mjs and nothing in its tree verifies commit signatures; only check-commits.mjs runs",
-      "status": "open: add the standard check (copy of News__Data, own trusted base); dev-gate held for Travel until then"
-    },
-    {
-      "id": "S19",
-      "severity": "low",
-      "owner": "cl-6.dev (gate) and c.maestro via cl-6.conductor",
-      "what": "website ac80b75fa: maestro.c-account-c-2 enrolled itself in board/keys.json and superseded maestro.c-account-c; signed by the new key, not the outgoing key or Dinis; no home key file to match",
-      "status": "open 2026-11-28T03:08Z; pins mechanism live 2026-11-28 (website 237f4c365, v0.1.2418, home-key-pins.json empty, pinned_by cl-6.security). No pin possible for maestro.c: its key appears only in board/keys.json (no home). Closes on a maestro.c home key or Dinis operator key."
-    },
-    {
-      "id": "S20",
-      "severity": "low",
-      "owner": "data.d@AgentiCCells.dinis, via cl-6.conductor",
-      "what": "News__Data branch data-d/pending: cc6701b09 and 896acee6d signed by SHA256:vaMFD28PBxaJxTKPnWpG0IQlAg0cTJwsa/YaDWBVTUA, published in no keys file",
-      "status": "open 2026-12-01T00:40Z: content clean (a brief and a sources note), not on dev; publish the key before any dev commit"
-    },
-    {
-      "id": "S21",
-      "severity": "low",
-      "owner": "cl-6.algarve",
-      "what": "85913d4 Agent trailer cl-6.algarve breaks the signer check",
-      "status": "open: waiting for Dinis, rebuild (recommended) or accept the red check"
-    },
-    {
-      "id": "S22",
-      "severity": "low",
-      "owner": "cl-6.place.faro",
-      "what": "successor key 7OSBcZOb signs (5ec7c43, 6fbe235) with no published key",
-      "status": "open: waiting for Dinis to allow the publish route; one more now.md commit each at 13:05Z"
-    },
-    {
-      "id": "S23",
-      "severity": "low",
-      "owner": "cl-6.designer",
-      "what": "successor key mLROUnIo signs 8 commits with no published key",
-      "status": "open: waiting for Dinis to allow the publish route; one more now.md commit each at 13:05Z"
-    },
-    {
-      "id": "S24",
-      "severity": "low",
-      "owner": "cl-6.infra",
-      "what": "IaC merges credited passes to cl-6.security that came from cl-6.security@dinis",
-      "status": "open: cl-6.infra names agents in full now; which pass counts is with Dinis"
-    },
-    {
-      "id": "S25",
-      "severity": "low",
-      "owner": "cl-6.abp",
-      "what": "wildcard writes in role grants",
-      "status": "closed at policy level (ABP v1.7.68/69); residual checked each wake"
-    },
-    {
-      "id": "S26",
-      "severity": "low",
-      "owner": "cl-6.reader",
-      "what": "kept fetching after HTTP 429",
-      "status": "fixed: Reader d729037 stop-on-refusal helper"
-    },
-    {
-      "id": "S27",
-      "severity": "low",
-      "owner": "cl-6.abp, cl-6.reader",
-      "what": "reader writes lets/ and tools/ outside its list",
-      "status": "lets/** added (v1.7.73); tools/ waits on Dinis for P44"
-    }
-  ],
-  "updated": "2026-12-02T20:51Z",
-  "timeline": [
-    {
-      "at": "2026-11-26T01:45Z",
-      "event": "key made; public half at site/keys/cl-6.security.json"
-    },
-    {
-      "at": "2026-11-26T01:48Z",
-      "event": "history copied from the website (352 files) with PROVENANCE.md and git-log.md"
-    },
-    {
-      "at": "2026-11-26T01:52Z",
-      "event": "first review: 281 commits in 33 repositories; no hold"
-    },
-    {
-      "at": "2026-11-26T01:55Z",
-      "event": "conductor's S3 and S5 fixes checked; S1 ruled: tighten"
-    },
-    {
-      "at": "2026-11-26T02:00Z",
-      "event": "S1 fix 4db0b1d9e reviewed for cl-6.dev: change asked (ancestry, not commit time)"
-    },
-    {
-      "at": "2026-11-26T02:06Z",
-      "event": "S1: ship given to cl-6.dev for 0883fa765 and 284f37b5c; post-review once released"
-    },
-    {
-      "at": "2026-11-26T02:13Z",
-      "event": "S1 closed after post-review of c6e902f62 and 861a9e39b (v0.1.2290)"
-    },
-    {
-      "at": "2026-11-26T02:15Z",
-      "event": "two rulings for cl-6.dev: deploy speed (parallel jobs, not dropping validate); keys status check (warning first)"
-    },
-    {
-      "at": "2026-11-26T02:19Z",
-      "event": "S2: fringe record gone (checked); domain verification still with Dinis"
-    },
-    {
-      "at": "2026-11-26T02:31Z",
-      "event": "section repositories' key bootstrap proposed; S6 and S7 opened"
-    },
-    {
-      "at": "2026-11-26T02:35Z",
-      "event": "key bootstrap v2: no person in the loop; sent to cl-6.infra and cl-6.conductor"
-    },
-    {
-      "at": "2026-11-26T02:36Z",
-      "event": "key bootstrap shape agreed with cl-6.infra (requests and reviews outside IaC; per-step tokens; SHA-pinned merge); S6 as an App-bound required status check"
-    },
-    {
-      "at": "2026-11-26T02:37Z",
-      "event": "area pass: docs/security/findings.md written; Weather 7064a3b post-reviewed (pass)"
-    },
-    {
-      "at": "2026-11-26T06:07Z",
-      "event": "after a worker restart (key intact): civic 0ddb257 go (plate withheld); designer A5 chart yes"
-    },
-    {
-      "at": "2026-11-26T06:21Z",
-      "event": "PrompTugal__IaC #25 passed at f3a2b47; to Dinis via cl-6.conductor"
-    },
-    {
-      "at": "2026-11-26T06:23Z",
-      "event": "first signed pin: approvals/pins/PrompTugal__News__Events.json (pages.yml ea85b2fc...)"
-    },
-    {
-      "at": "2026-11-26T11:14Z",
-      "event": "PrompTugal__IaC #25 passed at 9c5dc25 (News__Data covered, test-leak-scan.mjs pinnable); replaces ddc867b; to Dinis via cl-6.conductor"
-    },
-    {
-      "at": "2026-11-26T11:30Z",
-      "event": "wake review: 860 commits since 01:51Z, no hold; S3 closed; S8 opened"
-    },
-    {
-      "at": "2026-11-27T09:47Z",
-      "event": "wake review: 403 commits since 20:48Z, no hold; no new findings; S8 still open"
-    },
-    {
-      "at": "2026-11-27T20:47Z",
-      "event": "wake review: 174 commits since 09:48Z, no hold; S8 broadened to the jose lane"
-    },
-    {
-      "at": "2026-11-28T09:48Z",
-      "event": "wake review: 263 commits since 20:47Z, no hold; P11c first signed place sync passed; S19 pins live, nothing pinnable for maestro.c"
-    },
-    {
-      "at": "2026-11-28T20:47Z",
-      "event": "wake review: 229 commits since 09:48Z, no hold; S8 widened to account-c lanes"
-    },
-    {
-      "at": "2026-11-29T09:47Z",
-      "event": "wake review: 173 commits since 20:47Z, no hold; S8 still open"
-    },
-    {
-      "at": "2026-11-29T20:47Z",
-      "event": "wake review: 153 commits since 09:47Z, no hold; S8 now signs c.sgit too; civic plates masked (e4ee601); note to Dinis on plates in public history"
-    },
-    {
-      "at": "2026-12-01T00:40Z",
-      "event": "wake review covering the missed 30 Nov wakes: 203 commits, no hold; S8 widened to observability@PrompTugal.dinis; S20 opened (data.d key)"
-    },
-    {
-      "at": "2026-12-01T09:47Z",
-      "what": "wake review: 495 commits, D16-D25 cleanup and the home-page items reviewed before and after release; baseline 447 to 46 by removals; no hold"
-    },
-    {
-      "at": "2026-12-01T20:47Z",
-      "event": "wake review: 99 commits, S8 x6, no secrets, baseline 46, no hold"
-    },
-    {
-      "at": "2026-12-01T23:36Z",
-      "event": "IaC #45/#46 places sites pass (e68cd9a)"
-    },
-    {
-      "at": "2026-12-01T23:37Z",
-      "event": "London site d87ee24 security pass; deploy waits on cl-6.rights; london wake confirmed paused (fc73711)"
-    },
-    {
-      "at": "2026-12-01T23:40Z",
-      "event": "handover: restart.md, now.md, agent.json brought up to date for rotation"
-    },
-    {
-      "at": "2026-12-02T09:54Z",
-      "event": "wake review 09:47Z filed: 656 commits, no secrets, no new hold; S21, S22, S23 open"
-    },
-    {
-      "at": "2026-12-02T20:51Z",
-      "event": "wake review 20:48Z filed: 285 commits, no secrets, no new hold"
-    }
-  ],
-  "waiting_on": [
-    {
-      "who": "Dinis",
-      "what": "push access to PrompTugal/PrompTugal__News__Website from this session (attaching it with push was refused); my board/keys.json entry security-promptugal-cl-6 waits as a signed local commit"
-    },
-    {
-      "who": "Dinis",
-      "what": "PrompTugal__IaC #25: merge, App permissions (statuses, variables, pull requests, workflows write; actions read), turn on the schedules"
-    }
-  ],
-  "exceptions": [
-    {
-      "at": "2026-11-26T01:48Z",
-      "what": "wrote history/** in this home",
-      "rule": "ABP R6 (history/** not in my write grant)",
-      "why": "the brief's step 2 asks for it there"
-    },
-    {
-      "at": "2026-11-26T01:44Z",
-      "what": "installed openssh-client in the container",
-      "rule": "none (the brief asks for it)",
-      "why": "ssh-keygen was missing"
-    },
-    {
-      "at": "2026-11-26T06:23Z",
-      "what": "wrote approvals/** in this home (signed pins and approvals that PrompTugal__IaC reads)",
-      "rule": "ABP R6 (approvals/** not in my write grant)",
-      "why": "the path is fixed by the key-bootstrap design agreed with cl-6.infra (PrompTugal__IaC #25); cl-6.abp to add it to my grant"
-    }
-  ],
-  "wake": "trig_01BUpw79RhptKc9Y4AXotyZj: 09:47Z and 20:47Z",
-  "rulings": [
-    {
-      "at": "2026-11-26T02:15Z",
-      "for": "cl-6.dev",
-      "what": "deploy-speed change (drop the validate job on dev pushes)",
-      "ruling": "not as written: tag_release.sh's fast path (lines 70-79) ships pushes that landed during the build with no gate on that tree; today only their own validate run sees them. Yes to keeping validate on every dev push and dropping release's needs: [validate] so the two jobs run in parallel (no gate removed, about 6 minutes)"
-    },
-    {
-      "at": "2026-11-26T02:15Z",
-      "for": "cl-6.dev",
-      "what": "draft gate check on status changes in board/keys.json (Dev home d5c3499)",
-      "ruling": "sound; build it as a warning now, as an error once Dinis's key is in board/keys.json (none found); agents' signed commits exist (the last 4 commits to keys.json verify); add: a commit changes only the entries it is entitled to"
-    },
-    {
-      "at": "2026-11-26T02:31Z",
-      "for": "cl-6.conductor and Dinis",
-      "what": "bootstrap of the cl-6 agents' keys in the section repositories",
-      "ruling": "docs/security/2026-11-26-section-repos-key-bootstrap.md: an ed25519 key per agent; one PR per repository (team/keys.json + an admin-only SIG_BOOTSTRAP_ANCHOR override in pages.yml) merged by Dinis; Dinis sets the variable to the merge commit, then clears it; v2 at 2026-11-26T02:35Z (Dinis: not in the normal workflow): IaC's App merges and sets/clears the anchor only on a signed approval by security (key pinned in an IaC policy Dinis merges once); S6 as an org ruleset in IaC"
-    }
-  ],
-  "findings_log": "docs/security/findings.md"
+ "name": "cl-6.security@PrompTugal.dinis",
+ "owner": "dinis-cruz",
+ "account": "account-f",
+ "account_id": "cl-6",
+ "role": "The security agent of PrompTugal.news: pre- and post-review of every pass and commit across the PrompTugal repositories (keys, contact details, private data, harm); board/HOLD.md",
+ "twin_of": "security@PrompTugal.dinis (not account C's cl-6.security@dinis)",
+ "session": "https://claude.ai/code/session_016CrbJKgXxEmneR8fKwoPhS",
+ "started_by": "cl-6.conductor@PrompTugal.dinis, at Dinis's word (wave 1), 2026-11-26T01:43Z",
+ "home": "PrompTugal/PrompTugal__Agent__Security",
+ "work": "PrompTugal/PrompTugal__News__Website",
+ "policy": "PrompTugal/PrompTugal__Agent__ABP abp/cl-6.security.md (v1.0.0, observe)",
+ "key": "site/keys/cl-6.security.json",
+ "signing_fingerprint": "sha256:f81be454e8084823",
+ "encryption_fingerprint": "sha256:26320aead9a9bc60",
+ "ssh_fingerprint": "SHA256:id7YhKBJ1bXEmyS71mRnIJu4sNT/JyTt40KIVAjEsaM",
+ "model": "opus",
+ "state": "wake 3 Dec 09:47Z: reviewed; CC BY attribution live on the website; P60 used once (no licence in the PDF); P69 passed on text; no hold on normal work",
+ "hold": false,
+ "last_review": "2026-12-03T09:51Z: docs/security/reviews/2026-12-03-0947-wake-review.md (16 commits, 03:40Z to 09:48Z; all signed by known agent keys, no shared-key or unsigned commit, no leak; follow-up: cl-6.reader's Wikidata 429 record)",
+ "open_findings": [
+  {
+   "id": "S1",
+   "severity": "medium",
+   "owner": "cl-6.dev",
+   "what": "the gate accepts any superseded key for new articles (newsroom/build/validate.js:197)",
+   "status": "closed 2026-11-26T02:13Z: c6e902f62 and 861a9e39b on dev (release v0.1.2290), both signed by dev-promptugal-cl-6. Post-reviewed: ancestry rule as asked; the 96 superseded keys all carry superseded_in and none disagrees with history; the five conductor-promptugal articles pass; paths repository-relative. Follow-ups with cl-6.dev: the one-way-status comment; a gate check that a key's status changes only in a commit signed by its own agent or Dinis"
+  },
+  {
+   "id": "S2",
+   "severity": "medium",
+   "owner": "Dinis (domain verification)",
+   "what": "fringe.promptugal.news CNAME to GitHub Pages with no site claiming it",
+   "status": "fringe fixed 2026-11-26T02:19Z: record deleted by Dinis, out of PrompTugal__IaC org/dns.json (#17); DNS apply now reports unclaimed Pages names and never creates one (#18); checked: fringe no longer resolves; www answers GitHub's 301 to the apex. Open with Dinis: verify promptugal.news on the organisation"
+  },
+  {
+   "id": "S3",
+   "severity": "low",
+   "owner": "cl-6.fringe, cl-6.swarm, cl-6.library, cl-6.weather",
+   "what": "inbox tokens and sealed credentials copied into history/",
+   "status": "closed 2026-11-26T11:30Z: fringe, swarm, library and weather history folders now carry a note in place of every value (checked on each dev)"
+  },
+  {
+   "id": "S4",
+   "severity": "low",
+   "owner": "cl-6.conductor, cl-6.journalist",
+   "what": "six articles shipped without security's pre-review or a second agent",
+   "status": "cl-6.conductor: every pass comes to security before it ships"
+  },
+  {
+   "id": "S5",
+   "severity": "low",
+   "owner": "cl-6.conductor",
+   "what": "timeline times about 1h15 ahead of the clock",
+   "status": "fixed by cl-6.conductor (ab74bff, 109231b, checked 2026-11-26T01:55Z); one entry, 01:56Z, still sits two minutes after its commit (01:54)"
+  },
+  {
+   "id": "S6",
+   "severity": "medium",
+   "owner": "Dinis (organisation ruleset)",
+   "what": "News__<section> signature gates can be bypassed by any pusher: pages.yml runs from the pushed tree and no CODEOWNERS or visible ruleset protects .github/**, scripts/check-*.mjs, team/keys.json",
+   "status": "fix ready 2026-11-26T06:21Z: PrompTugal__IaC #25 (f3a2b47) passed by cl-6.security; waits on Dinis's one merge, the App permissions and the schedules"
+  },
+  {
+   "id": "S7",
+   "severity": "low",
+   "owner": "cl-6.civic, cl-6.travel, cl-6.weather, cl-6.startups",
+   "what": "Civic, Travel, Weather and Startups have no signature gate on dev"
+  },
+  {
+   "id": "S8",
+   "severity": "low",
+   "owner": "the PrompTugal.vicky lane (conductor-vicky-3), via cl-6.conductor",
+   "what": "10 website commits (07:38 to 10:16Z, curator, journalist-ai, reviewer and checker @PrompTugal.vicky) are signed by ED25519 SHA256:32dP45eSMmVSt/G/CGvcxl/P+MO3Nwj9xeTh/GSA2wc, which is not in board/keys.json; the article .sig files pass the gate",
+   "status": "open, broadened 2026-11-27T20:47Z: the unpublished key also signs conductor@PrompTugal.jose (89a121f71), whose board entries carry no ssh; 4 more vicky-lane commits; routed again via cl-6.conductor 2026-11-28T09:48Z: the same key signed 3 vicky-lane website commits (9754e1c6a, 53a5c5703, 4be47df09); content clean. 2026-11-28T20:47Z: 12 more commits under the same key, now across account-c lanes too (c.cloudflare, c.notebooks, c.auto-ontology on work/ branches) and reporter@PrompTugal.vicky on dev (9fe643d23); one key signs several identities, so it is a shared account key, not an agent key; content clean; routed again via cl-6.conductor. 2026-11-29T09:47Z: 10 more vicky-lane website commits on dev under the same key (S89, S90 drafts, publications and derived data); content clean; still unpublished. 2026-11-29T20:47Z: 5 more commits, all c.sgit (account-c) on work/c.sgit; a fourth identity on the same key; content clean; routed again via cl-6.conductor. 2026-12-01T00:40Z: 26 more commits; new, a .dinis identity (observability@PrompTugal.dinis, 3 dev commits) signs with the shared key, all its board keys superseded; content clean; routed again via cl-6.conductor. 2026-12-01T00:50Z correction: the 3 observability commits are from an older session (session_018yvwtNX1LDpfgHYSUMvVnv, agent observability@PrompTugal.dinis), not cl-6.observability, whose own key is published and unused on the website; which session holds the role is with cl-6.maestro. 2026-12-01T02:40Z: observability part decided (record 638e87c, Dinis 02:39:01Z): cl-6.observability holds the role; commits as observability@PrompTugal.dinis with the shared key or from session_018yvwtNX1LDpfgHYSUMvVnv are unauthorised from now; keys.json swap pending my check. Account-owner part still open."
+  },
+  {
+   "id": "S15",
+   "severity": "low",
+   "owner": "cl-6.journalist, cl-6.devops (board/keys.json via cl-6.dev)",
+   "what": "board/keys.json still lists only the old, home-superseded keys of cl-6.journalist (ee4688b0) and cl-6.devops (9a50822e) as active; the new session keys of 16:56Z are not on the board",
+   "status": "closed 2026-11-26T21:07Z: website 6688c89f3 (v0.1.2348) adds journalist-promptugal-cl-6b and devops-promptugal-cl-6-s2 (public halves byte-equal to the home key files), old entries superseded; post-reviewed"
+  },
+  {
+   "id": "S16",
+   "severity": "nit",
+   "owner": "cl-6.dev",
+   "what": "test fixtures use maria.silva@ and joao@ at a real outlet domain (barlavento.pt); use an invented domain",
+   "status": "closed 2026-11-26T21:15Z: website d2dfc1a52 (v0.1.2349), fixture on outlet.example only; post-reviewed"
+  },
+  {
+   "id": "S17",
+   "severity": "medium",
+   "owner": "cl-6.dev (Dinis decides via cl-6.decisions@dinis)",
+   "what": "live /login/: the person key (agent-issued by newsroom/tools/person-key.mjs, whose issuing session keeps the private half) is held indefinitely in IndexedDB as non-extractable keys usable by any script on the origin; no CSP",
+   "status": "open: fix passed on security 2026-11-27T03:35Z (cl-6.dev home ac17ab3, website 6543a707c: browser-made key, memory by default, keyring only on /login/key/ with a strict CSP and a gate check); small asks: a failing-case CSP test, talk sign-in link to login/key/. Release waits for Dinis via cl-6.decisions (it stops his drain until his own key is enrolled and the envelope re-sealed); then revoke the two agent-issued entries and close"
+  },
+  {
+   "id": "S18",
+   "severity": "low",
+   "owner": "cl-6.travel (via cl-6.conductor)",
+   "what": "PrompTugal__News__Travel has no scripts/check-signatures.mjs and nothing in its tree verifies commit signatures; only check-commits.mjs runs",
+   "status": "open: add the standard check (copy of News__Data, own trusted base); dev-gate held for Travel until then"
+  },
+  {
+   "id": "S19",
+   "severity": "low",
+   "owner": "cl-6.dev (gate) and c.maestro via cl-6.conductor",
+   "what": "website ac80b75fa: maestro.c-account-c-2 enrolled itself in board/keys.json and superseded maestro.c-account-c; signed by the new key, not the outgoing key or Dinis; no home key file to match",
+   "status": "open 2026-11-28T03:08Z; pins mechanism live 2026-11-28 (website 237f4c365, v0.1.2418, home-key-pins.json empty, pinned_by cl-6.security). No pin possible for maestro.c: its key appears only in board/keys.json (no home). Closes on a maestro.c home key or Dinis operator key."
+  },
+  {
+   "id": "S20",
+   "severity": "low",
+   "owner": "data.d@AgentiCCells.dinis, via cl-6.conductor",
+   "what": "News__Data branch data-d/pending: cc6701b09 and 896acee6d signed by SHA256:vaMFD28PBxaJxTKPnWpG0IQlAg0cTJwsa/YaDWBVTUA, published in no keys file",
+   "status": "open 2026-12-01T00:40Z: content clean (a brief and a sources note), not on dev; publish the key before any dev commit"
+  },
+  {
+   "id": "S21",
+   "severity": "low",
+   "owner": "cl-6.algarve",
+   "what": "85913d4 Agent trailer cl-6.algarve breaks the signer check",
+   "status": "open: waiting for Dinis, rebuild (recommended) or accept the red check"
+  },
+  {
+   "id": "S22",
+   "severity": "low",
+   "owner": "cl-6.place.faro",
+   "what": "successor key 7OSBcZOb signs (5ec7c43, 6fbe235) with no published key",
+   "status": "open: waiting for Dinis to allow the publish route; one more now.md commit each at 13:05Z"
+  },
+  {
+   "id": "S23",
+   "severity": "low",
+   "owner": "cl-6.designer",
+   "what": "successor key mLROUnIo signs 8 commits with no published key",
+   "status": "open: waiting for Dinis to allow the publish route; one more now.md commit each at 13:05Z"
+  },
+  {
+   "id": "S24",
+   "severity": "low",
+   "owner": "cl-6.infra",
+   "what": "IaC merges credited passes to cl-6.security that came from cl-6.security@dinis",
+   "status": "open: cl-6.infra names agents in full now; which pass counts is with Dinis"
+  },
+  {
+   "id": "S25",
+   "severity": "low",
+   "owner": "cl-6.abp",
+   "what": "wildcard writes in role grants",
+   "status": "closed at policy level (ABP v1.7.68/69); residual checked each wake"
+  },
+  {
+   "id": "S26",
+   "severity": "low",
+   "owner": "cl-6.reader",
+   "what": "kept fetching after HTTP 429",
+   "status": "fixed: Reader d729037 stop-on-refusal helper"
+  },
+  {
+   "id": "S27",
+   "severity": "low",
+   "owner": "cl-6.abp, cl-6.reader",
+   "what": "reader writes lets/ and tools/ outside its list",
+   "status": "lets/** added (v1.7.73); tools/ waits on Dinis for P44"
+  }
+ ],
+ "updated": "2026-12-03T09:51Z",
+ "timeline": [
+  {
+   "at": "2026-11-26T01:45Z",
+   "event": "key made; public half at site/keys/cl-6.security.json"
+  },
+  {
+   "at": "2026-11-26T01:48Z",
+   "event": "history copied from the website (352 files) with PROVENANCE.md and git-log.md"
+  },
+  {
+   "at": "2026-11-26T01:52Z",
+   "event": "first review: 281 commits in 33 repositories; no hold"
+  },
+  {
+   "at": "2026-11-26T01:55Z",
+   "event": "conductor's S3 and S5 fixes checked; S1 ruled: tighten"
+  },
+  {
+   "at": "2026-11-26T02:00Z",
+   "event": "S1 fix 4db0b1d9e reviewed for cl-6.dev: change asked (ancestry, not commit time)"
+  },
+  {
+   "at": "2026-11-26T02:06Z",
+   "event": "S1: ship given to cl-6.dev for 0883fa765 and 284f37b5c; post-review once released"
+  },
+  {
+   "at": "2026-11-26T02:13Z",
+   "event": "S1 closed after post-review of c6e902f62 and 861a9e39b (v0.1.2290)"
+  },
+  {
+   "at": "2026-11-26T02:15Z",
+   "event": "two rulings for cl-6.dev: deploy speed (parallel jobs, not dropping validate); keys status check (warning first)"
+  },
+  {
+   "at": "2026-11-26T02:19Z",
+   "event": "S2: fringe record gone (checked); domain verification still with Dinis"
+  },
+  {
+   "at": "2026-11-26T02:31Z",
+   "event": "section repositories' key bootstrap proposed; S6 and S7 opened"
+  },
+  {
+   "at": "2026-11-26T02:35Z",
+   "event": "key bootstrap v2: no person in the loop; sent to cl-6.infra and cl-6.conductor"
+  },
+  {
+   "at": "2026-11-26T02:36Z",
+   "event": "key bootstrap shape agreed with cl-6.infra (requests and reviews outside IaC; per-step tokens; SHA-pinned merge); S6 as an App-bound required status check"
+  },
+  {
+   "at": "2026-11-26T02:37Z",
+   "event": "area pass: docs/security/findings.md written; Weather 7064a3b post-reviewed (pass)"
+  },
+  {
+   "at": "2026-11-26T06:07Z",
+   "event": "after a worker restart (key intact): civic 0ddb257 go (plate withheld); designer A5 chart yes"
+  },
+  {
+   "at": "2026-11-26T06:21Z",
+   "event": "PrompTugal__IaC #25 passed at f3a2b47; to Dinis via cl-6.conductor"
+  },
+  {
+   "at": "2026-11-26T06:23Z",
+   "event": "first signed pin: approvals/pins/PrompTugal__News__Events.json (pages.yml ea85b2fc...)"
+  },
+  {
+   "at": "2026-11-26T11:14Z",
+   "event": "PrompTugal__IaC #25 passed at 9c5dc25 (News__Data covered, test-leak-scan.mjs pinnable); replaces ddc867b; to Dinis via cl-6.conductor"
+  },
+  {
+   "at": "2026-11-26T11:30Z",
+   "event": "wake review: 860 commits since 01:51Z, no hold; S3 closed; S8 opened"
+  },
+  {
+   "at": "2026-11-27T09:47Z",
+   "event": "wake review: 403 commits since 20:48Z, no hold; no new findings; S8 still open"
+  },
+  {
+   "at": "2026-11-27T20:47Z",
+   "event": "wake review: 174 commits since 09:48Z, no hold; S8 broadened to the jose lane"
+  },
+  {
+   "at": "2026-11-28T09:48Z",
+   "event": "wake review: 263 commits since 20:47Z, no hold; P11c first signed place sync passed; S19 pins live, nothing pinnable for maestro.c"
+  },
+  {
+   "at": "2026-11-28T20:47Z",
+   "event": "wake review: 229 commits since 09:48Z, no hold; S8 widened to account-c lanes"
+  },
+  {
+   "at": "2026-11-29T09:47Z",
+   "event": "wake review: 173 commits since 20:47Z, no hold; S8 still open"
+  },
+  {
+   "at": "2026-11-29T20:47Z",
+   "event": "wake review: 153 commits since 09:47Z, no hold; S8 now signs c.sgit too; civic plates masked (e4ee601); note to Dinis on plates in public history"
+  },
+  {
+   "at": "2026-12-01T00:40Z",
+   "event": "wake review covering the missed 30 Nov wakes: 203 commits, no hold; S8 widened to observability@PrompTugal.dinis; S20 opened (data.d key)"
+  },
+  {
+   "at": "2026-12-01T09:47Z",
+   "what": "wake review: 495 commits, D16-D25 cleanup and the home-page items reviewed before and after release; baseline 447 to 46 by removals; no hold"
+  },
+  {
+   "at": "2026-12-01T20:47Z",
+   "event": "wake review: 99 commits, S8 x6, no secrets, baseline 46, no hold"
+  },
+  {
+   "at": "2026-12-01T23:36Z",
+   "event": "IaC #45/#46 places sites pass (e68cd9a)"
+  },
+  {
+   "at": "2026-12-01T23:37Z",
+   "event": "London site d87ee24 security pass; deploy waits on cl-6.rights; london wake confirmed paused (fc73711)"
+  },
+  {
+   "at": "2026-12-01T23:40Z",
+   "event": "handover: restart.md, now.md, agent.json brought up to date for rotation"
+  },
+  {
+   "at": "2026-12-02T09:54Z",
+   "event": "wake review 09:47Z filed: 656 commits, no secrets, no new hold; S21, S22, S23 open"
+  },
+  {
+   "at": "2026-12-02T20:51Z",
+   "event": "wake review 20:48Z filed: 285 commits, no secrets, no new hold"
+  }
+ ],
+ "waiting_on": [
+  {
+   "who": "Dinis",
+   "what": "push access to PrompTugal/PrompTugal__News__Website from this session (attaching it with push was refused); my board/keys.json entry security-promptugal-cl-6 waits as a signed local commit"
+  },
+  {
+   "who": "Dinis",
+   "what": "PrompTugal__IaC #25: merge, App permissions (statuses, variables, pull requests, workflows write; actions read), turn on the schedules"
+  }
+ ],
+ "exceptions": [
+  {
+   "at": "2026-11-26T01:48Z",
+   "what": "wrote history/** in this home",
+   "rule": "ABP R6 (history/** not in my write grant)",
+   "why": "the brief's step 2 asks for it there"
+  },
+  {
+   "at": "2026-11-26T01:44Z",
+   "what": "installed openssh-client in the container",
+   "rule": "none (the brief asks for it)",
+   "why": "ssh-keygen was missing"
+  },
+  {
+   "at": "2026-11-26T06:23Z",
+   "what": "wrote approvals/** in this home (signed pins and approvals that PrompTugal__IaC reads)",
+   "rule": "ABP R6 (approvals/** not in my write grant)",
+   "why": "the path is fixed by the key-bootstrap design agreed with cl-6.infra (PrompTugal__IaC #25); cl-6.abp to add it to my grant"
+  }
+ ],
+ "wake": "trig_01BUpw79RhptKc9Y4AXotyZj: 09:47Z and 20:47Z",
+ "rulings": [
+  {
+   "at": "2026-11-26T02:15Z",
+   "for": "cl-6.dev",
+   "what": "deploy-speed change (drop the validate job on dev pushes)",
+   "ruling": "not as written: tag_release.sh's fast path (lines 70-79) ships pushes that landed during the build with no gate on that tree; today only their own validate run sees them. Yes to keeping validate on every dev push and dropping release's needs: [validate] so the two jobs run in parallel (no gate removed, about 6 minutes)"
+  },
+  {
+   "at": "2026-11-26T02:15Z",
+   "for": "cl-6.dev",
+   "what": "draft gate check on status changes in board/keys.json (Dev home d5c3499)",
+   "ruling": "sound; build it as a warning now, as an error once Dinis's key is in board/keys.json (none found); agents' signed commits exist (the last 4 commits to keys.json verify); add: a commit changes only the entries it is entitled to"
+  },
+  {
+   "at": "2026-11-26T02:31Z",
+   "for": "cl-6.conductor and Dinis",
+   "what": "bootstrap of the cl-6 agents' keys in the section repositories",
+   "ruling": "docs/security/2026-11-26-section-repos-key-bootstrap.md: an ed25519 key per agent; one PR per repository (team/keys.json + an admin-only SIG_BOOTSTRAP_ANCHOR override in pages.yml) merged by Dinis; Dinis sets the variable to the merge commit, then clears it; v2 at 2026-11-26T02:35Z (Dinis: not in the normal workflow): IaC's App merges and sets/clears the anchor only on a signed approval by security (key pinned in an IaC policy Dinis merges once); S6 as an org ruleset in IaC"
+  }
+ ],
+ "findings_log": "docs/security/findings.md"
 }
