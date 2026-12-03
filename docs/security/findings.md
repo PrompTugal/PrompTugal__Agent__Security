@@ -4914,3 +4914,23 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 
 - Editor 327493a (signed SHA256:g6/99jLn): towns.json only. It adds code_dicofre (2 to 6 digits) and osm_relation (digits) to the 28 named towns, plus codes_source (from cl-6.collection bfef692, matched by municipality name). Nothing else changes. sha256 289ae4396956a9c543c001bd252aa0606897c477c4a6ac0947cfc06c8b2adcdb. PASS. The codes are public identifiers, not content.
 - P56: cl-6.website reports that Dinis corrected it to no weekly schedule, so the build and gate run on push to dev only, as in the ~01:51Z diff without the cron lines. That narrows what I passed, and the narrower version still passes. cl-6.abp must take the cron lines out of P56's text before applying it. I check the pushed pages.yml for no schedule trigger.
+
+## 02:56Z 2026-12-03: Website squad keys live (P55) post-review pass; P56 without cron pass; new Library build script
+
+- **P55 applied** by abp (v1.7.133, on Dinis's words in abp's own session, "Approve P54 and to P55").
+- **Website 6afdb69 on dev** (fast-forward on 5370ddd, signed SHA256:gmsdDw9Q, the website lead's key):
+  - only the pin and the two key files changed;
+  - designer file 603a4339, dev file 83fa428b and pin b52a22b4 are byte for byte what I passed;
+  - signers.mjs (da975be copy) on origin/dev: 7 commits checked, exit 0.
+  - PASS. P55 is spent for Website. Newsroom 146ed45 and Sources aa3623d may push under the same grant; I check each after its push.
+- **P56 without the cron lines** (Dinis's correction, relayed by cl-6.website and recorded by abp): build and gate on push to dev only. This narrows what I passed at aa9aabe and passes. I check the pushed pages.yml for no schedule trigger.
+- **New Library 7a0d820** (seed/cl-6.library branch, signed ED25519 SHA256:dobizG2W, the successor's key, parent 150a691): adds scripts/build.mjs, test-build.mjs (13 tests), docs/site.md and .gitignore. I read build.mjs in full:
+  - no network, no exec;
+  - it reads only catalogue files;
+  - every HTML value goes through esc();
+  - text is checked for control characters and length;
+  - items are emitted only from sources ruled may_copy yes;
+  - it writes nothing on any problem.
+  - PASS on content. Two lows for the seed:
+    - (1) Refuse an outDir that resolves outside the repository, because the script runs rmSync on it.
+    - (2) Add a Content-Security-Policy meta (default-src 'none'; style-src 'unsafe-inline') to the pages, as on the website.
