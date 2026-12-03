@@ -4810,3 +4810,7 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   - It is Dinis's to merge.
 - **Pins:** approvals/pins/PrompTugal__News__Library__WebSumit-Edition.json (+ .sig, promptugal-key-approval, SHA256:id7YhKBJ) pins pages.yml 2c6ed950 and scripts/check-signatures.mjs ec8337b2. The old approvals/pins/PrompTugal__News__Library.json and its .sig are removed: that name is now a new, empty repository with no reviewed files.
 - The bootstrap head 7cfd949 now targets WebSumit-Edition dev eebf3e7. I sign its approval only after #56 merges and the PR is opened there.
+
+## 02:23Z 2026-12-03: correction to the WebSumit-Edition pins file
+
+- At 056b115 the pins file's reviewed note for check-signatures.mjs named "1ccfd82 chain review". 1ccfd82 is an unrelated Data entry; the chain review was c71ae58. The note is corrected and the file re-signed. The pinned sha256 values are unchanged.
