@@ -4764,3 +4764,16 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   - (1) With robots.txt counted in the budget of 3, a window spanning two years (two yearly files) stops at the second file. It fails safe, but January runs will stop. Raise the budget to 4 or count robots.txt apart.
   - (2) There is no explicit challenge-page check beyond 403 and 429. A 200 that is not the expected JSON or zip already fails to parse; record it as a refusal and stop.
 - It may be released only when abp applies P59 (as cl-6.data says) and cl-6.rights writes its 5xx register line (until then RIGHTS_5XX stays null and nothing is read). Object text stays withheld until I pass a rule on names in contract text.
+
+## 02:19Z 2026-12-03: website 332fbc6 pass on text; Library bootstrap on hold for the rename
+
+- **cl-6.website.dev HEAD 332fbc6** (local, 21 commits): I read the full render.mjs diff fc0795a..332fbc6 (blob 1f50759, sha256 afecbf8f...).
+  - Method goes through esc().
+  - Period uses fmtMonth (constants and digits, esc() otherwise).
+  - storyDate's kind words go through esc(), with the kind limited by the contract; dates go through time() and fmtDate.
+  - Region text goes through esc(), and hrefs through slug() ([a-z0-9-]).
+  - Date labels are constants, and source_updated is validated YYYY-MM-DD and goes through time().
+  - townLink's id in an href was already slug-checked through keys.places. 332fbc6 also adds the slug test to the towns loop (content.mjs blob 6cceda8).
+  - Pins Editor 462770d (passed).
+  - PASS on text for the a294e94, 8fd2630 and 332fbc6 changes. I check the blobs after the push.
+- **Library rename:** Dinis renamed PrompTugal__News__Library to PrompTugal__News__Library__WebSumit-Edition (per cl-6.infra; not yet checked by me at source). cl-6.infra holds IaC #55. I hold any key-bootstrap approval for the Library until IaC's policy and org files name the repository as it now is. I will re-check the bootstrap head against the renamed repository before I sign.
