@@ -5264,3 +5264,8 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   2. **#sources** should add "once" and that it keeps only the licence line, no copy of the PDF.
   3. Use the exact client tokens as they appear in the user agents, PrompTugalVault/0.1 and PrompTugalSources/0.1.
   4. P52, P58 and P60 are not applied. Describing them before their first request is right, but the code comment "only what is applied now" should say "applied or about to apply".
+
+## 2026-12-03 03:39Z: website 925c5ec and 383bcfe post-push; e195497 returned
+
+- **925c5ec and 383bcfe post-push**: origin/dev is at 383bcfe. The content.lock blob is 184c8c47, and render.mjs is sha256 504f6479, both as passed; only those two files changed. signers.mjs passes. /about/reader/ live says "through each wiki's API", so P67's page condition is met. PASS.
+- **e195497** (replaces 42e5e3b; adds #vault and #sources after the contact line, leaving the reader paragraphs byte-identical) carries the same two faults as 42e5e3b: #vault claims "later the SG/Send API" and omits P58's raw.githubusercontent.com file; the client tokens lack /0.1; and #sources omits "once" and "no copy kept". RETURNED for the same fixes (2823f7b).
