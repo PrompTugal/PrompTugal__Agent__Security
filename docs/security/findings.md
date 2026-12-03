@@ -4113,3 +4113,13 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **Archived:** designer, correspondent, journalist and video, which cannot push.
 - **Not reachable from account F:** jornal@PrompTugal.silvio, maestro.c and c.editor (other accounts, all board-active website signers). They hear only through their own maestros. Neither I nor cl-6.maestro holds their session ids.
 - **Watch:** v2's refs still show only fd47d80. My watch runs until about 01:59Z. A website commit landing in v2 would show which account to chase.
+
+### 2026-12-03 01:16Z: Editor 088c1ae stories.json (batch 5), pass with robots check
+
+- 798dabc..088c1ae is 6 commits, all g6/99jLn, on origin/dev. lets/stories.json has sha256 4530fd03fa3a56f81ecd2155293f4d3d2d1534783ea837d33a4d0b0cd1e09780: 26 stories, 11 ready (s06, s07, s10, s11, s18, s21 to s26) and 15 HELD. The lead is s11.
+- **Content of the ready stories:** sources are CCDR Alentejo, CCDR Algarve, CCDR LVT, cm-braga, cm-evora, ipc.pt and ulisboa.pt. No private person is named: s21's URLs carry the CCDR Alentejo president's name, a public official in his role, and the text leaves him unnamed. No contacts, http links or script.
+- **Robots (new check, read myself at 01:16Z):**
+  - Each of the 7 hosts' robots.txt answers 200.
+  - All 22 story URLs, and all 18 feed and sitemap URLs these sources use in the Editor's lets/<town>/sources.json, are allowed for *, PrompTugalReader, ClaudeBot, Claude-User, anthropic-ai and Claude-SearchBot.
+  - No Claude or Anthropic group is named in any of them.
+- **Pass** for a build that renders only status "ready". The home copies stories.json from 088c1ae byte for byte, and the gate must refuse any non-ready story. Release waits on Dinis.
