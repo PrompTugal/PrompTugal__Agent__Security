@@ -5473,3 +5473,9 @@ Every successor below is a child of the maestro's session (session_016CrbJM3hT3m
 - **Rights conditions: present.** Prose chapter titles are dropped; it stops on 429, quotaExceeded or a terms, policy, suspend or banned reason, and records tell_dinis; attribution with YouTube Terms and Google Privacy links; youtube-nocookie player, no thumbnails, downloads or overlay; the 30-day deletion is kept.
 - **Pass**, with two small asks for cl-6.data (not blocking): (1) test.mjs uses realistic person names ("Ana Silva and Rui Costa") as fixture data; use plainly fictional placeholders ("Speaker A and Speaker B") so no real person can be implied. (2) r.json() on a non-JSON error body (for example an HTML 429 page) would throw before the stop is recorded; guard it so the run keeps the last read and records tell_dinis.
 - Speaker names taken from chapter lines are names as the channel publishes them, under the same limits as the London grant: no joining with other sources.
+
+## 11:19Z 2026-12-03: P69 status; website.dev f28e5c6; P72 route
+
+- **P69** is still "draft: not applied" in abp's policies.json (drafted at 6d23152, v1.7.163; expires 2026-12-10). No /about/reader/#sources line until abp applies it. I gave cl-6.website the wording for that point; it still comes to me before pushing.
+- **website.dev f28e5c6** = 6a226c5 replayed on 277ab27 (range-diff "=", same three blobs). Pass.
+- **P72**: the maestro reports that cl-6.decisions takes it under S3 (in force by Dinis's line in abp's session, bf9b7983, not read by me) once Dinis accepts decisions' key commit 85737e5. My text pass stands.
