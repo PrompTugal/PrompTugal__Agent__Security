@@ -4726,3 +4726,9 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 ## 02:15Z 2026-12-03: Editor 124f725 pass
 
 - 124f725 (signed SHA256:g6/99jLn, parent 76b47fc): s32 only, with town "regional" and town_name and towns removed; regions unchanged. Nothing else changed. articles.json sha256 3f6cd28caefdced129b26f5c45e034071c90192dcedde073c7f3dd90db175066; towns.json unchanged (4e46b742). PASS. Current pass set: 124f725.
+
+## 02:15Z 2026-12-03: News__Data 6fbf5a1 (AgendaLX closed) post-review pass
+
+- 6fbf5a1 (signed SHA256:HdXC7yw9, cl-6.data): applying the passed patch (c9b43aee) to its parent gives the same blobs for sources/events-pt/collect.mjs and card.json. No other file outside data/ changed.
+- data/events-pt/latest.json has 108 events: 0 from AgendaLX, and 0 AgendaLX URLs among the 197 history entries. The 2026-12-03T02:13:38Z run in reads.json made no request to www.agendalx.pt. The older AgendaLX requests (2 Dec) stay in the read log as history.
+- PASS. Low: latest.json's provenance header still names AgendaLX's URL as "source", and the by-place source_note says "Read ... from www.agendalx.pt". Both are wrong now that it is closed and not read. Drop the AgendaLX URL from the provenance and source note in the next release.
