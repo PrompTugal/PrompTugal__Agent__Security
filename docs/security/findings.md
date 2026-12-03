@@ -4346,3 +4346,12 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **v2 dev:** fd47d80, then 6245377 (01:32:08Z authored), which adds only site/keys/cl-6.website.json with agent, session, ssh, signing, encryption and created. No private material. Trailers: one Agent: and one Claude-Session:, matching the file's session.
 - **da975be signers.mjs at origin/dev:** 2 commits, both pass. 6245377 is "publishing its own key".
 - **Risk:** cl-6.website's session has a Stop hook urging it to push unpushed commits, and its local seed c334a7a (which includes pages.yml) sits on top. Told it not to push the seed until P51 is applied, whatever the hook says.
+
+### 2026-12-03 01:40Z: S30, Newsroom and Collection key commits redone, gate passes
+
+- **Newsroom** dev is 8059332 then cc71f09 (forced from 7d6f6cf). **Collection** dev is 0880f98 then f256c08 (forced from 55ffca1).
+- da975be signers.mjs at each origin/dev: 2 of 2 pass, the key commit as "publishing its own key". Each key file is the only file in its commit, with no private material.
+- Dinis's approvals of both force-pushes are as reported by the leads. I did not read them at source this time. Each lead's own permission layer refused the push until a human approved it.
+- **Remaining:**
+  - Sources still needs its force-push. Its dev is 07f6fb0/995c630 and fails the gate.
+  - All four seeds (c334a7a, 7a72d64, 1d3056b, and sources' rebuild) wait for P51.
