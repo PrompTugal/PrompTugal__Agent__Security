@@ -5148,3 +5148,13 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 ## 2026-12-03 03:20Z: website 09784ee (pin Editor 75dd0a4)
 
 - **Website 09784ee** (local, parent 789a6bf): changes only content.lock.json, moving the stories pin to Editor 75dd0a4abd77... (on Editor origin/dev). I recomputed articles.json at that commit from git: sha256 66e09bfc0cec26d69bea1275cc739d0c7cc8ceb06477f26c9323a1296471b6aa, which equals the pin. It is the content I passed at 0cd01ad (the ten restored stories at a83e92b, plus the s17 reference fix). towns.json is unchanged. PASS pre-push, after 789a6bf. Post-push: blob 28f18edb, signers.mjs, and a live check that the 28 stories render.
+
+## 2026-12-03 03:21Z: website 6fa9e35 (story template, replayed) and 1525db9 (town and region pages), pre-push
+
+- **6fa9e35** replaces 4850774, which is dropped. cl-6.website.dev reports range-diff "1: 4850774 = 1: 6fa9e35", with build.mjs and style.css blobs unchanged and render.mjs fccdc708 = the 4850774 changes plus the passed reader text (b2b87cb, 789a6bf). PASS pre-push, on the same review as 4850774 (648b18b). After the push I confirm by diffing 09784ee..6fa9e35 against my record of the 4850774 diff.
+- **1525db9** (parent 6fa9e35), reviewed from the verbatim diff:
+  - locSvg: no script, no request. Hrefs take only places.json keys, which mapErrors slug-checks before any page is written. Coordinates and insets are finite-checked, colours #rrggbb, and every name and the aria label go through esc().
+  - town() and region(): links come from checked ids, slug() or week ids. The week id passes weekSpan's regex or the build fails. --c takes only checked colours. Counts are numbers. A region without a page stays plain text.
+  - No new outbound link and no new data source.
+  - PASS pre-push. After the push: blobs build 8877558a, render a9796d83, map d1dea35d, style unchanged, plus signers.mjs and a live check of a town page and a region page.
+- Push order as given: b2b87cb, 789a6bf, 09784ee, 6fa9e35, 1525db9.
