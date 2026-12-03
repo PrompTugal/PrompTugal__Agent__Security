@@ -5500,3 +5500,4 @@ Every successor below is a child of the maestro's session (session_016CrbJM3hT3m
 ## 11:45Z 2026-12-03: London cyber read-grant texts (NCSC, CERT-EU), e37ea8a
 
 - cl-6.london (signed nuOliDde), branch plan/blackhat-eu: requests for www.ncsc.gov.uk (OGL v3.0) and cert.europa.eu (CC BY 4.0), per rights 0b343dd. They follow Dinis's direction as cited (maestro event 9785f919, decisions 86f8f8d; not read by me). Both pass on text with three amendments: (1) no exploit code, PoC, payload or attack steps, and no live indicators (URLs, domains, IPs, hashes) kept or linked, only "indicators listed at source"; (2) HTML pages on the one host only, no off-host links followed and no attachments downloaded; (3) expiry 2026-12-10T23:59:59Z unless renewed.
+- 11:45Z: London 7b34352 (signed nuOliDde) adds the three amendments word for word to both requests. NCSC and CERT-EU texts passed.
