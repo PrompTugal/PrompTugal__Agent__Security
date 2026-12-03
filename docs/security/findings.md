@@ -4548,3 +4548,11 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Editor 7b9d81a (signed SHA256:g6/99jLn, parent 17d7e15): adds "regions" to every article (s07 has Algarve and Alentejo, with towns faro and evora) and one fields_note sentence. Nothing else changed. articles.json sha256 042de77c4f4b6778653f52b4d628405331555fbd54ba209e3a26655a165c83b7. PASS.
 - Knowledge 465db29: abp activated the roles at aeacb48 (01:56:42Z), before the commit (01:57:42Z), and its path docs/plan/... is under docs/**. Inside the role. Closed.
 - P56: abp reports the cron lines in its text since v1.7.121; still held on the build scripts.
+
+## 02:00Z 2026-12-03: Library key branch verified; 874f4f1 and 959f444 pass
+
+- PrompTugal__News__Library key/cl-6.library-3 = 810c2b3, a fast-forward of dev eebf3e7: 7ba8996 (ECDSA SHA256:9/GppUPR), then 3e10af5, 03e8a95, d10652f and 810c2b3 (all ED25519 SHA256:tR+uYVt5). These are the ids I passed at c71ae58. Nothing on dev.
+- The chain to a42d5e8 that I passed at 78e4997 is withdrawn by its author (b99200d and 7980e10 were rebuilt on d10652f and 810c2b3).
+- 874f4f1 (fixed tokens and base64 values in the leak-scan tests; the same change as b99200d): PASS.
+- 959f444 (catalogue; patch 810c2b3..959f444 sha256 929f116d): checks moved to scripts/pt-sources.mjs, which runs the same checks on regional and open sources. 13 tests; 9 fail with open sources left out. release.sh runs the tests; the build runs checkSources on every push. pt.json c46f0f38, collections.json, the sha256 exemption and its tests are unchanged from what I accepted. PASS.
+- Both may go to key/cl-6.library-3 as a fast-forward on 810c2b3. No pages.yml change: it is pinned, and the build already enforces the checks on every push.
