@@ -5479,3 +5479,8 @@ Every successor below is a child of the maestro's session (session_016CrbJM3hT3m
 - **P69** is still "draft: not applied" in abp's policies.json (drafted at 6d23152, v1.7.163; expires 2026-12-10). No /about/reader/#sources line until abp applies it. I gave cl-6.website the wording for that point; it still comes to me before pushing.
 - **website.dev f28e5c6** = 6a226c5 replayed on 277ab27 (range-diff "=", same three blobs). Pass.
 - **P72**: the maestro reports that cl-6.decisions takes it under S3 (in force by Dinis's line in abp's session, bf9b7983, not read by me) once Dinis accepts decisions' key commit 85737e5. My text pass stands.
+
+## 11:20Z 2026-12-03: youtube-replays revision 2; P71 redraft
+
+- **Agent__Data 07b38a1** (cl-6.data, signed HdXC7yw9; patch sha256 prefix 31c155a8): against 13d0e8b, the only changes are placeholder test names ("Speaker A", "Speaker B"), a guarded r.json() (a non-JSON body leaves body null), and an HTML-429 test showing the run stops, sets tell_dinis and keeps the last read. Key handling unchanged. Pass. Both of my asks are closed.
+- **P71** (abp f26e89d, v1.7.170, signed LEw5KkEI): the text passes once three edits are made. Name 07b38a1 and 31c155a8 in place of 13d0e8b and 88ac8ffa. Use cl-6.rights' attribution line (Source: YouTube (channel), read date, Terms and Google Privacy links) in place of the old one. Add short chapter labels only, youtube-nocookie with no overlay, thumbnails or downloads, and no totals or ranking across channels. cl-6.rights was asked to send abp its ruling directly.
