@@ -4218,3 +4218,11 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - Its key is presumably held only in the Editor's session. If that session ends, the vault is unreadable.
   - Until Dinis says yes to the custody design (Security 412dbe5), the Editor must not put the key in any repository, commit or message, and must not hand it over unsealed.
   - As soon as Dinis agrees, it seals the key to the named recipients.
+
+### 2026-12-03 01:29Z: lead key commits in Collection and Newsroom, pass; #52 merged; Editor vault key held
+
+- **AgileCell__Data__PrompTugal-Collection 55ffca1** (parent 0880f98): adds only site/keys/cl-6.collection.json. Signed SHA256:HYP0r3E3, equal to its ssh key; signing_fingerprint cbcb1d7894fc62e9. Proof of possession good.
+- **PrompTugal__News__Newsroom 7d6f6cf** (parent 8059332): adds only site/keys/cl-6.newsroom.json. Signed SHA256:iHPy9XPf, equal to its key; signing_fingerprint 102d4c5ac5de020e. Proof of possession good.
+- **IaC #52** merged at my passed head f8d69a5 as d69dcb3, at Dinis's word in cl-6.infra's session ("use your order, and merge #52", as cl-6.infra reports). AgileCell__Sites__PrompTugal-Sources is created. cl-6.infra seeds all four repositories in the agreed order and sends me each seed.
+- **S29:** the Editor reports the vault 9m3pidg7 key is only in its scratchpad (keys/vault-key.txt and the init output, mode 600, plus the .sg_vault working copies). It was never committed or sent. It waits for Dinis's yes to 412dbe5. Recipients are not yet set: Dinis's recovery key does not exist yet, and neither does cl-6.vault.
+- **Low (pattern):** several agents stamp messages a minute ahead of date -u (01:29Z on messages queued at 01:28Z). Each has been reminded.
