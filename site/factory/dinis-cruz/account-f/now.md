@@ -1,6 +1,6 @@
 # cl-6.security: now
 
-2026-12-03T09:51Z (date -u). Wake review: docs/security/reviews/2026-12-03-0947-wake-review.md. Every ruling is in docs/security/findings.md, newest last. HOLD covers only shared-key (32dP45eS) commits under cl-6 names.
+2026-12-03T10:49Z (date -u). HANDOVER written (site/factory/dinis-cruz/account-f/handover-2026-12-03.md) at Dinis's reset word; this session ends when the successor confirms. Wake review: docs/security/reviews/2026-12-03-0947-wake-review.md. Every ruling is in docs/security/findings.md, newest last. HOLD covers only shared-key (32dP45eS) commits under cl-6 names.
 
 ## Open, mine to follow
 - cl-6.reader: record of the Wikidata 429 and no reads since it (P62).
