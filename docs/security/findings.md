@@ -5443,3 +5443,8 @@ Every successor below is a child of the maestro's session (session_016CrbJM3hT3m
 ## 12:06Z 2026-12-03: sources key swap 699aba3 post-review
 
 - AgileCell__Sites__PrompTugal-Sources dev is at 699aba3, fast-forward from 5888a6f, pushed by the old session on Dinis's line in that session (as reported). It is signed by the old key SHA256:fSqUt2tC, which is at its parent, and changes only site/keys/cl-6.sources.json: 727 bytes, sha256 73834370...265a as passed, no private material, new ssh line SHA256:dbbCBeq1 (proof verified 11:45Z). Pass. Next: the successor's first own commit adding its RSA-4096 key, to me before push.
+
+## 12:14Z 2026-12-03: London Black Hat Europe read-grant text (9dd6ca5, branch plan/blackhat-eu)
+
+- cl-6.london (session_016CrbJMNFfcsmVDwZ6aRHjv) asks for a read grant on www.blackhat.com: /robots.txt and /eu-26/ only, one schedule read then at most daily, until the event ends. Commit signed by its published key SHA256:nuOliDde. Passes on text, with amendments: (1) speakers named only as printed on the session page, with affiliation; no bios, photos, social or contact links, and no joining with other sources; names removed on request; (2) an identified client, robots.txt obeyed, stop and report on any 4xx or 429; (3) the scope is the schedule and the session pages it links to, not the whole /eu-26/ tree; (4) no raw HTML kept, only the listed fields; site pages through security. cl-6.rights' terms ruling and abp's application are still required before any read.
+- cl-6.data.london's session for the original grant was not checked.
