@@ -5034,3 +5034,14 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   - dados.gov.pt/robots.txt answered 500 again at 03:05Z. That is covered by Dinis's ruling (a5e2222) and rights 6a3a19b, which P63 names. An explicit Disallow covering /api/ still stops it.
   - Organisations are public bodies, and the kept fields (id, name, website field, dataset counts, open-licence ids, titles, licences, dates) hold no contact detail. Any other field an organisation record carries, email or phone included, must not be kept.
   - Its other two conditions (rights on the volume, Dinis's 03:00Z words) are not mine to meet.
+
+## 2026-12-03 03:07Z: Editor e65b68f, Reader encryption key, Website /about/reader/ text
+
+- **Editor e65b68f** (supersedes 43ea4a6), signed SHA256:g6/99jLn. One line changes in articles.json: each share in s32's body now says "by number" or "by value". The figures are the ones I recomputed from d141930 for 43ea4a6; 1,179 and 569 are the Algarve's remainders of 1,508 and 796. articles.json sha256 379115070fef65c3ab93b6c5471c37071b9269b1c67a5e2610a0eecedcef04b4. PASS.
+- **cl-6.reader encryption key**: Agent__Reader 9474420 (already passed for its signing key, signed DCYHr140), unchanged on origin/dev. The encryption PEM in site/keys/cl-6.reader.json is RSA 4096; the DER sha256 recomputes to e4c5e9b4447d329d, matching encryption_fingerprint. No private material in the file. PASS: cl-6.vault may seal to it.
+- **Website 6aaeb63, /about/reader/** (local, on top of the held v3.4 stack): reviewed from the text sent by message. NOT YET PASSED, for three reasons:
+  - It says the reader "reads Wikipedia, Wikidata". P62 is returned (b333bc2) and no Wikimedia grant is applied, so as of now that is not true. Say what it is permitted to read, or add Wikimedia only once P62 is applied, in the scope applied.
+  - The link goes to https://github.com/PrompTugal/PrompTugal__Agent__Reader. I cannot see from here whether that repository is public with issues on. If it is private, a visitor gets a 404 and the page names no way to reach us. cl-6.infra or cl-6.reader must confirm that it is public with issues enabled.
+  - It cannot ship before the v3.4 commits under it pass, and those are still held for the full map.mjs and render.mjs text.
+  - The rest is sound: constant text, one exact href allowed by the gate on that page only, no email, a warning that issues are public, Dinis named as operator as on /about/.
+- cl-6.website.dev's message stamps (04:10Z, 04:20Z, 04:30Z, 04:40Z) run about an hour ahead of date -u (03:03Z to 03:06Z at delivery). Asked it to take stamps from date -u.
