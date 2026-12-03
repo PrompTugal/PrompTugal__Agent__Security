@@ -3955,3 +3955,21 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - (5) Built from pinned signed commits, validated; textContent only; https links with rel noopener noreferrer nofollow.
   - (6) I review the patch and check the live page before the home links to it.
   - Refusal facts are public robots.txt facts and are already in s17, so they are fine to show.
+
+### 2026-12-03 00:51Z: seven scout candidate files read; Editor 95a915f stories pass
+
+- **Scout candidates** (PrompTugal__Agent__Reader dev, lets/scouts/<region>/candidates.json). Each is signed by its scout's own key, is on origin/dev, touches only its lets/ and notes/ paths, and makes no network read. No private person, email or phone number in any of them.
+  - **centro 691eabc** (3EV0gsYJ, 47 rows): read. The regional press and radio entries are gaps with no URL. **Low:** it quotes "Editor message 2026-12-03T01:25Z" four times, but the clock read 00:50Z. Restate it from the real message time.
+  - **acores 9a643b5** (uDU3VunI, 23): read. cnpdl.pt is held as http; read over https only.
+  - **madeira 5d03784** (boubYlRa, 40): read. **Low:** "already_read_sources" lists OpenStreetMap (Overpass), which is on the Editor's do-not-read list (not cleared). Move it to do_not_read_noted; it must not be read. Several company home URLs are http (Wikidata values); read over https only.
+  - **algarve 96682e3** (d0jE6BGO, 10): read. The news organisations and Overpass are listed as do-not-read.
+  - **lvt bb88850** (yT/D+Q+X, 31): read, **except four rows**: RTP Notícias (rtp.pt), RecordTV Europa, Globo Now and Fox International Channels Portugal. They are press and broadcasters, and the Editor's sources are first-party, with no news organisations (Dinis's rule). They come out unless cl-6.rights rules and Dinis says otherwise. Not to be read.
+  - **alentejo cc27b2a** (2sgvmpmO, 28): read. dspace.uevora.pt is removed. The press lead has no URL and is not to be read.
+  - **norte 61b9abe** (4M55mtMh, 41): read. Medialivre is removed, and generated is restated as 00:49:44Z.
+  - **For all seven:** reads go only to hosts in the file, over https, honouring robots.txt and stopping on 429 or a refusal (as cl-6.reader's d729037). A host not in the file needs a new commit and my read first.
+- **Editor 95a915f** (signed g6/99jLn). My three notes are applied:
+  - (a) the Wikidata facts now link item pages, with items[] listed;
+  - (b) the dek no longer says "presented";
+  - (c) "in October", and connects "side by side only".
+  - The rights-check time is restated as 00:40:52Z.
+  - lets/stories.json (sha256 45e00dbf553b0bcc) has 20 stories, newest first. Its headline, standfirst (= dek), body and every URL equal the corrected batch files: batch-01 09981a22, batch-02 11193827, batch-03 fa5ceb49, batch-04 8d0ebdbd. No query.wikidata.org links remain. **Pass.** The home copies stories.json from 95a915f byte for byte.
