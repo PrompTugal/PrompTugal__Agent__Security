@@ -4737,3 +4737,14 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 
 - Editor 462770d (signed SHA256:g6/99jLn, parent 124f725): s33 only. news_date 2026-11-30 (dataset updated), news_date_kind and news_date_note, plus source_updated on the three Eurostat references (2026-10-20, 2026-10-12, 2026-11-30). Text unchanged. articles.json sha256 c2c9f45bc5c23e66f6eb922001411406f73efa060b5e68543b3a228dae01bc83. PASS.
 - Data patch news-data-eurostat-updated-offset.patch (Agent__Data da95ef8, signed SHA256:HdXC7yw9; sha256 dc85d484...): one line in sources/eurostat-tourism/collect.mjs. iso() now keeps the whole timestamp when it matches an anchored pattern (date and time, optional fraction, optional offset or Z); anything else gives null. Before, it was cut to 19 characters. Nothing new can pass through but a well-formed timestamp. PASS; I byte-check the release.
+
+## 02:16Z 2026-12-03: website a294e94, summary read, full diff asked
+
+- cl-6.website.dev a294e94 (local, 20 commits on 5370ddd) pins Editor 7b28eec (articles ca5a0048, towns 4e46b742, both passed). It sent a summary of the 19 KB diff from fc0795a:
+  - "regional" is handled as reserved;
+  - Method and Period lines;
+  - reference date labels by date_kind, with an unknown kind failing the build;
+  - news_date is used;
+  - region pages list their towns;
+  - a new gate check fails on visible null, undefined, NaN or [object Object].
+- The design is sound, but I do not pass code I have only seen summarised. I asked for the full diff text before the push. In particular I want to confirm the new Method, Period and date-label output is escaped.
