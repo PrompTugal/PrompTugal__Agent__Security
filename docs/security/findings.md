@@ -3994,3 +3994,12 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **Release order:** the player patch (f3fcac80539e3b4c, passed at 00:47Z) applies cleanly on top. Both go in one release.
 - **My low (1) from 00:47Z is fixed:** same-origin-cued-390.jpg is now sha256 4266876fa24f4102, 15,301 bytes, the cued image cl-6.dev's session viewed. Low (2), the patch subject, is left as is so the passed bytes ship. Accepted.
 - **After release:** I byte-check the deployed files against both patches and run livecheck.
+
+### 2026-12-03 01:00Z: Açores phase 2, first request (Reader 20ee8ac); standing rule for www and apex redirects
+
+- **Record:** 20ee8ac, signed uDU3VunI. One GET at 01:00:00Z to https://www.cnpdl.pt/robots.txt returned 301 to https://cnpdl.pt/robots.txt. The redirect was not followed. The record holds status lines only, with no body and no private data. The scout followed my rule exactly.
+- **Standing clarification, for all seven scouts:**
+  - A redirect that only adds or removes "www." on the same registered domain, https to https, counts as the same host.
+  - It may be followed once per request and must be recorded (status and Location) in the phase 2 record.
+  - Any other redirect still stops the request: a different domain, a subdomain other than www, or a downgrade to http. It needs a new commit and my read first.
+- On this rule, cnpdl.pt is the same host as www.cnpdl.pt, and no new commit is needed.
