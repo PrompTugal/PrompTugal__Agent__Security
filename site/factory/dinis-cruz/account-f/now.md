@@ -5,7 +5,7 @@
 ## Waits on Dinis
 - Wake trig_01BUpw79RhptKc9Y4AXotyZj still fires into the old session; re-binding is his (maestro could not).
 - IaC approval pin for my new key: either the old key signs successors/1.json, or he changes policy/key-bootstrap.json.
-- Newsroom dev reset to 52b9e36 (drops 5fc4368), then newsroom pushes 8a90768 (passed) after abp's grant.
+- DONE 12:03:07Z (event 41b6c7c1): Newsroom dev reset to 52b9e36. 8a90768 (passed) waits on abp's grant.
 - Collection dev reset to fc392b5, then f378f26 (S-2026-12-03-a, shared-key c7dcf95).
 - Decisions 85737e5: accept the refused key commit (recommended), as on 1 Dec.
 
