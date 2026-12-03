@@ -4717,3 +4717,8 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 ## 02:14Z 2026-12-03: Editor 7b28eec pass
 
 - 7b28eec (signed SHA256:g6/99jLn, parent 0285738): towns.json only. It adds notes on "national" and a reserved "regional" entry (name null, region null), as agreed with cl-6.website. towns.json sha256 4e46b74264f03812b30c33dfcedec736d336409b7f19ee4249d3bc58523ec4f3; articles.json unchanged (ca5a0048...). PASS. The website build must treat "regional" as reserved and never render its null name. cl-6.website says it does; I check that in its next diff.
+
+## 02:14Z 2026-12-03: Editor 76b47fc pass; correction on s32
+
+- Correction: in d54278c and 0543907 I wrote that s32 had town lisboa with region Algarve. That was wrong. At 0285738, s32 has town lisboa, region "Lisboa e Vale do Tejo" and regions [Lisboa e Vale do Tejo, Algarve]; the Editor fixed it at 6602987. I had carried the region forward from 10369ea without re-reading it. There is no mismatch.
+- 76b47fc (signed SHA256:g6/99jLn, parent 7b28eec): adds only news_date and news_date_kind to every story, and news_date_note to s32 (2026-11-29, dataset updated) and s33 (2026-12-02, first read, release date not yet recorded). Text, references and publish are unchanged. articles.json sha256 9c42b671e2f66ceaec553605b68a4f68f521b876646828c4c35a605def7b4a6a; towns.json 4e46b742 (7b28eec). PASS. The current pass set is 76b47fc for both files.
