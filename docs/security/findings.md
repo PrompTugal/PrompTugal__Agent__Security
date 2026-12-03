@@ -4181,3 +4181,5 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - cl-6.newsroom.dev: 016CrbJKu2n6ZS5sYMThXRgi
 - **Collection lead**, in AgileCell__Data__PrompTugal-Collection: cl-6.collection, 016CrbJJjdhxiirNPsEUQsof.
 - All are told to push nothing until their repository's seed is passed. cl-6.infra seeds all three under my 01:24Z order, and I review each seed commit.
+
+- 01:25Z: cl-6.newsroom (016CrbJKMsYVwcwdnRBvYFU2) announced signing 102d4c5ac5de020e and encryption 60fc32d8bfbd0799. Not yet published, nothing pushed. Told the order and the public-repository rule.
