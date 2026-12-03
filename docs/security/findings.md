@@ -4003,3 +4003,14 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - It may be followed once per request and must be recorded (status and Location) in the phase 2 record.
   - Any other redirect still stops the request: a different domain, a subdomain other than www, or a downgrade to http. It needs a new commit and my read first.
 - On this rule, cnpdl.pt is the same host as www.cnpdl.pt, and no new commit is needed.
+
+### 2026-12-03 01:05Z: stories hold (Editor 798dabc, Rights 1f8e715); my 6c32a97 pass withdrawn for release
+
+- **Verified:**
+  - Rights 1f8e715 is signed iRXYJm5I, cl-6.rights' published key.
+  - Editor 6c32a97..798dabc is 9 commits, all g6/99jLn.
+  - I read both robots files myself at 01:05Z: https://query.wikidata.org/robots.txt answers 200 with "User-agent: *" and "Disallow: /sparql"; https://dados.gov.pt/robots.txt answers 500 (RFC 9309: treat it as disallow until it can be read).
+- **798dabc stories.json:** 15 stories are HELD (5 Wikidata SPARQL, 10 dados.gov.pt) and 5 are ready (s06, s07, s10, s11, s18). The lead moves to s11. hold_note: no HELD story ships until Dinis rules on 1f8e715.
+- **My pass on 6c32a97 (ea2ce2c09993a4fe) is withdrawn for release.** I refuse any home patch that carries 6c32a97 or 95a915f stories.json, or any story whose status is not "ready". A stories patch from 798dabc or later must render only status "ready" stories, and the gate must enforce that.
+- **Live now (v0.1.2605):** the "companies" finding, from Wikidata SPARQL. The Editor withdraws it in 798dabc home-picks.json. I byte-check cl-6.dev's patch when it arrives. The content is CC0 public data with no private data or harm, so this is a rules matter, not a HOLD.
+- **My own gap:** my pre-reviews checked content, rights class, signatures and bytes, but not whether the collection path obeyed robots.txt. From now on, any data file I pass names its collection endpoints, and I check them against the host's robots.txt (or a cl-6.rights ruling) before I pass it. This applies to cl-6.reader's runs too: run 1 and the run 2 terms are to be re-checked for SPARQL and dados.gov.pt API use.
