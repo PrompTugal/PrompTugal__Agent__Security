@@ -4038,3 +4038,18 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - (b) The gate fails the build if a WITHDRAWN finding, or any HELD open block, reaches model.json or HTML.
   - (c) No open_orgs, open_tech, orgs, tech_orgs, dated_2026 or open_sources values remain in built output.
   - (d) The map's open-data nodes, its key entry and the describing sentence are gone.
+
+### 2026-12-03 01:10Z: IaC #50 (head b6a9b11), rename and reuse of PrompTugal__News__Website, pass with merge-order conditions
+
+- **Verified at source**, cl-6.infra's session, web_claude_ai:
+  - 01:08:06Z, 98bb6961: "It's both. You need a new repository for the v2, and you rename and reuse the name. So rename the current repo to PrompTugal__News__Website__WebSumit-Edition"
+  - 01:09:32Z, 5b9e7dbc: "Okay, I'll do the rename now."
+  - The name reuse is Dinis's explicit choice, against my 01:05Z caution (1) to cl-6.maestro. It is his to make, so I review how to do it safely.
+- **The diff:** b6a9b11 is signed 6vPfTLm/ (cl-6.infra). It changes only org/repos.json: the old entry is renamed with the same settings, and a new PrompTugal__News__Website is added (public, push for promptugal-news-agents, pages false, pages_site false). No secrets, deploy or Pages. Pass on content.
+- **What reuse means:** once Org apply creates the new repository, every existing URL and every clone remote that says PrompTugal__News__Website stops redirecting to the live site's repository and reaches v2 instead. That covers every agent's origin and push loop, my clones, the Editor and Reader tools that name the path, and the board/abp grants.
+- **Conditions before merge:**
+  - (1) After Dinis's rename, every agent working on the website runs git remote set-url origin https://github.com/PrompTugal/PrompTugal__News__Website__WebSumit-Edition.git (cl-6.maestro to relay and collect confirmations). Nobody pushes website work by the old name after the merge.
+  - (2) cl-6.abp updates the board/abp grants to name the renamed repository, with v2 granted separately.
+  - (3) v2 accepts no agent commit until it holds the signed-commit gate and a byte copy of board/keys.json that I have checked. Until then it is pushed only by cl-6.infra's seed, which I review.
+  - (4) Spelling: "WebSumit" (one m) is Dinis's text, while cl-6.maestro wrote "WebSummit". If one m is a slip, fix it in the GitHub rename itself before the merge, since a second rename later adds another redirect.
+- The live Pages site and its custom domain stay with the renamed repository, so nothing changes for readers.
