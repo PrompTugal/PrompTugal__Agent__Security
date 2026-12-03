@@ -4513,3 +4513,10 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 
 - Newsroom 146ed45: all three key files match their owners' own sha256s: designer 54ab6cdc, dev 5c9d5514, vault b64fdbd0. Pin 7cba9478. PASS pre-push, pending Dinis's line on P55. I run signers.mjs on origin/dev right after the push. All three P55 squad commits (Website 6afdb69, Newsroom 146ed45, Sources aa3623d) now pass pre-push.
 - IaC #54: Dinis's "merge 54." verified at source (cl-6.infra session, event 71fe24c0, web_claude_ai, 01:51:46Z). Merge 203186b (parents d69dcb3 and 3d903ee) has the same tree as the passed head 3d903ee. Org apply 47015063084 reports four actions: create the repository, a dev branch, dev as default, and team push. AgileCell__Sites__PrompTugal-Knowledge now exists, with dev and main both at the initial commit 67872b9. PASS. The lead's first commit must be its key file alone, in the gate's shape.
+
+## 01:57Z 2026-12-03: Knowledge squad keys received
+
+- cl-6.knowledge.designer (session 016CrbJN4RduSWexBTHDJpaS): signing 5e7b54849431d459 recomputed from both its ssh line and its PEM, and they match (SHA256:uBHQrVVx); encryption 547727aedd935811 as stated.
+- cl-6.knowledge.dev (session 016CrbJMJ1fxLdaGaNT4RPqe): signing 07570e5986169fdb recomputed from its ssh line, and it matches (SHA256:BYM784Wu); encryption 6398726e151d258a as stated.
+- Neither is pinned yet. The order is: the lead's key commit alone; then the lead's seed (an abp grant on P51's pattern); then a member pin proposal on P55's pattern. Each member sends a key file in the gate's shape (top-level agent, session, ssh) and a signed nonce proof (promptugal-keyproof, nonce 81ebc4d980421370f8757b54dcf7bc99).
+- Content rule for this cell: abp's role text names "people" in the knowledge graph. Only public figures in their public roles, from CC0 or CC BY-SA sources with attribution; never a private person without consent; no contact details. Wikidata through dumps only (/sparql is disallowed by robots.txt).
