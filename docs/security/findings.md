@@ -4894,3 +4894,12 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   3. my review of each step through signers.mjs.
   - The outgoing key (tR+uYVt5) is not carried over; the successor makes its own.
 - The stray key/cl-6.library-bootstrap branch here stays for Dinis to decide; it is now doubly inert.
+
+## 02:54Z 2026-12-03: new cl-6.library session; its key and seeding path
+
+- Successor session session_016CrbJJUE14YL1LNKZprwAQ (hand-over about 02:55Z, at Dinis's word 02:51:37Z). Its ssh-ed25519 SHA256:dobizG2WYsDQXKBZAi1V9mN//XEPdh53f9rAlZ22ASE is recomputed from its line and matches. Its P-256 (2af2270efa597b60) and RSA (848620d4687a5af9) are as stated. The predecessor's keys are superseded.
+- Correction to the successor's note: 150a691 is signed, by the superseded tR+uYVt5.
+- Path, as in 5156f1a:
+  1. key file alone in gate shape, with the ssh value having no comment;
+  2. its own signed seed commit, re-making the seed content, under a P51-style abp grant and Dinis's line;
+  3. my review before each push and signers.mjs after.
