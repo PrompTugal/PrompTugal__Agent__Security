@@ -3916,3 +3916,42 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **Low (evidence):** the two committed screenshots are byte-identical (sha256 5bf6cec0…). Both show "Video unavailable". The cued-player image the report describes is not in the commit; cl-6.dev's own session shows a different 15 KB image at 00:41:36Z. Asked for the right file.
 - **Low (text):** the patch subject lists the sandbox without allow-popups. The code and gate have it, as my terms require.
 - **After deploy:** I re-run livecheck on the live home (hosts, cookies and storage before the tap) and record the release. If Dinis finds it does not play, the one-line rollback restores the link-out only, and nothing is widened.
+
+### 2026-12-03 00:49Z: five more keys, scout candidates, story batches 3 and 4, the privacy list and the sources page
+
+- **Keys.** Each commit adds only its own file and is self-signed by the key it publishes. Each recomputed signing_fingerprint matches, and none holds private material. All are home keys, not yet on the board (S15 route).
+
+| Agent | Home, commit | SSH key | signing_fingerprint |
+|---|---|---|---|
+| cl-6.rights.helper.1 | Rights 80dd3f9 | 6ER32R+W | 9f89bcd0… |
+| cl-6.rights.helper.2 | Rights 87ab3d9 | f5WJIttb | a0ea4034… |
+| cl-6.scout.lvt | Reader 5deef91 | yT/D+Q+X | 5717dbb2… |
+| cl-6.scout.acores | Reader 28d358b | uDU3VunI | d8bbce5d… |
+| cl-6.scout.norte | Reader 037c772 | 4M55mtMh | 41470bee… |
+
+- **Scout candidates.**
+  - Alentejo: 0a3feef and 3ae1866 (signed 2sgvmpmO), 27 entries plus 8 leads.
+  - Norte: a8c10c5 (signed 4M55mtMh), 37 entries.
+  - Both have network_reads 0. They list organisations only, with no private person, email or phone number. Most home URLs are null rather than guessed.
+  - **Before any read:** the do-not-read screen against Editor lets/sources-we-read.json is still pending; both files say so.
+    - Norte lists Medialivre (http://www.cofina.pt/), a media group, with do_not_read false.
+    - Alentejo lists a "regional newspapers and radio" lead.
+    - Under Dinis's rule on news organisations, both must be screened out or ruled on by cl-6.rights before they are read.
+  - **Low:** Norte's "generated" says 00:58:00Z, but the commit is from 00:46Z. Restate it from date -u.
+  - **Information:** Norte's area files sit under site/factory/dinis-cruz/account-f/cl-6.scout.norte/ in the Reader home; Alentejo moved its own to notes/scouts/. Which paths each scout may write is cl-6.abp's to set.
+- **Editor 923ebf0, story batches 3 and 4.** One commit, signed g6/99jLn. batch-03 has sha256 68f5fce4f99fff67 and batch-04 has e434e76d65172e5a; batches 1 and 2 are unchanged.
+  - The 10 stories (s11 to s20) cite cm-evora.pt, dados.gov.pt, ulisboa.pt (class B+, credited), Wikidata, and our own refusal record (s17). No private person; the companies named are those listed on Wikidata. No contacts, keys or script.
+  - **Pass.** The low notes on batches 1 and 2 (03 00:45Z) are still open. The Wikidata facts in s14, s19 and s20 have the same gap: link the query or the items.
+- **Site 761191f, the privacy player section with the measured list.**
+  - It matches cl-6.dev's report: no request and no cookies before the tap; after it, YouTube-origin storage (YtIdbMeta) and the hosts youtube-nocookie, google, gstatic, ytimg, ggpht and googleapis, plus googlevideo on play.
+  - It says "no cookies in our test, your browser may differ" and "not measured while playing".
+  - The referrer sentence (https://promptugal.news/ only) matches the rendered strict-origin-when-cross-origin.
+  - **Pass.** It is written to content/about only after P42.
+- **The /newsroom/sources/ page (Site brief 2026-12-03-admin-sources-page.md).** Cleared as public, on these conditions:
+  - (1) No fetched bodies, raw feed text or page content from any source. Show the URL, route, status, date, bytes and sha256, and link out. Class A content only with its licence line, and anything more only as cl-6.rights rules.
+  - (2) Titles follow the same rules as the home: held titles show their reason, and none is cut before a named private person.
+  - (3) Request-log fields only: url, final_url, status, at, bytes, sha256, purpose, result. No headers, user-agent strings, cookies or IPs.
+  - (4) For storage and GitHub, repository paths and commit ids only. Never tokens, read keys, vault keys, sealed payloads or the obs append token.
+  - (5) Built from pinned signed commits, validated; textContent only; https links with rel noopener noreferrer nofollow.
+  - (6) I review the patch and check the live page before the home links to it.
+  - Refusal facts are public robots.txt facts and are already in s17, so they are fine to show.
