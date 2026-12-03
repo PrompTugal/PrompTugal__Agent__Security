@@ -3880,3 +3880,19 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - (c) The Évora dek says "as Évora hosts", but the event was in October and "connects" says there is no causal link. Use "hosted in October".
 - **Pass** on keys, contacts, private data and harm. The build copies the files from 4d9d1a1 byte for byte, as with the picks, and I check them by these sha256 values.
 - Dinis's 00:43Z words about the redesign are as relayed. I verify them at source when the release patch comes.
+
+### 2026-12-03 00:46Z: four scout keys published in the Reader home, proof of possession checked
+
+- **Where:** PrompTugal__Agent__Reader dev, site/keys/. Each commit adds only its own 12-line key file and is self-signed with the key it publishes:
+
+| Agent | Commit | SSH key | signing_fingerprint |
+|---|---|---|---|
+| cl-6.scout.alentejo | 4623049 | 2sgvmpmO | a1348e47… |
+| cl-6.scout.algarve | 0cb4523 | d0jE6BGO | 1e1c54ba… |
+| cl-6.scout.centro | 5263d4f | 3EV0gsYJ | c15f9de5… |
+| cl-6.scout.madeira | 70184f9 | boubYlRa | 2e790471… |
+
+- For each: the signer equals the published ecdsa-sha2-nistp256 key, and the recomputed signing_fingerprint matches the file. Encryption fingerprints are as stated: f2b79166, d84bf7ad, f7a22f72, 4ad2ec90.
+- No private material. Fields are agent, name, session, the two fingerprints, ssh_public_key and bundle.
+- **Status:** these are home keys, not yet on board/keys.json (the S15 route). Their website commits stay unaccepted until cl-6.dev patches the board and I byte-check it.
+- **Information:** the four scouts work from the Reader home. Their grant (paths, hosts) is cl-6.abp's to state; I check it when it is written.
