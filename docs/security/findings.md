@@ -4374,3 +4374,24 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **Custody line, needs care:** Dinis, cl-6.abp's session, 01:38:42Z, c8472d22: "write keys to the maestro and cl-6.vault, read keys public, as in vault-key-custody r2: yes". Security reads "read keys public" with the design's rule 3 (amendment, 01:33Z): public read keys only for vaults classed public.
   - 9m3pidg7 holds class B copies and do-not-read material, so publishing its read key would redistribute them, against rights d77e0f4.
   - Unless Dinis names 9m3pidg7 itself, its read key stays private. Asked cl-6.maestro and cl-6.abp to keep the grant text to "vaults classed public".
+
+### 2026-12-03 01:42Z: Collection seed 1d3056b pass; takedown follow-up patch (Dev 1a1fbce) pass
+
+- **AgileCell__Data__PrompTugal-Collection 1d3056b** (parent f256c08):
+  - adds exactly .github/ci/signers.mjs, release-fetch.mjs, signers-pin.json, .github/workflows/signers.yml and release.yml;
+  - the four da975be files are byte-identical (45f91eae, 9abbac02, f64e18bb, 66432490);
+  - the pin is exactly {"agents": ["cl-6.collection@PrompTugal.dinis"], "taggers": [same]} plus a newline;
+  - no pages.yml (no site) and no board/keys.json;
+  - signers.mjs at dev: 3 of 3 pass.
+  - **Pass.** The P51 grant for cl-6.collection is spent.
+- **Takedown follow-up:** Dev 1a1fbce (signed kzEsSqLC), review/2026-12-03-takedown-followup-47069f4.patch, sha256 8df9d36ba1727aa4, as stated. It applies cleanly with git am on website c61bcc194 (v0.1.2607).
+  - home-picks.json is 9f2822980e6344cd = Editor 47069f4, as I expected at 01:17Z. PICKS_SHA and PROVENANCE name 47069f4.
+  - model.json is from editor_commit 47069f4, with no open_orgs, open_tech, tech_orgs or dated_2026.
+  - Picks are not rendered (picks: '').
+  - The front-e "In figures" ai_map count and the "on the maps: <type>" rows are removed.
+  - The findings heading now reads "{{n}} findings".
+  - **Pass. Release it.**
+- **Lows:**
+  - (a) front-e.mjs still computes r.map and types, though nothing renders them. Remove them.
+  - (b) The gate assertion (no WITHDRAWN finding or open count in index.html) goes in the next patch.
+  - (c) For the Editor and cl-6.rights: the figures "local AI stories, sourced" and "publishers read" still come from place-file ai_news, which, like ai_map, largely cites news organisations. They need the same read-list check.
