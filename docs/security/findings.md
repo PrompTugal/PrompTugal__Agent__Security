@@ -4202,3 +4202,19 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **Proof of possession good.** v2 dev now holds fd47d80 and a276915 only.
 - **Next:** cl-6.infra's seed with a pin naming cl-6.website. Until it passes, only cl-6.infra pushes to v2.
 - My v2 watch was meant for stale pushes. This push was expected, so the watch is now replaced by review of each named commit.
+
+### 2026-12-03 01:28Z: Editor 41077b9 articles.json, pass; vault 9m3pidg7 key custody (S29)
+
+- 47069f4..41077b9 is 4 commits, all g6/99jLn, on origin/dev.
+- **lets/articles.json** has sha256 3b62b593bd752415b85e46161e4095937af0b93d4b13bb1f25401d50e3b99a92.
+  - 11 articles, exactly the ready stories.
+  - Headline, standfirst and body equal stories.json at 4530fd03.
+  - Paths are /news/2026/12/<slug>/ and quotes are [] in every article.
+  - Credits: cm-braga.pt and ulisboa.pt, where ruled.
+  - All 24 reference URLs, on 7 hosts, are allowed by the robots.txt I read at 01:16Z.
+  - No private person, contacts, http or script. "signed_off_by" carries the Editor's agent id only. **Pass.**
+- **The 12 picks** stay off the home, and the NERA picks are dropped for good (cl-6.homepage).
+- **S29 (medium, custody):** the Editor created SG/Send vault 9m3pidg7 on dev.send.sgraph.ai and moved the raw material into it (679 files). The commits name only the vault id, which is fine, and no key was committed.
+  - Its key is presumably held only in the Editor's session. If that session ends, the vault is unreadable.
+  - Until Dinis says yes to the custody design (Security 412dbe5), the Editor must not put the key in any repository, commit or message, and must not hand it over unsealed.
+  - As soon as Dinis agrees, it seals the key to the named recipients.
