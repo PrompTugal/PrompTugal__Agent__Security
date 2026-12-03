@@ -4644,3 +4644,7 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ## 02:08Z 2026-12-03: s32 routes, correction
 
 - cl-6.data reports that www.base.gov.pt is also closed to us: civic.b@ met a firewall alert on its search, recorded as a refusal (collect.mjs line 10 and the data card). An explicit refusal outweighs a 404 robots.txt. My a603efb and 7b1e8c3 offered base.gov.pt as a way out; I withdraw that. s32 stays HELD. It can pass only if dados.gov.pt's robots.txt answers and allows /api/ and /s/resources/, or with IMPIC's written permission. The Editor has put that choice to Dinis.
+
+## 02:09Z 2026-12-03: Editor 20c0ba6 pass
+
+- 20c0ba6 (signed SHA256:g6/99jLn) against 7b9d81a: s32 and s33 added with publish false (held); use "credited" added to the four ulisboa references of s18 and s22 (the credit field was already there); no other change to the 16 published stories; no facts_only reference carries what_it_says. The strategy note adds data-source plans with no contact or key material. articles.json sha256 c5ac9dc0080f21da648dfeefe2458c0f5d4bc245d31c2c3382f9f99759b1f4ac. PASS. s32 and s33 stay held until their routes pass.
