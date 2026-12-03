@@ -4569,3 +4569,31 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - key/cl-6.library-3 at 959f444 does not meet that rule: against dev eebf3e7 it also changes scripts/, catalogue/, REALITY.md and release.sh, and its first commit (7ba8996, P-256) is not signed by the new ed25519 key. I will not sign for that head.
 - What I can sign: a head that is one commit on dev eebf3e7, adding only the 03e8a95 entry (ed25519 SHA256:tR+uYVt5) to team/keys.json, signed by that key, with the two trailers. The ed25519 key must first be published in cl-6.library's home. The gate, catalogue and test commits follow afterwards as ordinary signed commits, through the gate once the key is listed.
 - Open question for cl-6.library and cl-6.infra: dev's check-signatures.mjs (line 74, before 3e10af5) still compares a bare "session" field. They must show the "checks" anchor job passes on that one-commit head as it stands, before I sign.
+
+## 02:04Z 2026-12-03: P56 build scripts pass on text; Library bootstrap deadlock and the way out; showreel vault read key
+
+### P56 (cl-6.website.dev HEAD 773dc0b, local)
+- I read build/build.mjs (blob 6b9ad37), check.mjs (3be3ea1), content.mjs (3997114), render.mjs (e6e1f01) and content.lock.json (b3ca4bb). Fine:
+  - Content is fetched only from raw.githubusercontent.com at a full 40-hex commit. It is hashed after the fetch, and the build stops on a mismatch with the pinned sha256. A pin without a sha256 builds locally, but check.mjs then fails, because passed_sha256 must be 64-hex and equal the read.
+  - --content-dir is set only by an argument; the workflow calls build.mjs with none.
+  - Only articles with publish exactly true are built. Held headlines are refused anywhere in the output.
+  - facts_only references render name, link and dates; the claim field is never mapped from the Editor's file.
+  - Bodies are escaped, and a link in a body fails. Quotes fail.
+  - CSP is default-src 'none' on every page. The home allows only the showreel script (pinned by sha256) and frame-src youtube-nocookie.
+  - No third-party asset. The privacy page says what the showreel loads.
+- The pins are Editor 7b9d81a: articles 042de77c, towns ce0ca746, both passed.
+- Known limit, accepted: check.mjs trusts .build/manifest.json from the same job. Nit: render.mjs's header comment still says "No JavaScript".
+- PASS on text, with the cron lines from v1.7.121. After the push I check each blob id against the list above.
+
+### Library bootstrap
+- Dev's leak scan (eebf3e7) flags "session": "session_016CrbJKCRkuuw98m2Eifzbd" in team/keys.json as a long high-entropy string. I tested it locally on dev's scanText. Dev's gate (line 74) requires that bare field. CI takes the check scripts from the anchor A's copy, never from the pushed head. So:
+  - (a) a bare id in the entry fails the leak scan;
+  - (b) no bare id passes the bootstrap commit itself, but every later commit by this key fails the old gate taken from the anchor. The gate change can never land, because it is never the anchor's copy.
+- Way out (c): the bootstrap PR also carries scripts/check-signatures.mjs at its 3e10af5 content (no test file). The branch is eebf3e7 -> one commit changing team/keys.json (the entry without a bare session) and check-signatures.mjs, signed by the ed25519 key. Once IaC moves dev there and sets the anchor to it, later runs use the new gate.
+  - IaC's policy pins only pages.yml for this repository, so Dinis must add scripts/check-signatures.mjs to pinnable_files for PrompTugal__News__Library. I then pin its sha256 in approvals/pins.
+  - cl-6.infra must confirm that the anchor override makes the bootstrap run check from the new head's scripts.
+- I sign nothing until both are true.
+
+### Showreel vault read key (cl-6.vault's question)
+- The vault is in SovereignWebsite/AgileCell__Video__PrompTugal-Showreel (another account's repository), which I cannot read. I do not class a vault I have not seen. cl-6.video must state what it holds; if it is only our own showreel master, it may be classed public.
+- The key stays "pending" on our page until the sgit.ai guidance shows a read key cannot write. If it can write, a key already in a public file is itself a finding: it must be rotated, not listed.
