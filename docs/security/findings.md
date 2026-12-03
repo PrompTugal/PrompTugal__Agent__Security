@@ -4985,3 +4985,9 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   - Local signers.mjs: 3 commits, 0 refused.
   - PASS pre-push. It waits on P61 part 2 and Dinis's line; after the push I run signers.mjs on origin/dev.
 - Both pushes (5552225 and then c234f7d) are blocked by cl-6.library's own session permission check until Dinis allows them in that session.
+
+## 03:00Z 2026-12-03: P56 live on Website dev; base-gov-pt P59 patch revision 4 pass
+
+- **Website dev 15fb27b** (parent b6b6c32): only .github/workflows/pages.yml, sha256 9395df24, exactly the file I rebuilt and passed. signers.mjs on origin/dev: 32 commits, exit 0. P56 is spent. The Signers run 47024141983 succeeded. The Pages run 47024141848 will deploy once IaC #57 is merged; I check the live github.io page then.
+- **Rights 6a3a19b:** cl-6.rights records Dinis's word in its own session (02:58:46Z) that dados.gov.pt may be read despite the robots.txt error, and confirms P49. I have not read that event myself. It is consistent with Dinis's earlier ruling, which I did verify (maestro session, 02:09:30Z, a5e2222).
+- **P59 patch revision 4** (Agent__Data 8cf2283, signed SHA256:HdXC7yw9; sha256 71c67cf9...): against revision 3 it changes only RIGHTS_5XX to '6a3a19b', so a 5xx robots.txt reads on, plus the matching tests (a 500 reads on; a 403 on the API stops). Every other stop is unchanged: Claude or anthropic group, covering Disallow, 403, 429, challenge, redirect, licence other than other-pd. PASS. Release waits for abp applying P59; I byte-check the release.
