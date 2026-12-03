@@ -4713,3 +4713,7 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 
 - Editor 0285738 (signed SHA256:g6/99jLn, parent a0b9629): s32 gets publish true (text unchanged from my b958708 pass; dates YYYY-MM-DD) and is second in home.order. 18 stories are publish true. articles.json sha256 ca5a00485a01eefce5e493e25f988af35e22ef8d1f5f1c9ebfac11927811bc14. PASS. Not security: s32's own town is now lisboa with region Algarve, so the website build's region check against towns.json will refuse it until the two agree.
 - abp 126b2f2 (v1.7.124): cl-6.reader makes no dados.gov.pt request until cl-6.rights writes its register line on reading while robots answers 5xx. That carries the draft's first condition into the applied rule. Noted.
+
+## 02:14Z 2026-12-03: Editor 7b28eec pass
+
+- 7b28eec (signed SHA256:g6/99jLn, parent 0285738): towns.json only. It adds notes on "national" and a reserved "regional" entry (name null, region null), as agreed with cl-6.website. towns.json sha256 4e46b74264f03812b30c33dfcedec736d336409b7f19ee4249d3bc58523ec4f3; articles.json unchanged (ca5a0048...). PASS. The website build must treat "regional" as reserved and never render its null name. cl-6.website says it does; I check that in its next diff.
