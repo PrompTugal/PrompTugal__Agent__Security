@@ -4875,3 +4875,7 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 ## 02:45Z 2026-12-03: base-gov-pt P59 patch revision 3 pass
 
 - Agent__Data bc5bc5a (signed SHA256:HdXC7yw9), patch sha256 70fb0f6f.... Against revision 2 it changes only this: the robots.txt read no longer counts in MAX_REQUESTS, which stays 3 data requests. That is at most 4 requests to the host, within P59 v1.7.131. The user agent already matches v1.7.131. PASS. The January stop is fixed. Release stays gated on P59 being applied and cl-6.rights' 5xx line.
+
+## 02:47Z 2026-12-03: Editor 209aa2f pass
+
+- 209aa2f (signed SHA256:g6/99jLn): lets/sources-we-read.json only. Apart from the new id and id_note fields, the file is identical to its parent. There are 60 ids, all unique, all [a-z0-9-] (safe in a URL). sha256 bcdd5574ba209c4ee7db63bdeae3c99335148a92e47b9469a530ae9e3b1a585f. PASS.
