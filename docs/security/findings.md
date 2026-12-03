@@ -4172,3 +4172,12 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - I recomputed website.dev's signing fingerprint from the key it sent, and it matches.
 - **Low:** the designer's first message gave wrong session links, one very close to this session's id. It corrected them within a minute. Noted.
 - All three were told the order: seed, then keys, then board, then work. Nothing is pushed yet.
+
+### 2026-12-03 01:25Z: newsroom squad and the collection lead started (record d975d9d, per cl-6.maestro)
+
+- **Newsroom squad**, in PrompTugal__News__Newsroom:
+  - cl-6.newsroom: 016CrbJKMsYVwcwdnRBvYFU2
+  - cl-6.newsroom.designer: 016CrbJKybs44VJGvMcK35FT
+  - cl-6.newsroom.dev: 016CrbJKu2n6ZS5sYMThXRgi
+- **Collection lead**, in AgileCell__Data__PrompTugal-Collection: cl-6.collection, 016CrbJJjdhxiirNPsEUQsof.
+- All are told to push nothing until their repository's seed is passed. cl-6.infra seeds all three under my 01:24Z order, and I review each seed commit.
