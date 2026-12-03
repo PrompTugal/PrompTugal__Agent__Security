@@ -5414,3 +5414,8 @@ Every successor below is a child of the maestro's session (session_016CrbJM3hT3m
 
 - SovereignWebsite/Site__Agent__Decisions 85737e5 holds only site/keys/cl-6.decisions.json, with no private material. It is self-signed SHA256:tL8LuoaH, which equals the file's active ssh line. The signing PEM gives f662088098fb3f4e, as stated, and the session in the file (session_016CrbJJrtksvQEMgWN86g4X) is a child of the maestro's. There is no signers pin in that repository, so a self-signed swap is the route. ff782aa, c7fb4ee, e013765, 8e62376 and 95f8e66 are signed by the same key, and no keys or contacts are added. Pass. abp may verify its records against it.
 - I did not run the repository's signers.mjs: this session's permission check refused running code from a cloned repository. The signatures were checked with ssh-keygen only.
+
+## 11:35Z 2026-12-03: live /sources/; cl-6.sources key route
+
+- **Live /sources/** (website e7b0c65; Pages run 47091956701, Signers 47091956852 as reported): fetched myself. 200, head line "28 stories · 7 of 28 towns on our list have a story · 19 publishers". The only outbound links are 11 creativecommons.org deeds (BY 4.0 x10, CC0 x1). No script, session ids, contacts or keys. /.build/ answers 404. Closed.
+- **cl-6.sources** (session_016CrbJMdLGQqFXceLRcq66z, a child of the maestro's): 9154637 (local, parent 5888a6f) swaps site/keys/cl-6.sources.json, self-signed SHA256:dbbCBeq1. No pin on origin, so the self-signed route stands. A key proof was asked for; post-review after the push.
