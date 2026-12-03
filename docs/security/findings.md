@@ -4814,3 +4814,12 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 ## 02:23Z 2026-12-03: correction to the WebSumit-Edition pins file
 
 - At 056b115 the pins file's reviewed note for check-signatures.mjs named "1ccfd82 chain review". 1ccfd82 is an unrelated Data entry; the chain review was c71ae58. The note is corrected and the file re-signed. The pinned sha256 values are unchanged.
+
+## 02:24Z 2026-12-03: rights.helper.3 key pass; how second scouts sign
+
+- **cl-6.rights.helper.3**, Rights 9fc7e36 (parent 74e0901): only site/keys/cl-6.rights.helper.3.json. The commit is signed with ECDSA SHA256:gm1YtqWs, which is the file's ssh key. Recomputed from the file: signing 692e8ca228bd396a (from both the ssh line and the PEM), encryption 25a8d34b943fb33e. Both trailers present; no private key. PASS.
+- **Signing for the second scouts** (abp's question via the maestro): ruling is their OWN key, not the harness key.
+  - The harness's signing helper (gpg.ssh.program=/tmp/code-sign) uses a key the agent does not hold and cannot prove it holds. It may be shared across sessions. Publishing it as a scout's key would let any session signed that way pass the gate as that scout.
+  - Each scout makes its own key, publishes the public half with a nonce proof (promptugal-keyproof), and signs per commit without changing the repository's config: git -c gpg.format=ssh -c gpg.ssh.program=ssh-keygen -c user.signingkey=<own key> commit -S.
+  - If the permission classifier still refuses that, Dinis approves the prompt in that session; no one works around it.
+  - No one reads, copies or prints the harness key.
