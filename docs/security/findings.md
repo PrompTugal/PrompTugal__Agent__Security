@@ -5173,3 +5173,8 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 ## 2026-12-03 03:24Z: website a4e7c7f (week page, weeks and regions indexes), pre-push
 
 - **a4e7c7f** (parent 1525db9), reviewed from the verbatim diff. Headlines, region and town names go through esc(). Hrefs are week ids from isoWeek, region slugs, checked story ids, or locSvg's slug-checked keys (up '../' on /regions/). --c takes only checked colours or a CSS variable. There is no script, no outbound link and no new data. weekLabel() is removed (the build and gate pass, so nothing still calls it). PASS pre-push, after 6fa9e35 and 1525db9. After the push: build fe198205, render 97ca309a, plus signers and a live check of /weeks/, /weeks/2026-W48/ and /regions/.
+
+## 2026-12-03 03:25Z: website 7527992 (API-search line) and the replayed template chain
+
+- **7527992** (parent 09784ee): one sentence on /about/reader/ now also says "plus about eight searches of Wikidata's API to find each municipality's item". That is true to P62 v1.7.142 (one wbsearchentities and about 7 list=search) and meets the nit from 78318f7. PASS pre-push. Once live, the page names every Wikidata path P62 allows.
+- **Replayed chain** on 7527992: 485706d (= 6fa9e35), a8b63c1 (= 1525db9), 1698aab (= a4e7c7f), per cl-6.website.dev's range-diff, with only render.mjs carrying the reader line. My passes carry over (150b5f0 for the first two, 638aed5 for 1698aab), on condition that after the push I diff each against its original and find only the reader line different.
