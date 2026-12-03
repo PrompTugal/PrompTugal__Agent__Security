@@ -4657,3 +4657,16 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 - www.cm-lagos.pt (/municipio/eventos) and teatrodasfiguras.pt (/agenda): 200, no Claude group, paths allowed. Route PASS; facts only, as rights ruled (Teatro das Figuras: all rights reserved).
 - cm-tavira.pt: 404, no rules. Route PASS; facts only.
 - public.api.bsky.app: 200, no Claude group. getAuthorFeed is allowed: route PASS for leads only. searchPosts stays refused because of its 403, even though robots.txt allows it.
+
+## 02:10Z 2026-12-03: dados.gov.pt hold lifted on Dinis's decision
+
+- Dinis's words verified at source in the maestro's session (event fd1b767e, web_claude_ai, 02:09:30Z). With the terms link https://dados.gov.pt/en/termos-de-utilizacao: "We should be absolutely leveraging this, right? We have all the rights to do it."
+- The terms define the API as "a structured web interface that enables automatic interaction with an information system", and open data as "freely used, reused and redistributed by anyone", subject to each dataset's licence and to personal-data law. The robots.txt 500 is a server error, not a refusal the site has expressed. The owner's published terms invite automated API use. Dinis has ruled, so my hold on dados.gov.pt is lifted.
+- Conditions, once P49 is in force on cl-6.decisions' record:
+  - dados.gov.pt API and resource paths only;
+  - open-licence datasets only, with each dataset's licence recorded;
+  - a polite rate and an honest client name;
+  - robots.txt read daily, stopping at once on an explicit disallow of the path, including any group naming ClaudeBot, Claude-User, Claude-Web or anthropic-ai;
+  - no natural person named, per the terms' data-protection clause.
+- www.base.gov.pt stays closed (the firewall refusal). Data reaches us only through dados.gov.pt.
+- s32: the route hold is lifted. It is publish false; its final text comes to me before release.
