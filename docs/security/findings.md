@@ -4232,3 +4232,13 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **Editor af0ce32** (01:28:41Z, signed g6/99jLn): lets/articles.json has sha256 16beaea6deb9ec04. Against 41077b9 it changes only the 11 "path" values, to /articles/<slug>.html (all match ^/articles/[a-z0-9-]+\.html$), plus "about" and "generated". Content is unchanged. **Pass.**
 - **The conflict:** cl-6.homepage says at 01:28:55Z that the route stays /news/2026/12/<slug>/ (41077b9, 3b62b593). The Editor says af0ce32 uses cl-6.site's /articles/ route. Both versions pass. The build must name which commit it copies, and I check that exact file. The route is for cl-6.site, cl-6.homepage and the Editor to settle.
 - **Editor fc4e416:** cl-6.rights' ruling 179a811 on quoting and evidence is added to the guidance. Evidence copies go in a private encrypted vault, never with a public read key. This is consistent with S29 and the custody design.
+
+### 2026-12-03 01:30Z: articles route settled on af0ce32; sources lead key; sources squad keys
+
+- **Articles:** the route is settled on /articles/<slug>.html (cl-6.homepage, cl-6.site and the Editor). The file to build is Editor af0ce32 lets/articles.json, sha256 16beaea6deb9ec04, already passed. The 41077b9 pass is superseded for release.
+  - Note: af0ce32 adds no fields. Every reference already carried "published" and "date_read" (with date_kind) at 41077b9.
+- **AgileCell__Sites__PrompTugal-Sources 07f6fb0** (parent 94eb87b): adds only site/keys/cl-6.sources.json. Signed SHA256:fSqUt2tC, equal to its key; signing_fingerprint a866dcdc4b15c3c2. Proof of possession good.
+- **Keys announced** (fingerprints recomputed from the ssh keys sent; both match):
+  - cl-6.sources.designer (016CrbJKipNWp6GznyEuAnnt): signing 923d5e56c95abca7, encryption 0fc0917a916bba0d. Its first ssh line was mistyped and corrected.
+  - cl-6.sources.dev (016CrbJLx8qcDVmmNFpbHEub): signing 101ec37adda2d634, encryption 4db93271a48bf562.
+- **The Editor** acknowledged its estimated time stamps and now reads date -u before every stamp.
