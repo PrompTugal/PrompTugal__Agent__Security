@@ -5238,3 +5238,8 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 
 - **Editor b38d43a** (signed g6/99jLn): adds one field, rights_note, on s17's Arquivo.pt reference, with rights' wording ("Covers Arquivo.pt's own metadata and statistics only. Archived pages belong to their original owners and are not reproduced here."). Nothing else changes. articles.json sha256 prefix 654e723c5b0a8885. PASS as data.
 - It still holds the placeholder "deed link", so it must not render yet. The website's content.mjs maps reference fields explicitly and does not map rights_note, so nothing shows today. Rendering it is a website commit for my pass, after the deed URLs arrive. The website may pin b38d43a without a render change; that pin is its own commit for my pass.
+
+## 2026-12-03 03:36Z: website cf912f3 post-push; 383bcfe pre-push
+
+- **cf912f3 post-push**: origin/dev is at cf912f3, with render.mjs as passed (sha256 50a83284) and only that file changed. signers.mjs passes. /about/reader/ is live with the Wikipedia line. PASS.
+- **383bcfe** (parent 925c5ec): adds "through each wiki's API" to the Wikipedia line, the nit from 4aa1db4. PASS pre-push, in one push with 925c5ec. Once live, /about/reader/ meets P67's page condition: it names pt and en Wikipedia and the API path. P67's other two conditions (the first P62 load and the exact count) remain.
