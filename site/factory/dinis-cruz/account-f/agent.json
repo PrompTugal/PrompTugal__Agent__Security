@@ -15,7 +15,7 @@
  "encryption_fingerprint": "sha256:26320aead9a9bc60",
  "ssh_fingerprint": "SHA256:id7YhKBJ1bXEmyS71mRnIJu4sNT/JyTt40KIVAjEsaM",
  "model": "opus",
- "state": "wake 3 Dec 09:47Z: reviewed; CC BY attribution live on the website; P60 used once (no licence in the PDF); P69 passed on text; no hold on normal work",
+ "state": "handover written 2026-12-03T10:49Z at Dinis's reset word (event 5ccbe303, 10:45:59Z); successor to be started by the new maestro; no hold on normal work",
  "hold": false,
  "last_review": "2026-12-03T09:51Z: docs/security/reviews/2026-12-03-0947-wake-review.md (16 commits, 03:40Z to 09:48Z; all signed by known agent keys, no shared-key or unsigned commit, no leak; follow-up: cl-6.reader's Wikidata 429 record)",
  "open_findings": [
@@ -166,7 +166,7 @@
    "status": "lets/** added (v1.7.73); tools/ waits on Dinis for P44"
   }
  ],
- "updated": "2026-12-03T09:51Z",
+ "updated": "2026-12-03T10:49Z",
  "timeline": [
   {
    "at": "2026-11-26T01:45Z",
@@ -348,5 +348,6 @@
    "ruling": "docs/security/2026-11-26-section-repos-key-bootstrap.md: an ed25519 key per agent; one PR per repository (team/keys.json + an admin-only SIG_BOOTSTRAP_ANCHOR override in pages.yml) merged by Dinis; Dinis sets the variable to the merge commit, then clears it; v2 at 2026-11-26T02:35Z (Dinis: not in the normal workflow): IaC's App merges and sets/clears the anchor only on a signed approval by security (key pinned in an IaC policy Dinis merges once); S6 as an org ruleset in IaC"
   }
  ],
- "findings_log": "docs/security/findings.md"
+ "findings_log": "docs/security/findings.md",
+ "handover": "site/factory/dinis-cruz/account-f/handover-2026-12-03.md"
 }
