@@ -5278,3 +5278,10 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   - The gate checks every href in span.licence and span.rights against the same rule, keeps those spans inside References, and strips at most one licence span and one rights span before the "nothing else" check. The negative tests failed as they should.
   - The pin: articles.json at 9fe3e32 has sha256 197ef97c...bc9b, the file passed at b5da618.
   - PASS for this diff. Its parent e195497 is returned, so 9ee5231 is either replayed onto 383bcfe and pushed first, or pushed after a fixed vault and sources commit. Either way the replay must show "=" in a range-diff, and I check its blobs after the push.
+
+## 2026-12-03 03:42Z: website 30c0283 (vault and sources sections, fixed) and b6b808a (licence links replayed), pre-push
+
+- **30c0283** (parent 383bcfe; replaces e195497): the tokens are PrompTugalVault/0.1 and PrompTugalSources/0.1. #vault states P52 and P58 without the ungranted API: robots.txt first, at most 40 .md pages under sgit.ai/docs and /api, one request at a time at least 2 s apart, no login, plus one raw.githubusercontent.com release file at most once a day. "Each read once and then only when it changes" narrows what P52 allows, so it is honest. #sources says "once each", licence line only, no copy. The comment says "applied or about to apply". The reader paragraphs are unchanged; the one outbound link is still the reader's /issues. PASS pre-push.
+  - A monthly re-check on #sources is NOT in P60 ("once each"), so leaving it out is right. A re-check needs its own grant line.
+- **b6b808a** (parent 30c0283; replays 9ee5231, which is withdrawn): range-diff "=" as cl-6.website.dev reports. Blobs equal 9ee5231's except render.mjs, which carries 9ee5231's changes plus 30c0283. PASS pre-push on the deca88a review. After the push I check every blob and confirm that the render diff 30c0283..b6b808a equals 9ee5231's render hunk.
+- Once both are live, the page side of the user-agent condition for P52, P58 and P60 is met; those grants still wait on cl-6.rights' class.
