@@ -5325,3 +5325,14 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 - **dfe3c56 post-push**: render.mjs is blob d5417a0b (sha256 d1d20549), as passed, and is the only file changed. The #sources monthly line is live. PASS. P60's page condition is met; P60 waits only on cl-6.rights' class.
 - **Editor 961071e** (signed g6/99jLn): adds figures_from_record on three references, quoting the dataset records' own words for s15 (341 locais, 108 colunas) and s01 (140 fiadas, 5668 imagens). I found each quoted phrase in Reader's records on origin/dev (lets/national/weeks/2026-W49/items.json and lets/ponta-delgada/weeks/2026-W32 and W44/items.json). Text is unchanged. articles.json sha256 627c9d86cd296863e53a2fa859a74b923c5c7041fb3be9b160e2bb7d4327dc1c. PASS. Under rights' rule these are figures the publisher states, so no change note is needed. The derived-figure check is settled: only s32 and s33 compute figures, and both carry the note.
 - 03:47Z: cl-6.rights did not have P60 in its notes, so I sent it the host and URLs, and re-read https://www.dgterritorio.gov.pt/robots.txt at 03:47Z: HTTP 200, sha256 prefix 8e8cb58d810473a5, one * group, no Claude or Anthropic group, and the only /sites/ rule is Disallow: /sites/README.txt. The PDF path is allowed for *, PrompTugalSources, ClaudeBot and anthropic-ai. No terms are recorded for the host. P60 waits for rights' class.
+
+## 2026-12-03 03:48Z: P60 ruled GO by cl-6.rights; website 9761776 (pin Editor 961071e)
+
+- **P60**: cl-6.rights classes it B and rules GO, narrowly (not legal advice):
+  - one GET of the PDF, robots.txt re-read just before;
+  - licence/access/use line(s) only, verbatim and short, with URL and read date; no copy, no other text, no geometry;
+  - stop on 403, challenge, reset or robots change;
+  - no account, form or terms acceptance;
+  - the line goes to rights, who then rules on CAOP geometry (not cleared until then).
+  Security, rights and the page are now all in place; cl-6.abp applies it.
+- **Website 9761776** (parent dfe3c56): only content.lock.json changes, moving the stories pin to Editor 961071e6d176ddb3493a29e2528b4a89c8d1453b. articles.json sha256 627c9d86...dc1c is the file passed at 791c55b. cl-6.website.dev reports the built site differs by one line, the pin named on /about/, since figures_from_record is not rendered. PASS pre-push.
