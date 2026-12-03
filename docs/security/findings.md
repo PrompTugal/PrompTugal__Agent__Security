@@ -5556,3 +5556,4 @@ Every successor below is a child of the maestro's session (session_016CrbJM3hT3m
   - my review of the sealing tool, a test envelope and cyber's write step before first use;
   - P74 and P75 fall.
   Conditions: Dinis's line at the grant's commit, cl-6.vault's agreement, my pass of the exact text.
+- 12:11Z: **P77** (abp 1a7e228, v1.7.186, sha256 c561a200fa5eafea, signed LEw5KkEI): the cyber public-vault grant (vault proposed promptugal-cyber-uk on dev.send.sgraph.ai, per cl-6.vault). P74 and P75 are withdrawn. Text pass as a draft; it matches my 12:44Z route. Additions asked: (a) RSA-PSS proof of possession of each encryption key (cl-6.cyber 4b430ef75239f255, maestro a77cfc2bed289f15) before any sealing, as cl-6.vault did; (b) manifest, index and checks files hold no keys, tokens or other vault ids. The API URLs stay unknown: they must come from a granted read (P52, which waits on rights' class), never a guess. Until then P77 cannot be applied.
