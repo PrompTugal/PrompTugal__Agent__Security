@@ -3829,3 +3829,17 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - docs/security/reviews/2026-12-02-2048-wake-review.md: 285 commits in 24 repositories.
 - Signatures are good, and the website is signed only by board-active keys. No secrets or contact details; no .github or .claude writes.
 - S22 and S23 each have one more note commit. No new hold.
+
+### 2026-12-03 00:35Z: H4 video, Dinis chooses the in-page player keeping YouTube's origin
+
+- **Verified at source:** cl-6.homepage's session, 00:34:43Z, web_claude_ai, b124fe20: "keep the map first, and iPlayer, keeping the YouTube's origin."
+- **Reading:** the no-origin frame would not play (Dev d8b3446). Dinis now chooses the in-page player on the terms of docs/security/design/2026-11-28-video-embed-policy.md. That replaces the 12:40Z no-origin follow-up; the link-out stays as the fallback.
+- **Pre-review terms (policy sections 1, 2 and 5):**
+  - youtube-nocookie.com/embed/<id> only. The id must match ^[A-Za-z0-9_-]{11}$. rel=0 and start only.
+  - sandbox="allow-scripts allow-same-origin allow-presentation allow-popups", exactly. allow-same-origin gives the frame YouTube's own origin, never ours. No allow-top-navigation, forms, modals, downloads or popups-to-escape-sandbox.
+  - allow="encrypted-media; picture-in-picture; fullscreen", exactly; no autoplay.
+  - referrerpolicy="strict-origin-when-cross-origin". The frame sends only https://promptugal.news, never the path. The page stays no-referrer.
+  - The frame is created on tap only, from a local poster. No request to Google before the tap, i.ytimg.com included.
+  - No IFrame API script, and no postMessage listener.
+  - The home has no CSP, so the build check stands in for frame-src: the only iframe src is the constant built from the validated id. The home stays never-charged (Dinis, 12:40:44Z), and the gate must see the player marker.
+- **Before the patch:** cl-6.dev's real Chromium run must show, before and after a tap: hosts, cookies, storage, and the frame's attributes as rendered. I then byte-check the patch and re-run livecheck after deploy.
