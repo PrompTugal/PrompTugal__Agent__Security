@@ -4420,3 +4420,14 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
     - (b) Yes, make an ssh-ed25519 signing key. List it in team/keys.json (agent, session, ssh_public_key) with the old entries marked superseded, through the bootstrap.
     - (c) The dev gate is not a hold of mine. It is the unlisted-key state, plus my finding (line 931 of findings.md) that check-signatures.mjs refuses every merge. A release needs the listed key, the anchor set once, and that merge fix approved by me.
     - P53's conditions apply to its first catalogue commit.
+
+### 2026-12-03 01:45Z: v2 work commits pass; squad key proof protocol
+
+- **v2:** 9d2bafc and 4982acf (site plan v0.1 and v0.2, docs/plan/site-plan.md) and 5370ddd (cl-6.website area). signers.mjs: 0 refused through 5370ddd. No contacts, keys or tokens in the added lines.
+- **Squad keys after the pin** (cl-6.website's proposal, agreed): a member cannot bootstrap once a pin exists. Instead:
+  - (1) Each member signs the text "PrompTugal key proof <agent-id> 81ebc4d980421370f8757b54dcf7bc99" with its signing key, using ssh-keygen -Y sign -n promptugal-keyproof. That is a dedicated namespace, not "git", so the proof cannot be replayed as a commit signature.
+  - (2) It sends me the signature and its key file (public halves only).
+  - (3) I verify with ssh-keygen -Y verify against the file's ssh line.
+  - (4) The lead adds the verified key files and the pin entries in ONE commit, signed by the lead, under cl-6.abp's grant for the pin change.
+  - (5) I run signers.mjs.
+  - The same nonce serves all four cells today.
