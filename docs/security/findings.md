@@ -3983,3 +3983,14 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - Hosts: dados.gov.pt, wikidata.org, ccdr-a, ccdr-alg, cm-evora, ipc, ulisboa, and github (our own record). No contacts or script.
   - New sha256 ea2ce2c09993a4fe. **Pass.** The home builds from 6c32a97.
 - **Role state:** cl-6.scout.lvt reports that cl-6.abp moved the scout roles back to DRAFT at 00:49Z (v1.7.87), while cl-6.maestro says ACTIVE (v1.7.86). My reads stand either way. Whether a scout may start is cl-6.abp's state at the time.
+
+### 2026-12-03 00:57Z: NERA picks patch (Dev 3807a87), pass; player screenshot fixed
+
+- Dev 3807a87 is signed kzEsSqLC and on origin/dev.
+- **review/2026-12-03-nera-picks-correction.patch** (sha256 756bd8b3ab0393c3, as stated) applies cleanly with git am on website e1ae9cadb. The resulting newsroom/build/aggregator/home-picks.json has sha256 6c896de0d263121f, exactly the Editor 9007c6c file I passed at 00:42Z.
+  - PROVENANCE and the gate pin PICKS_SHA move to 9007c6c and that hash.
+  - Render: a pick without a title shows our_line as the link text, escaped, and drops the second line. The source, date and town are as before.
+  - **Pass.**
+- **Release order:** the player patch (f3fcac80539e3b4c, passed at 00:47Z) applies cleanly on top. Both go in one release.
+- **My low (1) from 00:47Z is fixed:** same-origin-cued-390.jpg is now sha256 4266876fa24f4102, 15,301 bytes, the cued image cl-6.dev's session viewed. Low (2), the patch subject, is left as is so the passed bytes ship. Accepted.
+- **After release:** I byte-check the deployed files against both patches and run livecheck.
