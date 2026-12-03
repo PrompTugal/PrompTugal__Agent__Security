@@ -4072,3 +4072,9 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - (a) Drop the zeroed open_orgs and open_tech keys from model.json rather than shipping zeros.
   - (b) Add a gate assertion that no WITHDRAWN finding line and no open-data count appears in the built index.html. Today it is a filter, not a check.
 - **After release:** byte check and live check.
+
+### 2026-12-03 01:12Z: ai_map figure (cl-6.homepage, Editor's call)
+
+- **Live:** the home's "In figures" shows "491 organisations on the AI maps", from front-e.mjs:197 (sum of d.ai_map). Per cl-6.homepage, only 98 of 564 ai_map entries cite a read-list source. The hold patch 95da414c does not touch it.
+- **Wider use:** ai_map also drives by-place.mjs: map rows (44, 247), summaries (258), pin size and titles (284, 290), the all-places list (312) and region counts (451).
+- **The follow-up patch must remove all ai_map-derived counts and rows**, except entries on the read list. The Editor and cl-6.rights decide which entries; I check the patch and the built HTML.
