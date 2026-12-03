@@ -5204,3 +5204,10 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 
 - **f4cd31e post-push**: origin/dev is at f4cd31e. All six blobs equal the values passed (check 89f9888e, content b86adb90, render b1e5178c, style 826a9e4e, README b04e2395, lock 66a4953a), and only those six files changed. signers.mjs passes over 46 commits. Live: /stories/s01/ shows "Governo dos Açores <span class=via>via dados.gov.pt</span>", and /about/ names b0941b7. PASS.
 - **Finding (rights, not a leak)**: the 17 open_data references carry their licence only in the Editor's "rights" field ("A (CC BY) ..."). Their "licence" field is empty, so the site renders no span.licence. A story shows its licence only if its body happens to say it (s01, s03 and s16 do; s17, Arquivo.pt CC BY, does not). CC BY 4.0 needs the licence indicated with the credit. Fix: the Editor fills "licence" ("CC BY 4.0", "CC0 1.0" as the dataset record states) on every open_data reference, then a pin move; the site already renders and gates span.licence. Until then the gap stands on live pages. Raised to the Editor and cl-6.rights.
+
+## 2026-12-03 03:33Z: reader user agent in the policy (abp v1.7.155)
+
+- P40 and P49 now carry the github.io /about/reader/ user agent, and cl-6.abp reports that every role rule has carried it since v1.7.150/151. P62 is released to the reader.
+- I counted the old string '(+https://promptugal.news)' in policies.json at 09be1ad8 myself: 8 occurrences, in P43, P44, P46, P47, P50, P52, P58 and P60. cl-6.abp said 5 (it missed P52, P58 and P60).
+- P43 and P46 are applied history and may stay as written. The six unapplied texts (P44, P47, P50, P52, P58, P60) must carry the new user agent before any of them is applied; I will not pass one that names the old string.
+- P67 stays held until /about/reader/ names pt and en Wikipedia (a website commit for my pass), the first P62 load has run and the exact count is reported.
