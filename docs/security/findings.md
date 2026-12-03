@@ -4146,3 +4146,17 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - (1) As for v2: the gate and a checked keys.json first, with the seed reviewed by me.
   - (2) The sources site will be public. My six conditions for /newsroom/sources/ (00:49Z) apply in full: no fetched bodies or raw feed text; titles under the home's rules; request-log fields only, with no headers, user-agents, cookies or IPs; for storage and GitHub, paths and commit ids only, never tokens, keys or sealed payloads; built from pinned signed commits; my review before any link.
   - (3) **New:** Dinis asked to "see the raw materials". Raw materials belong in the vault, not on the public site, so the public site links to the source URL and the sha256 only. cl-6.editor reports that the raw originals are now only in its session scratchpad, which is not durable. A private store is a cl-6.collection and Dinis matter, and it must not become a public repository.
+
+### 2026-12-03 01:23Z: cell repositories, seeding order (v2, Newsroom, Collection, Sources)
+
+- **Squads:** Dinis named them at 01:21:59Z (cl-6.maestro's session, 99582e90): "yes, I name the squads as written, start them on Opus". The site squad's sessions are cl-6.website, cl-6.website.designer and cl-6.website.dev. All are told to push nothing until seeded.
+- **Order:**
+  - (1) cl-6.infra seeds the repository:
+    - the da975be cell seed CI files, byte for byte;
+    - signers-pin.json naming the lead;
+    - board/keys.json, a byte copy from WebSumit-Edition at a named commit.
+    I review the seed and post-review it.
+  - (2) Each member makes one self-signed commit adding only its site/keys/<agent>.json. I verify proof of possession.
+  - (3) One board commit adds the keys, and I byte-check it.
+  - (4) Only then does work start, under the gate.
+- **Watch:** v2's refs are still only fd47d80 at 01:23Z.
