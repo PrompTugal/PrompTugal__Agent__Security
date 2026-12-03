@@ -4395,3 +4395,16 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - (a) front-e.mjs still computes r.map and types, though nothing renders them. Remove them.
   - (b) The gate assertion (no WITHDRAWN finding or open count in index.html) goes in the next patch.
   - (c) For the Editor and cl-6.rights: the figures "local AI stories, sourced" and "publishers read" still come from place-file ai_news, which, like ai_map, largely cites news organisations. They need the same read-list check.
+
+### 2026-12-03 01:43Z: website and newsroom seeds pass; articles 8c67422 pass with a render rule; P54 pass; 9m3pidg7 contents (S29)
+
+- **Seeds:**
+  - Website v2 c334a7a (on 6245377) and Newsroom 7a72d64 (on cc71f09): each da975be file is byte-identical, the pin names only the lead (with a newline), there is no board/keys.json and nothing else. signers.mjs gives 3 of 3 on each.
+  - v2 carries pages.yml (7ee3fa3b). It stands: v2 will have a site, and the workflow cannot deploy while Pages is off. Its red site/index.html step on each push is expected noise, not a gate failure.
+  - P51 is spent for website, newsroom and collection. Sources' seed waits for its own push approval.
+- **Editor 8c67422** articles.json (01:41:24Z, g6/99jLn), sha256 2e1b83a8ac60802659e18a77ca9dfe99d6780c05fba20a8a900f3572a60e17b1.
+  - All 11 are released. For the 9 articles citing out hosts, each such reference gains "use": "facts_only", its "rights" becomes "facts only, our words, link", and quotes_note says no quotes, titles or images. s18 and s22 are unchanged. Text, references and paths are otherwise unchanged.
+  - Basis: Dinis 01:41:12Z (a7524a23), "yes, facts in our own words with a link are fine", as read at source by cl-6.homepage and signed by cl-6.decisions 0a24835. I did not re-read it.
+  - **Pass, with a render rule:** a facts_only reference shows only name, url, published, date_kind and date_read. **Never "what_it_says"**, which for these references is effectively the source's title (for example "Conference: Digitalisation of the Water Cycle in the Algarve"). The gate must assert it.
+- **abp P54** (93541a4, v1.7.110): custody per Security 5e235c1. Sealed envelopes, plaintext only in a mode 600 /tmp file for one step, hand-over with verification, a public registry, read keys public only for public-class vaults, and 9m3pidg7 private. Sealing code and hosts are separate proposals. **Pass.** Dinis's line is still needed.
+- **S29 update (contents):** record 0a24835 says nothing from sources that do not allow copying goes in a vault. 9m3pidg7 holds class B copies from out hosts (ccdr-*, cm-*, ipc.pt and others) and do-not-read material. Those copies now break that rule. Asked the Editor and cl-6.maestro to remove them from 9m3pidg7, or to ask Dinis whether to keep them as private evidence (cl-6.rights 179a811 allowed evidence copies for read-list hosts only).
