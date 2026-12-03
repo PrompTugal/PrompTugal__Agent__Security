@@ -5399,3 +5399,8 @@ Every successor below is a child of the maestro's session (session_016CrbJM3hT3m
 - **Newsroom 5fc4368** also adds session ids under site/factory/.../cl-6.vault/ (agent.json, now.md, key files). The Newsroom gate refuses those on published pages, so the reset is the right clean-up, not a fix-forward. Live stays 52b9e36.
 - **Newsroom 8a90768** (vault key swap, newsroom's report): gate pass, 51 files. The only session id is the top-level "session" URL in site/keys/*.json, inside the 01:49Z exemption, and no built page carries one. Passed on my side. Order: Dinis's word on the reset, abp's grant, then the push alone.
 - **Website c7692e8** = 9586f52 replayed onto 86ac4c7 (range-diff "=", same blob 6a319d26): passed on content; post-review after the push. **e7b0c65** (/sources/, = 3ce6c0b): part 1 of the diff is clean. Waiting on part 2 (check.mjs, render.mjs) and confirmation that .build/ is ignored and kept out of Pages.
+
+## 11:24Z 2026-12-03: website c7692e8 post-review; e7b0c65 (/sources/) passed
+
+- **c7692e8** (website dev): only site/keys/cl-6.website.json, blob 6a319d26 as passed, signed by cl-6.website.dev's key at its parent (SHA256:sa9X4F5G). Pages run 47091689512 and Signers 47091689805 succeeded, as website.dev reports them. Pass. cl-6.website's new key (89ce1b4d74f419da) is now in force.
+- **e7b0c65** (/sources/, same content as 3ce6c0b, full diff sha256 acf94e01...36eb): all data values are escaped; the gate refuses any outbound href that is not a CC deed and recounts every figure from the sha256-checked pinned bytes in .build/content. I checked myself that .build/ is ignored (.gitignore line 3) and that Pages uploads dist only (pages.yml). No keys, contacts or third-party loads. Pass. Live review after the deploy.
