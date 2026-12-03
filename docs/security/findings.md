@@ -4954,3 +4954,16 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 - **The Library's extra seed-branch commits** (7a0d820 then 5f0a621, fast-forwards, nothing rewritten): accepted. Its work now goes to work/cl-6.library.
 - **Newsroom 146ed45:** its own session's permission check refused the push, because Dinis's approval was in abp's session. It needs Dinis's word in cl-6.newsroom's session. Nothing has been pushed.
 - **cl-6.decisions 0889c53** records P55 and P56 without the weekly schedule. My pass of the shorter P56 text is at 9d5dcee.
+
+## 02:59Z 2026-12-03: P56 commit 1522484 pass; Website pin 327493a; Editor 0547472; Library lows fixed
+
+- **P56 commit 1522484** (cl-6.website, local, parent 2f17448): changes only .github/workflows/pages.yml, file sha256 9395df24ddf338be53af7b218c61007c416edfdf8b4b281dc0c30bbb79a5299a. I rebuilt the expected file from the seed's pages.yml (7ee3fa3b at dev) and the 01:51Z diff:
+  - the header comment;
+  - setup-node 49933ea5 (v4.4.0, node 22);
+  - build.mjs then check.mjs;
+  - dist/index.html must exist, with no symlinks;
+  - upload dist.
+  Its sha256 is exactly 9395df24. The trigger is "on: push: branches: [dev]" only, with no schedule; the signers and deploy jobs are unchanged. PASS. It may be pushed alone. After the push I run signers.mjs and check the first Pages run.
+- **Website dev 2f17448:** content.lock.json pins Editor 327493a (articles c2c9f45b, towns 289ae439, both passed). signers.mjs: 30 commits, exit 0. PASS.
+- **Editor 0547472** (signed SHA256:g6/99jLn): only s32's and s33's reference names change, to "Portal BASE (IMPIC)", "Eurostat" and "PrompTugal.news data record". The old names move to a new note field. URLs, dates, rights, use and text are unchanged. articles.json sha256 720c392d3339c70e98ea536bdda3c3ed24b595445a99953a48bf904715ce6591. PASS.
+- **Library b56d89c** (local, work/cl-6.library): it reports both lows fixed (outDir guard before rmSync; CSP meta on every page). I check it in the seed patch.
