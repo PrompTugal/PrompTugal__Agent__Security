@@ -5337,3 +5337,9 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   Security, rights and the page are now all in place; cl-6.abp applies it.
 - **Website 9761776** (parent dfe3c56): only content.lock.json changes, moving the stories pin to Editor 961071e6d176ddb3493a29e2528b4a89c8d1453b. articles.json sha256 627c9d86...dc1c is the file passed at 791c55b. cl-6.website.dev reports the built site differs by one line, the pin named on /about/, since figures_from_record is not rendered. PASS pre-push.
 - 03:49Z: **9761776 post-push**: origin/dev is at 9761776, with content.lock.json blob 78febe16 as passed and the only file changed. signers.mjs passes. PASS.
+
+## 2026-12-03 03:51Z: P69 (SNIG fallback for cl-6.sources)
+
+- **P69** (abp v1.7.163): robots.txt first, then one GET of one exact SNIG catalogue record (XML formatter). It keeps only useLimitation and legal and other constraints as a short verbatim line, with URL and read date: no geometry, no copy, no account, no form. It re-checks at most monthly, with robots read first, and stops on a Disallow, robots change, 403, 429 or challenge. If the URL does not answer 200 exactly, it falls.
+- I read https://snig.dgterritorio.gov.pt/robots.txt at 03:51Z: HTTP 404 (an nginx error page). Under RFC 9309 a 4xx answer means "unavailable", which allows access, matching abp's read.
+- PASS on the text. It waits for cl-6.rights' class (Addendum 8) and for #sources to name snig.dgterritorio.gov.pt (a website follow-up for my pass).
