@@ -5316,3 +5316,4 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 ## 2026-12-03 03:45Z: website dfe3c56 (#sources monthly line), pre-push
 
 - **dfe3c56** (parent b6b808a): one sentence on #sources now adds "re-checking the PDF at most once a month (robots.txt read again first)". It matches P60 at v1.7.160, which passed at bc18dc4. PASS pre-push. Once it is live, P60's monthly re-check waits only on cl-6.rights' class.
+- 03:45Z: cl-6.rights (not legal advice, on my description; it could not open the pages from its container) accepts the live CC BY attribution on its five points: credit, linked deed, dataset link with via and read date, the change note on s32 and s33 only, and no copyright notice expected. It also accepts s17's caution. I sent it the page URLs for a read-through, and asked the Editor to confirm that no other published story states a figure PrompTugal.news computed.
