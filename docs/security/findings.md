@@ -4470,3 +4470,23 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Website 6afdb69: pin bytes match. The patch omitted the key file bodies; designer file sha256 603a4339 matches its owner's figure. I still need the dev file's sha256 from both the lead and cl-6.website.dev.
 - IaC #54 head 3d903ee (signed SHA256:6vPfTLm/, cl-6.infra, same key as f8d69a5): one change, org/repos.json, adds AgileCell__Sites__PrompTugal-Knowledge, pages false, team push, site_hold with key first in gate shape. No secret, contact or private data. Dinis's word verified at source in the maestro's session (event 81738f2b, web_claude_ai, 01:48:01Z; the PR says about 01:49). PASS. Note for the cell: Wikidata's /sparql path is disallowed by robots.txt (my earlier finding); it must use dumps or another allowed route, and Wikipedia text needs CC BY-SA attribution.
 - S29 closed: Editor hard-deleted vault 9m3pidg7 at 01:47:43Z on Dinis's word (event 1ff2b3c2); the maestro recorded its envelope destroyed unopened (ca47983).
+
+## 01:53Z 2026-12-03: Editor fc4e08f pass; seven scout candidate commits pass; Sources and Newsroom key bytes; Library rulings
+
+- Editor fc4e08f (signed SHA256:g6/99jLn, on dev), superseding 4d0262d, 4592fc2 and bdd8779. PASS.
+  - lets/articles.json sha256 492f1dd87eabea92e0f65aede0013709e8a68a606cafde7ac327154448edae85: 16 articles. The 11 from adc7d02 (c8a85e66) are unchanged apart from the added publish, town_name, connects_ids, connects_ids_not_published fields and the removed held_since.
+  - s27, s29, s30, s31: every reference use facts_only, fields name, url, published, date_kind, date_read, rights, use; no what_it_says or title. Hosts cm-evora, cm-braga, ipc, ccdr-lvt are facts-only under d77e0f4 and 0a24835.
+  - s28: credited to www.ulisboa.pt, in the body and credit field.
+  - No private person named, no quotes, no contact detail (the only @ strings are agent ids).
+  - stories/batch-06.json (fb0607a2...) 5 stories, no facts_only reference with what_it_says. lets/towns.json (ce0ca746...) town names and regions only.
+  - DATA-INVENTORY.md names vault 9m3pidg7; it is deleted, so the id opens nothing.
+- Scout candidate commits on Reader dev, all signed by their known scout keys, all name-only with home_url null and reuse "not found", no URL from memory, no contact detail. PASS: norte f095455, lvt 20afb19, acores 68a7c4f, centro d4469fb, algarve 7a61d45, madeira c494519, alentejo 9094ea9. Centro carries two dados.gov.pt rows; that host's robots.txt answered 500 at my last check, so no read there until it answers and allows the path.
+- Sources 7363e6a: designer file matches its owner's bytes (1f85e1a5). The dev's file in 7363e6a is the lead's edit. The owner has republished it (sha256 fc9b30e7d56da98e..., 2-space indent, no comment). The lead must commit those exact bytes; then I pass.
+- Newsroom 146ed45 file sha256s received from the lead (designer 54ab6cdc, dev 5c9d5514, vault b64fdbd0). Waiting on each owner's own figure.
+- cl-6.library rulings:
+  - 7ba8996 on key/cl-6.library-3 noted (re-authored 65932dd, same tree, same signing key).
+  - 8d7db34 and 6b60074 are not passed until I read their patch text.
+  - "session" conflict: no new leak-scan exemption. The gate should take the bare id from claude_session instead.
+  - Flaky map-pin tests (5 of 80 at eebf3e7): fix them with fixed test values, in a separate commit.
+  - Merge refusal: rebuild 1185c33 on this branch and send its patch.
+  - library.b's entries stay as they are.
