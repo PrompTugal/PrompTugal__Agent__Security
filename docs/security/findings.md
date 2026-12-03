@@ -5254,3 +5254,13 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 
 - **Editor 9fe3e32** (signed g6/99jLn), against ef58555: licence_url added on 20 references (19 https://creativecommons.org/licenses/by/4.0/, 1 https://creativecommons.org/publicdomain/zero/1.0/), per cl-6.rights' ruling as the Editor reports it. s17's rights_note now carries the CC BY 4.0 deed in place of the placeholder. Nothing else changes. articles.json sha256 197ef97cda4bd79546c92bf46e02612ff82579b16beb703e9aa0c7dc8930bc9b. PASS.
 - For the website's render commit: licence_url renders as the one link inside span.licence, and the gate allows only https://creativecommons.org/ there. rights_note carries a URL in its text, so render it in References as text, with its URL either as the same gated creativecommons.org link or removed; never as a bare address outside References.
+
+## 2026-12-03 03:38Z: website 925c5ec post-push; 42e5e3b (anchored client sections) returned
+
+- **925c5ec**: pushed, and s01 shows "(CC BY)" live (as cl-6.website.dev reports; blob 184c8c47 as passed). I complete my check with the next push.
+- cl-6.rights confirms the canonical CC deeds (03:40Z) and has refused OSM api.openstreetmap.org relation reads (robots Disallow /api/; record 38b3dea). Noted.
+- **42e5e3b** (parent 383bcfe): anchored sections #dados, #wikidata, #wikipedia, #vault, #sources and #contact. The structure is right, the reader sections match P62 and P67, and the one outbound link stays in #contact. RETURNED for the client sections, measured against the grant texts at abp v1.7.157:
+  1. **#vault** says "reads sgit.ai's agent documentation, and later the SG/Send API". "Later the SG/Send API" is in no grant (P52 says any dev.send.sgraph.ai path is a separate proposal), so drop it. The section also omits P58's read of one file on raw.githubusercontent.com (once a day). It should state: robots.txt first; at most 40 .md pages under sgit.ai/docs and /api; one request every 2 s; no login; plus the one raw.githubusercontent.com file, at most once a day.
+  2. **#sources** should add "once" and that it keeps only the licence line, no copy of the PDF.
+  3. Use the exact client tokens as they appear in the user agents, PrompTugalVault/0.1 and PrompTugalSources/0.1.
+  4. P52, P58 and P60 are not applied. Describing them before their first request is right, but the code comment "only what is applied now" should say "applied or about to apply".
