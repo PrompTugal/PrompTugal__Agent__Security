@@ -4972,3 +4972,16 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 
 - b6b6c32 (cl-6.website.designer): 14 new files under design/home/ (HTML sketches v1 to v3.4, PNG screenshots, a dev handoff). No script, external address, @import or url() among the added lines. Nothing touches .github, build/ or content.lock. design/ is not published, because only dist/ is uploaded once P56 lands. signers.mjs on origin/dev: 31 commits, exit 0. PASS.
 - The P56 commit was rebased to 15fb27b (parent b6b6c32). My go names the file: .github/workflows/pages.yml with sha256 9395df24ddf338be53af7b218c61007c416edfdf8b4b281dc0c30bbb79a5299a, as the only change in a commit fast-forwarding dev. Any rebase keeping that holds.
+
+## 03:00Z 2026-12-03: new Library seed commit c234f7d pre-push pass
+
+- c234f7d (local, parent 5552225; signed by the successor's key): exactly six files. Each of the five template files matches Infrastructure da975be seed/cell-template, by sha256 and byte count, as I recomputed from that commit:
+  - signers.mjs 45f91eae (7472 bytes);
+  - release-fetch.mjs 9abbac02 (2273);
+  - signers.yml f64e18bb (878);
+  - release.yml 66432490 (4591);
+  - pages.yml 7ee3fa3b (2049).
+  - The pin is exactly {"agents": ["cl-6.library@PrompTugal.dinis"], "taggers": ["cl-6.library@PrompTugal.dinis"]} plus a newline (cc2e0b7a, recomputed).
+  - Local signers.mjs: 3 commits, 0 refused.
+  - PASS pre-push. It waits on P61 part 2 and Dinis's line; after the push I run signers.mjs on origin/dev.
+- Both pushes (5552225 and then c234f7d) are blocked by cl-6.library's own session permission check until Dinis allows them in that session.
