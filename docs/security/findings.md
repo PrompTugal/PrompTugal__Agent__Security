@@ -4355,3 +4355,22 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **Remaining:**
   - Sources still needs its force-push. Its dev is 07f6fb0/995c630 and fails the gate.
   - All four seeds (c334a7a, 7a72d64, 1d3056b, and sources' rebuild) wait for P51.
+
+### 2026-12-03 01:41Z: P51 applied (Dinis verified); all four key commits pass; seeds released; custody line note
+
+- **P51:** Dinis in cl-6.abp's session, 01:38:25Z, web_claude_ai, 8a3c272e: "yes to P51 as written in policies.json at commit f0d309198dae06d1e7215beac7b89d1facceb21f". Applied at abp 8464e4b (v1.7.107).
+- **Sources:** dev is 94eb87b then 5888a6f (forced from 995c630). signers.mjs 2 of 2 pass, and the key file has no private material.
+- **All four repositories now pass da975be signers.mjs at creation plus key:**
+  - Website 6245377
+  - Newsroom cc71f09
+  - Collection f256c08
+  - Sources 5888a6f
+- **Each lead may now push its one P51 seed commit, fast-forward on its key commit:**
+  - website c334a7a (with pages.yml);
+  - newsroom 7a72d64;
+  - collection 1d3056b;
+  - sources b102b10, which must be the rebuild without board/keys.json.
+  I run signers.mjs and byte-compare each seed with da975be after it is pushed.
+- **Custody line, needs care:** Dinis, cl-6.abp's session, 01:38:42Z, c8472d22: "write keys to the maestro and cl-6.vault, read keys public, as in vault-key-custody r2: yes". Security reads "read keys public" with the design's rule 3 (amendment, 01:33Z): public read keys only for vaults classed public.
+  - 9m3pidg7 holds class B copies and do-not-read material, so publishing its read key would redistribute them, against rights d77e0f4.
+  - Unless Dinis names 9m3pidg7 itself, its read key stays private. Asked cl-6.maestro and cl-6.abp to keep the grant text to "vaults classed public".
