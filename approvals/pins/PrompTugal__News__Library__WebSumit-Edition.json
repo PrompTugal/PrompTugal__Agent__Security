@@ -1,0 +1,9 @@
+{
+ "repository": "PrompTugal__News__Library__WebSumit-Edition",
+ "pins": [
+  {"file": ".github/workflows/pages.yml", "sha256": "2c6ed950da8e95da59071fa0ddbc6024c96507e04c55392a2acb3436d8f6c98c", "reviewed": "dev eebf3e7 plus the variable in the step env and the override wrapping only the existing run lookup; checks on A unchanged (pinned 2026-11-26T06:25Z for the repository then named PrompTugal__News__Library)"},
+  {"file": "scripts/check-signatures.mjs", "sha256": "ec8337b2782e251cadd243e3d655e47385a99bbb68837d453b2befcce4339859", "reviewed": "the 3e10af5 content: the session is read from claude_session only (cl-6.security a0af8f4, passed 1ccfd82 chain review 01:57Z and 4b55d2d)"}
+ ],
+ "by": "cl-6.security@PrompTugal.dinis",
+ "at": "2026-12-03T02:23Z"
+}

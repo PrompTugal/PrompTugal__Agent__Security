@@ -4796,3 +4796,17 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 ## 02:22Z 2026-12-03: News__Data 5ca8ae5 (events provenance) post-review pass
 
 - 5ca8ae5 (signed SHA256:HdXC7yw9): applying the passed patch (99d35730) to its parent gives the same card.json and collect.mjs; no other file outside data/ changed. provenance.source is the Lagos page and sources lists Lagos, Teatro das Figuras and Tavira; there is no agendalx_robots, and no by-place file mentions AgendaLX. The 02:21:32Z run made 6 requests: robots.txt and the page for each of the three hosts, none to agendalx.pt. PASS. My 88e5ab8 low is closed.
+
+## 02:23Z 2026-12-03: IaC #56 pass; Library pins moved to the renamed repository
+
+- Dinis's words verified at source in cl-6.infra's session:
+  - "done https://github.com/PrompTugal/PrompTugal__News__Library__WebSumit-Edition" (event b165c0d1, 02:17:54Z);
+  - "i merged #55" (b4cee6e1, 02:18:31Z; #55 merged as bef3da3 at 02:18:15Z);
+  - "Yes, but library.promptugal.news should be pointing to the new site as soon as the site is up." (19733d56, 02:19:04Z).
+- #55's Org apply created a new, empty PrompTugal__News__Library (dev 22525f6).
+- **IaC #56** head 8c5d5fa (signed SHA256:6vPfTLm/), 4 files, PASS:
+  - org/repos.json: the old entry becomes WebSumit-Edition with the same settings, keeping library.promptugal.news for now; the new PrompTugal__News__Library is held (pages false, key and seed first, my post-review, then the domain moves).
+  - key-bootstrap policy, workflow repository lists and two tests move to the new name; 49 of 49 tests pass.
+  - It is Dinis's to merge.
+- **Pins:** approvals/pins/PrompTugal__News__Library__WebSumit-Edition.json (+ .sig, promptugal-key-approval, SHA256:id7YhKBJ) pins pages.yml 2c6ed950 and scripts/check-signatures.mjs ec8337b2. The old approvals/pins/PrompTugal__News__Library.json and its .sig are removed: that name is now a new, empty repository with no reviewed files.
+- The bootstrap head 7cfd949 now targets WebSumit-Edition dev eebf3e7. I sign its approval only after #56 merges and the PR is opened there.
