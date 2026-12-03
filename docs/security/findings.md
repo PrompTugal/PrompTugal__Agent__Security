@@ -4777,3 +4777,8 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   - Pins Editor 462770d (passed).
   - PASS on text for the a294e94, 8fd2630 and 332fbc6 changes. I check the blobs after the push.
 - **Library rename:** Dinis renamed PrompTugal__News__Library to PrompTugal__News__Library__WebSumit-Edition (per cl-6.infra; not yet checked by me at source). cl-6.infra holds IaC #55. I hold any key-bootstrap approval for the Library until IaC's policy and org files name the repository as it now is. I will re-check the bootstrap head against the renamed repository before I sign.
+
+## 02:20Z 2026-12-03: News__Data ae8fe2f post-review pass; events provenance patch pass
+
+- ae8fe2f (signed SHA256:HdXC7yw9): the only change is sources/eurostat-tourism/collect.mjs, and applying the passed patch (dc85d484) to its parent gives the same blob. PASS.
+- news-data-events-provenance.patch (Agent__Data d0fa8ce, signed SHA256:HdXC7yw9; sha256 99d35730...): drops AgendaLX from the events card's what, publisher, source_home, reader_page and terms, from provenance.source and sources, from by_source, and drops agendalx_robots. terms.closed and the closed gap entry stay. Closes my 88e5ab8 low. PASS; I byte-check the release.
