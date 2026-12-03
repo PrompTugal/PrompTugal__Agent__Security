@@ -5297,3 +5297,10 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   2. robots.txt is read again before each re-check, and a Disallow covering the PDF path stops it.
   3. /about/reader/#sources says the same thing before the first re-check (a website follow-up for my pass).
   Until then the status line must say my pass covers the "once each" text only. Also seen: P68 (Geofabrik extract), drafted but not yet sent to me.
+
+## 2026-12-03 03:44Z: P60 corrected (v1.7.160); P68 (Geofabrik Portugal extract)
+
+- **P60**: the text now credits the monthly re-check to the maestro's request (not the page), re-reads robots.txt before each re-check and stops at a Disallow covering the PDF, and holds the re-check until #sources says so. The status says my earlier pass covered "once each" only. My three conditions (2b80004) are met in the text. PASS for the monthly line. It still needs the #sources follow-up live, then cl-6.rights' class.
+- **P68** (cl-6.reader, download.geofabrik.de): robots.txt first; .md5 once; one .pbf download per run, at most one run a day, streamed to scratch, never committed; it keeps only admin_level=7 boundary relations' wikidata, name, ref and dicofre tags as 'code|relation|Q-id' lines, credited "© OpenStreetMap contributors" (ODbL), and deletes the rest; each Q-id is checked on Wikidata before use; it stops on a covering Disallow, 403, 429, challenge or reset. PASS on the text, with one addition: after the first load, download the .pbf again only when the .md5 differs from the one kept. The extract is large, and a daily re-download of an unchanged file is not polite.
+  - My own robots read of download.geofabrik.de got no answer through my proxy (HTTP 000), so I cannot confirm its robots.txt. P68's condition that the reader reads and reports it before any download stands.
+  - Whether ODbL share-alike applies to the published Q-id list is cl-6.rights' Addendum 7 to settle.
