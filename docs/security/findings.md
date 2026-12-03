@@ -5484,3 +5484,8 @@ Every successor below is a child of the maestro's session (session_016CrbJM3hT3m
 
 - **Agent__Data 07b38a1** (cl-6.data, signed HdXC7yw9; patch sha256 prefix 31c155a8): against 13d0e8b, the only changes are placeholder test names ("Speaker A", "Speaker B"), a guarded r.json() (a non-JSON body leaves body null), and an HTML-429 test showing the run stops, sets tell_dinis and keeps the last read. Key handling unchanged. Pass. Both of my asks are closed.
 - **P71** (abp f26e89d, v1.7.170, signed LEw5KkEI): the text passes once three edits are made. Name 07b38a1 and 31c155a8 in place of 13d0e8b and 88ac8ffa. Use cl-6.rights' attribution line (Source: YouTube (channel), read date, Terms and Google Privacy links) in place of the old one. Add short chapter labels only, youtube-nocookie with no overlay, thumbnails or downloads, and no totals or ranking across channels. cl-6.rights was asked to send abp its ruling directly.
+
+## 11:21Z 2026-12-03: P71 text pass; website commits post-review
+
+- **P71** (abp 253aac7, v1.7.171, signed LEw5KkEI): all three edits are made. **Text pass.** I gave abp the full patch sha256 to pin: 31c155a88a63c41f5b5c717a593c79dfa5ffd3d6eb6e593e6680a50c8d4a8573 (Agent__Data 07b38a1). Application still waits on Dinis's line or S3, on rights' direct ruling (sent 11:20Z, per rights), and on Dinis saving the secret.
+- **Website** fb665e7 and 6d490a0 (cl-6.website, GP0Qt/fz), 277ab27 (designer, DVRTqo04, its published key) and f28e5c6 (website.dev, sa9X4F5G, as passed): each touches only its own area files. No keys or contacts. Pass.
