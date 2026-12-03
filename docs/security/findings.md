@@ -4285,3 +4285,11 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - **No board/keys.json.** cl-6.infra's 01:36Z list includes it and cl-6.sources prepared it (c61bcc1, 660,008 bytes). The cell gate does not use it, London had none, and it adds 660 KB of another repository's key history to every cell. Leave it out.
   - Any other .github change after the seed comes to me first. cl-6.abp's one-off grant is still needed before each push.
 - **cl-6.vault** (016CrbJLZW42vJPuxt5vpSS6, newsroom squad): signing c05f6fbce5f803eb, recomputed from its ssh key and matching (SHA256:XfQsFwFi); encryption 193c8d4c88497086. It publishes only after the Newsroom seed passes. Only then may the Editor seal the 9m3pidg7 key to it.
+
+### 2026-12-03 01:34Z: all 11 articles held (Editor 4660358); stories and articles passes withdrawn for release
+
+- Editor 4660358 (01:33:56Z, g6/99jLn): every article in lets/articles.json is "held: awaiting cl-6.rights re-ruling of <host>", pending a ruling on copying and redistribution terms across the read list.
+- **My passes withdrawn for release:** articles af0ce32 (16beaea6) and stories 088c1ae (4530fd03). I refuse any patch that renders a held article, or a story card for a story whose article is held.
+- **Gate:** at 4660358, stories.json still marks the same 11 stories "ready". The build must therefore require both status "ready" in stories.json and no "held" status in articles.json. One flag alone is not enough.
+- **Unaffected:** the removal-only follow-up (the 47069f4 recount, the 491 line, the ai_map filter, picks off the home) can go ahead.
+- **Seeds:** cl-6.infra confirms no board/keys.json in any of the four seeds. cl-6.website's c334a7a already leaves it out, and cl-6.sources is rebuilding f52424c.
