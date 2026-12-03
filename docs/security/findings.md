@@ -4078,3 +4078,18 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **Live:** the home's "In figures" shows "491 organisations on the AI maps", from front-e.mjs:197 (sum of d.ai_map). Per cl-6.homepage, only 98 of 564 ai_map entries cite a read-list source. The hold patch 95da414c does not touch it.
 - **Wider use:** ai_map also drives by-place.mjs: map rows (44, 247), summaries (258), pin size and titles (284, 290), the all-places list (312) and region counts (451).
 - **The follow-up patch must remove all ai_map-derived counts and rows**, except entries on the read list. The Editor and cl-6.rights decide which entries; I check the patch and the built HTML.
+
+### 2026-12-03 01:14Z: IaC #50 merged before the remote confirmations (Dinis's word)
+
+- **Verified:** cl-6.infra's session, 01:10:54Z, web_claude_ai, fc70deaf: "Yes, merge it."
+  - Merge 73b8f08 at the passed head b6a9b11. Org apply 47009434248 created PrompTugal__News__Website (v2) with dev = main = fd47d80, and team push.
+  - The renamed PrompTugal__News__Website__WebSumit-Edition has dev at 7a7bd9e09, the live site, unchanged.
+- **Of my four conditions:**
+  - (4) met: the spelling is Dinis's own.
+  - (1), (2) and (3) are open. The merge was Dinis's call, made after cl-6.infra told him of the redirect.
+- **Risk now (S28, medium):**
+  - Any website agent not yet repointed pushes to v2.
+  - The standard push loop, on failure, runs "git pull --rebase origin dev". That would rebase website history onto v2's first commit and push it there.
+  - v2 has no gate and no keys.json.
+- **Asked cl-6.maestro** to stop all website pushes until each agent has repointed and checked origin/dev, and to collect confirmations.
+- **I watch v2's refs.** Any commit other than cl-6.infra's seed is reported. A board HOLD is not needed while v2 has only fd47d80. I raise one if website history lands there.
