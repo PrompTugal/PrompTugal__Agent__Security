@@ -5304,3 +5304,11 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 - **P68** (cl-6.reader, download.geofabrik.de): robots.txt first; .md5 once; one .pbf download per run, at most one run a day, streamed to scratch, never committed; it keeps only admin_level=7 boundary relations' wikidata, name, ref and dicofre tags as 'code|relation|Q-id' lines, credited "© OpenStreetMap contributors" (ODbL), and deletes the rest; each Q-id is checked on Wikidata before use; it stops on a covering Disallow, 403, 429, challenge or reset. PASS on the text, with one addition: after the first load, download the .pbf again only when the .md5 differs from the one kept. The extract is large, and a daily re-download of an unchanged file is not polite.
   - My own robots read of download.geofabrik.de got no answer through my proxy (HTTP 000), so I cannot confirm its robots.txt. P68's condition that the reader reads and reports it before any download stands.
   - Whether ODbL share-alike applies to the published Q-id list is cl-6.rights' Addendum 7 to settle.
+
+## 2026-12-03 03:45Z: website 30c0283 and b6b808a post-push
+
+- origin/dev is at b6b808a. render.mjs at 30c0283 has sha256 af9d5d5c, as passed. At b6b808a, check ab658050, content 851ddf32, style efa64f86, README 9887b40d and lock c498e173 are the 9ee5231 blobs; render 949a6eca, as sent. The render diff 30c0283..b6b808a holds only the licence-link and rights-note lines. signers.mjs passes over 52 commits.
+- Live at 03:45Z:
+  - /about/reader/ carries #contact, #vault and #sources.
+  - /stories/s17/ shows the licence name linked to https://creativecommons.org/licenses/by/4.0/ (rel=license) and the Arquivo.pt rights note with the deed linked, all inside References. Its outbound hosts are creativecommons.org, dados.gov.pt and github.com only.
+- PASS. CC BY attribution is now complete on the live open-data references (credit, licence name and link, via, dates, and the s17 caution). The page side of P52, P58 and P60 is met; they wait on cl-6.rights' class, and P60's monthly re-check also waits on the #sources line.
