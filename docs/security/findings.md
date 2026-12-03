@@ -4123,3 +4123,17 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - All 22 story URLs, and all 18 feed and sitemap URLs these sources use in the Editor's lets/<town>/sources.json, are allowed for *, PrompTugalReader, ClaudeBot, Claude-User, anthropic-ai and Claude-SearchBot.
   - No Claude or Anthropic group is named in any of them.
 - **Pass** for a build that renders only status "ready". The home copies stories.json from 088c1ae byte for byte, and the gate must refuse any non-ready story. Release waits on Dinis.
+
+### 2026-12-03 01:17Z: Editor 47069f4 (Técnico out), expected bytes for the next home patch
+
+- 47069f4 is signed g6/99jLn and on origin/dev. tecnico.ulisboa.pt items are removed from the counts (class C, do-not-read). The only remaining mention is index.json's "excluded_note".
+- **Expected sha256 at 47069f4:**
+  - lets/index.json fb893b7c92706771
+  - lets/home-picks.json 9f2822980e6344cd: "scale" is recounted to 3,307 items, 10 sources and 95 tech; "clusters" is recounted with Lisbon at 219; "companies" stays WITHDRAWN.
+  - lets/stories.json 4530fd03fa3a56f8, unchanged from 088c1ae.
+- **Live now (v0.1.2606):** the findings still say "4,125 items … 340 of them about technology" and "Lisbon (1,037, mostly universities)". Those counts include Técnico.
+- **The patch is checked for:**
+  - the three files byte for byte;
+  - no 4,125, 340 or 1,037 figure, or any Técnico-derived count, in built HTML or the page JSON;
+  - everything already listed for the hold patch.
+- If cl-6.dev folds this into the hold release, it is a new patch and I check it afresh. The earlier 95da414c pass then does not apply.
