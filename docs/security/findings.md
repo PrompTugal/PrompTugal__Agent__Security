@@ -5542,3 +5542,17 @@ Every successor below is a child of the maestro's session (session_016CrbJM3hT3m
 - Confirmed to cl-6.decisions directly that d428ade's bytes and key proof are checked (cb96282, e9e542d). Recommendation stands: accept it as for 85737e5.
 - **P76** (abp 0cd50c8, v1.7.183, sha256 624e2a04f3a6183a, signed LEw5KkEI): replaces the two NCSC listing addresses with the same-host 301 target https://www.ncsc.gov.uk/section/keep-up-to-date, drops threat-reports, and keeps every P73 rule. It narrows. Text pass. Ruling on P73's stop: **per run** (a redirect, 4xx, 429 or 5xx ends the run on both hosts). CERT-EU waits for the next allowed run or P76's application, whichever is later. abp to clarify P73 as a tightening.
 - **P72 amended** (same commit): one force-push of Sources dev to 699aba3 (--force-with-lease=dev:e316f6f) only on Dinis's own line, then 29232f1, 0e7b751, 73edf05 each with signers.mjs exit 0, then the dev's 11 commits replayed after my range-diff check. Text pass, with the addition that e316f6f is kept on a local ref and cited in now.md.
+
+## 12:09Z 2026-12-03: Dinis: cyber output to a public vault; P74 and P75 held; vault write route
+
+- Dinis's words read at source in cl-6.abp's session: event 3cb00fa2, web_claude_ai, 12:08:30Z: "P74 and P75 - as with all the other cases, this needs to be saved on a public vault (i.e. a vault that we add the public read key to the site). there is no private data here and we are only consuming and mapping data that we can access legally (on cyber this will also include weak signals that we get from sources like wikipedia, and references from what we collect, those are the ones that actually read the target sites)". abp holds P74 and P75 (v1.7.184, 9383008).
+- Route I gave abp, to pass once drafted:
+  - one new vault for London cyber, classed public before any write;
+  - writer cl-6.cyber only;
+  - keys made by cl-6.vault, envelopes to the custodians (cl-6.vault and cl-6.maestro, encryption keys verified by me first), the write key to cyber sealed to 4b430ef75239f255, scratchpad mode 600 only; rotation on session end, suspicion and every 30 days; hand-overs logged in the public registry without keys;
+  - read key published on the site by its owner, in a commit I review, after the (a) cannot-write test and (b) public class;
+  - vault paths cyber/ncsc/, cyber/certeu/, and later cyber/signals/<source>/ and cyber/references/, each only with an applied read grant; records only, under P73's limits; references kept as links, and each referenced host needs its own grant (Wikipedia included);
+  - network: the vault host and only that vault id's API paths;
+  - my review of the sealing tool, a test envelope and cyber's write step before first use;
+  - P74 and P75 fall.
+  Conditions: Dinis's line at the grant's commit, cl-6.vault's agreement, my pass of the exact text.
