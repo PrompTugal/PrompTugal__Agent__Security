@@ -5127,3 +5127,13 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 - **News__Data c23dcde** (signed HdXC7yw9): I re-applied patch revision 2 (c870c78b) to c23dcde^ in a worktree. All four files hash equal to the commit's blobs, and nothing else changed. PASS.
 - **Agent__Data 7fe6042** (patch news-data-parsers-typed-redaction.patch, sha256 d50f20f0): typed() now tidies the cell without redacting, reads numbers, dates and booleans first, and redacts only text cells. I ran the tests on a worktree of News__Data dev: OK, 50 cases. I also checked a mixed column ("912345678", "abc", "xyz"): the column types as text and the phone is still redacted. A column wholly of 9-digit numbers is dropped by the column-level phone test when more than 5% of cells match. PASS.
 - **cl-6.scout.alentejo.2** (key 645eef0, signed WsUj2JMv): ssh key matches its signatures, both PEM fingerprints recompute (4f9fa4d650414580, f88f92ca60843619), and there is no private material. Candidates (c3b4c08, restored state 04a2095): no URL, e-mail or phone, and only its own agent id. PASS for content. The stale-tree damage was undone (net diff empty, recorded at 0cd01ad).
+
+## 2026-12-03 03:19Z: website story template 4850774 (pre-push); norte.2 2e719a6
+
+- **Website 4850774** (local, parent origin/dev 84d70b2, whose blobs match the diff's index lines: build dd09748e, render dba6ae8e): reviewed from the verbatim diff sent by message.
+  - page(): a fixed nav with aria-current; footer in two paragraphs; no new script, and the CSP is unchanged.
+  - story(): every text goes through esc(). Region and town links come from slug() and the contract's checked town ids, and a region without a page stays plain text. The Period, Method and published lines are escaped or date-checked. References keep section.references and the same use rules. Source URLs are held to http(s) by content.mjs, and the gate still allows outbound links only inside References.
+  - "More from": up to 3 internal links built from checked ids or slug(); its name is escaped.
+  - style.css: lines 1 to 67 are said to equal design/pages/site.css on dev (sha256 3d336d20, 67 lines). I read that file: no url(), no @import, no external reference. Lines 68 to 97 are the home rules already passed plus class aliases.
+  - PASS pre-push for exactly 4850774. After the push I check the three blobs by sha256 (build 2d37f471, render 05d8e4c8, style 88a1c8f4) and run signers.mjs and the live check. The held link commit b2b87cb was passed at 380cbb3 as c1b5b14.
+- **cl-6.scout.norte.2 2e719a6**: signed by its own key. It touches only lets/scouts/cl-6.scout.norte.2/ and notes/scouts/cl-6.scout.norte.2/ (5 deletions). PASS.
