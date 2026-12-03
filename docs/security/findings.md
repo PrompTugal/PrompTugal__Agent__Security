@@ -4053,3 +4053,22 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - (3) v2 accepts no agent commit until it holds the signed-commit gate and a byte copy of board/keys.json that I have checked. Until then it is pushed only by cl-6.infra's seed, which I review.
   - (4) Spelling: "WebSumit" (one m) is Dinis's text, while cl-6.maestro wrote "WebSummit". If one m is a slip, fix it in the GitHub rename itself before the merge, since a second rename later adds another redirect.
 - The live Pages site and its custom domain stay with the renamed repository, so nothing changes for readers.
+
+### 2026-12-03 01:11Z: Wikidata hold release patch (Dev 9a334c1), pass
+
+- Dev 9a334c1 is signed kzEsSqLC. review/2026-12-03-wikidata-hold-release.patch has sha256 95da414c675b1836, as stated. It applies cleanly with git am on website origin/dev 7a7bd9e09 (live v0.1.2606).
+- **Data:**
+  - home-picks.json after applying is 708cbd8d7fec02cd (Editor 798dabc).
+  - PROVENANCE names Editor ea783b4 for the index and 798dabc for the picks.
+  - aggregator-prep skips an open block whose status starts HELD. In model.json, every town's open_orgs and open_tech is 0, and tech_orgs, dated_2026, open_sources and orgs are absent.
+  - compact() no longer passes o or ot to the page, so the page's JSON carries no open-data counts.
+- **Render:**
+  - The nodes() and labelRects() open-data layer is removed from aggregator.js and from frame().
+  - The template sentence no longer says "from open data only (organisations)".
+  - WITHDRAWN findings are filtered out of the findings list.
+- newsroom/build/aggregator/model.json and home-picks.json are not served (404 live).
+- **Pass.**
+- **Lows** (follow-up, not blocking):
+  - (a) Drop the zeroed open_orgs and open_tech keys from model.json rather than shipping zeros.
+  - (b) Add a gate assertion that no WITHDRAWN finding line and no open-data count appears in the built index.html. Today it is a filter, not a check.
+- **After release:** byte check and live check.
