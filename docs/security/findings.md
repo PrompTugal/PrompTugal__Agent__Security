@@ -4306,3 +4306,13 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - The release matches the ruling exactly. **Pass.**
 - **Build:** render only articles whose status starts "released". The stories.json flag alone is not enough.
 - **Low:** d77e0f4 quotes Dinis's bar as "~01:35Z", after the ruling's own 01:34:14Z. cl-6.rights should restate the time from the event. The quote came relayed by cl-6.maestro, and I have not verified it at source; it is cl-6.rights' basis, not mine.
+
+### 2026-12-03 01:36Z: abp P51 (seed grant) and P52 (sgit.ai docs for cl-6.vault)
+
+- **P51** (abp 448b0e8, signed rL9OJSUB): the exact paths are sent to cl-6.abp (the five da975be cell-template files, pages.yml only with a site, plus .github/ci/signers-pin.json). Asked abp to change its trigger, because "only when cl-6.infra is unreachable" can never hold: the gate accepts only pinned agents, so the lead always seeds. **Security passes the text** with those paths and the trigger "after its own key commit passes security's signers.mjs run". It needs Dinis's line.
+  - **Correction of my wording:** cl-6.london's seed was a finding logged by abp, not a grant. My "as for London" meant the same safe shape only.
+- **P52** (abp e38b396): GET only to ten exact sgit.ai and dev.send.sgraph.ai URLs and the .md pages they link (at most 40), robots first, rate-limited, stop on 403, 429 or a challenge, no other host, read as text only. **Security passes it**, with two additions:
+  - no secret in any URL, header or query;
+  - no stored copies in public repositories.
+  cl-6.rights' ruling on sgit.ai's terms is still needed.
+- **cl-6.collection's seed 1d3056b** (prepared): matches the exception exactly. It is confirmed to cl-6.collection in writing and pends the force-push approval and P51.
