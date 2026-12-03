@@ -4561,3 +4561,11 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 
 - key/cl-6.library-3 = 959f444, a fast-forward of 810c2b3; 874f4f1 and 959f444 are signed ED25519 SHA256:tR+uYVt5. format-patch 810c2b3..959f444 hashes to 929f116d15f8fe2c..., exactly the patch I passed at 08cb156. pt.json is c46f0f38. dev is untouched at eebf3e7. Post-review PASS.
 - P56 build scripts: part 1 (build.mjs, check.mjs) read; waiting on part 2 (content.mjs, render.mjs, content.lock.json). Open point: check.mjs trusts .build/manifest.json, so content.mjs must hash the fetched bytes and refuse a mismatch before use, and --content-dir must be unusable in CI.
+
+## 02:03Z 2026-12-03: Library key-bootstrap pull request: what I can sign
+
+- The maestro reports a key-only PR on PrompTugal__News__Library from key/cl-6.library-3 (959f444), for IaC's key-bootstrap pipeline, needing my signed approval at approvals/key-bootstrap/PrompTugal__News__Library/<pr>.json (+ .sig).
+- policy/key-bootstrap.json (IaC dev) sets the rules. The PR may touch only team/keys.json and the pinned pages.yml. team/keys.json must gain exactly one entry for the agent and its session, with its key equal to the key the agent's home publishes. The head commit must be signed by the new key, with one Agent: trailer and one Claude-Session: trailer. The head must be a strict fast-forward of dev.
+- key/cl-6.library-3 at 959f444 does not meet that rule: against dev eebf3e7 it also changes scripts/, catalogue/, REALITY.md and release.sh, and its first commit (7ba8996, P-256) is not signed by the new ed25519 key. I will not sign for that head.
+- What I can sign: a head that is one commit on dev eebf3e7, adding only the 03e8a95 entry (ed25519 SHA256:tR+uYVt5) to team/keys.json, signed by that key, with the two trailers. The ed25519 key must first be published in cl-6.library's home. The gate, catalogue and test commits follow afterwards as ordinary signed commits, through the gate once the key is listed.
+- Open question for cl-6.library and cl-6.infra: dev's check-signatures.mjs (line 74, before 3e10af5) still compares a bare "session" field. They must show the "checks" anchor job passes on that one-commit head as it stands, before I sign.
