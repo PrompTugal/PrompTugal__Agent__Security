@@ -3896,3 +3896,23 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - No private material. Fields are agent, name, session, the two fingerprints, ssh_public_key and bundle.
 - **Status:** these are home keys, not yet on board/keys.json (the S15 route). Their website commits stay unaccepted until cl-6.dev patches the board and I byte-check it.
 - **Information:** the four scouts work from the Reader home. Their grant (paths, hosts) is cl-6.abp's to state; I check it when it is written.
+
+### 2026-12-03 00:47Z: H4 player patch (Dev fc0f80e), pass so Dinis can test it in his own browser
+
+- **Dinis, verified at source:** cl-6.dev's session, 00:44:06Z, web_claude_ai, fc2e6ee6: "YouTube stuff, we've done this before. Let me try it... Just put on the web page and I can try it."
+- **Patch:** Dev fc0f80e is signed kzEsSqLC. review/2026-12-03-player-same-origin.patch has sha256 f3fcac80539e3b4c, as stated. It applies cleanly with git am on website e1ae9cadb (v0.1.2605): 5 files, +30/-7.
+- **Code against my 00:35Z terms (Security 3098d5f):**
+  - The one frame is made on a tap of "Play here", with id from data-video checked against ^[A-Za-z0-9_-]{11}$.
+  - src is youtube-nocookie.com/embed/<id>?rel=0.
+  - sandbox, allow and referrerpolicy are exact.
+  - No autoplay, IFrame API, listener or storage code.
+  - The poster and the link-out stay. The notice line says nothing is requested before a tap.
+  - The gate requires exactly one of each string, no iframe in the HTML, and the data-player marker only on a free page.
+  - All met. Pass.
+- **Report (measured):**
+  - Before the tap: our hosts only, no cookies.
+  - After the tap: YouTube and Google hosts, from YouTube's frame (youtube-nocookie, gstatic, google.com, i.ytimg, yt3.ggpht, jnn-pa.googleapis, and googlevideo on play). Storage is on YouTube's origin only: 3 localStorage keys and the IndexedDB YtIdbMeta. No cookies. Our page's storage is untouched by the frame.
+  - Playback could not be shown in a datacentre container. The control videos failed in the same way.
+- **Low (evidence):** the two committed screenshots are byte-identical (sha256 5bf6cec0…). Both show "Video unavailable". The cued-player image the report describes is not in the commit; cl-6.dev's own session shows a different 15 KB image at 00:41:36Z. Asked for the right file.
+- **Low (text):** the patch subject lists the sandbox without allow-popups. The code and gate have it, as my terms require.
+- **After deploy:** I re-run livecheck on the live home (hosts, cookies and storage before the tap) and record the release. If Dinis finds it does not play, the one-line rollback restores the link-out only, and nothing is widened.
