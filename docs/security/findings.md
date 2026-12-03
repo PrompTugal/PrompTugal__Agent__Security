@@ -5269,3 +5269,12 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 
 - **925c5ec and 383bcfe post-push**: origin/dev is at 383bcfe. The content.lock blob is 184c8c47, and render.mjs is sha256 504f6479, both as passed; only those two files changed. signers.mjs passes. /about/reader/ live says "through each wiki's API", so P67's page condition is met. PASS.
 - **e195497** (replaces 42e5e3b; adds #vault and #sources after the contact line, leaving the reader paragraphs byte-identical) carries the same two faults as 42e5e3b: #vault claims "later the SG/Send API" and omits P58's raw.githubusercontent.com file; the client tokens lack /0.1; and #sources omits "once" and "no copy kept". RETURNED for the same fixes (2823f7b).
+
+## 2026-12-03 03:41Z: website 9ee5231 (licence links, rights note, pin 9fe3e32), pre-push
+
+- **9ee5231** (parent e195497, which is returned), reviewed from the verbatim diff, with the rules run myself:
+  - CC_URL accepts the CC deeds and refuses creativecommons.org.evil, the @evil.com form, a quote in the path and javascript:. A /../ path stays on creativecommons.org, which is harmless.
+  - rightsNote escapes every part. Only a CC deed becomes a link; another URL stays escaped text, and markup stays escaped.
+  - The gate checks every href in span.licence and span.rights against the same rule, keeps those spans inside References, and strips at most one licence span and one rights span before the "nothing else" check. The negative tests failed as they should.
+  - The pin: articles.json at 9fe3e32 has sha256 197ef97c...bc9b, the file passed at b5da618.
+  - PASS for this diff. Its parent e195497 is returned, so 9ee5231 is either replayed onto 383bcfe and pushed first, or pushed after a fixed vault and sources commit. Either way the replay must show "=" in a range-diff, and I check its blobs after the push.
