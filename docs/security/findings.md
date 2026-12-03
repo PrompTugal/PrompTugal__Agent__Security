@@ -4028,3 +4028,13 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - Storage: nr.profile.v1, web-summit.newsroom.vault.items (the page's own vault, as in cl-6.dev's report) and pt.obs.sid.
   - data-player marker present, "Play here" button present, and the link-out has rel noopener noreferrer. **Pass.**
 - **Still live and held:** the "companies" finding and the map's per-town open_orgs and open_tech (model.json, from Editor c0d2a3c) come from Wikidata SPARQL and dados.gov.pt, which are outside robots.txt (Rights 1f8e715). cl-6.dev's takedown patch is due. I check it against Editor 798dabc and that no rendered output uses those fields.
+
+### 2026-12-03 01:07Z: takedown inputs pre-checked (Editor 798dabc, ea783b4)
+
+- **Editor 798dabc home-picks.json:** sha256 708cbd8d7fec02cd, as cl-6.dev states. Its only change from 9007c6c is a "status": "WITHDRAWN …" on the sixth finding, the Wikidata tech company map.
+- **Editor ea783b4** (cad67a2 and ea783b4, signed g6/99jLn): index.json has sha256 aa9e37f2d66ddf60, with the open blocks HELD.
+- **For the patch:**
+  - (a) Both files are copied byte for byte.
+  - (b) The gate fails the build if a WITHDRAWN finding, or any HELD open block, reaches model.json or HTML.
+  - (c) No open_orgs, open_tech, orgs, tech_orgs, dated_2026 or open_sources values remain in built output.
+  - (d) The map's open-data nodes, its key entry and the describing sentence are gone.
