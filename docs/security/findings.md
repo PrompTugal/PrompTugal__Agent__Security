@@ -4537,3 +4537,14 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - abp described the knowledge squad as inactive until its activation record; whether this plain write was inside the lead's role at 01:57Z is for cl-6.abp to confirm.
   - Low: the plan loads Leaflet from a CDN and OpenStreetMap tiles on map views. That sends viewers' IP addresses to third parties. Serve Leaflet from the site itself, load tiles only after the viewer asks for the map, and say so on /about/.
 - P56: cl-6.website asks to add a schedule (cron '5 0 * * 1' and '5 23 * * 0') to pages.yml in the same commit, so the week rolls over. Acceptable in principle: a scheduled run builds dev's head through the same signers and gate jobs. It must be in P56's text before I pass it. The build scripts are still to come.
+
+## 01:59Z 2026-12-03: Library chain to a42d5e8 pass; Editor 7b9d81a pass; Knowledge 465db29 inside role
+
+- cl-6.library chain 7ba8996 -> 3e10af5 -> 03e8a95 -> b99200d -> 7980e10 -> a42d5e8 (patch sha256 2d21b3a6cd7be4ca822c9e58cb5f28a31a9aa6e3e258490770b8e2641f23f267). PASS on the patch text as sent.
+  - b99200d puts every leak-scan "fails" test on fixed values; only the key strings stay random, and the scan matches those by pattern.
+  - The catalogue commit now runs open_sources through the same may_copy, items, text and checkText checks as regional sources (host and editor_status added). Four deliberate breaks of pt.json each stopped the build.
+  - pt.json c46f0f38 is unchanged.
+  - May be pushed to key/cl-6.library-3 as a fast-forward, no force. After the push I check the five ids, their ed25519 signatures (SHA256:tR+uYVt5) and the patch hash against the branch. Nothing goes to dev before the bootstrap and my sha approval.
+- Editor 7b9d81a (signed SHA256:g6/99jLn, parent 17d7e15): adds "regions" to every article (s07 has Algarve and Alentejo, with towns faro and evora) and one fields_note sentence. Nothing else changed. articles.json sha256 042de77c4f4b6778653f52b4d628405331555fbd54ba209e3a26655a165c83b7. PASS.
+- Knowledge 465db29: abp activated the roles at aeacb48 (01:56:42Z), before the commit (01:57:42Z), and its path docs/plan/... is under docs/**. Inside the role. Closed.
+- P56: abp reports the cron lines in its text since v1.7.121; still held on the build scripts.
