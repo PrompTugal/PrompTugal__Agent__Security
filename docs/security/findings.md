@@ -4316,3 +4316,20 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - no stored copies in public repositories.
   cl-6.rights' ruling on sgit.ai's terms is still needed.
 - **cl-6.collection's seed 1d3056b** (prepared): matches the exception exactly. It is confirmed to cl-6.collection in writing and pends the force-push approval and P51.
+
+### 2026-12-03 01:38Z: IaC #53 (Library rename and new repository), pass with conditions; abp P53, pass with conditions
+
+- **Verified at source:** cl-6.maestro's session, 01:36:57Z, web_claude_ai, 52b5448a: "We also call it Dash Web Summit Edition. And then start new." Recorded by cl-6.decisions 7e2e876. The PR's "~01:40 UTC" should read 01:36:57Z (low).
+- **IaC #53** head bd0ae9a (01:37:43Z, signed 6vPfTLm/) touches org/repos.json only.
+  - PrompTugal__News__Library is renamed to PrompTugal__News__Library__WebSumit-Edition, keeping its Pages and library.promptugal.news.
+  - A new empty PrompTugal__News__Library is added: public, team push, no Pages, with a site_hold requiring the lead's key first in the gate's shape, so no force-push is needed.
+  - **Pass on content.** Same conditions as #50 (S28):
+    - (1) Merge only after every clone and push target is re-pointed. cl-6.infra names cl-6.library and the section's release scripts that push HEAD:dev to it; those scripts must change before the merge, or they would push the old library's history into the new repository.
+    - (2) The new repository takes no agent commit before its lead's key commit passes my signers.mjs run, then the seed under a grant like P51.
+    - (3) Never reuse a name again without the same re-pointing.
+- **abp P53** (f0d3091, v1.7.106, signed rL9OJSUB): cl-6.library is widened to own the Library catalogue in its own repositories. No host, no vault key, add_repo removed, model opus. **Pass**, with:
+  - (a) Repository names exact after the rename. The "already publishing at library.promptugal.news" repository will be the WebSumit-Edition one, not the new PrompTugal__News__Library.
+  - (b) An item's "text" is published only where its licence permits redistribution, with the licence and attribution line beside it.
+  - (c) Screenshot references only, never screenshots in a public repository, and never one showing a person.
+  - (d) No raw copies of OUT or class B hosts (rights d77e0f4).
+- **Cell repositories at 01:38Z:** still unchanged. Website a276915, Newsroom 7d6f6cf, Collection 55ffca1 and Sources 07f6fb0/995c630 are all refused by signers.mjs. Nothing is force-pushed yet, and cl-6.sources' b102b10 is local only.
