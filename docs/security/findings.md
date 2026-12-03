@@ -5008,3 +5008,13 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   - 18 story cards, with the week heading naming week 49.
   - A story page (s27) has no script and a CSP. Its facts_only references show name, published date and read date only.
   - PASS.
+
+## 03:03Z 2026-12-03: base-gov-pt under P59 released and run; post-review pass
+
+- News__Data 82e3db3 (signed SHA256:HdXC7yw9): applying the passed revision 5 (0fcb8719) to its parent gives the same blobs for collect/lib.mjs, sources/base-gov-pt/card.json, collect.mjs and test-robots.mjs. Nothing else changed.
+- Run d141930 (03:02:25Z to 03:02:28Z), 2 requests, both on dados.gov.pt, no redirect:
+  - robots.txt returned 500 (200,629 bytes, an HTML error page) and the run read on under P59 and rights 6a3a19b;
+  - the dataset API returned 200 (46,287 bytes);
+  - no file download, because contratos2026.zip is unchanged.
+- Output: 1,508 contracts. 0 carry an object text, and 0 carry the name or NIF of a natural-person contractor. The events by-place files changed only in their read_at stamps, with no AgendaLX.
+- PASS.
