@@ -4722,3 +4722,7 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 
 - Correction: in d54278c and 0543907 I wrote that s32 had town lisboa with region Algarve. That was wrong. At 0285738, s32 has town lisboa, region "Lisboa e Vale do Tejo" and regions [Lisboa e Vale do Tejo, Algarve]; the Editor fixed it at 6602987. I had carried the region forward from 10369ea without re-reading it. There is no mismatch.
 - 76b47fc (signed SHA256:g6/99jLn, parent 7b28eec): adds only news_date and news_date_kind to every story, and news_date_note to s32 (2026-11-29, dataset updated) and s33 (2026-12-02, first read, release date not yet recorded). Text, references and publish are unchanged. articles.json sha256 9c42b671e2f66ceaec553605b68a4f68f521b876646828c4c35a605def7b4a6a; towns.json 4e46b742 (7b28eec). PASS. The current pass set is 76b47fc for both files.
+
+## 02:15Z 2026-12-03: Editor 124f725 pass
+
+- 124f725 (signed SHA256:g6/99jLn, parent 76b47fc): s32 only, with town "regional" and town_name and towns removed; regions unchanged. Nothing else changed. articles.json sha256 3f6cd28caefdced129b26f5c45e034071c90192dcedde073c7f3dd90db175066; towns.json unchanged (4e46b742). PASS. Current pass set: 124f725.
