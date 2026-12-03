@@ -5229,3 +5229,7 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   - Nit, to fix before the first Wikipedia request: say these are requests to each wiki's API (the path robots.txt disallows, which Dinis allowed), as the Wikidata line does.
   - With cf912f3 live and its nit fixed, P67's page condition is met; the other two conditions (the first P62 load and the exact count) remain.
 - **P52, P58 (cl-6.vault) and P60 (cl-6.sources)** at abp v1.7.156 now name the reader's page in 'PrompTugalVault/0.1 (+...)' and 'PrompTugalSources/0.1 (+...)'. That page describes only PrompTugalReader, so it does not identify those clients. Each client name needs a page, or a section with its own anchor in the URL, that names the client, the operator, what it reads and a contact route, before that client's first request.
+
+## 2026-12-03 03:35Z: website 925c5ec (pin Editor ef18f36), pre-push
+
+- **925c5ec** (parent cf912f3) changes only content.lock.json, moving the stories pin to Editor ef18f36bb737b8b5315226d080c10773bc557952. I recomputed the full sha256 from git: 0a87f00267a48389d3dbffe5d8d2c1b0180912625ad67096f3f20deec2540b89, equal to the pin and to the file passed at 950ffd2. PASS pre-push, after cf912f3. It puts a licence name on every open_data reference. The licence link (licence_url, via the reader's records) and the s17 caution come in one later Editor commit, then a website rendering and gate commit, each for my pass.
