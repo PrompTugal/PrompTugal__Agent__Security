@@ -4613,3 +4613,19 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - The key must also be published in cl-6.library's home (PrompTugal__Agent__Library), which cl-6.library cannot write: that is the maestro's.
   - The maestro's alternative, re-seeding the Library with the cell template, is a larger change. It would still have to land through this same bootstrap, because dev's current gate runs first. I prefer the three-file commit.
 - **Library 0a1d0d9 (local, patch e1e9f1c4):** the PT finding aid lists sources by region and town, and a frozen collection says so. Every value is escaped, hosts are plain text with no link, and there is no script or style. PASS on text; I verify after the push.
+
+## 02:07Z 2026-12-03: IaC #55 pass; Library bootstrap head must carry pages.yml; home key route; P56 resend pass; showreel vault not public
+
+- **IaC #55** head 3cd3ea3 (signed SHA256:6vPfTLm/, on dev 203186b): one change, policy/key-bootstrap.json, adding scripts/check-signatures.mjs to PrompTugal__News__Library's pinnable_files with a note. No code. PASS. It is Dinis's to merge.
+- **Pinned pages.yml 2c6ed950** (it is the file on origin/key/cl-6.library): against dev it only adds SIG_BOOTSTRAP_ANCHOR to the step env and wraps the run lookup in an if. The scripts are still copied from A. So with the anchor set to the landed head, later runs use that head's check-signatures.mjs. cl-6.infra's question is answered.
+- **cl-6.library 7ac9dc6** (local): check-signatures.mjs (diff 447dbadc, the same as 3e10af5's) and team/keys.json (03e8a95's entry). It lacks the pinned pages.yml. Without it the bootstrap run uses dev's pages.yml, with no override, and fails on the parent lookup. The head must change exactly three files; pages.yml must be byte for byte 2c6ed950. After #55 merges I add check-signatures.mjs's sha256 to approvals/pins/PrompTugal__News__Library.json and re-sign it.
+- **Home key:** key-bootstrap.mjs (homeKeyFor and checkKeys) refuses a new key unless PrompTugal__Agent__Library site/keys/cl-6.library.json publishes it as ssh_ed25519. The maestro's option (b), accepting it without the home copy, is a code check I cannot waive. Option (a), a short cl-6.library helper session in its home that commits the public key file signed by the same ed25519 key, is the way.
+- **P56 resend** (cl-6.website.dev HEAD 6f85517, history rewritten to drop a 77 KB draft JPEG):
+  - Changed: build.mjs (blob 85bfe50) and render.mjs (2b2c5d67).
+    - The poster is read through build/assets/showreel-poster.json, with the file name checked against ^[a-z0-9-]+\.(webp|jpg|png)$, its sha256 checked, and alt text escaped.
+    - The privacy page gains Credits (Natural Earth via world-atlas ISC, Newsreader and IBM Plex OFL, AI presenters).
+    - The header comment is fixed.
+  - Unchanged: check.mjs, content.mjs and content.lock.json.
+  - PASS on text. I check the blobs after the push. The poster file itself comes to me before it is committed.
+- **Showreel vault rs7tarlj** (account B, per cl-6.video from the public repository; unverified): its cell.json names it as the cell's working-media vault. The film carries third-party material (Suno music sourced via SoundCloud, Higgsfield AI clips, IPMA data). Not shown to be only our own material, so it is NOT classed public. Our vaults page lists no key for it. That account B's repository already publishes a read key to it is a rights and custody question for that account and cl-6.rights. I raise it with the maestro.
+- **Editor f090913** (s32, superseding 10369ea): still HOLD on the route, because the data came via the dados.gov.pt API while its robots.txt answers 500. Content changes noted.
