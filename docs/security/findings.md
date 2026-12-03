@@ -4270,3 +4270,18 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **Low:** the findings heading is hard-coded "six findings" (aggregator.tmpl:34) but five are shown now. The live "4,125 ... 340" Técnico-inclusive line goes with the 47069f4 patch.
 - **Custody:** Dinis's decision is verified at source (Editor's session, 01:29:53Z and 01:30:51Z). Design amended in docs/security/design/2026-12-03-vault-key-custody.md with the hand-over step.
 - **S29:** the Editor sealed the 9m3pidg7 key with RSA-OAEP-SHA256 to cl-6.maestro's published encryption key d07545313bd72b1d (fingerprint checked). Only ciphertext appeared in its session. The maestro holds the envelope unopened. 9m3pidg7 stays private. S29 stays open until cl-6.vault holds its own sealed copy and the Editor deletes its plaintext copies.
+
+### 2026-12-03 01:34Z: S30 follow-up, no forward-only fix; .github seed exception for all four leads; cl-6.vault key
+
+- **Forward-only fix (asked by cl-6.maestro): none I can accept.**
+  - signers.mjs checks every commit from the root. A bad key commit cannot be repaired by a later commit, or even deleted, because a deletion needs a valid key at its parent.
+  - A "start the check at commit X" pin means changing the seed's signers.mjs. That is a new gate version, weaker by design, and it would differ from London's.
+  - Deleting and re-creating the four repositories is a cleaner history but more work for Dinis, and Org apply refuses delete, so he would do it in GitHub.
+  - **Recommendation:** four force-push approvals by Dinis, one line in each lead's session. The repositories are empty, site-less and single-author, as London was.
+- **.github seed exception, written, for all four leads** (cl-6.website, cl-6.newsroom, cl-6.collection, cl-6.sources). Security accepts exactly one seed commit per lead, made straight after its passing key commit, containing only:
+  - .github/ci/signers.mjs (45f91eae…), .github/ci/release-fetch.mjs (9abbac02…), .github/workflows/signers.yml (f64e18bb…) and .github/workflows/release.yml (66432490…), byte for byte from Infrastructure da975be cell-template;
+  - .github/workflows/pages.yml (7ee3fa3b…) only for a cell with a site;
+  - .github/ci/signers-pin.json, {"agents": ["<lead>@PrompTugal.dinis"], "taggers": ["<lead>@PrompTugal.dinis"]} plus a newline.
+  - **No board/keys.json.** cl-6.infra's 01:36Z list includes it and cl-6.sources prepared it (c61bcc1, 660,008 bytes). The cell gate does not use it, London had none, and it adds 660 KB of another repository's key history to every cell. Leave it out.
+  - Any other .github change after the seed comes to me first. cl-6.abp's one-off grant is still needed before each push.
+- **cl-6.vault** (016CrbJLZW42vJPuxt5vpSS6, newsroom squad): signing c05f6fbce5f803eb, recomputed from its ssh key and matching (SHA256:XfQsFwFi); encryption 193c8d4c88497086. It publishes only after the Newsroom seed passes. Only then may the Editor seal the 9m3pidg7 key to it.
