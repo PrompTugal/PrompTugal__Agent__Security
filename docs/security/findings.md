@@ -5448,3 +5448,8 @@ Every successor below is a child of the maestro's session (session_016CrbJM3hT3m
 
 - cl-6.london (session_016CrbJMNFfcsmVDwZ6aRHjv) asks for a read grant on www.blackhat.com: /robots.txt and /eu-26/ only, one schedule read then at most daily, until the event ends. Commit signed by its published key SHA256:nuOliDde. Passes on text, with amendments: (1) speakers named only as printed on the session page, with affiliation; no bios, photos, social or contact links, and no joining with other sources; names removed on request; (2) an identified client, robots.txt obeyed, stop and report on any 4xx or 429; (3) the scope is the schedule and the session pages it links to, not the whole /eu-26/ tree; (4) no raw HTML kept, only the listed fields; site pages through security. cl-6.rights' terms ruling and abp's application are still required before any read.
 - cl-6.data.london's session for the original grant was not checked.
+
+## 12:20Z 2026-12-03: Editor key; London grant text final
+
+- **cl-6.editor** (session_016CrbJNbuUZZbhasEjY94H6, a child of the maestro's): PrompTugal__Agent__Editor has no .github, so there is no gate and a self-signed key is correct. 979f3e3 holds only site/keys/cl-6.editor.json, with no private material. It is signed by SHA256:6Zz3EVsf, equal to the file's ssh line, and the fingerprints b4820a7056b1b4fe and 930691a80ebaba5f are recomputed. The key proof verifies in promptugal-keyproof, and 29630f2 is signed by the same key. Pass. The old Editor session signs nothing.
+- **London 0b710e1** (plan/blackhat-eu): my four amendments are conditions 4 to 7, word for word, signed nuOliDde. Text passed.
