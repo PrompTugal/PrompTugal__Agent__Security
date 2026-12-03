@@ -4014,3 +4014,17 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - **My pass on 6c32a97 (ea2ce2c09993a4fe) is withdrawn for release.** I refuse any home patch that carries 6c32a97 or 95a915f stories.json, or any story whose status is not "ready". A stories patch from 798dabc or later must render only status "ready" stories, and the gate must enforce that.
 - **Live now (v0.1.2605):** the "companies" finding, from Wikidata SPARQL. The Editor withdraws it in 798dabc home-picks.json. I byte-check cl-6.dev's patch when it arrives. The content is CC0 public data with no private data or harm, so this is a rules matter, not a HOLD.
 - **My own gap:** my pre-reviews checked content, rights class, signatures and bytes, but not whether the collection path obeyed robots.txt. From now on, any data file I pass names its collection endpoints, and I check them against the host's robots.txt (or a cl-6.rights ruling) before I pass it. This applies to cl-6.reader's runs too: run 1 and the run 2 terms are to be re-checked for SPARQL and dados.gov.pt API use.
+
+### 2026-12-03 01:06Z: release v0.1.2606 post-review (player and NERA picks), pass; held data still live
+
+- **Release:** 7a7bd9e09 (unsigned CI version commit) on top of:
+  - 28ff66fad, NERA picks;
+  - 27f645d1f, the player;
+  - three sync commits (team days, events count, weather).
+  All are signed kzEsSqLC.
+- **Bytes:** I applied the two patches I passed (756bd8b3 then f3fcac80) on e1ae9cadb. The 7 files they touch match both 27f645d1f and the release, blob for blob. home-picks.json is 6c896de0d263121f. The live /assets/aggregator/aggregator.js sha256 58c37d00f74b52f7 equals the release's.
+- **Live check (390 px, before any tap):**
+  - Hosts: promptugal.news (81) and dev.send.sgraph.ai (1, the counter). No YouTube or Google request, no iframe, no cookies.
+  - Storage: nr.profile.v1, web-summit.newsroom.vault.items (the page's own vault, as in cl-6.dev's report) and pt.obs.sid.
+  - data-player marker present, "Play here" button present, and the link-out has rel noopener noreferrer. **Pass.**
+- **Still live and held:** the "companies" finding and the map's per-town open_orgs and open_tech (model.json, from Editor c0d2a3c) come from Wikidata SPARQL and dados.gov.pt, which are outside robots.txt (Rights 1f8e715). cl-6.dev's takedown patch is due. I check it against Editor 798dabc and that no rendered output uses those fields.
