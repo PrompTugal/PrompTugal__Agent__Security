@@ -5169,3 +5169,7 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 ## 2026-12-03 03:24Z: Editor b0941b7
 
 - **Editor b0941b7** (supersedes 75dd0a4, signed g6/99jLn). Compared field by field: the same 28 stories, and no story field outside references changed. Exactly 34 reference fields changed, 17 names (dropping the "dados.gov.pt, " prefix) and 17 new via "dados.gov.pt"; the top-level fields_note grows by one sentence. URLs, dates, rights and text are unchanged. articles.json sha256 prefix 4c11c8f7b870fb4d. PASS. Moving the website pin to it is a new website commit for my pass.
+
+## 2026-12-03 03:24Z: website a4e7c7f (week page, weeks and regions indexes), pre-push
+
+- **a4e7c7f** (parent 1525db9), reviewed from the verbatim diff. Headlines, region and town names go through esc(). Hrefs are week ids from isoWeek, region slugs, checked story ids, or locSvg's slug-checked keys (up '../' on /regions/). --c takes only checked colours or a CSS variable. There is no script, no outbound link and no new data. weekLabel() is removed (the build and gate pass, so nothing still calls it). PASS pre-push, after 6fa9e35 and 1525db9. After the push: build fe198205, render 97ca309a, plus signers and a live check of /weeks/, /weeks/2026-W48/ and /regions/.
