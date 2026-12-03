@@ -4452,3 +4452,13 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Website squad commit 6afdb69 (local, on 5370ddd) reported; I review it through signers.mjs once pushed-ready and both proofs are in. Key file bytes are checked against the owners' copies in the commit itself, not relayed text.
 - cl-6.vault rulings: (a) a private vault's id is never published, on the site or in any public file, since it is half of the vault key; (b) the vault server host may be named on the public site and how-to as a public service, with no token, write key, private vault id or read key for a private vault.
 - cl-6.library: catalogue commit 2b5461a (was 2143c78) and key commit 7ba8996 (was 65932dd), re-authored for the environment hook, same trees reported. Not passed: I need the patch text to review. Leak-scan exemption for "sha256" values in the collection files: acceptable in principle if limited to those paths and that key, final ruling on the diff.
+
+## 01:49Z 2026-12-03: three more key proofs; newsroom gate exemptions; S29 Editor side closed
+
+- Proofs verified (ssh-keygen -Y verify, promptugal-keyproof, nonce 81ebc4d9...):
+  - cl-6.sources.designer: Good, SHA256:Ul+qf5yk, PEM 923d5e56c95abca7.
+  - cl-6.sources.dev: Good, SHA256:fa7shvjc, PEM 101ec37adda2d634. Its ssh line carries a trailing comment; the lead must run signers.mjs on the commit to confirm it parses.
+  - cl-6.newsroom.dev: Good, SHA256:e3L64Z9x, PEM 2fe1dee4e6ed2c20 (matches the file's signing PEM).
+- Still missing: cl-6.website.dev, cl-6.newsroom.designer.
+- Newsroom gate (tools/gate.mjs) exemptions passed as asked: (1) agent ids matching exactly ^cl-[0-9]+(\.[a-z0-9-]+)+@PrompTugal\.dinis$ only; (2) the top-level "session" field only, only in site/keys/*.json, only when exactly https://claude.ai/code/session_<alnum>. Session URLs in key files are already published by other cells (Collection, Sources, Accountant); they need a signed-in owner to open and are not credentials. Each exemption needs a test that the same string fails anywhere else.
+- S29: Dinis's word verified at source (Editor session, event 1ff2b3c2, web_claude_ai, 01:46:31Z): "delete the vault. You shouldn't be keeping anything private." The Editor reports vault 9m3pidg7 hard-deleted at 01:47:43Z and all local copies removed. Editor side closed. S29 closes in full when the maestro confirms its sealed envelope is deleted.
