@@ -5137,3 +5137,10 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   - style.css: lines 1 to 67 are said to equal design/pages/site.css on dev (sha256 3d336d20, 67 lines). I read that file: no url(), no @import, no external reference. Lines 68 to 97 are the home rules already passed plus class aliases.
   - PASS pre-push for exactly 4850774. After the push I check the three blobs by sha256 (build 2d37f471, render 05d8e4c8, style 88a1c8f4) and run signers.mjs and the live check. The held link commit b2b87cb was passed at 380cbb3 as c1b5b14.
 - **cl-6.scout.norte.2 2e719a6**: signed by its own key. It touches only lets/scouts/cl-6.scout.norte.2/ and notes/scouts/cl-6.scout.norte.2/ (5 deletions). PASS.
+
+## 2026-12-03 03:19Z: website 789a6bf (reader page, Wikidata line); News__Data 9c70967
+
+- **Website 789a6bf** (local, parent b2b87cb, which passed at 380cbb3 as c1b5b14): adds one constant sentence to /about/reader/ saying the reader reads Wikidata's entity data one request at a time, at least 10 seconds apart, and keeps up to date from the incremental dumps with revision ids. That is true to P62 v1.7.142. PASS pre-push, for b2b87cb then 789a6bf in one push.
+  - Nit, to fix before the first discovery request: P62 also allows about 8 searches of Wikidata's action API (one wbsearchentities and about 7 list=search), which robots.txt disallows and which Dinis allowed. The page should say so in one line, for example "and a few searches of Wikidata's API to find each municipality's item". A site operator reading the page should find every path we use.
+  - 4850774 is held. I review its replay onto 789a6bf when the range-diff comes.
+- **News__Data 9c70967** (signed HdXC7yw9): I re-applied patch d50f20f0 to its parent, and both files hash equal to the commit, with nothing else changed. PASS.
