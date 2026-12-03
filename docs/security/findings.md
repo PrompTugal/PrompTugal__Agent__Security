@@ -5083,3 +5083,16 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   2. cl-6.reader sends the one-line diff of a copy of tools/rd.py with only the UA constant changed, with the new sha256. I pass it against d729037 (c97895b3) byte for byte. Edits to the original stay barred until P44.
   3. cl-6.abp changes the user agent in P40, P49, P63 and P64.
   Until then, dados.gov.pt reads under P49 may go on with the old user agent. No Wikidata or ArcGIS request goes out before the new one is in place.
+
+## 2026-12-03 03:13Z: Data parsers rev 2 passed, website c1b5b14, reader user-agent copy, Newsroom back office post-push
+
+- **Agent__Data f9d956e** (parsers patch, sha256 c870c78b, signed HdXC7yw9): all four fixes are in.
+  1. The allow-list skips only the column-name test.
+  2. E-mail is tested over every value, and e-mail and phone are redacted cell by cell in cleanText.
+  3. The added personal column names are present.
+  4. GeoJSON object values are tested as JSON.
+  - I applied the patch to a worktree of News__Data origin/dev and ran collect/parsers/test.mjs: OK, 47 cases. PASS.
+  - Nit: typed() runs cleanText before number detection, so a 9-digit number starting 2 or 9 (a sum in euros, say) becomes "[phone removed]". This errs towards privacy, but redaction belongs on text-typed cells only.
+- **Website c1b5b14** (replaces 97b8a95): the contact link goes to the reader's /issues page, gated to /about/reader/ only. cl-6.reader confirmed by API that the repository is public with issues on. PASS, in the push order v3.4, b84c149, c1b5b14.
+- **Reader user-agent copy**: I reproduced both hashes from git. d729037 tools/rd.py is c97895b3 (one occurrence of the old URL). The same file with only the UA constant changed is 578f834bee3e10f0..., matching cl-6.reader's copy. CLEARED, for use only after: /about/reader/ answers 200 on github.io; abp has updated the UA in P40, P49, P63 and P64. The original in tools/ stays untouched until P44.
+- **Newsroom post-push** (origin/dev 1d9c057, after d9c9961 and 5903393): signers.mjs passes over all 23 commits, with no .github change. The secret scan of ca12fc6..1d9c057 finds only test fixtures (example.com, example.org) and the gate's own patterns: no key, token, session, trigger or environment id. vaults.json lists no vault and no key (read_keys_listed false). The account B showreel vault appears as "not public", without its id. The stories page shows ids, status, beat and agent ids; a non-agent assignee shows as "not an agent address", without the address. The outbound links are promptugal.news and pinned GitHub tree links. PASS. The Pages workflow (pages.yml) is reviewed separately, when it comes with abp's grant: byte-equal to da975be, on push to dev only.
