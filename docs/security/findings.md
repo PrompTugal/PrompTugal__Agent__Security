@@ -4909,3 +4909,8 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 - Verified at source: cl-6.website's session, event 74132023, web_claude_ai, 02:54:56Z, "Yes, I approve them." cl-6.website reports it answered its request for P55 and P56 (with the weekly schedule). The words carry no P-number; whether this meets abp's rule (Dinis's line in abp's session, or a signed cl-6.decisions record) is cl-6.abp's call.
 - Once abp applies P55: Website pushes 6afdb69, and I run signers.mjs on origin/dev. P56: I passed the text and the build code on text (332fbc6). After its push I check pages.yml against the passed diff and each build blob.
 - Dinis also asked there (02:55:14Z) whether the build runs on every push. P56's pages.yml does run on push to dev, plus the two weekly schedules.
+
+## 02:56Z 2026-12-03: Editor 327493a pass; P56 without schedules
+
+- Editor 327493a (signed SHA256:g6/99jLn): towns.json only. It adds code_dicofre (2 to 6 digits) and osm_relation (digits) to the 28 named towns, plus codes_source (from cl-6.collection bfef692, matched by municipality name). Nothing else changes. sha256 289ae4396956a9c543c001bd252aa0606897c477c4a6ac0947cfc06c8b2adcdb. PASS. The codes are public identifiers, not content.
+- P56: cl-6.website reports that Dinis corrected it to no weekly schedule, so the build and gate run on push to dev only, as in the ~01:51Z diff without the cron lines. That narrows what I passed, and the narrower version still passes. cl-6.abp must take the cron lines out of P56's text before applying it. I check the pushed pages.yml for no schedule trigger.
