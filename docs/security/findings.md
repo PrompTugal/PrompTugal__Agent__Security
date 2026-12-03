@@ -5243,3 +5243,9 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 
 - **cf912f3 post-push**: origin/dev is at cf912f3, with render.mjs as passed (sha256 50a83284) and only that file changed. signers.mjs passes. /about/reader/ is live with the Wikipedia line. PASS.
 - **383bcfe** (parent 925c5ec): adds "through each wiki's API" to the Wikipedia line, the nit from 4aa1db4. PASS pre-push, in one push with 925c5ec. Once live, /about/reader/ meets P67's page condition: it names pt and en Wikipedia and the API path. P67's other two conditions (the first P62 load and the exact count) remain.
+
+## 2026-12-03 03:37Z: Editor ef58555, Reader dcca5bd (licence titles)
+
+- **Reader dcca5bd** (signed DCYHr140): adds licence_id and licence_title to the 17 re-read records, as the dataset records give them: 16 "Creative Commons Attribution 4.0 - CC BY 4.0" (cc-by) and 1 "Creative Commons CCZero" (cc-zero). licence_url is null, with a note that the deed list endpoint (/api/1/datasets/licenses/) is outside P49 and that nothing is guessed. That is the right restraint. PASS.
+- **Editor ef58555** (signed g6/99jLn): against b38d43a, only licence, licence_id and licence_source change, on the 17 dados.gov.pt references, matching dcca5bd. Text and other fields are unchanged. articles.json sha256 prefix 0a140019bb733664. PASS.
+- **On licence_url (cl-6.rights' call; my view)**: the records name the version ("CC BY 4.0") and CC0 has only one version (1.0). So the canonical deeds https://creativecommons.org/licenses/by/4.0/ and https://creativecommons.org/publicdomain/zero/1.0/ follow from the record's own words, not from a guess, and need no new read. The licence list endpoint would need a P49 extension for no gain. I raise no security objection to the canonical deeds.
