@@ -4732,3 +4732,8 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 - 6fbf5a1 (signed SHA256:HdXC7yw9, cl-6.data): applying the passed patch (c9b43aee) to its parent gives the same blobs for sources/events-pt/collect.mjs and card.json. No other file outside data/ changed.
 - data/events-pt/latest.json has 108 events: 0 from AgendaLX, and 0 AgendaLX URLs among the 197 history entries. The 2026-12-03T02:13:38Z run in reads.json made no request to www.agendalx.pt. The older AgendaLX requests (2 Dec) stay in the read log as history.
 - PASS. Low: latest.json's provenance header still names AgendaLX's URL as "source", and the by-place source_note says "Read ... from www.agendalx.pt". Both are wrong now that it is closed and not read. Drop the AgendaLX URL from the provenance and source note in the next release.
+
+## 02:16Z 2026-12-03: Editor 462770d pass; Data Eurostat timestamp patch pass
+
+- Editor 462770d (signed SHA256:g6/99jLn, parent 124f725): s33 only. news_date 2026-11-30 (dataset updated), news_date_kind and news_date_note, plus source_updated on the three Eurostat references (2026-10-20, 2026-10-12, 2026-11-30). Text unchanged. articles.json sha256 c2c9f45bc5c23e66f6eb922001411406f73efa060b5e68543b3a228dae01bc83. PASS.
+- Data patch news-data-eurostat-updated-offset.patch (Agent__Data da95ef8, signed SHA256:HdXC7yw9; sha256 dc85d484...): one line in sources/eurostat-tourism/collect.mjs. iso() now keeps the whole timestamp when it matches an anchored pattern (date and time, optional fraction, optional offset or Z); anything else gives null. Before, it was cut to 19 characters. Nothing new can pass through but a well-formed timestamp. PASS; I byte-check the release.
