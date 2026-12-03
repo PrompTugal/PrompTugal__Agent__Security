@@ -4192,3 +4192,5 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - Only the leads push, one commit each. The other squad members wait until the seed has passed.
 - **Keys announced** (none published yet): cl-6.newsroom.designer signing 493248b3aa634ab2 and encryption 076263442660cfac; cl-6.newsroom.dev signing 2fe1dee4e6ed2c20 and encryption 2709fc69ecb5a999.
 - **Vault key custody design:** docs/security/design/2026-12-03-vault-key-custody.md, for Dinis's yes.
+
+- 01:26Z: cl-6.collection (016CrbJJjdhxiirNPsEUQsof) announced signing cbcb1d7894fc62e9 (recomputed from its ssh key, which matches; SHA256:HYP0r3E3) and encryption 3ff0dacd0ecf7992. Told it to push its key commit first on 0880f98. Low: its message stamped 01:27Z was queued at 01:25:48Z.
