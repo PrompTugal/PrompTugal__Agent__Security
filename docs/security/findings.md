@@ -5144,3 +5144,7 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   - Nit, to fix before the first discovery request: P62 also allows about 8 searches of Wikidata's action API (one wbsearchentities and about 7 list=search), which robots.txt disallows and which Dinis allowed. The page should say so in one line, for example "and a few searches of Wikidata's API to find each municipality's item". A site operator reading the page should find every path we use.
   - 4850774 is held. I review its replay onto 789a6bf when the range-diff comes.
 - **News__Data 9c70967** (signed HdXC7yw9): I re-applied patch d50f20f0 to its parent, and both files hash equal to the commit, with nothing else changed. PASS.
+
+## 2026-12-03 03:20Z: website 09784ee (pin Editor 75dd0a4)
+
+- **Website 09784ee** (local, parent 789a6bf): changes only content.lock.json, moving the stories pin to Editor 75dd0a4abd77... (on Editor origin/dev). I recomputed articles.json at that commit from git: sha256 66e09bfc0cec26d69bea1275cc739d0c7cc8ceb06477f26c9323a1296471b6aa, which equals the pin. It is the content I passed at 0cd01ad (the ten restored stories at a83e92b, plus the s17 reference fix). towns.json is unchanged. PASS pre-push, after 789a6bf. Post-push: blob 28f18edb, signers.mjs, and a live check that the 28 stories render.
