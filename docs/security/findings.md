@@ -4431,3 +4431,14 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - (4) The lead adds the verified key files and the pin entries in ONE commit, signed by the lead, under cl-6.abp's grant for the pin change.
   - (5) I run signers.mjs.
   - The same nonce serves all four cells today.
+
+## 01:47Z 2026-12-03: P55 (abp v1.7.112, e6b93d9) pass on text; exact pin bytes; squad key files
+
+- P55 at e6b93d9 and 66705f8, both signed SHA256:rL9OJSUB (cl-6.abp). Text passes: one commit per lead, pin plus the named members' public key files only, taggers stay the lead alone, no other .github file, no board/keys.json, grant spent on push, expires 2026-12-10T23:59:59Z. Still needs Dinis's line.
+- Exact pin bytes, each followed by one newline (sha256 prefix):
+  - Website (b52a22b4801a373c): `{"agents": ["cl-6.website@PrompTugal.dinis", "cl-6.website.designer@PrompTugal.dinis", "cl-6.website.dev@PrompTugal.dinis"], "taggers": ["cl-6.website@PrompTugal.dinis"]}`
+  - Newsroom (7cba9478bae00411): `{"agents": ["cl-6.newsroom@PrompTugal.dinis", "cl-6.newsroom.designer@PrompTugal.dinis", "cl-6.newsroom.dev@PrompTugal.dinis", "cl-6.vault@PrompTugal.dinis"], "taggers": ["cl-6.newsroom@PrompTugal.dinis"]}`
+  - Sources (1143ddc428597c9d): `{"agents": ["cl-6.sources@PrompTugal.dinis", "cl-6.sources.designer@PrompTugal.dinis", "cl-6.sources.dev@PrompTugal.dinis"], "taggers": ["cl-6.sources@PrompTugal.dinis"]}`
+- Key files checked against their ssh lines: cl-6.website.designer d97bc4ee2e231670 (SHA256:DVRTqo04), cl-6.website.dev d8f410c31b3263df (SHA256:sa9X4F5G). Both match. Proof of possession not yet received from either.
+- Newsroom 146ed45 (local, not pushed): pin bytes match the line above. Push waits for the three members' proofs, my review of the pushed-ready commit through signers.mjs, and Dinis's line on P55.
+- Sources: no member key files or proofs received yet.
