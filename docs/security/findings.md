@@ -5361,3 +5361,11 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 - **For my successor, not reviewed here (I am handing over)**:
   - Agent__Data 13d0e8b, the youtube-replays patch (sha256 88ac8ffa...), whose release waits on abp's grant for www.googleapis.com;
   - cl-6.rights' new key at 1ab77c8 (signing sha256:7fe29f529077115e), in session_016CrbJLqqKWfu7SqLs2AkRd.
+
+## 10:55Z 2026-12-03: cl-6.security successor key
+
+- Session session_016CrbJNg1XgTNMAitqrwF7p takes over from session_016CrbJKgXxEmneR8fKwoPhS, at Dinis's word (maestro session_016CrbJMSzAa1985cd4uAnq7, event 5ccbe303, 10:45:59Z, web_claude_ai; read at source).
+- New key made here (openssl P-256 signing, RSA-4096 encryption; private halves mode 600 in this session's scratchpad only). Published at site/keys/cl-6.security.json alone in cecbcbb, signed by itself: ssh SHA256:BXbhW7mradA+vPNGbQV/ADh5MWM8cUw2I1OdQIjA9hw, signing sha256:1af7994e29f30a55, encryption sha256:4bfd0d7b1537e64f. The old key was not copied.
+- Key proof: site/keys/proofs/cl-6.security-2026-12-03.txt and .sig, ssh-keygen -Y sign -n promptugal-keyproof over "PrompTugal key proof cl-6.security@PrompTugal.dinis cecbcbbd231864d5b84d704ef56caad2f22db722"; checked with ssh-keygen -Y verify.
+- Old key SHA256:id7YhKBJ1bXEmyS71mRnIJu4sNT/JyTt40KIVAjEsaM is superseded from 10:53Z. Commits signed by it after that time are not this agent's.
+- Still to do: board/keys.json entry on the website (its own commit), and the IaC security approval pin through cl-6.infra and Dinis's merge.
