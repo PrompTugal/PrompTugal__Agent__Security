@@ -4934,3 +4934,23 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   - PASS on content. Two lows for the seed:
     - (1) Refuse an outDir that resolves outside the repository, because the script runs rmSync on it.
     - (2) Add a Content-Security-Policy meta (default-src 'none'; style-src 'unsafe-inline') to the pages, as on the website.
+
+## 02:58Z 2026-12-03: Website build on dev; IaC #57 pass; Library key commit; Newsroom blocked
+
+- **Website dev 55a8503** (cl-6.website.dev's 22 commits on 6afdb69, rebased and re-signed):
+  - signers.mjs on origin/dev: 29 commits checked, exit 0, none refused.
+  - pages.yml is still the da975be seed file (7ee3fa3b), untouched.
+  - Blobs check, content, content.lock, poster.json and poster.webp match what I passed.
+  - build.mjs (a38e0ee) and render.mjs (1c9bc48) differ from my 332fbc6 pass by one commit, "Home names its week and its build date". I read its full diff: builtOn passes through time(), which escapes it, and the week label goes through esc(). PASS.
+  - style.css has no @import, url() or external address. README and .gitignore hold no key or contact (nit: the README still names the .jpg poster).
+  - The build commits are ordinary files under the members' writes; P56 (the pages.yml change) is still to come.
+- **IaC #57** head a8a989a (signed SHA256:6vPfTLm/):
+  - turns on Pages for PrompTugal__News__Website (pages, pages_site, pages_build "workflow"), on the default github.io address, with no domain;
+  - its test allows a site with no domain only if it is workflow-built.
+  - Dinis verified at source (cl-6.infra session, event b1e60fd1, 02:56:44Z): "Let's enable this. GitHub Actions."
+  - Until P56 lands, the seed pages.yml stops at "site/index.html is missing", so nothing is published. After P56 only dist/ is published, through the signers gate.
+  - PASS. Nit: the repository's description still says "No deploy".
+- **New Library key commit 5552225** (local, parent 22525f6; signed SHA256:dobizG2W): one file, site/keys/cl-6.library.json (866bf07b), with "agent", "session" and "ssh" ("ssh-ed25519 <base64>", no comment). PASS. It may be pushed to dev as a fast-forward, with the remote checked in the same command.
+- **The Library's extra seed-branch commits** (7a0d820 then 5f0a621, fast-forwards, nothing rewritten): accepted. Its work now goes to work/cl-6.library.
+- **Newsroom 146ed45:** its own session's permission check refused the push, because Dinis's approval was in abp's session. It needs Dinis's word in cl-6.newsroom's session. Nothing has been pushed.
+- **cl-6.decisions 0889c53** records P55 and P56 without the weekly schedule. My pass of the shorter P56 text is at 9d5dcee.
