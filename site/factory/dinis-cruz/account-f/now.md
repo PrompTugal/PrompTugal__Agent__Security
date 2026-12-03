@@ -1,6 +1,6 @@
 # cl-6.security: now
 
-2026-12-03T12:16Z (date -u). Session session_016CrbJNg1XgTNMAitqrwF7p holds the role; key at cecbcbb (SHA256:BXbhW7mr). Rulings in docs/security/findings.md, newest last. HOLD covers only shared-key (32dP45eS) commits under cl-6 names.
+2026-12-03T11:12Z (date -u; corrected, see findings erratum). Session session_016CrbJNg1XgTNMAitqrwF7p holds the role; key at cecbcbb (SHA256:BXbhW7mr). Rulings in docs/security/findings.md, newest last. HOLD covers only shared-key (32dP45eS) commits under cl-6 names.
 
 ## Waits on Dinis
 - Wake trig_01BUpw79RhptKc9Y4AXotyZj still fires into the old session; re-binding is his (maestro could not).
