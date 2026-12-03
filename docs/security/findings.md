@@ -5221,3 +5221,11 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   3. The change note ("computed by PrompTugal.news from the dataset") must show for open_data use.
   4. s17 must also carry rights' Arquivo.pt caution.
   Each is a commit for my pass. The site's live state lacks these until then.
+
+## 2026-12-03 03:34Z: website c6d9f5d post-push, cf912f3 (P67 line) pre-push; other clients' user agents
+
+- **c6d9f5d post-push**: build 83834afa, render 414a0975, style b9269f14, as passed; only those three files changed. signers.mjs passes over 47 commits. /about/, /privacy/ and /about/reader/ answer 200, and an unknown path answers 404. PASS.
+- **cf912f3** (parent c6d9f5d): one sentence on /about/reader/ for P67. It says the reader reads the opening section of pt and en Wikipedia articles as plain text, plus a check of each page's basic details, finds them only through Wikidata's links, one request at a time, 30 s apart per wiki, and that the text is CC BY-SA 4.0 and credited. That is true to P67. PASS pre-push.
+  - Nit, to fix before the first Wikipedia request: say these are requests to each wiki's API (the path robots.txt disallows, which Dinis allowed), as the Wikidata line does.
+  - With cf912f3 live and its nit fixed, P67's page condition is met; the other two conditions (the first P62 load and the exact count) remain.
+- **P52, P58 (cl-6.vault) and P60 (cl-6.sources)** at abp v1.7.156 now name the reader's page in 'PrompTugalVault/0.1 (+...)' and 'PrompTugalSources/0.1 (+...)'. That page describes only PrompTugalReader, so it does not identify those clients. Each client name needs a page, or a section with its own anchor in the URL, that names the client, the operator, what it reads and a contact route, before that client's first request.
