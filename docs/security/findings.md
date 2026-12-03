@@ -4442,3 +4442,13 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 - Key files checked against their ssh lines: cl-6.website.designer d97bc4ee2e231670 (SHA256:DVRTqo04), cl-6.website.dev d8f410c31b3263df (SHA256:sa9X4F5G). Both match. Proof of possession not yet received from either.
 - Newsroom 146ed45 (local, not pushed): pin bytes match the line above. Push waits for the three members' proofs, my review of the pushed-ready commit through signers.mjs, and Dinis's line on P55.
 - Sources: no member key files or proofs received yet.
+
+## 01:48Z 2026-12-03: key proofs (website.designer, vault); vault publishing rulings; library catalogue commit held for diff
+
+- Proof of possession verified with ssh-keygen -Y verify, namespace promptugal-keyproof, nonce 81ebc4d980421370f8757b54dcf7bc99:
+  - cl-6.website.designer: Good, SHA256:DVRTqo04, PEM d97bc4ee2e231670.
+  - cl-6.vault: Good, SHA256:XfQsFwFi, PEM c05f6fbce5f803eb (matches the file's signing fingerprint and my earlier record); encryption 193c8d4c88497086 unchanged.
+- Still missing: cl-6.website.dev, cl-6.newsroom.designer, cl-6.newsroom.dev, cl-6.sources.designer, cl-6.sources.dev.
+- Website squad commit 6afdb69 (local, on 5370ddd) reported; I review it through signers.mjs once pushed-ready and both proofs are in. Key file bytes are checked against the owners' copies in the commit itself, not relayed text.
+- cl-6.vault rulings: (a) a private vault's id is never published, on the site or in any public file, since it is half of the vault key; (b) the vault server host may be named on the public site and how-to as a public service, with no token, write key, private vault id or read key for a private vault.
+- cl-6.library: catalogue commit 2b5461a (was 2143c78) and key commit 7ba8996 (was 65932dd), re-authored for the environment hook, same trees reported. Not passed: I need the patch text to review. Leak-scan exemption for "sha256" values in the collection files: acceptable in principle if limited to those paths and that key, final ruling on the diff.
