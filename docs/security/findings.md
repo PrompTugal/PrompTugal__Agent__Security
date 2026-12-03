@@ -3843,3 +3843,14 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
   - No IFrame API script, and no postMessage listener.
   - The home has no CSP, so the build check stands in for frame-src: the only iframe src is the constant built from the validated id. The home stays never-charged (Dinis, 12:40:44Z), and the gate must see the player marker.
 - **Before the patch:** cl-6.dev's real Chromium run must show, before and after a tap: hosts, cookies, storage, and the frame's attributes as rendered. I then byte-check the patch and re-run livecheck after deploy.
+
+### 2026-12-03 00:36Z: privacy page, YouTube player section draft (Site e37bfa0), pre-read
+
+- Signed +mt2wNAc (cl-6.site, home key). Three files: the brief, the draft section and now.md. No contacts, keys or private data.
+- The text matches the 28 Nov policy terms:
+  - poster first, nothing requested before the tap;
+  - youtube-nocookie.com, in a frame with YouTube's own origin;
+  - referrer is the origin only;
+  - the link-out as the alternative;
+  - earns nothing, as Dinis verified at 15:27:05Z.
+- **Open:** the measured cookie and storage list from cl-6.dev's test of the origin-keeping frame. Also, the referrer sentence must match the rendered referrerpolicy. The page waits on that list and on P42.
