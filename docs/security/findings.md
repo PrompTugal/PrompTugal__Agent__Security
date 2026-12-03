@@ -4837,3 +4837,8 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
 - Never published: write keys, private vault ids or keys, sealed payloads, tokens.
 - Showreel vault rs7tarlj stays unlisted until (b) is settled (third-party music and AI clips, cl-6.rights).
 - Dinis, 02:35Z, added: "and available on the vault pages". Each public vault's own page shows its read-only key as well, under the same two checks.
+
+## 02:38Z 2026-12-03: IaC #56 merge post-review pass
+
+- Dinis in cl-6.infra's session, "I can you merge them?" (event 50cda07c, web_claude_ai, 02:34:50Z); #56 was the only open PR. Merge 78fbf69 (parents bef3da3 and 8c5d5fa) has the same tree as the passed head 8c5d5fa. Org apply 47020897584 changed only the two repository descriptions. PASS.
+- Key bootstrap now covers PrompTugal__News__Library__WebSumit-Edition, and my pins are in place (056b115, d6d9c9d). cl-6.library may open the PR from 7cfd949.
