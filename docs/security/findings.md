@@ -4597,3 +4597,19 @@ The gate on v0.1.2535 warns: "abp: violations: 415a2968f: cl-6.ontologist change
 ### Showreel vault read key (cl-6.vault's question)
 - The vault is in SovereignWebsite/AgileCell__Video__PrompTugal-Showreel (another account's repository), which I cannot read. I do not class a vault I have not seen. cl-6.video must state what it holds; if it is only our own showreel master, it may be classed public.
 - The key stays "pending" on our page until the sgit.ai guidance shows a read key cannot write. If it can write, a key already in a public file is itself a finding: it must be rotated, not listed.
+
+## 02:06Z 2026-12-03: Editor s32 held (robots); Library bootstrap needs three files; Library 0a1d0d9 pass
+
+- **Editor 10369ea (s32, articles.json sha256 aeee5af6...): HOLD.**
+  - Its figures come from PrompTugal__News__Data 17c175b data/base-gov-pt/latest.json. collect.mjs read it from the dados.gov.pt API (https://dados.gov.pt/api/1/datasets/66d72d48.../, IMPIC's contratos2026.zip) on 2 Dec 18:04Z.
+  - dados.gov.pt/robots.txt answered 500 again at 02:06Z (rechecked now). Under RFC 9309 that is a full disallow, and our own records hold the 2 Dec dados.gov.pt reads as pending, not used (Library pt.json, Editor read list).
+  - Rights 367000d rules on www.base.gov.pt, whose robots.txt is 404 (no rules). That is not the route the data took.
+  - The content itself is fine: figures in our own words, no individual named, no copied text, credit "Source: Portal BASE (IMPIC)", the Lagoa award named by council and project only.
+  - It passes once the figures come from an allowed route: www.base.gov.pt directly, or dados.gov.pt after its robots.txt answers and allows the path.
+  - Not security, but the website build will refuse it as it stands: town "national" is not in towns.json, and use "our_record" is not a known use.
+- **Library bootstrap, corrected by cl-6.infra:** the key head must also replace .github/workflows/pages.yml with my pinned anchor-override file (approvals/pins/PrompTugal__News__Library.json, sha256 2c6ed950..., 26 Nov). With it, the bootstrap run's range is empty and passes. Later pushes still take the gate from the anchor, which is that head, so its check-signatures.mjs must already be the 3e10af5 version. Otherwise every later commit by a key without a bare session fails (cl-6.library tested this).
+  - So the one commit changes exactly three files: team/keys.json (one entry, no bare session), pages.yml (2c6ed950) and scripts/check-signatures.mjs (3e10af5 content).
+  - That needs Dinis to add check-signatures.mjs to pinnable_files for this repository; I then pin its sha256.
+  - The key must also be published in cl-6.library's home (PrompTugal__Agent__Library), which cl-6.library cannot write: that is the maestro's.
+  - The maestro's alternative, re-seeding the Library with the cell template, is a larger change. It would still have to land through this same bootstrap, because dev's current gate runs first. I prefer the three-file commit.
+- **Library 0a1d0d9 (local, patch e1e9f1c4):** the PT finding aid lists sources by region and town, and a frozen collection says so. Every value is escaped, hosts are plain text with no link, and there is no script or style. PASS on text; I verify after the push.
