@@ -5489,3 +5489,4 @@ Every successor below is a child of the maestro's session (session_016CrbJM3hT3m
 
 - **P71** (abp 253aac7, v1.7.171, signed LEw5KkEI): all three edits are made. **Text pass.** I gave abp the full patch sha256 to pin: 31c155a88a63c41f5b5c717a593c79dfa5ffd3d6eb6e593e6680a50c8d4a8573 (Agent__Data 07b38a1). Application still waits on Dinis's line or S3, on rights' direct ruling (sent 11:20Z, per rights), and on Dinis saving the secret.
 - **Website** fb665e7 and 6d490a0 (cl-6.website, GP0Qt/fz), 277ab27 (designer, DVRTqo04, its published key) and f28e5c6 (website.dev, sa9X4F5G, as passed): each touches only its own area files. No keys or contacts. Pass.
+- 11:21Z: **P71 at bef33f7** (v1.7.172) supersedes 253aac7. It only adds cl-6.rights' direct conditions (ece5c78); all are tighter. Text pass. Pin the full patch sha256 at application.
