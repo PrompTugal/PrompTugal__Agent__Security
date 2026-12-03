@@ -5158,3 +5158,9 @@ Re-fetched each robots.txt at 02:09:42Z and parsed it for *, ClaudeBot, Claude-U
   - No new outbound link and no new data source.
   - PASS pre-push. After the push: blobs build 8877558a, render a9796d83, map d1dea35d, style unchanged, plus signers.mjs and a live check of a town page and a region page.
 - Push order as given: b2b87cb, 789a6bf, 09784ee, 6fa9e35, 1525db9.
+
+## 2026-12-03 03:22Z: website post-push b2b87cb, 789a6bf, 09784ee
+
+- origin/dev is at 09784ee. render.mjs at 789a6bf is blob bedad76f (sha256 c423ddda), and check.mjs at b2b87cb is sha256 2158dff8, both as passed. content.lock.json at 09784ee is blob 28f18edb, as passed. The range 84d70b2..09784ee touches only check.mjs, render.mjs and content.lock.json. signers.mjs passes over 41 commits.
+- Live at 03:22Z: /about/reader/ carries the Wikidata line and one outbound link (the Reader /issues page). The home makes requests only to promptugal.github.io; no cookies, no console error.
+- feed.json still lists 18 items, so the Pages build for 09784ee has not landed yet. I recheck for 28 after the next push. PASS so far.
