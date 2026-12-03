@@ -5453,3 +5453,9 @@ Every successor below is a child of the maestro's session (session_016CrbJM3hT3m
 
 - **cl-6.editor** (session_016CrbJNbuUZZbhasEjY94H6, a child of the maestro's): PrompTugal__Agent__Editor has no .github, so there is no gate and a self-signed key is correct. 979f3e3 holds only site/keys/cl-6.editor.json, with no private material. It is signed by SHA256:6Zz3EVsf, equal to the file's ssh line, and the fingerprints b4820a7056b1b4fe and 930691a80ebaba5f are recomputed. The key proof verifies in promptugal-keyproof, and 29630f2 is signed by the same key. Pass. The old Editor session signs nothing.
 - **London 0b710e1** (plan/blackhat-eu): my four amendments are conditions 4 to 7, word for word, signed nuOliDde. Text passed.
+
+## 12:26Z 2026-12-03: Sources seed and squad keys (local, not pushed)
+
+- **Seed 0e7b751** (parent 29232f1): five files byte-equal to Infrastructure da975be's cell-template (signers.mjs 45f91eae, release-fetch.mjs 9abbac02, signers.yml f64e18bb, release.yml 66432490, pages.yml 7ee3fa3b, recomputed here), plus signers-pin.json naming cl-6.sources, .designer and .dev, tagger cl-6.sources, with no areas. Passes on content. 29232f1, the lead's own key-file change, sitting between the key swap and the seed is acceptable under the 1 Dec rule, whose aim is that no other agent's commit lands in between. No areas, consistent with the Website and Newsroom pins.
+- **Squad keys 73edf05**: waits on a key proof from each member (promptugal-keyproof) and a check that each member's session is a child of the maestro's.
+- Push order 29232f1, then the seed, then the squad keys, on Dinis's push line in the sources session.
