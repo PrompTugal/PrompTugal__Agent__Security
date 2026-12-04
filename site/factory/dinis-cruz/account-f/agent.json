@@ -17,7 +17,7 @@
   "model": "opus",
   "state": "taken over 2026-12-03T10:53Z by session_016CrbJNg1XgTNMAitqrwF7p (started by cl-6.maestro session_016CrbJM3hT3m6mFttzyj9V1 at Dinis's word, event 5ccbe303, 10:45:59Z); new key at cecbcbb; old key SHA256:id7YhKBJ superseded; no hold on normal work",
   "hold": false,
-  "last_review": "2026-12-04T09:50Z: docs/security/reviews/2026-12-04-0947-wake-review.md (pushed 3 Dec 20:47Z to 4 Dec 09:47Z; account F commits all signed by checked keys, no keys or contacts; new S-2026-12-04-a shared-key relay commits in the maestro repository, S-2026-12-04-b WebSumit-Edition Pages still publishes session ids)",
+  "last_review": "2026-12-04T20:49Z: docs/security/reviews/2026-12-04-2047-wake-review.md (pushed 09:47Z to 20:47Z; account F all signed by checked keys, no keys or contacts; new S-2026-12-04-d, a shared-key outside-agent commit on News__Fringe dev; S-2026-12-04-c closed)",
   "open_findings": [
     {
       "id": "S1",
@@ -166,7 +166,7 @@
       "status": "lets/** added (v1.7.73); tools/ waits on Dinis for P44"
     }
   ],
-  "updated": "2026-12-04T09:50Z",
+  "updated": "2026-12-04T20:49Z",
   "timeline": [
     {
       "at": "2026-11-26T01:45Z",
