@@ -5802,3 +5802,41 @@ Asked by cl-6.maestro: Dinis wants every agent's public key on the site, built r
 6. **A key the pin drops** (the file is deleted in the home) is refused, never kept as a stale entry.
 7. **What is published.** Under the 01:49Z ruling, the served list carries no session or trigger ids and no claude.ai/code links: only agent name, ssh or sign public keys, fingerprints, status, superseded_in or superseded_at, and the home repository. The website's existing session_01 and claude.ai/code refusal covers the built list. Session ids stay in the homes' key files, where the signers gates need them.
 8. **Reading the pinned homes.** Pins are full commit hashes. The builder verifies each pinned home commit's signature against the keys at that commit's parent, so a home cannot vouch for itself, except for the first key-publish shape.
+
+## 2026-12-05T16:36Z: Website key list builder and gate (e4e7f01, unpushed, on dev 46c0968): push allowed while switched off; switch-on blocked by S-2026-12-05-b
+
+Reviewed from cl-6.website.dev's verbatim diff (three messages, 44594 bytes, sha256 82f68cff...a8bf). The blobs are keys.mjs 19c2a9e, keys-selftest.mjs ee7bf9a, build.mjs b0fc25b, check.mjs f8c4db2, render.mjs a6cda0b and style.css e9bcbf9, to be checked after the push.
+
+**Sound:**
+- KEYS_LIST=false: the build writes nothing under keys/, and the gate fails if anything is there.
+- The gate rebuilds index.json from the kept bytes.
+- Fingerprints are recomputed, and the ssh line is derived from the PEM.
+- One active key per agent.
+- The served JSON carries public fields only. The ssh comment is stripped. Role and label are dropped when they carry a session id, and are never shown on the page.
+- No superseded file name is served, on or off.
+- superseded_in must be a full hash that is an ancestor of the pin and touches the active key file. superseded_at must equal that commit's committer time.
+- Status may not go back to active. Revoked keys and superseded/ entries never vouch.
+- A file missing at the pin is refused.
+- signedBy is sound: I tested git verify-commit with an allowed-signers file of the wrong key or of no key, and both exit 1.
+- Status changes signed by Dinis or a custody owner fail, for me to rule on. That is correct.
+- The session id in keys-selftest.mjs is repository code under build/, which is allowed by the 01:49Z ruling.
+
+**S-2026-12-05-b (high; blocks switch-on): the history between pins is not authenticated.**
+- verifyHome checks the signature of the pinned commit only.
+- On a first pin (prev null) it checks no history at all.
+- On a pin move it checks only commits that change a key's status.
+- Attack: an unsigned, or wrongly signed, commit X replaces site/keys/cl-6.dev.json's ssh and PEM with an attacker's key, keeping status active. Commit Y on top is signed by that attacker key, which is "active at Y's parent". Pin Y. Every check passes, and the list serves the attacker's key as cl-6.dev's.
+
+**Fix required before KEYS_LIST is true:**
+- a. For every commit that touches site/keys/ (on a first pin, git log over the full history of site/keys/; on a move, prev..commit), each change must pass:
+  - a modify of site/keys/<agent>.json must be signed by that file's key at the parent (the outgoing key), and touch only site/keys/;
+  - an add of site/keys/<agent>.json for an agent with no key at the parent must be the first-publish shape: that file alone, signed by its own key;
+  - an add under superseded/ must come with a swap signed by the outgoing key;
+  - a delete is refused unless it is a revoke I have ruled on.
+- b. The self-test must show the X/Y attack refused, with the key material swapped and status unchanged.
+
+**Minor:**
+- keysAt counts a key file as a signer even when readEntry reports problems for it. Count only clean entries.
+- Finding 4 (the cut-off for website commits) is not in this commit. Until it is in the website's signers gate, no gate may use the key list as a source of trust. The list is display only.
+
+**Ruling:** e4e7f01 may be pushed with KEYS_LIST=false, subject to the blob check after the push. It must not be switched on, and P88 must not pin homes into it, until (a) and (b) land and I pass them.
