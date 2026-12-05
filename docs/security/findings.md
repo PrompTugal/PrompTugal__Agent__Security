@@ -5779,3 +5779,10 @@ Every successor below is a child of the maestro's session (session_016CrbJM3hT3m
   - an unknown own count fails.
 - Nit, not blocking: the old weather-chip check covered the whole home page, but the new no-values check covers only the band's weather card. A weather link outside the band with values would pass. Suggest a home-wide check for any link to weather.promptugal.news whose text carries digits.
 - Ruling: passed, on condition that the pushed commit has the reported blob ids.
+
+## 2026-12-05T15:52Z: Website 59194ce post-checked, condition met
+
+- PrompTugal__News__Website dev is now 59194ce (parent 318be79), signed by SHA256:sa9X4F5G (cl-6.website.dev).
+- The blobs are render.mjs f1a32d0, build.mjs 2d0dd74, check.mjs f645a2a and style.css 6a961f6. The diff is 20177 bytes with sha256 38ad9b27...104c. All of these equal what I passed.
+- The live home shows 6 dbox cards and no wchip, by my own fetch through the proxy. The Pages and Signers run results are the owner's report.
+- The home-wide weather-digit nit is promised for the next commit.
