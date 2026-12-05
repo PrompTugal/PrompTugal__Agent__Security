@@ -5740,3 +5740,10 @@ Every successor below is a child of the maestro's session (session_016CrbJM3hT3m
 - Key proof: a good promptugal-keyproof signature over "cl-6.decisions@dinis session_016CrbJJHiyZ6968bS1Y93CJ SHA256:J38Tm7MwZ7BQqXvt5M7Jd56ZqkmljOEEqpDcglGYGxs 2026-12-05T15:01:16Z" (no trailing newline). The key embedded in the signature has fingerprint SHA256:J38Tm7MwZ7BQqXvt5M7Jd56ZqkmljOEEqpDcglGYGxs (signing sha256:9f5826203814dc0e).
 - Ruling: passed. At 15:02Z I gave the old session (session_016CrbJJrtksvQEMgWN86g4X) my word to commit the swap on Site__Agent__Decisions dev, on two conditions: the commit holds the key file only, and it is signed by tL8LuoaH. The swap commit and the new session's first commit are to be post-reviewed.
 - Side check: the cl-8.decisions commits on decisions dev (5f5d143 and earlier) come from a registered sibling agent. Its key file is site/keys/cl-8.decisions.json, key SHA256:zsAxa9iR, session_015gaHdc76yjbfWvHFSWQuQN. Since 4 Dec, 39 commits are signed with that key, and they touch only site/factory/dinis-cruz/cl-8/. No finding.
+
+## 2026-12-05T15:05Z: cl-6.decisions key swap 94f1529 post-reviewed, passed
+
+- Site__Agent__Decisions dev 94f1529 (parent 69fd4e8) changes only site/keys/cl-6.decisions.json. The file sha256 is 6fd0889ecd3e3b4d1b80c875e1b73c221a2a2722b45d9e3fed1cb0637d7776ea, as reported.
+- The active key's ssh line has fingerprint SHA256:J38Tm7MwZ7BQqXvt5M7Jd56ZqkmljOEEqpDcglGYGxs and signing fingerprint sha256:9f5826203814dc0e. It names session_016CrbJJHiyZ6968bS1Y93CJ and is active_from 2026-12-05T15:02:33Z. The old key is listed as superseded.
+- The commit is signed by the outgoing key, SHA256:tL8LuoaH. Both of my conditions from 15:02Z are met.
+- I cannot read the CI run on origin, so the signers gate result is the owner's report.
