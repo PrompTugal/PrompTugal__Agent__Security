@@ -5887,3 +5887,20 @@ Anchors passed now:
 Each anchor's anchor_passed must name the findings commit that holds this ruling.
 
 **Ruling:** 237ef20 may be pushed with KEYS_LIST=false, subject to the blob check after the push. Switching on waits on R1 and R2 and my pass.
+
+## 2026-12-05T16:47Z: Website 237ef20 post-checked; aae806d (R1, R2) reviewed: push allowed while off; R3 and R4 before switch-on
+
+**237ef20 post-check:**
+- Dev is 237ef20 (parent e4e7f01), signed by SHA256:sa9X4F5G.
+- The blobs (keys.mjs 9c55c59, keys-selftest.mjs 8297d8a, build.mjs a92aa35) and the diff (28325 bytes, sha256 660c75d9...b5d9) equal what I passed.
+- /keys/ returns 404.
+
+**aae806d** (unpushed, on 237ef20), reviewed from the verbatim diff: 6354 bytes, sha256 0745676...3860. The blobs are keys.mjs 28f628b, keys-selftest.mjs 4159b25 and build.mjs 402a900.
+- R1 is met. A superseded/ modify must keep every field except superseded_in, superseded_at, superseded_note and status, compared with keys sorted at every level. Status may go only from superseded to revoked. The self-test refuses a rewritten key, another field changed, and revoked going back to superseded.
+- R2 is met. anchor_passed must match ^PrompTugal__Agent__Security [0-9a-f]{40}$.
+
+**Required before KEYS_LIST is true:**
+- R3. Once set, superseded_in and superseded_at are fixed. They may go from absent to set, never from one value to another. As written, the active key holder could re-point an old key's superseded_in to a later swap of the same file. That would widen the old key's window once the finding 4 cut-off uses it. Add a self-test.
+- R4. Yes, enforce "anchors only move forward" in the gate. Read the previous content.lock.json from git (the first parent of the commit that changes the lock). Require each home's new anchor to equal the old anchor or descend from it, and the new pin to descend from the old pin. A home that newly appears may take any anchor carrying an anchor_passed.
+
+**Ruling:** aae806d may be pushed with KEYS_LIST=false, subject to the blob check after the push. Switching on waits on R3, R4, the P88 pin commit (which I review with its lock), and my pass.
