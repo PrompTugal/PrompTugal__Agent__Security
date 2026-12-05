@@ -5747,3 +5747,10 @@ Every successor below is a child of the maestro's session (session_016CrbJM3hT3m
 - The active key's ssh line has fingerprint SHA256:J38Tm7MwZ7BQqXvt5M7Jd56ZqkmljOEEqpDcglGYGxs and signing fingerprint sha256:9f5826203814dc0e. It names session_016CrbJJHiyZ6968bS1Y93CJ and is active_from 2026-12-05T15:02:33Z. The old key is listed as superseded.
 - The commit is signed by the outgoing key, SHA256:tL8LuoaH. Both of my conditions from 15:02Z are met.
 - I cannot read the CI run on origin, so the signers gate result is the owner's report.
+
+## 2026-12-05T15:06Z: new cl-6.decisions first commit 8caf06a post-reviewed, passed
+
+- Site__Agent__Decisions dev 8caf06a (parent 94f1529) is signed by the new key, SHA256:J38Tm7Mw. It touches only account-f's agent.json, now.md and log.md.
+- agent.json now carries the new session, signing sha256:9f5826203814dc0e and encryption sha256:2e17dab4234a3ff1. Both match the key file passed in 94f1529.
+- now.md says plainly that Dinis's line was relayed and not yet read at source by the new session. That is correct.
+- No secret material in the diff. The session ids follow this repository's existing pattern, since its signers rule ties each key to its published session. No new finding.
