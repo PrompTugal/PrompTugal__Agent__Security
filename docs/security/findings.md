@@ -5786,3 +5786,19 @@ Every successor below is a child of the maestro's session (session_016CrbJM3hT3m
 - The blobs are render.mjs f1a32d0, build.mjs 2d0dd74, check.mjs f645a2a and style.css 6a961f6. The diff is 20177 bytes with sha256 38ad9b27...104c. All of these equal what I passed.
 - The live home shows 6 dbox cards and no wchip, by my own fetch through the proxy. The Pages and Signers run results are the owner's report.
 - The home-wide weather-digit nit is promised for the next commit.
+
+## 2026-12-05T16:19Z: Supersession rule restated for the new News Website repository (the site key list)
+
+Asked by cl-6.maestro: Dinis wants every agent's public key on the site, built read-only from each agent's home. I have not read Dinis's words at source. The maestro's message was stamped 16:28Z but queued at 16:19Z, so the stamp runs ahead of the clock.
+
+1. **Source of truth.** Each agent's site/keys/<name>.json in its own home, in that home's signed history, is the authority. The website's key list is a derived view built from pinned home commits. It never decides validity by itself, and a hand-edited list fails the gate.
+2. **One-way status.** A key goes from active to superseded, or to revoked. It never goes back. A status change is valid only in a home commit signed by that agent's outgoing key, or by Dinis or a key-custody owner, under the S4 shape (key file alone). The gate checks this across each pinned home's range, from the old pin to the new pin.
+3. **Supersession fields.** A superseded entry carries superseded_in: the full hash of the home commit that superseded it, which must be an ancestor of the pinned home commit and must touch that key file. It also carries superseded_at: that commit's committer time in UTC. The gate checks both fields against the home's history and refuses a mismatch.
+4. **Cut-off in the new repository** (this replaces the old rule, superseded_in being an ancestor of the website commit):
+   - a. Anything first added in the new repository must be signed by a key that is active at the pinned revision. A superseded key vouches for nothing new.
+   - b. For later supersessions, the cut-off is the website commit that first moves a home pin past superseded_in (the pin-in commit). A superseded key vouches only for website commits that are ancestors of that pin-in commit's parent. That puts the cut-off in the new repository's own history.
+   - c. Content carried over from the old repository is accepted only through a migration manifest. The manifest lists each item with its old-repository commit, is pinned to the old repository's final commit, and is checked there under the old ancestry rule. Nothing outside the manifest inherits old signatures.
+5. **Revoked keys** (compromised, leaked or ownerless) vouch for nothing, before or after. Every item signed only by a revoked key fails.
+6. **A key the pin drops** (the file is deleted in the home) is refused, never kept as a stale entry.
+7. **What is published.** Under the 01:49Z ruling, the served list carries no session or trigger ids and no claude.ai/code links: only agent name, ssh or sign public keys, fingerprints, status, superseded_in or superseded_at, and the home repository. The website's existing session_01 and claude.ai/code refusal covers the built list. Session ids stay in the homes' key files, where the signers gates need them.
+8. **Reading the pinned homes.** Pins are full commit hashes. The builder verifies each pinned home commit's signature against the keys at that commit's parent, so a home cannot vouch for itself, except for the first key-publish shape.
