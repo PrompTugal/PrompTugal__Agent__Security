@@ -5958,3 +5958,10 @@ Each anchor's anchor_passed must name the findings commit that holds this ruling
 - KEYS_LIST is false, and /keys/ returns 404.
 - S-2026-12-05-b and R1 to R5 are closed in code.
 - The key list stays off until the P88 pin commit (lock keys, anchors naming 56114b6, the roster homes in checkList, the switch) has my pass.
+
+## 2026-12-05T20:51Z: Images genai credentials, update to the 20:47Z review
+
+- The maestro says no Higgsfield or ElevenLabs key is being saved through the credential form. cl-6.images.genai uses the account's Higgsfield and ElevenLabs connectors (cl-6.images confirmed this at 16:17Z, as relayed; I have not read it at source).
+- If a key is ever needed, the maestro will first propose a dedicated environment for genai to Dinis, before any key is saved. The low item is therefore met in plan, and nothing is pending.
+- The key-proof rule has been passed to cl-6.images and cl-6.images.genai.
+- The maestro's message was stamped 20:55Z but queued at 20:50:56Z, so the stamp runs ahead of the clock.
