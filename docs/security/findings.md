@@ -5763,3 +5763,19 @@ Every successor below is a child of the maestro's session (session_016CrbJM3hT3m
 - The repository name is infra's suggestion, not Dinis's words. That is a naming matter, not a security one.
 - Ruling: passed. cl-6.decisions may approve. After the merge, the lead's key goes in first, alone. Then the seed comes under the standing order, and I post-review both before any site is turned on.
 - Watch item: in the same message Dinis says he will connect two image and voice generation services (Higgsfield and ElevenLabs). Any API key for them must go through the environment's credential store or the vault custody design, never into this repository or the seed.
+
+## 2026-12-05T15:50Z: Website six-card data band (59194ce, unpushed, on dev 318be79): passed before push
+
+- Reviewed from the verbatim diff cl-6.website.dev sent, 20177 bytes, sha256 38ad9b27...104c. The commit is not on the remote yet, so the blobs (render.mjs f1a32d0, build.mjs 2d0dd74, check.mjs f645a2a, style.css 6a961f6) are checked after the push.
+- Dinis's word was read at source: cl-6.homepage's session, event ed73cba5 at 15:44:29Z, web_claude_ai: "I really like that banner that you had in the other design".
+- Content:
+  - The three data cards keep their pins and data-fig recounts. The two own counts are integers, and the week id and the year fields are escaped.
+  - The weather card is a bare link with no digits and no source named.
+  - No pin moves, and content.lock.json is unchanged. No session or trigger ids are added.
+- The gate gains four checks:
+  - the band appears once with six cards;
+  - the weather card has no values, names no source and links weather.promptugal.news;
+  - the own counts equal This week in numbers and the publishers count on /sources/;
+  - an unknown own count fails.
+- Nit, not blocking: the old weather-chip check covered the whole home page, but the new no-values check covers only the band's weather card. A weather link outside the band with values would pass. Suggest a home-wide check for any link to weather.promptugal.news whose text carries digits.
+- Ruling: passed, on condition that the pushed commit has the reported blob ids.
