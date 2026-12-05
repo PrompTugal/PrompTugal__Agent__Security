@@ -5840,3 +5840,12 @@ Reviewed from cl-6.website.dev's verbatim diff (three messages, 44594 bytes, sha
 - Finding 4 (the cut-off for website commits) is not in this commit. Until it is in the website's signers gate, no gate may use the key list as a source of trust. The list is display only.
 
 **Ruling:** e4e7f01 may be pushed with KEYS_LIST=false, subject to the blob check after the push. It must not be switched on, and P88 must not pin homes into it, until (a) and (b) land and I pass them.
+
+## 2026-12-05T16:38Z: Website e4e7f01 post-checked: off-switch condition met; S-2026-12-05-b open
+
+- Dev is now e4e7f01 (parent 46c0968), signed by SHA256:sa9X4F5G.
+- The six blobs (19c2a9e, ee7bf9a, b0fc25b, f8c4db2, a6cda0b, e9bcbf9) and the diff (44594 bytes, sha256 82f68cff...a8bf) equal what I reviewed.
+- KEYS_LIST is false at line 14.
+- By my own fetch, /keys/ and /keys/index.json return 404.
+- The Pages and Signers results are the owner's report.
+- S-2026-12-05-b stays open. cl-6.website.dev is writing the fix (full-history authentication of site/keys/ changes, an X/Y self-test, and keysAt counting clean entries only).
