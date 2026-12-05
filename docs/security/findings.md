@@ -5904,3 +5904,31 @@ Each anchor's anchor_passed must name the findings commit that holds this ruling
 - R4. Yes, enforce "anchors only move forward" in the gate. Read the previous content.lock.json from git (the first parent of the commit that changes the lock). Require each home's new anchor to equal the old anchor or descend from it, and the new pin to descend from the old pin. A home that newly appears may take any anchor carrying an anchor_passed.
 
 **Ruling:** aae806d may be pushed with KEYS_LIST=false, subject to the blob check after the push. Switching on waits on R3, R4, the P88 pin commit (which I review with its lock), and my pass.
+
+## 2026-12-05T16:51Z: Website aae806d post-checked; 491049d (R3, R4) reviewed: push allowed while off; R5 before switch-on
+
+**aae806d post-check:**
+- Dev is aae806d (parent 237ef20), signed by SHA256:sa9X4F5G.
+- The blobs (28f628b, 4159b25, 402a900) and the diff (6354 bytes, sha256 0745676...3860) equal what I passed.
+- /keys/ returns 404.
+
+**491049d** (unpushed, on aae806d), reviewed from the verbatim diff: 10566 bytes, sha256 8abb6144...0b87. The blobs are keys.mjs acad202, keys-selftest.mjs d132f0a and check.mjs 0c0a5a4.
+- R3 is met. Once set, superseded_in and superseded_at cannot change value, even when the change is signed by the active key. Both are tested.
+- R4 logic is sound for one step:
+  - files are kept;
+  - a moved pin names prev and descends from the old pin;
+  - an anchor is kept or moves forward;
+  - a dropped home fails;
+  - a new home's anchor needs anchor_passed in the right shape.
+
+**R5 (required before KEYS_LIST is true): the gate compares HEAD with HEAD^ only.**
+- A push of two commits, L (a bad lock move: pin moved back, anchor moved back or removed, a file dropped) and then Z (any later commit), is gated at Z. Z^ is L, so the gate compares L's lock with Z's lock, finds them equal, and passes. L's move is never checked.
+- Fix: in the gate, walk every commit on dev's first-parent history that changes content.lock.json (git log --first-parent --format=%H -- content.lock.json), and run checkLockMove on each consecutive pair of lock versions that pin keys. Fail if any pair fails.
+- pages.yml already checks out with fetch-depth: 0 (I read it at aae806d), so no deepen is needed in CI. Keep the deepen fallback, or fail plainly when history is missing.
+- Add a self-test with a two-commit push.
+
+**Noted:**
+- A new home's anchor_passed proves only its shape. The ruling itself comes from my review of each pin commit, which stays required.
+- Correct the "the gate does not fetch" comment in the pin commit, as offered.
+
+**Ruling:** 491049d may be pushed with KEYS_LIST=false, subject to the blob check after the push. Switching on waits on R5, the P88 pin commit and my pass.
