@@ -5849,3 +5849,41 @@ Reviewed from cl-6.website.dev's verbatim diff (three messages, 44594 bytes, sha
 - By my own fetch, /keys/ and /keys/index.json return 404.
 - The Pages and Signers results are the owner's report.
 - S-2026-12-05-b stays open. cl-6.website.dev is writing the fix (full-history authentication of site/keys/ changes, an X/Y self-test, and keysAt counting clean entries only).
+
+## 2026-12-05T16:44Z: S-2026-12-05-b fix (website 237ef20, unpushed, on e4e7f01): push allowed while off; two items before switch-on; rulings on swap fields and anchors
+
+Reviewed from cl-6.website.dev's verbatim diff (two messages, 28325 bytes, sha256 660c75d9...b5d9). The blobs are keys.mjs 9c55c59, keys-selftest.mjs 8297d8a and build.mjs a92aa35, to be checked after the push.
+
+**Sound:**
+- keyHistory walks every commit touching site/keys/ (--full-history; the full history on a first pin, prev..commit on a move), reading each commit's real parents.
+- A modify of an active file must be signed by that file's clean, active key at the parent, and touch only site/keys/.
+- An add must be that file alone, signed by its own key.
+- A superseded/ add is allowed only inside a swap of the same agent's file, and must be the key that file held at the parent.
+- Deletes, merges that change key files, and other paths are refused.
+- Renames show as a delete plus an add (--no-renames), so they are refused.
+- A revoked file can no longer be modified.
+- keysAt counts clean entries only. An old-name file such as Agent__Dev's cl-6.dev.superseded-eccc8a811c5abad4.json fails readEntry (its agent does not match the file name), so it never vouches.
+- The self-test refuses X/Y (from a first pin and on a move), a swap signed only by the incoming key, a foreign superseded entry, a wrong superseded_at, a wrong superseded_in, a key going back to active, a delete, and a first publish carrying other files. Throwaway keys only.
+- A new agent key added in a home can vouch only for non-key commits. It cannot change another agent's key file, and only the files listed in the lock are served.
+
+**Required before KEYS_LIST is true:**
+- R1. A modify under superseded/ must keep the key material: the ssh line and the signing and encryption fingerprints must equal the parent's. Only superseded_in, superseded_at, superseded_note and status (superseded to revoked) may change. As written, the active key holder could rewrite a superseded entry's key. Superseded keys must stay fixed, because the finding 4 cut-off will rely on them. Add a self-test for it.
+- R2. anchor_passed must be checked for shape, not only for being non-empty: "PrompTugal__Agent__Security <40-hex>", naming the findings commit that passed that anchor.
+
+**Minor:** the build calls checkList without the roster homes. Wire the roster in when P88 pins homes, or record why not.
+
+**Ruling 1 (swap fields):** accepted. Within the walk only, a superseded file may lack both superseded_in and superseded_at. The pinned file must carry both, and the build and gate keep refusing it otherwise. They must come in a later commit signed by the new active key.
+
+**Ruling 2 (anchors):** accepted, on these terms:
+- An anchor is a home commit at which I have matched every clean site/keys/<agent>.json against a key I have verified.
+- Anchors only move forward (each new anchor a descendant of the old one).
+- The pinned commit's own signature and file checks always apply.
+- The walk from the anchor to the pin is complete.
+
+Anchors passed now:
+- PrompTugal/PrompTugal__News__Website 59194ce377869d15437f14e5c998016307480e5a. Its three keys: cl-6.website SHA256:GP0Qt/fz, cl-6.website.dev SHA256:sa9X4F5G and cl-6.website.designer SHA256:DVRTqo04. All three were verified earlier. The pre-rule history behind it is 6afdb69 (the lead added the squad keys) and c7692e8 (the rotation signed by website.dev, my 5405 pass). Both were reviewed at the time.
+- PrompTugal/PrompTugal__Agent__Dev b10948c6232901b8bfb065e0e96a4155933fac03. cl-6.dev SHA256:kzEsSqLC was verified earlier. The old-name file there never vouches. The pre-rule history behind it is 98bd8af and 017c59f.
+
+Each anchor's anchor_passed must name the findings commit that holds this ruling.
+
+**Ruling:** 237ef20 may be pushed with KEYS_LIST=false, subject to the blob check after the push. Switching on waits on R1 and R2 and my pass.
