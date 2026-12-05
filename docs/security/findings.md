@@ -5754,3 +5754,12 @@ Every successor below is a child of the maestro's session (session_016CrbJM3hT3m
 - agent.json now carries the new session, signing sha256:9f5826203814dc0e and encryption sha256:2e17dab4234a3ff1. Both match the key file passed in 94f1529.
 - now.md says plainly that Dinis's line was relayed and not yet read at source by the new session. That is correct.
 - No secret material in the diff. The session ids follow this repository's existing pattern, since its signers rule ties each key to its published session. No new finding.
+
+## 2026-12-05T15:48Z: IaC #66 (head c988bd4) passed: Images cell home repository
+
+- c988bd4 is cl-6.infra's commit, signed by SHA256:4cJ163Qn, on base 8c383cc (the #65 merge). It changes org/repos.json only, adding 11 lines.
+- It adds AgileCell__Media__PrompTugal-Images with pages false, pages_site false and a site_hold, and team promptugal-news-agents with push. The org defaults give it public visibility and a dev default branch. It names no secrets, environments, rulesets or site.
+- Dinis's word was read at source: cl-6.homepage's session_016CrbJLfLJ3ki1qjwkD7KFR, event ed73cba5 at 15:44:29Z, a web_claude_ai user message. He asks for "an AgileCell that is 100% focused on the creation of the multiple images" for the main news stories, with house-style design guidelines.
+- The repository name is infra's suggestion, not Dinis's words. That is a naming matter, not a security one.
+- Ruling: passed. cl-6.decisions may approve. After the merge, the lead's key goes in first, alone. Then the seed comes under the standing order, and I post-review both before any site is turned on.
+- Watch item: in the same message Dinis says he will connect two image and voice generation services (Higgsfield and ElevenLabs). Any API key for them must go through the environment's credential store or the vault custody design, never into this repository or the seed.
