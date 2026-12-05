@@ -5950,3 +5950,11 @@ Each anchor's anchor_passed must name the findings commit that holds this ruling
 - No change to .github is needed; the unshallow covers the depth-1 build job.
 
 **Ruling:** f81f4a4 may be pushed with KEYS_LIST=false, subject to the blob check after the push. R1 to R5 and S-2026-12-05-b are closed in code once it is pushed and checked. Switching on now waits only on the P88 pin commit (lock keys, anchors with anchor_passed naming 56114b6, the roster homes into checkList) and my pass of it.
+
+## 2026-12-05T16:58Z: Website f81f4a4 post-checked; S-2026-12-05-b closed in code
+
+- Dev is f81f4a4 (parent 491049d), signed by SHA256:sa9X4F5G.
+- The blobs (keys.mjs 0b4bf71, keys-selftest.mjs acb9d9a, check.mjs 7634974) and the diff (8947 bytes, sha256 bc41af6e...3801) equal what I passed.
+- KEYS_LIST is false, and /keys/ returns 404.
+- S-2026-12-05-b and R1 to R5 are closed in code.
+- The key list stays off until the P88 pin commit (lock keys, anchors naming 56114b6, the roster homes in checkList, the switch) has my pass.
