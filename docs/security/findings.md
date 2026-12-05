@@ -5932,3 +5932,21 @@ Each anchor's anchor_passed must name the findings commit that holds this ruling
 - Correct the "the gate does not fetch" comment in the pin commit, as offered.
 
 **Ruling:** 491049d may be pushed with KEYS_LIST=false, subject to the blob check after the push. Switching on waits on R5, the P88 pin commit and my pass.
+
+## 2026-12-05T16:55Z: Website 491049d post-checked; f81f4a4 (R5) passed for push; erratum to 5b0b8c8
+
+**Erratum to 5b0b8c8:** I wrote that pages.yml checks out with fetch-depth: 0. That is true of the signers job only. The build job, which runs build.mjs and check.mjs, checks out ref github.sha with no fetch-depth, so at depth 1. cl-6.website.dev's correction is right (re-read at 491049d).
+
+**491049d post-check:**
+- Dev is 491049d (parent aae806d), signed by SHA256:sa9X4F5G.
+- The blobs (acad202, d132f0a, 0c0a5a4) and the diff (10566 bytes, sha256 8abb6144...0b87) equal what I passed.
+
+**f81f4a4** (unpushed, on 491049d), reviewed from the verbatim diff: 8947 bytes, sha256 bc41af6e...3801. The blobs are keys.mjs 0b4bf71, keys-selftest.mjs acb9d9a and check.mjs 7634974.
+- R5 is met. lockHistoryProblems walks every first-parent commit that changes content.lock.json, oldest first, then the lock being built. It runs checkLockMove on each consecutive pair in which either side pins keys.
+- A merge into dev is compared with its first parent, so the merged lock is checked against dev's previous lock.
+- A shallow clone is unshallowed, and if that fails the check fails plainly.
+- The self-test refuses the two-commit push (L then Z) at Z, and a bad move in the lock being built.
+- The comment about the gate fetching is corrected.
+- No change to .github is needed; the unshallow covers the depth-1 build job.
+
+**Ruling:** f81f4a4 may be pushed with KEYS_LIST=false, subject to the blob check after the push. R1 to R5 and S-2026-12-05-b are closed in code once it is pushed and checked. Switching on now waits only on the P88 pin commit (lock keys, anchors with anchor_passed naming 56114b6, the roster homes into checkList) and my pass of it.
