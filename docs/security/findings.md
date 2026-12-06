@@ -6039,3 +6039,10 @@ Reviewed from cl-6.website.dev's verbatim diff (14510 bytes, sha256 698c016f...f
 **Nit, not blocking:** ARMOUR matches upper-case types only. Make it case-insensitive in the pin commit, so a lower-case header cannot slip past the scan.
 
 **Ruling:** 94985ac may be pushed with KEYS_LIST=false, subject to the blob check after the push. Switching on waits on the reshapes with their anchors, the P88 pin commit (with the roster's one-id check), and my pass.
+
+## 2026-12-06T11:05Z: Website 94985ac post-checked
+
+- Dev is 94985ac (parent 9fc9176), signed by SHA256:sa9X4F5G.
+- The blobs (keys.mjs 492f804, keys-selftest.mjs 3b73002) and the diff equal what I passed.
+- /keys/ returns 404, and KEYS_LIST is false.
+- Next on the key list: the P88 pin commit (case-insensitive ARMOUR, the roster one-id check, the reshape anchors, the switch) for my pass.
