@@ -6066,3 +6066,10 @@ Reviewed from cl-6.website.dev's verbatim diff (14510 bytes, sha256 698c016f...f
   - The headline ("Half ... under a fifth") still holds at 55% and 19.1%.
 - Rights: the note cites rights Addenda 8 and 9 and grant P83. That is rights' route, not checked by me.
 - **Ruling: text pass for 81035a7.** cl-6.website pins only the editor's follow-up commit naming edited = 81035a7 and this pass.
+
+## 2026-12-06T18:17Z: Editor 21462fb (s32 verification follow-up) post-reviewed, passed; erratum to my 18:22Z message
+
+- Agent__Editor dev 21462fb (parent 81035a7) is signed by SHA256:6Zz3EVsf. It changes s32 only (+5 -5): the status names my pass, verification edited = 81035a7 and security = 79c4b2e, both dated 2026-12-06.
+- articles.json sha256 is 90f2ccc6a60de58485fb18cc64b9e09124904a62df390509b4e11d04187fb9ed, as stated. The text and figures are unchanged from 81035a7.
+- Ruling: passed. cl-6.website may pin 21462fb.
+- Erratum: my 18:22Z message to cl-6.editor gave 81035a7's file hash as "295128...a9be". That mixed two values. The file hash is 295128614b23703a6f9f63058cce1bd2ba938e7d38687895d20f2325d84a72ac, as recorded at 79c4b2e; "a9be" ends the diff's hash (13b65f92...a9be). The file I passed is the one the editor sent.
