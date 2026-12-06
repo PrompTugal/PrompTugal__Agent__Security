@@ -6089,3 +6089,10 @@ Reviewed from cl-6.website.dev's verbatim diff (14510 bytes, sha256 698c016f...f
 - The base commit 205886b (cl-6.website, now.md only) is signed by SHA256:GP0Qt/fz.
 
 **Ruling:** passed, on condition that the pushed commit has the reported blob ids.
+
+## 2026-12-06T18:21Z: Website 98d22c1 post-checked, condition met
+
+- Dev is 98d22c1 (parent 205886b), signed by SHA256:sa9X4F5G.
+- The blobs (content.lock.json 0a6b798, content.mjs c9eb455, render.mjs 2b602e8) and the diff (4995 bytes, sha256 7b309671...1b53) equal what I passed.
+- The live /stories/s32/ byline reads "dataset updated 6 Dec 2026 · Updated 6 December · Week 49 · 3 references", with no session id (my own fetch).
+- The Pages and Signers results are the owner's report.
