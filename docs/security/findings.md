@@ -5991,3 +5991,34 @@ The change to keys.mjs comes to me as a diff before it is pushed, with self-test
 - Ruling: (a). Old keys live only in site/keys/superseded/ files, where the walk and R1 to R3 hold them fixed. A supersedes object may keep non-key ids only, so a fingerprint there fails the file.
 - Homes that reshape old keys into superseded/ after their original swap are refused by the walk (the add is outside a swap). They are anchored at their reshape commit after my review, like the 12 shapeless homes.
 - 9fc9176 (keys.mjs 19fc5c4, keys-selftest.mjs 46ec967; diff 14510 bytes, sha256 698c016f...f78e): the diff did not reach me with the message. It is not passed until I have read it.
+
+## 2026-12-06T11:01Z: Website 9fc9176 (unknown fields dropped, c4929c6): push allowed while off; R6 before switch-on
+
+Reviewed from cl-6.website.dev's verbatim diff (14510 bytes, sha256 698c016f...f78e). The blobs are keys.mjs 19fc5c4 and keys-selftest.mjs 46ec967. KEYS_LIST stays false, and content.lock.json is unchanged.
+
+**The six conditions:**
+- Conditions 1 to 6 are met as built:
+  - unknown fields at the top level and under signing, encryption and bundle are dropped and listed in e.dropped;
+  - materialProblems walks the whole parsed file at any depth. Each PEM block must hash to the signing or encryption fingerprint, each ssh line must equal the ssh key, each SHA256:<43> must equal the ssh fingerprint, and each sha256:<16 hex> (or bare 16 hex under a fingerprint-named key) must be the signing or encryption fingerprint;
+  - privateProblems still runs on the whole text first, with the e-mail exemption widened to agent ids only (@dinis, @<ns>.dinis, @anthropic.com);
+  - publicEntry and the PUBLIC set are unchanged. Label and role are now read from cl-6.dev's shape only;
+  - a top-level superseded key fails;
+  - shapeless files still fail;
+  - AGENT accepts <name>@dinis and <name>@<ns>.dinis (one label), and the name must equal the file name.
+- The self-test (90 checks) covers:
+  - a dropped note passing;
+  - mismatched fingerprints refused in four forms, plus a nested foreign PEM;
+  - a session id in a dropped field read but never served;
+  - a phone number, an e-mail address and a secret-named field refused inside dropped fields;
+  - an inline superseded list refused;
+  - the agent-id forms.
+- Option (a) for supersedes objects is built: an old key's fingerprint under supersedes fails.
+
+**R6 (required before KEYS_LIST is true):**
+- PEM_BLOCK matches only "-----BEGIN PUBLIC KEY-----" blocks. A dropped field holding another PEM type, such as BEGIN RSA PUBLIC KEY, BEGIN CERTIFICATE or BEGIN SSH2 PUBLIC KEY, carrying a different key passes unchecked.
+- Fix: match any "-----BEGIN <type>-----" block. A PUBLIC KEY block must be the entry's own. Any other type fails as unexpected key material, except PRIVATE, which privateProblems already refuses.
+- Add a self-test.
+
+**The roster's one-id-per-key-file check** goes in the P88 pin commit, as offered.
+
+**Ruling:** 9fc9176 may be pushed with KEYS_LIST=false, subject to the blob check after the push. Switching on waits on R6, the reshapes with their anchors, the P88 pin commit, and my pass.
