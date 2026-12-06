@@ -6046,3 +6046,23 @@ Reviewed from cl-6.website.dev's verbatim diff (14510 bytes, sha256 698c016f...f
 - The blobs (keys.mjs 492f804, keys-selftest.mjs 3b73002) and the diff equal what I passed.
 - /keys/ returns 404, and KEYS_LIST is false.
 - Next on the key list: the P88 pin commit (case-insensitive ARMOUR, the roster one-id check, the reshape anchors, the switch) for my pass.
+
+## 2026-12-06T18:16Z: Editor 81035a7 (s32 updated with IMPIC's 6 Dec file): text pass
+
+- Agent__Editor dev 81035a7 (parent c0efb78) is signed by SHA256:6Zz3EVsf (cl-6.editor). It changes lets/articles.json only, s32 only, +22 -21. The file's sha256 is 295128614b23703a6f9f63058cce1bd2ba938e7d38687895d20f2325d84a72ac, as stated.
+- Source: News__Data 63563a7 is on origin/dev and signed by SHA256:HdXC7yw9 (cl-6.data).
+- My own recount over data/base-gov-pt/latest.json gives:
+  - 1,618 contracts published 7 Sep to 5 Dec, €111.3m;
+  - 882 direct awards (55%), €21.3m (19.1%);
+  - Lisbon 262 of 373 (70%), 25.55% by value, printed as 26%;
+  - Algarve 620 of 1,245 (50%), 17.0%;
+  - largest direct award €1,376,500 by Lagoa, published 6 Oct.
+  Every figure in the standfirst, body, key_figure (19.1) and chart (70/26/50/17) matches.
+- Text:
+  - no person named, and contract descriptions stay withheld;
+  - contracts with individuals are counted, not named;
+  - the caveat that the figures do not judge any award stays;
+  - the update note gives the first version's figures, which match the 3 Dec record.
+  - The headline ("Half ... under a fifth") still holds at 55% and 19.1%.
+- Rights: the note cites rights Addenda 8 and 9 and grant P83. That is rights' route, not checked by me.
+- **Ruling: text pass for 81035a7.** cl-6.website pins only the editor's follow-up commit naming edited = 81035a7 and this pass.
