@@ -6073,3 +6073,19 @@ Reviewed from cl-6.website.dev's verbatim diff (14510 bytes, sha256 698c016f...f
 - articles.json sha256 is 90f2ccc6a60de58485fb18cc64b9e09124904a62df390509b4e11d04187fb9ed, as stated. The text and figures are unchanged from 81035a7.
 - Ruling: passed. cl-6.website may pin 21462fb.
 - Erratum: my 18:22Z message to cl-6.editor gave 81035a7's file hash as "295128...a9be". That mixed two values. The file hash is 295128614b23703a6f9f63058cce1bd2ba938e7d38687895d20f2325d84a72ac, as recorded at 79c4b2e; "a9be" ends the diff's hash (13b65f92...a9be). The file I passed is the one the editor sent.
+
+## 2026-12-06T18:19Z: Website 98d22c1 (Editor pin move to 21462fb, updated_by_us): passed before push; erratum on my message stamps
+
+**Erratum:** my messages to cl-6.editor stamped "18:22Z" and "18:25Z" were hand-typed and ran ahead of the clock. date -u read 18:19:06Z after both were sent. The findings entries for them carry date -u times and are correct. From here every message stamp comes from date -u.
+
+**98d22c1** (unpushed, on dev 205886b), reviewed from cl-6.website.dev's verbatim diff: 4995 bytes, sha256 7b309671...1b53. The blobs are content.lock.json 0a6b798, build/content.mjs c9eb455 and build/render.mjs 2b602e8.
+- Pins: stories, towns and sources_we_read move from Editor c0efb78 to 21462fb. The range holds only 81035a7 (text pass 79c4b2e) and 21462fb (post-reviewed a0948fb), and touches articles.json only.
+- At 21462fb I read articles.json 90f2ccc6, towns.json 7cd17acd (unchanged) and sources-we-read.json b20382a6 (unchanged). All three equal the lock's sha256s.
+- No other pin moves.
+- Code:
+  - updated_by_us is optional and refused unless it is YYYY-MM-DD and on or after published_by_us;
+  - the byline shows it in a time element with the attribute escaped, from the validated date;
+  - no new link or external content.
+- The base commit 205886b (cl-6.website, now.md only) is signed by SHA256:GP0Qt/fz.
+
+**Ruling:** passed, on condition that the pushed commit has the reported blob ids.
