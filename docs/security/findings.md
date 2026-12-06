@@ -6022,3 +6022,20 @@ Reviewed from cl-6.website.dev's verbatim diff (14510 bytes, sha256 698c016f...f
 **The roster's one-id-per-key-file check** goes in the P88 pin commit, as offered.
 
 **Ruling:** 9fc9176 may be pushed with KEYS_LIST=false, subject to the blob check after the push. Switching on waits on R6, the reshapes with their anchors, the P88 pin commit, and my pass.
+
+## 2026-12-06T11:03Z: Website 9fc9176 post-checked; 94985ac (R6) passed for push
+
+**9fc9176 post-check:**
+- Dev is 9fc9176 (parent f81f4a4), signed by SHA256:sa9X4F5G.
+- The blobs (keys.mjs 19fc5c4, keys-selftest.mjs 46ec967) and the diff (14510 bytes, sha256 698c016f...f78e) equal what I passed.
+- /keys/ returns 404.
+
+**94985ac** (unpushed, on 9fc9176), reviewed from the verbatim diff: 4718 bytes, sha256 c9b73926...9acf. The blobs are keys.mjs 492f804 and keys-selftest.mjs 3b73002.
+- R6 is met. Every armoured header, PEM (-----BEGIN <type>-----) or SSH2 (---- BEGIN <type> ----), in any string at any depth, is found.
+- A PEM PUBLIC KEY block must hash to the entry's own key, read from its own match index, so a second block in the same string is checked on its own.
+- Any other type fails as unexpected key material.
+- The self-test (95 checks) refuses RSA PUBLIC KEY, CERTIFICATE and SSH2 blocks, and a foreign key after the entry's own in one string. The entry's own key repeated passes.
+
+**Nit, not blocking:** ARMOUR matches upper-case types only. Make it case-insensitive in the pin commit, so a lower-case header cannot slip past the scan.
+
+**Ruling:** 94985ac may be pushed with KEYS_LIST=false, subject to the blob check after the push. Switching on waits on the reshapes with their anchors, the P88 pin commit (with the roster's one-id check), and my pass.
