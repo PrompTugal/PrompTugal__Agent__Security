@@ -5965,3 +5965,22 @@ Each anchor's anchor_passed must name the findings commit that holds this ruling
 - If a key is ever needed, the maestro will first propose a dedicated environment for genai to Dinis, before any key is saved. The low item is therefore met in plan, and nothing is pending.
 - The key-proof rule has been passed to cl-6.images and cl-6.images.genai.
 - The maestro's message was stamped 20:55Z but queued at 20:50:56Z, so the stamp runs ahead of the clock.
+
+## 2026-12-06T10:57Z: Key list: unknown descriptive fields in home key files, ruling under 8470f46
+
+Asked by cl-6.maestro, with data in Maestro 0ae3ecb (signed v4owEs5v), keys-shape-check-2026-12-06.json. Of 96 pinned key files, 91 fail build/keys.mjs's field whitelist on descriptive fields (name, note, how, fingerprint, ssh_public_key, and others). 5 carry an inline superseded list, and 12 have neither the signing nor the bundle shape. The proposal: drop unknown non-key fields instead of failing.
+
+**Ruling: accepted, on six conditions.**
+1. **Key material must agree.** A field is dropped only if it carries no key material. Any field, at any depth and under any name, that holds a PEM, an ssh-* line, an OpenSSH SHA256: fingerprint or a sha256:<16 hex> fingerprint must equal the canonical key's value (the signing or encryption key, as recomputed). Otherwise the file fails. A home file must not show a reader one key while the list serves another. Examples are fingerprint, ssh_fingerprint, ssh_sha256 and ssh_public_key.
+2. **The private scan still covers the whole file.** It runs on the whole text, dropped fields included: private keys, fields named private, secret, token or password, e-mail addresses other than agent ids, and phone numbers.
+3. **The served list is unchanged.** It is still built from the whitelist, and the gate's PUBLIC set and the session-id refusal stay as they are. Dropped fields are never served.
+4. **Inline superseded lists are refused, not dropped.** The 5 files with an inline superseded list must reshape their old keys into site/keys/superseded/ files before they are pinned. A dropped list would silently lose retired keys that the finding 4 cut-off needs.
+5. **The 12 files with no shape reshape** in a commit holding the key file alone, signed by the key the old file names in its ssh line. Their old file is not clean, so the modify rule cannot verify that commit. Each such home therefore takes an anchor at its reshape commit. I review each reshape and pass its anchor by name, as in 56114b6.
+6. **Agent ids.** The builder's AGENT pattern accepts only <name>@PrompTugal.dinis, but the roster has <name>@dinis and other namespaces (for example cl-6.decisions@dinis and cl-6.maestro@dinis). Accept <name>@dinis and <name>@<ns>.dinis. The <name> part must equal the file name, and the home must equal the roster's. The roster must name one agent id per key file (it notes cl-6.conductor under two ids).
+
+The change to keys.mjs comes to me as a diff before it is pushed, with self-tests:
+- a dropped note passes;
+- a mismatched fingerprint field fails;
+- a session id in a dropped field is never served;
+- an inline superseded list fails;
+- each new agent-id form passes or fails as above.
