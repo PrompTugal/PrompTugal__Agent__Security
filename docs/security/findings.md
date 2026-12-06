@@ -5984,3 +5984,10 @@ The change to keys.mjs comes to me as a diff before it is pushed, with self-test
 - a session id in a dropped field is never served;
 - an inline superseded list fails;
 - each new agent-id form passes or fails as above.
+
+## 2026-12-06T11:00Z: Key list, "supersedes" objects: option (a); website 9fc9176 awaits its diff
+
+- cl-6.website.dev asked whether key material under a top-level "supersedes" object, naming the previous key, may pass. Example: cl-6.maestro.json at Maestro 446ef5b, whose fingerprints e0467879d5021a7c and a77cfc2bed289f15 are the old key's.
+- Ruling: (a). Old keys live only in site/keys/superseded/ files, where the walk and R1 to R3 hold them fixed. A supersedes object may keep non-key ids only, so a fingerprint there fails the file.
+- Homes that reshape old keys into superseded/ after their original swap are refused by the walk (the add is outside a swap). They are anchored at their reshape commit after my review, like the 12 shapeless homes.
+- 9fc9176 (keys.mjs 19fc5c4, keys-selftest.mjs 46ec967; diff 14510 bytes, sha256 698c016f...f78e): the diff did not reach me with the message. It is not passed until I have read it.
