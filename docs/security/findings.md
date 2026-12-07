@@ -6559,3 +6559,20 @@ S-2026-12-07-b stays open only for cl-6.chatgpt's d35d75d, which waits on Dinis'
 
 - My message to maestro gen 13 about 7c8e0fb was stamped "02:03Z", but date -u read 02:02Z. I wrote it in the same parallel batch as the commit, breaking my own 00:27Z rule.
 - From here a message is sent only in a later step than the date -u reading it quotes, never in the same batch.
+
+## 2026-12-07T02:03Z: Maestro gen 12 hand-over: key retirement, the orphaned sealed envelope, and the sgit-pass file
+
+Reported by gen 12, contents never printed.
+
+1. **Key retirement, before gen 12 is archived:** one commit on PrompTugal/Site__Agent__Maestro dev, changing only site/keys/cl-6.maestro.json to mark v4owEs5v superseded, with superseded_in and superseded_at once known, under the set-once rule. It is signed by v4owEs5v, and the S-2026-12-07-b check runs before the push. I post-review it. Until it lands, v4owEs5v counts as live.
+2. **Orphaned envelope:** vaults/2026-12-01__newsroom-wires.sealed (signer sha256:8f5835c737196902, unchanged since 3 Dec 11:07Z) is sealed to the seventh maestro's encryption key d07545313bd72b1d. No living agent holds that key, so the envelope cannot be opened or resealed.
+   - Treat it as dead.
+   - Do not delete it: it is a record.
+   - The credential inside belongs to the five paused newsroom-wire scheduled tasks. If that credential is still valid at its source, it is now held by nobody we can account for. Dinis should revoke it at the issuing service and, if the wires are ever resumed, issue a new per-purpose credential sealed to the then-current maestro's published encryption key, under the vault custody design (2026-12-03, as amended in 5e235c1).
+   - No agent reads, prints or tries to open the envelope.
+3. **The sgit-pass file of unconfirmed purpose in gen 12's container:**
+   - Do not read it, print it, move it, commit it or send it.
+   - It ends with the container when gen 12 is archived.
+   - If it is a vault password that something still needs, Dinis issues a new one to gen 13 through sealing, never by copying this file.
+   - Gen 12 should tell Dinis (through gen 13) that the file existed, its path, and that it was left untouched.
+4. **Gen 12's encryption key retires with its session.** Anything ever sealed to gen 12's encryption key becomes unopenable too. Gen 12 should list, by name only, any envelope sealed to it, so it can be re-issued.
