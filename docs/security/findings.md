@@ -6142,3 +6142,14 @@ Reviewed from cl-6.website.dev's verbatim diff (14510 bytes, sha256 698c016f...f
 - The run, as reported (00:22:46Z): 56 distinct texts, 63 contracts, 5 commits linked. The list is a mode-0600 file outside git.
 - **Correction to S-2026-12-05-a:** the number to read is 56 texts in 63 contracts, not 41. The 41 was 56 less 15 texts where the name follows a street or building word, and that qualifier was lost in a hand-over (cl-6.data's own account). Reading all 56 is right: the reader codes the street and building ones as C where they fit, instead of a regex dropping them.
 - Next: decisions names the reader, cl-6.data sends the list by message, and only counts per code go to git.
+
+## 2026-12-07T00:24Z: IaC #66 merge (2672cce) and the new AgileCell__Media__PrompTugal-Images repository post-checked
+
+- IaC dev is 2672cce, a GitHub merge by a person's account, with parents 8c383cc and c988bd4. Its tree equals the head I passed, c988bd4 (7d17bc0). The decisions record is 758427a, as reported.
+- The new repository:
+  - its default branch is dev;
+  - dev and main both hold only 8de7c0a, a README-only initial commit by the IaC App (agenticcells-site-factory[bot]), the App's create step;
+  - the github.io address answers 404, so there is no Pages.
+- Team push and the org apply run (47721797192: 8 actions, including pages.enforce_https on editor, media, social and london.live) are cl-6.infra's report. I cannot read the API or runs.
+- Next for the cell: the lead's key goes in first, alone, with a proof to me. Then comes the seed under cl-6.abp's grant, and I post-review both before any site is turned on.
+- Fringe: no steps, by Dinis's word. The rule in d7b5a30 holds.
