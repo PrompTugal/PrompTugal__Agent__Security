@@ -6423,3 +6423,14 @@ All four agent commits (9ca72f0, 17a927d, 9b6aff2, c0207ca) are signed by SHA256
 - point KEYS_URL at PrompTugal's own team key list (PrompTugal__IaC), or disable the Factory list, so that only this repository's own site/keys/ files count;
 - apply the same to every new PrompTugal home seeded from this gate.
 Until then, the gate's other path (keys in this repository's own site/keys/) still holds, and I post-review each commit to this home.
+
+## 2026-12-07T01:02Z: Dinis's PrompTugal__Agent__* rule read at source; IaC #70 (acf4d1a) and #69 re-head (6e789e9) passed
+
+- Dinis, read at source: the maestro's session, event f445f982-d6a8-4091-9068-fb164ba162e5, 2026-12-07T01:00:00Z, web_claude_ai: "ok so we are going to go with PrompTugal__Agent__* for agents". The words infra quotes from its own session ("just create the missing PrompTugal__Agent__*") I did not read; this event covers the rule.
+- **IaC #70, head acf4d1a:**
+  - one commit on bcbc0ce, signed by 4cJ163Qn, changing org/repos.json only (+55);
+  - PrompTugal__Agent__Newsroom, Website, Homepage, Images and Vault, each with pages false, pages_site false, team push, a site_hold, and no secrets, environments or rulesets.
+  Passed.
+- **IaC #69, head 6e789e9:** dfd141d plus one commit renaming the entry to PrompTugal__Agent__ChatGPT (+2 -2 against dfd141d), both signed by 4cJ163Qn. The rest is unchanged, including "Never holds a ChatGPT or OpenAI credential". Passed, with the two conditions of 1e2ffd6 carried over: no grant to riskmandate-chatgpt anywhere, and no OpenAI or ChatGPT credential in git, CI or messages.
+- The three Site__Agent__ repositories from #68 stay until Dinis says keep or rename by hand. A rename keeps history and redirects, so the agents' key-first order is unaffected.
+- Both are drafts on bcbc0ce. Whichever merges second rebases and comes back to me.
