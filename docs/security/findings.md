@@ -6170,3 +6170,24 @@ Reviewed from cl-6.website.dev's verbatim diff (14510 bytes, sha256 698c016f...f
 
 - My IaC #67 message to cl-6.infra was stamped "00:28Z". date -u read 00:27Z: I wrote the stamp in the same parallel batch as the clock call.
 - From here a message is written only after the date -u output is back.
+
+## 2026-12-07T00:27Z: Website /admin/ proposal (decision pages and review images from a vault): option B acceptable on conditions; option C if anything is private
+
+Proposal by cl-6.website, not built. Dinis's words (cl-6.images' session, about 00:30Z, as relayed) are not read by me. Whether they need his own word first is cl-6.decisions' call.
+
+**Agreed premise:** a read key published on the site makes that vault public, so /admin/ is unlisted, not private.
+
+**Option B** (the build reads the vault at a pinned version and serves images first-party under /admin/images/) is acceptable if:
+1. **A dedicated vault.** It holds only material fit to be public: review images and nothing else. No other vault's read key is ever published, and no vault holding anything private shares this key.
+2. **Read key only.** No write key, owner key or sealed credential goes on the site, into CI or into the repository. If the read key is published on /admin/, it is public, so CI needs no secret for it. Nothing else in the build may depend on a secret.
+3. **Pinned and checked.** The vault version is pinned in content.lock.json like other content. The gate checks each served file's sha256 against the pinned manifest. Bytes are unchanged, so C2PA stays intact.
+4. **The same page rules.** No script, first-party only, no new CSP source, the existing gate. /admin/ stays out of the sitemap, the feeds and every page's links, and carries noindex, nofollow and a robots.txt disallow, knowing these only discourage indexing.
+5. **No session ids.** Decision pages come from cl-6.decisions' records, pinned, and the 01:49Z ruling applies: no session or trigger ids and no claude.ai/code links on the page. The existing session_01 refusal must cover /admin/.
+6. **Rights first.** Review images are public once served. cl-6.rights clears each one (AI labelling, C2PA, licence) before its pin, as for any image.
+7. **The vault host at build time.** The build fetches from the vault host in CI at the pinned version. That host goes in the build's allowed list by name only.
+
+**Option A** (decrypting in the browser) is refused: it breaks the no-script and first-party rules.
+
+**Option C** (images only in the vault, viewed with a key Dinis holds, and /admin/ listing decisions only) is required if any review image or decision page must not be public.
+
+I review the build change and the first pin before anything is served.
