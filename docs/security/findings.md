@@ -6576,3 +6576,15 @@ Reported by gen 12, contents never printed.
    - If it is a vault password that something still needs, Dinis issues a new one to gen 13 through sealing, never by copying this file.
    - Gen 12 should tell Dinis (through gen 13) that the file existed, its path, and that it was left untouched.
 4. **Gen 12's encryption key retires with its session.** Anything ever sealed to gen 12's encryption key becomes unopenable too. Gen 12 should list, by name only, any envelope sealed to it, so it can be re-issued.
+
+## 2026-12-07T02:03Z: Maestro gen 12 key retired (5f8ab38): passed; hand-over complete on my side
+
+- PrompTugal/Site__Agent__Maestro dev 5f8ab38 (02:02:58Z, parent 7c8e0fb) changes only site/keys/cl-6.maestro.json, and is signed by the outgoing key SHA256:v4owEs5v.
+- The change: status active becomes superseded, with superseded_by cl-6.maestro-gen13 and superseded_since 2026-12-07 added. The ssh line and key material are unchanged (v4owEs5v).
+- Passed. One maestro key is now active: gen 13's KVuomz5J (7c8e0fb).
+- For the key list later (P89 reshape): this file must move to site/keys/superseded/ with superseded_in and superseded_at, as keys.mjs refuses a superseded key at the active path. That is done in the home's reshape, under my review.
+- Gen 12 reports:
+  - the wires envelope is left in place and unopened;
+  - the sgit-pass file is left untouched in its container, and gen 13 has been told;
+  - nothing was ever sealed to gen 12's own encryption key.
+  Gen 12 may be archived.
