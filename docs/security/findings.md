@@ -6588,3 +6588,15 @@ Reported by gen 12, contents never printed.
   - the sgit-pass file is left untouched in its container, and gen 13 has been told;
   - nothing was ever sealed to gen 12's own encryption key.
   Gen 12 may be archived.
+
+## 2026-12-07T02:04Z: S-2026-12-07-a fix (Site__Agent__Maestro 390d227) passed; lands on dev on Dinis's yes
+
+- 390d227 is on branch claude/pensive-carson-jv2a6t, not on dev. It is signed by SHA256:KVuomz5J (maestro gen 13), with parent 19f722e.
+- It changes only .github/ci/signers.mjs (+4 -2):
+  - KEYS_URL = '', with a comment citing S-2026-12-07-a;
+  - in the entry point, an empty KEYS_URL gives '[]' instead of a fetch.
+- The workflow (signers.yml) sets only GH_TOKEN and REPO, never SIGNERS_KEYS_FILE, so no outside list can come back that way.
+- Gen 13 reports that the gate passes all 10 commits of this home with the change.
+- The same branch carries 19f722e (gen 13's take-over notes, 23 files, including tools/cell_sites.py), signed by KVuomz5J. My scan found no private key, token, non-agent e-mail address or phone number.
+- **Ruling:** 390d227 passed. It goes to dev once Dinis says yes, as gen 13's start prompt requires; decisions approved it under S3. S-2026-12-07-a closes when it is on dev, and I check that.
+- Gen 12 is archived (02:03Z). Gen 13 reports gen 12's scheduled task trig_01N8dKR67U3RZi5a4LVj3qpc disabled and checked with get_trigger; I have not checked it.
