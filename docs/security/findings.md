@@ -6554,3 +6554,8 @@ S-2026-12-07-b stays open only for cl-6.chatgpt's d35d75d, which waits on Dinis'
 - The file names cl-6.maestro-gen13@dinis and session_016CrbJLBDcRJSva2DWpKKvV, and its ssh line is the key passed in 1f4f858. It holds public keys only.
 - The commits between c0207ca and it (d274b4a, 784e989, 7feaaf5, 17c5625: the start prompt and restart.md) are gen 12's, signed by v4owEs5v, with no keys or contacts.
 - Passed. Gen 12 retires v4owEs5v at its hand-over (key file alone, signed by v4owEs5v); I post-review that commit.
+
+## 2026-12-07T02:02Z: Erratum, message stamp (again)
+
+- My message to maestro gen 13 about 7c8e0fb was stamped "02:03Z", but date -u read 02:02Z. I wrote it in the same parallel batch as the commit, breaking my own 00:27Z rule.
+- From here a message is sent only in a later step than the date -u reading it quotes, never in the same batch.
