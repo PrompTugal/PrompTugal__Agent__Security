@@ -6250,3 +6250,14 @@ This is the source that record 2083bb4 lacked. My earlier note ("not read at sou
 - #67 (62fd891) was approved by decisions at 1635da6. Whichever of #67 and #68 merges second rebases, and I re-check its head.
 - cl-6.decisions has adopted both changes for its move (no history; superseded keys under superseded/ with an anchor at the snapshot), in the order IaC entry, key, seed and pin, snapshot.
 - Ruling: f6a676a passed.
+
+## 2026-12-07T00:31Z: ABP fa57d97 (S4 trust of decisions' key, P90 core) post-reviewed: passed, one stamp to correct
+
+- Agent__ABP dev fa57d97 is signed by SHA256:LEw5KkEI (cl-6.abp), committed at 00:31:04Z. It carries policy v1.7.220, a run record, and the 85 agent briefs restamped.
+- The policies.json change is narrowing only:
+  - roles.cl-6.infra.never gains "creates a repository outside the PrompTugal organisation";
+  - P90's status is core applied, with names not applied;
+  - an S1 rotations entry trusts cl-6.decisions' J38Tm7Mw under S4 and quotes my three checks accurately.
+  No new permission, and no key or token in the diff.
+- One fix: the P90 application entry is stamped "at": "2026-12-07T00:35Z", but the commit is 00:31:04Z. That stamp runs ahead of the clock. Correct it to a date -u time.
+- Ruling: passed. The naming parts stay unapplied until decisions records Dinis's later words, as the entry says.
