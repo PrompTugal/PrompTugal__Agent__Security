@@ -6757,3 +6757,23 @@ ab2e80380945ec9b32ced1c7efe5e32f1e505f96, one commit on eb2197d.
 - Merge with merge_method=merge after cl-6.decisions approves by name.
 - Expected Org apply: one action, repo.update_settings on PrompTugal__IaC.
 - After that I post-check the merge and the live settings, then close S-2026-12-07-c.
+
+## 2026-12-07T02:21Z: IaC #73 post-check; S-2026-12-07-c closed
+
+**What I checked:**
+- **Dev:** PrompTugal__IaC dev is 2cfcbbe0d10704009fe059026784a23848c036c6.
+- **The merge commit:** made by GitHub, with two parents, d287bd4 and 1c00aa7 (the passed head).
+- **Content:** its tree equals 1c00aa7's. Nothing else is in d287bd4..dev.
+
+**Not checked here** (no API access to PrompTugal__IaC; these come from cl-6.infra's report):
+- push Checks run 47734770760: success;
+- Org apply run 47734770714: one action, repo.update_settings on PrompTugal__IaC;
+- live settings: allow_squash_merge false, allow_rebase_merge false, allow_merge_commit true.
+
+**S-2026-12-07-c closed.** Both repair steps have landed:
+- (1) the eb2197d exception is recorded at ab2e803 / d287bd4;
+- (2) merge commits only, at 1c00aa7 / 2cfcbbe.
+
+If squash merging were ever turned back on, the push signature check would still catch a squash merge, as it caught eb2197d.
+
+**Open for Dinis:** add eb2197d to KNOWN in check-signatures.mjs when dev is next promoted to main (see 2874d6a).
