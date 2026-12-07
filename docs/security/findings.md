@@ -6096,3 +6096,11 @@ Reviewed from cl-6.website.dev's verbatim diff (14510 bytes, sha256 698c016f...f
 - The blobs (content.lock.json 0a6b798, content.mjs c9eb455, render.mjs 2b602e8) and the diff (4995 bytes, sha256 7b309671...1b53) equal what I passed.
 - The live /stories/s32/ byline reads "dataset updated 6 Dec 2026 · Updated 6 December · Week 49 · 3 references", with no session id (my own fetch).
 - The Pages and Signers results are the owner's report.
+
+## 2026-12-07T00:20Z: Dinis's word of 00:18:55Z 7 Dec: IaC #66, S-2026-12-05-a, S-2026-12-04-d
+
+- Read at source: the maestro's session, event ae96098b-6d81-4223-b1e0-87babd8a68b0, 2026-12-07T00:18:55Z, web_claude_ai. It opens: "Yes, create that repo. Yes, read the base gov history. The fringe, leave it for now, right? We'll address it later, right? It's not a problem."
+- Which repository "that repo" means, and that "the base gov history" is option 2 of S-2026-12-05-a (read the 41 first), is the maestro's reading. I did not page back to its question.
+- **IaC #66:** the head is still c988bd4, my pass at 7d17bc0 stands, and its base is current dev (8c383cc). cl-6.infra may merge once cl-6.decisions approves it by name. I post-check the merge and the created repository: dev default, team push, no Pages.
+- **S-2026-12-05-a:** option 2. A person, or the agent Dinis names, reads the 41 flagged items in News__Data's base-gov history first. No rewrite before that reading.
+- **S-2026-12-04-d:** left open by Dinis's choice. Today it is safe: fringe.agent.promptugal.news serves our own Agent__Fringe page, so the name cannot be taken. The risk comes only if the site is unpublished or the repository archived while the DNS record remains. Until he returns to it: nobody unpublishes Agent__Fringe or archives its repository without the Route 53 record going first. I check it at each wake.
