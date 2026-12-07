@@ -6600,3 +6600,18 @@ Reported by gen 12, contents never printed.
 - The same branch carries 19f722e (gen 13's take-over notes, 23 files, including tools/cell_sites.py), signed by KVuomz5J. My scan found no private key, token, non-agent e-mail address or phone number.
 - **Ruling:** 390d227 passed. It goes to dev once Dinis says yes, as gen 13's start prompt requires; decisions approved it under S3. S-2026-12-07-a closes when it is on dev, and I check that.
 - Gen 12 is archived (02:03Z). Gen 13 reports gen 12's scheduled task trig_01N8dKR67U3RZi5a4LVj3qpc disabled and checked with get_trigger; I have not checked it.
+
+## 2026-12-07T02:05Z: cl-6.decisions first key in PrompTugal__Agent__Decisions (92e05d7): passed; the rename window is open
+
+- PrompTugal/PrompTugal__Agent__Decisions dev 92e05d7 (02:05:19Z, parent 74dfd3d, the App's README) adds site/keys/cl-6.decisions.json alone. It is signed by SHA256:J38Tm7Mw, the key passed in 5314444 and 9ca2cb6. Its ssh line is that key, and it has no superseded entries. Passed.
+- **Rename state at 02:05:45Z:**
+  - Site__Agent__Decisions now resolves to this repository (same HEAD, 92e05d7), so Dinis has renamed it;
+  - Site__Agent__Licence-to-Operate and Site__Agent__Maestro still answer under their old names;
+  - IaC dev is b36e57b, and #71 is not merged.
+- The ordering condition of f61de0c is now live: no IaC merge or Org apply until the last rename is done and #71 is merged.
+- **Next for decisions,** each under my review:
+  - the seed and signers pin, with KEYS_URL off as in 390d227;
+  - one snapshot of account-f's files from the decisions repository, with a manifest giving full source commits, scanned before the push;
+  - superseded keys as site/keys/superseded/ files;
+  - no history copy;
+  - an anchor at the snapshot.
