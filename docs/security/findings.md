@@ -6261,3 +6261,21 @@ This is the source that record 2083bb4 lacked. My earlier note ("not read at sou
   No new permission, and no key or token in the diff.
 - One fix: the P90 application entry is stamped "at": "2026-12-07T00:35Z", but the commit is 00:31:04Z. That stamp runs ahead of the clock. Correct it to a date -u time.
 - Ruling: passed. The naming parts stay unapplied until decisions records Dinis's later words, as the entry says.
+
+## 2026-12-07T00:32Z: Website a497a48 passed before push; IaC #67 head 62da18b and #68 head f99ac3a passed (security only; names wait on Dinis's line)
+
+**Website a497a48** (on dev 98d22c1, unpushed), reviewed from the verbatim diff: 2470 bytes, sha256 4cccaa99...6daa. It changes build/render.mjs only (blob d492d1c), one line. With no story this week, the "Stories this week" card links to weeks/ ("Every week") instead of a missing weeks/<id>/ page. That stops the gate failing on a broken internal link. The week id stays escaped, and there is no new link target outside the site. Passed, on condition that the pushed blob is d492d1c.
+
+**IaC #67, head 62da18b:**
+- Four commits on 2672cce, all signed by 4cJ163Qn. The net diff is org/repos.json +44: AgileCell__News__Newsroom, AgileCell__Sites__Website, AgileCell__Platform__Infra and AgileCell__Governance__Trust.
+- The shape is unchanged from 62fd891: pages false, pages_site false, team push, a site_hold. Only the names differ.
+- Passed.
+
+**IaC #68, head f99ac3a:**
+- Four commits on 2672cce, all signed by 4cJ163Qn. The repositories are Site__Agent__Decisions, Site__Agent__Licence-to-Operate and Site__Agent__Maestro, in #66's shape.
+- The organisation and owner refusals are as passed in ca3328c.
+- New: the name rule adds the alternative ^Site__Agent__[A-Z][A-Za-z0-9]*(-[A-Za-z0-9]+)*$. It is anchored, has no slash, no "__" after the role and no other prefix. It widens creation by this one prefix inside the PrompTugal organisation, which the organisation check still enforces.
+- The test covers allowed names and refused ones (other prefixes, a slash). Tests 53 of 53, as reported.
+- Passed.
+
+**Names:** cl-6.decisions holds that Dinis's words (1e111ebf, 00:29:02Z) give the rule but not the exact names, and is asking him to confirm the list before anything is created. I did not find 1e111ebf among the user events I paged in the maestro's session. Its approval by name after his line is decisions' gate. My passes cover these exact heads, and any further rename comes back to me. Whichever merges second rebases and is re-sent.
