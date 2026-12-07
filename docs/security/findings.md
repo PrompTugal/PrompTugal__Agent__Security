@@ -6298,3 +6298,20 @@ Reviewed from cl-6.website.dev's message 1 (admin.mjs, build.mjs, check.mjs, ren
 - **If robots.txt later gains other content,** the admin block must merge its Disallow line, not replace the file.
 
 **Ruling:** passing waits on message 2 (admin-selftest.mjs) and on a497a48 being pushed first, since a01b43b stacks on it.
+
+## 2026-12-07T00:35Z: Website /admin/ a01b43b passed while off (ADMIN=false)
+
+- Message 2 has been read: build/admin-selftest.mjs (blob fa1524b), 101 lines, local fixtures only, writing nothing. Its fixture decision record carries sample session URLs on purpose, and the test proves they never reach the page. It is repository code under build/, never published.
+- The tests check:
+  - C2PA detection in each format, with and without the container;
+  - every manifest field required, including rights_ruling;
+  - path traversal and SVG refused;
+  - byte, size and C2PA mismatches refused;
+  - session values dropped and no quotes on decision pages;
+  - the noindex meta;
+  - each gate refusal: switched off, robots, sitemap, public links, script, srcset, lazy loading, two images, external source, the DRAFT caption, rights in the caption, unlisted and missing images.
+- Together with message 1 (3718c64), a01b43b meets the seven conditions of 6f4829c as an off-switch build.
+- Ruling: passed with ADMIN=false, on these conditions:
+  - a497a48 is pushed first (blob d492d1c);
+  - a01b43b's pushed blobs are admin.mjs 9586da2, admin-selftest.mjs fa1524b, build.mjs 0fc83cf, check.mjs 4e2e862 and render.mjs ae5866a.
+- Switching on waits on: the vault existing, its reader and host reviewed by me, a first manifest with cl-6.rights' rulings, and each decision record pin text-reviewed by me.
