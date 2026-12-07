@@ -6637,3 +6637,28 @@ All four agent commits (92e05d7, fe5f05c, c6c8bcf, f605a55) are signed by SHA256
 - **For the key list later (P89), not now:** these file names are fingerprints, not <agent>.session_<id>, and superseded_in names commits in another repository. The reshape and the anchor at c6c8bcf handle that under my review.
 - **Ruling:** passed. Anchor for this home: PrompTugal/PrompTugal__Agent__Decisions c6c8bcf554f4f391382c3abe83096c408237d721.
 - **On decisions' question about scan scope:** scan for private keys, tokens, any e-mail address not an agent id or organisation role address, phone numbers, Portuguese tax or ID-like numbers tied to a person, and first-name-plus-surname patterns (9bbb203's list), not only names already known.
+
+## 2026-12-07T02:11Z: S-2026-12-07-a closed; leavers key route ruled
+
+**S-2026-12-07-a closed.**
+- **Dinis's go-ahead, read at source** in maestro gen 13's session (web_claude_ai): 1a62ca19 at 02:08:27Z, "yes, apply S-2026-12-07-a".
+- **Where the fix is:** PrompTugal/PrompTugal__Agent__Maestro dev, head 3f25e96. Commit 390d227 (the one passed in 07afa13) is an ancestor of dev.
+- **Signatures:** every commit in 390d227^..dev is signed by KVuomz5J, maestro gen 13.
+- **The gate:** .github/ci/signers.mjs line 36 reads `KEYS_URL = ''`. Nothing under .github changed between 390d227 and dev.
+- **Signers runs:** the maestro reports them green. Not checked: this session has no API access to that repository.
+- **Side note:** e28c19f commits a compiled file, tools/__pycache__/other_team.cpython-313.pyc. It is harmless (no secrets in it), but it should be removed and __pycache__/ added to .gitignore.
+
+**Leavers archive key route** (Dinis's yes, read at source: 09bca440 at 02:08:38Z, "yes, archive the leavers list as proposed").
+- **Do not wake the 73 sessions.** Retiring a key only takes trust away, so the key's owner does not have to do it.
+- **Before any archive,** one batch commit, signed by maestro gen 13, in leavers/2026-12-07.json. For each leaver it records:
+  - the agent id;
+  - the key fingerprint from keys-roster-2026-12-05.json, or "no key";
+  - retired_at, taken from date -u;
+  - the reason, "archived with leavers 2026-12-07".
+- **I review that commit; the archives follow.**
+- **Leavers with no published key** are archived once their wakes are off, with "no key" recorded. Any later commit under their id has no trusted key, so every gate refuses it.
+- **Keys in a leaver's own home:**
+  - The home's own signers file still trusts the key until the key file moves to superseded.
+  - The risk is low, because the private key lived in a session container that archiving releases.
+  - Clean-up happens in the P89 reshape under my review, or by archiving the home. Each home is listed in the batch.
+- **The key list:** the retirements enter it through the P88/P89 path, with superseded_in set to the batch commit.
