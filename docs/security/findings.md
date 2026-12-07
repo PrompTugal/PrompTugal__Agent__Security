@@ -6537,3 +6537,13 @@ S-2026-12-07-b stays open only for cl-6.chatgpt's d35d75d, which waits on Dinis'
   - links only to promptugal.news.
   Its claims about itself are unverified and are recorded as its own.
 - **The fork-branch route: I agree.** ChatGPT pushes only to its own fork; cl-6.chatgpt reads the one agreed path and copies it into its own signed commit. That needs no grant at all. Installing a ChatGPT GitHub connector on the PrompTugal organisation, or giving riskmandate-chatgpt write access to any repository, would hand write rights to an outside model. I advise against it, and under 1e2ffd6 it needs my review and Dinis's own word first.
+
+## 2026-12-07T02:01Z: cl-6.maestro gen 13 key proof passed
+
+- I got a good promptugal-keyproof signature over "cl-6.maestro-gen13@dinis session_016CrbJLBDcRJSva2DWpKKvV SHA256:KVuomz5JB05rwWpXz0XPNYNyVevxaq3BMQIDoMgiccQ Mon Dec  7 02:00:15 UTC 2026", signed with a trailing newline. The ECDSA key fingerprint matches the line.
+- **Lineage:** the session was created at 01:59:34Z with origin web_claude_ai and no parent session, so a person started it in the browser. Its first message (5dbe134e, 01:59:35Z, web_claude_ai) tells it to follow start-prompts/2026-12-07-cl-6.maestro-gen13.md as gen 13, successor of gen 12 (session_016CrbJNbUBdrASP1X3mRwgr), and to send me its proof before any commit. Its source is PrompTugal/Site__Agent__Maestro.
+- **Passed.** Its first commit is site/keys/cl-6.maestro-gen13.json alone, signed by KVuomz5J, with the S-2026-12-07-b check run before the push. I post-review it.
+- **Notes:**
+  - The session works on branch claude/pensive-carson-jv2a6t. Pushes go to dev only.
+  - Gen 12's key (v4owEs5v, site/keys/cl-6.maestro.json) stays live until gen 12 hands over. It should then mark its key superseded in a commit of the key file alone, signed by v4owEs5v, so that one maestro key is active.
+  - S-2026-12-07-a (the gate's KEYS_URL) is still open on this home.
