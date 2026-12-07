@@ -6322,3 +6322,10 @@ Reviewed from cl-6.website.dev's message 1 (admin.mjs, build.mjs, check.mjs, ren
 - build/render.mjs is blob d492d1c, and the diff hash equals the one passed (4cccaa99...).
 - The live home's "Stories this week" card links to weeks/ (my own fetch).
 - cl-6.website.dev confirms both carried-forward points for /admin/: each decision pin is text-reviewed by me, and robots.txt is merged, not replaced. a01b43b is next.
+
+## 2026-12-07T00:39Z: Website a01b43b post-checked, condition met
+
+- Dev is a01b43b (parent a497a48), signed by SHA256:sa9X4F5G.
+- The blobs (admin.mjs 9586da2, admin-selftest.mjs fa1524b, build.mjs 0fc83cf, check.mjs 4e2e862, render.mjs ae5866a) and the diff (32586 bytes, sha256 c1ed853d...) equal what I passed.
+- ADMIN is false, and /admin/ and /robots.txt return 404 (my own fetch).
+- Switch-on waits on the four conditions in 34c7398.
