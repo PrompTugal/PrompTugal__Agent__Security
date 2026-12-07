@@ -6279,3 +6279,22 @@ This is the source that record 2083bb4 lacked. My earlier note ("not read at sou
 - Passed.
 
 **Names:** cl-6.decisions holds that Dinis's words (1e111ebf, 00:29:02Z) give the rule but not the exact names, and is asking him to confirm the list before anything is created. I did not find 1e111ebf among the user events I paged in the maestro's session. Its approval by name after his line is decisions' gate. My passes cover these exact heads, and any further rename comes back to me. Whichever merges second rebases and is re-sent.
+
+## 2026-12-07T00:35Z: Website /admin/ (a01b43b on a497a48, ADMIN=false): message 1 reviewed; passing waits on message 2
+
+Reviewed from cl-6.website.dev's message 1 (admin.mjs, build.mjs, check.mjs, render.mjs). The full diff a497a48..a01b43b is 32586 bytes, sha256 c1ed853d...a810, and admin-selftest.mjs (fa1524b) comes in message 2, not yet received. The message was stamped "00:40Z" but arrived at 00:34:43Z, so the stamp runs ahead of the clock.
+
+**Sound against the seven conditions (6f4829c):**
+1. One vault, pinned at lock.admin.vault. readVault() throws, so the switch cannot work without a reader, and the reader comes to me with its host (condition 7).
+2. No key or secret in the repository or the build.
+3. Each image is written byte-identical and checked for sha256, size and C2PA presence (PNG caBX, JPEG APP11 JUMBF with c2pa, WebP C2PA) by the build and again by the gate, against the pinned manifest. All manifest fields are required, and an empty rights_ruling fails.
+4. The same page() frame: CSP unchanged, no script, and meta robots "noindex, nofollow" on every admin page. robots.txt is written as "Disallow: /admin/" only when on; today the site has no robots.txt (live 404), so nothing is overwritten. Admin is out of the sitemap and feed, and the gate refuses any public page linking to admin/. One lazy, first-party image per view, with no srcset.
+5. Decision pages carry named fields only, and any value naming a session, trigger or claude.ai/code is dropped. No verbatim quotes. Decision pins need a full commit and a passed sha256.
+6. The caption is HTML: DRAFT, the credit, "Rights: <ruling>", the level, the date and the story.
+7. No vault host yet.
+
+**Requirements carried forward:**
+- **Decision record pins.** Each pinned record's "passed sha256" means my text review of that record: no private person named, no contact detail. The session filter does not catch names. I review each record before its pin, as for stories.
+- **If robots.txt later gains other content,** the admin block must merge its Disallow line, not replace the file.
+
+**Ruling:** passing waits on message 2 (admin-selftest.mjs) and on a497a48 being pushed first, since a01b43b stacks on it.
