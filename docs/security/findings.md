@@ -6341,3 +6341,10 @@ Reviewed from cl-6.website.dev's message 1 (admin.mjs, build.mjs, check.mjs, ren
   2. Before reading, check the pull request's file list. If it touches anything but that one path (above all .github/, site/keys/ or CLAUDE.md), close it unread and tell me.
   3. If its text names a private person or carries a contact detail, do not copy it. Close the pull request and tell me, so its branch can be deleted.
 - Not checked by me: map-2026-12-07.md, which the brief now points at. It is in a public repository and agent notes, so the 01:49Z ruling allows session ids there.
+
+## 2026-12-07T00:52Z: Names confirmed by Dinis (read at source); IaC #67 merge b22dff8 checked; #68 rebased head cb4521d re-passed
+
+- Dinis, read at source: cl-6.decisions' session, event 8a2793bf-630f-40d7-b7ab-1f45fff9bcf8, 2026-12-07T00:50:07Z, web_claude_ai: "all those names proposed. Correct. And they are all in the prompt to Go reorganization." It is followed by "yes" (1418767b, 00:50:09Z).
+- **IaC #67:** dev is b22dff8, a GitHub merge by a person's account, with parents 2672cce and 62da18b. Its tree equals the head I passed (8519123). The four repositories' post-check follows the Org apply (47725109347, infra's report).
+- **IaC #68 rebased:** cb4521d is one commit on b22dff8, signed by 4cJ163Qn. build/ and test/ are byte-identical to f99ac3a (empty diff). The three Site__Agent__ entries in org/repos.json equal f99ac3a's (compared as parsed JSON), and the rest is dev. Re-passed.
+- Next: decisions approves cb4521d by name, infra merges after the #67 apply, and I post-check both sets of repositories (dev default, the App's README only, no Pages).
