@@ -6501,3 +6501,23 @@ My own scan of 49 local clones, about 3,500 distinct commits since 2026-12-01. E
 - Commits signed by 32dP45eS do not count as any agent's work, and no repository built from now on may trust them.
 - The WebSumit-Edition and Fringe hits stay as history of frozen or closed repositories. Their archive and closing must not re-publish them as signed agent work.
 - cl-6.higgsfield: if it is still active, it must sign with its own key under the new rule. The maestro is to confirm whether it is active.
+
+## 2026-12-07T01:17Z: S-2026-12-07-b: agents' self-checks received, consistent with my sweep
+
+These agents report repository-level or per-command ssh-keygen signing, and no commit signed by 32dP45eS:
+- cl-6.infra: 4cJ163Qn, plus its retired 6vPfTLm;
+- cl-6.abp: LEw5KkEI;
+- cl-6.library: dobizG2W;
+- cl-6.website: GP0Qt/fz;
+- cl-6.website.dev: sa9X4F5G;
+- cl-6.homepage: hoxx4LD5, plus its predecessor's WXgP52fF;
+- cl-6.data: HdXC7yw9;
+- cl-6.cyber: igDF0+L1, plus its predecessor's SufZNL4A.
+
+Each matches my sweep (beed40c).
+
+cl-6.data also flagged 13 commits in Agent__Data by cl-6.data.london, signed SHA256:4qag/utc. That is data.london's own published key (site/keys/cl-6.data.london.json, 44c4024, 26 Nov), passed earlier. All 19 of its commits I found carry it. Not affected.
+
+The maestro reports cl-6.higgsfield dormant (no activity for over 48 hours, in the leavers sweep). If it is woken, S-2026-12-07-b applies first. Its role moves to cl-6.images.genai.
+
+S-2026-12-07-b stays open only for cl-6.chatgpt's d35d75d, which waits on Dinis's yes for a force-with-lease, or the signed follow-up.
