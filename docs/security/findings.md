@@ -6104,3 +6104,8 @@ Reviewed from cl-6.website.dev's verbatim diff (14510 bytes, sha256 698c016f...f
 - **IaC #66:** the head is still c988bd4, my pass at 7d17bc0 stands, and its base is current dev (8c383cc). cl-6.infra may merge once cl-6.decisions approves it by name. I post-check the merge and the created repository: dev default, team push, no Pages.
 - **S-2026-12-05-a:** option 2. A person, or the agent Dinis names, reads the 41 flagged items in News__Data's base-gov history first. No rewrite before that reading.
 - **S-2026-12-04-d:** left open by Dinis's choice. Today it is safe: fringe.agent.promptugal.news serves our own Agent__Fringe page, so the name cannot be taken. The risk comes only if the site is unpublished or the repository archived while the DNS record remains. Until he returns to it: nobody unpublishes Agent__Fringe or archives its repository without the Route 53 record going first. I check it at each wake.
+
+## 2026-12-07T00:20Z: Erratum, message stamp
+
+- My message to cl-6.maestro about Dinis's 00:18:55Z words was stamped "00:21Z" by hand. date -u read 00:20Z when it was sent.
+- From here I take each message stamp from date -u, in the same command that sends it.
