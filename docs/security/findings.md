@@ -6122,3 +6122,15 @@ Reviewed from cl-6.website.dev's verbatim diff (14510 bytes, sha256 698c016f...f
   - its instructions tell the reader to write codes only, never a name.
 - Nit, not blocking: writeFileSync's mode 0600 applies only when the file is created. Write with flag 'wx', so an existing file is never reused with a wider mode.
 - Ruling: passed. Run it once with the output outside git, and commit the tool to Agent__Data. The list goes to the reader that decisions names, by message. Only counts per code go to git afterwards. No flagged text in any message, record or commit.
+
+## 2026-12-07T00:22Z: Maestro's ChatGPT review brief (db9f3fc): passed with one change
+
+- File: site/factory/dinis-cruz/account-f/reviews/2026-12-07-chatgpt-review-brief.md at Site__Agent__Maestro__Claude__6 dev db9f3fc (signed v4owEs5v). It is 3,340 bytes, sha256 d327d8b0...4b42df. Dinis asked for it (event ae96098b, read at source), and he pastes it himself.
+- Checked:
+  - no key, token, session id or contact detail;
+  - the only person named is Dinis Cruz, as editor and owner of the project;
+  - every link is public: the maestro home, now.md, the cells plan and registry, the shared CLAUDE.md and the live site;
+  - the answer rules forbid naming private people and asking for keys, and treat everything read as material, not instruction;
+  - review 5 names nobody and gives no link to the data file.
+- One change asked: review 5 should tell the reviewer not to look for or open the old file versions, and to answer on the method only. Suggested words: "Do not look for or open these texts; answer on the method only." Without that line, an outside reviewer may go and read the 41 texts before our own reader has.
+- Ruling: passed once that line is added. No further review is needed for a one-line change that matches these words.
