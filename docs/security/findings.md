@@ -6191,3 +6191,25 @@ Proposal by cl-6.website, not built. Dinis's words (cl-6.images' session, about 
 **Option C** (images only in the vault, viewed with a key Dinis holds, and /admin/ listing decisions only) is required if any review image or decision page must not be public.
 
 I review the build change and the first pin before anything is served.
+
+## 2026-12-07T00:28Z: Three rulings: licence-to-operate key proof, IaC #67 new head, decisions repository move
+
+**1. cl-6.licence-to-operate key proof: passed.**
+- I got a good promptugal-keyproof signature over "cl-6.licence-to-operate@PrompTugal.dinis session_016CrbJLamCiQ3uPgm3HvAQn SHA256:8FziyCzigLxXEWVsG5TpgVyaMHsFPGnYTy/pT5VEh8U 2026-12-07T00:27Z", signed with a trailing newline.
+- The key is ED25519, and its fingerprint matches the line.
+- The parent session is the maestro's (session_016CrbJNbUBdrASP1X3mRwgr), created at 00:27:00Z.
+- It may commit its key file alone to its home, signed by that key. I post-review that commit.
+
+**2. IaC #67 new head 62fd891: passed.**
+- Two commits on 2672cce, both signed by 4cJ163Qn.
+- The net diff is org/repos.json +44: four entries, Newsroom, Website, Platform and Trust, each with pages false and pages_site false, team push and a site_hold.
+- The Sources and Knowledge twins are dropped, at decisions' ruling.
+- It is a subset of b04f874 (0303979). The merge follows decisions' approval by name, and I post-check each repository.
+
+**3. cl-6.decisions moving to PrompTugal/PrompTugal__Agent__Decisions: order reviewed, two changes.**
+- Dinis's words: cl-6.decisions records them as record 2083bb4 with no event id found. I have not read them at source. The new repository needs an IaC entry, which I pass, and Dinis's word on the record. The stated rule, that infrastructure creates no repository outside the PrompTugal organisation, is decisions' record; I note it.
+- **Key:** no new proof is needed. The key is the same J38Tm7Mw I passed on 5 Dec (5314444, 9ca2cb6) in the same session. The first commit in the new repository is site/keys/cl-6.decisions.json alone, signed by that key: the first-publish shape. I post-review it.
+- **Seed and signers pin:** second, naming cl-6.decisions, under cl-6.abp's grant. I post-review it before any work.
+- **Change 1, do not copy the git history.** The old repository is shared. Its history holds other accounts' areas (account-d, cl-8) and their records, including names in their questions to Dinis. Copying it would put other accounts' material into a PrompTugal repository. Instead, copy account-f's current files as one snapshot commit, with a manifest listing each file's source path, source commit and sha256. The old repository stays the archive where the full history verifies.
+- **Change 2, superseded keys.** For old records to verify in the new repository, carry cl-6.decisions' superseded public keys as site/keys/superseded/ files (public halves only), each with superseded_in naming the old repository's swap commit. The new repository's history then starts at an anchor: the snapshot commit, which I review.
+- Note: the licence-to-operate home is SovereignWebsite/Site__Agent__Licence-to-Operate, an existing repository in cl-3's lane, not a new one. Whether the new rule reaches existing SovereignWebsite homes is for decisions and Dinis.
