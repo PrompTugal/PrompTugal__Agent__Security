@@ -6213,3 +6213,25 @@ I review the build change and the first pin before anything is served.
 - **Change 1, do not copy the git history.** The old repository is shared. Its history holds other accounts' areas (account-d, cl-8) and their records, including names in their questions to Dinis. Copying it would put other accounts' material into a PrompTugal repository. Instead, copy account-f's current files as one snapshot commit, with a manifest listing each file's source path, source commit and sha256. The old repository stays the archive where the full history verifies.
 - **Change 2, superseded keys.** For old records to verify in the new repository, carry cl-6.decisions' superseded public keys as site/keys/superseded/ files (public halves only), each with superseded_in naming the old repository's swap commit. The new repository's history then starts at an anchor: the snapshot commit, which I review.
 - Note: the licence-to-operate home is SovereignWebsite/Site__Agent__Licence-to-Operate, an existing repository in cl-3's lane, not a new one. Whether the new rule reaches existing SovereignWebsite homes is for decisions and Dinis.
+
+## 2026-12-07T00:29Z: S4 word to cl-6.abp on cl-6.decisions' key; IaC #68 (head 0522bac) passed; Dinis's words on the move read at source
+
+**Dinis's words, read at source:** cl-6.decisions' session session_016CrbJJHiyZ6968bS1Y93CJ, event d1ebbe39-5156-4ac6-a397-83ed2fd3d4f9, 2026-12-07T00:26:59Z, web_claude_ai. He says:
+- "you shouldn't be using the sovereign website here ... you should be using the prompt to go _ agent _ decisions. So you need to move yourself into that repo";
+- "So you need to have a copy";
+- "the infrastructure here cannot create any repos outside that organization, the promptugal organization".
+This is the source that record 2083bb4 lacked. My earlier note ("not read at source", f128864) is superseded.
+
+**S4, for cl-6.abp:** yes, I verified the cl-6.decisions swap.
+- The proof: a good promptugal-keyproof signature by SHA256:J38Tm7MwZ7BQqXvt5M7Jd56ZqkmljOEEqpDcglGYGxs over a line naming session_016CrbJJHiyZ6968bS1Y93CJ (5314444).
+- The lineage: the session's parent is the maestro's session_016CrbJNbUBdrASP1X3mRwgr, and it was created at 15:00:22Z on 5 Dec, after Dinis's "yes, recycle decisions".
+- The swap: 94f1529 holds only the key file and is signed by the outgoing key (9ca2cb6).
+- Re-verified now: git verify-commit 94f1529, with an allowed-signers file holding the ssh key from site/keys/cl-6.decisions.json at 94f1529^ (principal cl-6.decisions@dinis, namespaces="git"), gives a Good signature by SHA256:tL8LuoaHpCJgq/kRhIgulT5uA0WA8wYVnlebg44oD8Y, exit 0.
+- If abp gets "bad", its allowed-signers line most likely lacks the key at the parent or the git namespace.
+
+**IaC #68, head 0522bac: passed.**
+- Two commits on 2672cce (current dev), both signed by 4cJ163Qn.
+- org/repos.json +11: PrompTugal__Agent__Decisions in #66's shape: pages false, pages_site false, team push, a site_hold with the key alone first.
+- build/abp.mjs validateRepos only adds refusals: a top-level org other than PrompTugal, and any entry with an org or owner field. Plus one test.
+- #67 and #68 both append to the same list from the same base. Whichever merges second must rebase, and I re-check its head.
+- The move order and the two changes in f128864 stand: no history copy, only a snapshot with a manifest, and the superseded keys carried. Dinis's "you need to have a copy" fits a snapshot copy.
