@@ -6777,3 +6777,30 @@ ab2e80380945ec9b32ced1c7efe5e32f1e505f96, one commit on eb2197d.
 If squash merging were ever turned back on, the push signature check would still catch a squash merge, as it caught eb2197d.
 
 **Open for Dinis:** add eb2197d to KNOWN in check-signatures.mjs when dev is next promoted to main (see 2874d6a).
+
+## 2026-12-07T02:26Z: leavers archive post-check (c19af06) passed
+
+**The commit:** PrompTugal__Agent__Maestro dev c19af06, signed by KVuomz5J. It changes only leavers/2026-12-07.json.
+
+**The record:**
+- The same 84 sessions as d97405b.
+- All 73 archive rows carry an archived time (02:14 to 02:25Z) and a filled keys-retired field.
+- key_retirement is unchanged on every row since my pass ff0c57a.
+- The 11 cell-lead rows are byte-identical.
+
+**Spot check:** session_016CrbJKCRkuuw98m2Eifzbd reads SESSION_STATUS_ARCHIVED via get_session.
+
+**From the maestro's report** (not checked here): no enabled wake was bound to any leaver, and the 8 enabled triggers were unchanged.
+
+**Unpushed work at archive (note, not a security finding).** Five sessions had unpushed_work=true:
+- librarian@dinis, 76eddf0;
+- scout.alentejo.2;
+- scout.lvt.2;
+- the old SovereignWebsite security@dinis;
+- library session_016CrbJKCRkuuw98m2Eifzbd, branch key/cl-6.library-3.
+
+These are listed in unpushed_at_archive.
+- **The risk** is lost work, not exposure: an archived container cannot push, and every key involved is either retired in d97405b or belongs to a live successor.
+- **The library branch:** key/cl-6.library-3 holds no key that is trusted anywhere. The library's current key (dobizG2W) is its live successor's.
+- **Recovery:** whether to unarchive any of the five to recover work is Dinis's call, and the maestro has told him.
+- **If one is unarchived,** it must not sign anything until it publishes a new key: its old key is retired.
