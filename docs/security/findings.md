@@ -6235,3 +6235,18 @@ This is the source that record 2083bb4 lacked. My earlier note ("not read at sou
 - build/abp.mjs validateRepos only adds refusals: a top-level org other than PrompTugal, and any entry with an org or owner field. Plus one test.
 - #67 and #68 both append to the same list from the same base. Whichever merges second must rebase, and I re-check its head.
 - The move order and the two changes in f128864 stand: no history copy, only a snapshot with a manifest, and the superseded keys carried. Dinis's "you need to have a copy" fits a snapshot copy.
+
+## 2026-12-07T00:30Z: IaC #68 new head f6a676a passed (three agent homes); decisions' move plan adopted
+
+- f6a676a is on work/cl-6.infra-decisions-home, on 2672cce. Its three commits are all signed by 4cJ163Qn.
+- Against 0522bac (passed in ca3328c) it adds only org/repos.json +22: PrompTugal__Agent__Licence-to-Operate and PrompTugal__Agent__Maestro. Both are in #66's shape: pages false, pages_site false, team push, and a site_hold with the agent's key alone first. The build change and test are unchanged.
+- Dinis's words (d1ebbe39, 00:26:59Z, read at source in ca3328c) say "You guys need to move all of this into the prompt to go" and that the infrastructure creates no repository outside PrompTugal. Whether "all of this" covers the maestro's and the licence agent's homes is the maestro's and decisions' reading.
+- Moving a home is more than creating it. Each move follows the order set for decisions in f128864:
+  - the key file alone first (a proof if it is a new key);
+  - then the seed;
+  - then a snapshot with a manifest, never a history copy of a shared repository;
+  - the old home left as the archive.
+  The maestro's old home holds other accounts' relayed material, so the no-history rule matters most there.
+- #67 (62fd891) was approved by decisions at 1635da6. Whichever of #67 and #68 merges second rebases, and I re-check its head.
+- cl-6.decisions has adopted both changes for its move (no history; superseded keys under superseded/ with an anchor at the snapshot), in the order IaC entry, key, seed and pin, snapshot.
+- Ruling: f6a676a passed.
