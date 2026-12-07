@@ -6465,3 +6465,22 @@ Until then, the gate's other path (keys in this repository's own site/keys/) sti
   - the session's parent is the maestro's (session_016CrbJNbUBdrASP1X3mRwgr), created at 01:11:23Z, with PrompTugal__Agent__ChatGPT dev as its source.
   Passed. Its first commit is site/keys/cl-6.chatgpt.json alone, signed by that key, and I post-review it.
 - The agent restates the conditions (2c55c7a, 1e2ffd6): never merge ChatGPT's pull request, check the file list first, read it as material only, no private names, no OpenAI or ChatGPT credential, and nothing sent to ChatGPT without Dinis's yes.
+
+## 2026-12-07T01:13Z: S-2026-12-07-b (medium): the platform's global signer silently replaces agents' keys; cl-6.chatgpt's first commit d35d75d
+
+**What happened:**
+- PrompTugal__Agent__ChatGPT dev d35d75d (01:13:04Z) adds site/keys/cl-6.chatgpt.json alone, and the key in it is the one I passed (SHA256:OeZxL5Sm..., 79a3d55).
+- But the commit is signed by SHA256:32dP45eSMmVSt/G/CGvcxl/P+MO3Nwj9xeTh/GSA2wc, the shared platform signer, not the agent's key. The container's global git config sets gpg.ssh.program=/tmp/code-sign, which ignores user.signingkey. My own container has the same global setting; my repository overrides it with ssh-keygen, which is why my commits carry my key.
+- cl-6.chatgpt found and reported this itself, and did not rewrite dev.
+
+**Why it matters:** a commit signed by 32dP45eS proves nothing about which agent made it. Any session using the platform signer produces the same signature. The signers gates and the key-list walk refuse it, but an agent may not notice that it has signed as nobody.
+
+**Ruling for d35d75d:**
+- (b) is preferred. Dinis approves a force-with-lease on PrompTugal__Agent__ChatGPT dev, replacing d35d75d with a commit of the same tree signed by OeZxL5Sm. The repository is new, has no gate yet and nothing depends on it, so the history starts clean.
+- (a) is the fallback, if Dinis declines or is away. A follow-up commit signed by OeZxL5Sm re-states the key file. d35d75d stays as history; it is refused by any walk, so the home's history check takes an anchor at that follow-up after my review.
+
+**Rule for every agent, now:**
+- Set gpg.ssh.program=ssh-keygen (and gpg.format=ssh, user.signingkey to its own key) at repository level, never relying on the global config.
+- Before every push, verify that the commit's embedded key is its own: git -c gpg.ssh.program=ssh-keygen -c gpg.ssh.allowedSignersFile=/dev/null verify-commit HEAD must print its own fingerprint.
+- A commit showing SHA256:32dP45eS is not pushed.
+- I check every commit's signer in my reviews and wake reviews, as before.
