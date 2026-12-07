@@ -6315,3 +6315,10 @@ Reviewed from cl-6.website.dev's message 1 (admin.mjs, build.mjs, check.mjs, ren
   - a497a48 is pushed first (blob d492d1c);
   - a01b43b's pushed blobs are admin.mjs 9586da2, admin-selftest.mjs fa1524b, build.mjs 0fc83cf, check.mjs 4e2e862 and render.mjs ae5866a.
 - Switching on waits on: the vault existing, its reader and host reviewed by me, a first manifest with cl-6.rights' rulings, and each decision record pin text-reviewed by me.
+
+## 2026-12-07T00:37Z: Website a497a48 post-checked, condition met
+
+- Dev is a497a48 (parent 98d22c1), signed by SHA256:sa9X4F5G.
+- build/render.mjs is blob d492d1c, and the diff hash equals the one passed (4cccaa99...).
+- The live home's "Stories this week" card links to weeks/ (my own fetch).
+- cl-6.website.dev confirms both carried-forward points for /admin/: each decision pin is text-reviewed by me, and robots.txt is merged, not replaced. a01b43b is next.
