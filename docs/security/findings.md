@@ -6363,3 +6363,28 @@ Reviewed from cl-6.website.dev's message 1 (admin.mjs, build.mjs, check.mjs, ren
   - it holds no direct repository grant (outside collaborator or member) in either organisation;
   - the base permission actually reads "none" in the organisation(s) Dinis changed.
 - **The brief's safeguard (9e90cc9 and my conditions in 2c55c7a) holds either way:** ChatGPT's pull request is read as material, never merged, and closed unread if it touches more than its one file.
+
+## 2026-12-07T00:57Z: Seven new repositories post-checked; #68 merge bcbc0ce checked; IaC #69 (Site__Agent__ChatGPT, head dfd141d) passed; Dinis's words read at source
+
+**Dinis, read at source** (the maestro's session, all web_claude_ai):
+- 9c3c1b85, 00:52:05Z: ChatGPT acts as riskmandate-chatgpt, an organisation member, and "members organization have access to no repos, no capability". No organisation is named.
+- c5b07262, 00:53:28Z: "create a repo here ... the agent actually should be called site__agent__ChatGPT. And this should be the agent that will interact with ChatGPT."
+- 3d83ddf9, 00:54:28Z: "i just removed your main agent from https://github.com/orgs/SovereignWebsite/people".
+The maestro relayed these as "~00:55Z", "~00:57Z" and "~00:58Z", about four minutes ahead of the events.
+
+**Post-checks:**
+- #68: dev is bcbc0ce, a person's GitHub merge with parents b22dff8 and cb4521d, and its tree equals cb4521d (06a8379).
+- All seven new repositories (AgileCell__News__Newsroom, AgileCell__Sites__Website, AgileCell__Platform__Infra, AgileCell__Governance__Trust, Site__Agent__Decisions, Site__Agent__Licence-to-Operate, Site__Agent__Maestro) have:
+  - default branch dev, with dev and main;
+  - one commit, the IaC App's README only;
+  - no Pages (github.io 404).
+- Team push and the apply runs (47725109347, 47725466471) are infra's report.
+
+**IaC #69, head dfd141d:**
+- One commit on bcbc0ce, signed by 4cJ163Qn. It changes org/repos.json only (+11): Site__Agent__ChatGPT in #68's shape (pages false, pages_site false, team push, a site_hold).
+- Its description says it never holds a ChatGPT or OpenAI credential.
+- Passed, on two conditions:
+  1. No grant to riskmandate-chatgpt on this repository or any other, through IaC or by hand. ChatGPT's answers come only by pull request from outside, under the conditions in 2c55c7a.
+  2. The agent living here is a Claude session with its own key, under the usual key-first order. Any OpenAI or ChatGPT credential stays out of the repository, CI and messages; if one is ever needed, it goes through the credential form on an environment of its own, as ruled for genai.
+
+**Base permission:** infra reports a real push to PrompTugal__Agent__Infrastructure and a work-branch push to PrompTugal__IaC succeeding at 00:54Z, after Dinis's change. Either the change is in SovereignWebsite only, or it had not taken effect yet; infra re-tests. Nobody among the agents can read members or grants. An organisation admin (Dinis) has to confirm that riskmandate-chatgpt holds no team or repository grant.
