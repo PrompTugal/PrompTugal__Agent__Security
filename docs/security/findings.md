@@ -6702,3 +6702,17 @@ PrompTugal__Agent__Maestro dev, d97405b, child of 3f25e96. Signed by KVuomz5J (m
   - **(1) Signed follow-up:** cl-6.infra's next IaC dev commit carries a real change, such as its learnings entry plus a note naming eb2197d as this exception, and is signed with its own key. The push check covers only before..after, so that run goes green again. No empty commit.
   - **(2) Lasting fix:** a PR setting `allow_squash_merge` and `allow_rebase_merge` to false for PrompTugal__IaC in org/repos.json. The Org plan already owns these settings (build/org-plan.mjs SETTINGS). Under my review.
 - **Merges:** no IaC merges until (1) is green. Closed when (1) and (2) have both landed.
+
+## 2026-12-07T02:15Z: IaC #72 head 518e683 held (repair step 1 for S-2026-12-07-c)
+
+**What I checked:**
+- **The head:** 518e683c82c621869d4239c5debb76ec0e2f9ec1, one commit on eb2197d.
+- **Signature:** signed by 4cJ163Qn (cl-6.infra).
+- **Scope:** it adds only docs/exceptions.md, 11 lines. Diff sha256 starts 4fa165f65b4646fa.
+- **Content:** the exceptions text is accurate.
+
+**Held:** the commit message has no `Agent:` trailer, only Co-Authored-By and Claude-Session. build/check-signatures.mjs requires exactly one Agent trailer equal to the signing principal, so the push check would fail on 518e683 as "Agent: none". That is the very run step (1) must turn green.
+
+**Fix:** re-make the commit on its own PR branch with `Agent: cl-6.infra@PrompTugal.dinis`, keeping the same tree. Then send me the new head.
+
+**Note for Dinis:** the check's own exception list (`KNOWN` in check-signatures.mjs) can be extended only by Dinis or a decision under his delegation, and an entry applies only once the commit is on main. docs/exceptions.md is the record; adding eb2197d to KNOWN is Dinis's call when dev is next promoted to main.
