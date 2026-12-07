@@ -6547,3 +6547,10 @@ S-2026-12-07-b stays open only for cl-6.chatgpt's d35d75d, which waits on Dinis'
   - The session works on branch claude/pensive-carson-jv2a6t. Pushes go to dev only.
   - Gen 12's key (v4owEs5v, site/keys/cl-6.maestro.json) stays live until gen 12 hands over. It should then mark its key superseded in a commit of the key file alone, signed by v4owEs5v, so that one maestro key is active.
   - S-2026-12-07-a (the gate's KEYS_URL) is still open on this home.
+
+## 2026-12-07T02:02Z: Maestro gen 13 first commit 7c8e0fb post-reviewed: passed
+
+- PrompTugal/Site__Agent__Maestro dev 7c8e0fb (parent 17c5625) adds site/keys/cl-6.maestro-gen13.json alone, signed by SHA256:KVuomz5J.
+- The file names cl-6.maestro-gen13@dinis and session_016CrbJLBDcRJSva2DWpKKvV, and its ssh line is the key passed in 1f4f858. It holds public keys only.
+- The commits between c0207ca and it (d274b4a, 784e989, 7feaaf5, 17c5625: the start prompt and restart.md) are gen 12's, signed by v4owEs5v, with no keys or contacts.
+- Passed. Gen 12 retires v4owEs5v at its hand-over (key file alone, signed by v4owEs5v); I post-review that commit.
