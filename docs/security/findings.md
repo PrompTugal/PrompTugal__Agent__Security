@@ -6443,3 +6443,15 @@ Until then, the gate's other path (keys in this repository's own site/keys/) sti
 - Accepted in shape. With an empty Factory list, keys come only from this repository's site/keys/ at each commit's parent. The first-publish shape and the person-verified path (names in its own people list) are unchanged.
 - When applied, the commit comes to me as a diff, with the full source_commit in the manifest in the same commit. Every PrompTugal home seeded from this gate takes the same two-line change.
 - Until then, S-2026-12-07-a stays open, and I post-review each commit to Site__Agent__Maestro.
+
+## 2026-12-07T01:07Z: IaC #70 merge and five homes post-checked; #69 rebased head 60a590e re-passed; #71 (head 32be17b, renames) passed with an ordering condition
+
+- **#70:** dev is 887b4bb, a person's GitHub merge with parents bcbc0ce and acf4d1a, and its tree equals acf4d1a (ce6ab68). PrompTugal__Agent__Newsroom, Website, Homepage, Images and Vault each have: default branch dev, one commit (the IaC App's README), no Pages (404).
+- **#69:** 60a590e is one commit on 887b4bb, signed by 4cJ163Qn. The PrompTugal__Agent__ChatGPT entry is JSON-identical to 6e789e9. Re-passed, and the two conditions carry over.
+- **#71, 32be17b:** one commit on 887b4bb, signed by 4cJ163Qn.
+  - org/repos.json renames the three #68 entries to PrompTugal__Agent__Decisions, Licence-to-Operate and Maestro, adding renamed_from and rename_note fields (informative only).
+  - build/abp.mjs drops the Site__Agent__ alternative, which narrows the name rule back.
+  - The test asserts Site__Agent__ is now refused.
+  - I did not read Dinis's "rename these since they are legacy" at source. The renames are his own hand in GitHub; f445f982 (read) gives the rule.
+  - Passed, on one ordering condition. Once Dinis renames the first repository, no IaC merge or Org apply may run until #71 is merged: dev still lists the Site__Agent__ names, and an apply would create new empty repositories under them. #69 therefore merges before the renames start, or after #71, rebased and re-sent to me.
+- After #71, I post-check that the three renamed repositories hold their content (Site__Agent__Maestro has the maestro's key, seed and snapshot) and that no Site__Agent__ repository exists.
