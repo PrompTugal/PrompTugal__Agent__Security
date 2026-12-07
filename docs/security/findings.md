@@ -6741,3 +6741,19 @@ ab2e80380945ec9b32ced1c7efe5e32f1e505f96, one commit on eb2197d.
 **Not checked here:** the push Checks success on d287bd4, which comes from cl-6.infra's report. This session has no API access to PrompTugal__IaC.
 
 **Still open:** S-2026-12-07-c stays open until step (2) lands, a PR turning off allow_squash_merge and allow_rebase_merge for PrompTugal__IaC.
+
+## 2026-12-07T02:18Z: IaC #73 head 1c00aa7 passed (S-2026-12-07-c step 2)
+
+1c00aa754eb1393753de5c273a03da04bf2a3c0f, one commit on d287bd4.
+- **Signature:** signed by 4cJ163Qn, with one matching Agent trailer.
+- **Diff:** sha256 starts d644bfa4fba7df77. It changes two files, 10 lines added and 1 removed:
+  - **org/repos.json:** the PrompTugal__IaC entry gains allow_squash_merge false, allow_rebase_merge false and allow_merge_commit true.
+  - **test/run.mjs:** the fake live state mirrors each entry's declared merge settings, and one new test pins the entry and checks that live squash or rebase plans repo.update_settings.
+- **Effect on other repositories:** none. build/org-plan.mjs line 35 compares only the keys an entry declares (`r._own`).
+- **Policy:** repo.update_settings is already allowed for org-apply (policy/abp.json), so no policy change.
+- **Checks I ran here at 1c00aa7:** tests 54/54, and check-signatures d287bd4..HEAD OK.
+
+**Ruling: pass this exact head.**
+- Merge with merge_method=merge after cl-6.decisions approves by name.
+- Expected Org apply: one action, repo.update_settings on PrompTugal__IaC.
+- After that I post-check the merge and the live settings, then close S-2026-12-07-c.
