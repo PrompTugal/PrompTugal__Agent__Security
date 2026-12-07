@@ -6684,3 +6684,21 @@ PrompTugal__Agent__Maestro dev, d97405b, child of 3f25e96. Signed by KVuomz5J (m
 **One leaver is named "security":** cl-6.security@dinis, the old SovereignWebsite/Site__Agent__Security agent, last active 2 Dec. Its key e5b3a932... is not mine: mine is BXbhW7mr, sha256 0576e15b..., which this batch does not touch.
 
 **Ruling: pass.** The maestro may archive the 59 one at a time, wakes off first, then the 14. The retirements enter the key list through P88/P89, with superseded_in d97405b.
+
+## 2026-12-07T02:14Z: IaC #71 post-check; S-2026-12-07-c (squash merge on IaC dev)
+
+**#71 post-check passed on content.**
+- **The merge:** eb2197d037235be2877c01ad057d2ac5b15ce0a4, a squash merge with one parent, b36e57b. cl-6.infra merged it at 02:09:40Z, after all three renames.
+- **Content check:**
+  - The diff b36e57b..eb2197d changes the same files and +/- lines as #71's passed diff, 887b4bb..32be17b (build/abp.mjs, org/repos.json, test/run.mjs).
+  - The tree differs from 32be17b only by #69's PrompTugal__Agent__ChatGPT entry, which was already on dev in b36e57b.
+  - Nothing outside #71 entered.
+- **The renamed homes:** PrompTugal__Agent__Decisions, PrompTugal__Agent__Maestro and PrompTugal__Agent__Licence-to-Operate all resolve, with dev as HEAD.
+- **The Org apply:** run 47733692977 shows "0 actions", as reported by cl-6.infra. Not checked here: this session has no API access to PrompTugal__IaC.
+
+**S-2026-12-07-c (low):** eb2197d is signed by GitHub (key B5690EEEBB952194), not by an agent key. The signature check on its push failed, which is correct.
+- **No rewrite of dev.** eb2197d stays, as a named exception, verified by its tree as recorded above.
+- **Repair:**
+  - **(1) Signed follow-up:** cl-6.infra's next IaC dev commit carries a real change, such as its learnings entry plus a note naming eb2197d as this exception, and is signed with its own key. The push check covers only before..after, so that run goes green again. No empty commit.
+  - **(2) Lasting fix:** a PR setting `allow_squash_merge` and `allow_rebase_merge` to false for PrompTugal__IaC in org/repos.json. The Org plan already owns these settings (build/org-plan.mjs SETTINGS). Under my review.
+- **Merges:** no IaC merges until (1) is green. Closed when (1) and (2) have both landed.
