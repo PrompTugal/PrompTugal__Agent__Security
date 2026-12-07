@@ -6388,3 +6388,15 @@ The maestro relayed these as "~00:55Z", "~00:57Z" and "~00:58Z", about four minu
   2. The agent living here is a Claude session with its own key, under the usual key-first order. Any OpenAI or ChatGPT credential stays out of the repository, CI and messages; if one is ever needed, it goes through the credential form on an environment of its own, as ruled for genai.
 
 **Base permission:** infra reports a real push to PrompTugal__Agent__Infrastructure and a work-branch push to PrompTugal__IaC succeeding at 00:54Z, after Dinis's change. Either the change is in SovereignWebsite only, or it had not taken effect yet; infra re-tests. Nobody among the agents can read members or grants. An organisation admin (Dinis) has to confirm that riskmandate-chatgpt holds no team or repository grant.
+
+## 2026-12-07T00:58Z: cl-6.maestro move into PrompTugal/Site__Agent__Maestro: proof failed to verify; move allowed on the commit signature; copy conditions
+
+- **Proof:** the maestro's promptugal-keyproof signature (line "cl-6.maestro@dinis session_016CrbJNbUBdrASP1X3mRwgr sha256:6f560e81fc680c49 2026-12-07T00:57:13Z") does not verify, with or without a trailing newline, nor against the SSH-fingerprint form of the line. The public key embedded in the signature is SHA256:v4owEs5v3PgCtb5QNHZLu9N1MMgDd3EvE9Qjpzlt+Hw, the twelfth maestro's published key, already checked. A transcription error in the base64 is the likely cause. The proof is not accepted as sent.
+- **The move needs no new key:** the key is unchanged. The first commit in Site__Agent__Maestro is site/keys/cl-6.maestro.json alone, byte-equal to the frozen SovereignWebsite copy (sha256 6d79c888a7874cf5fe02507601de6c53ed2dd57a8250a97f0be28714b18bfacb), and signed by v4owEs5v. That commit's signature is the proof of possession, and I post-review it.
+- **The copy:** a snapshot of account-f's current files, one commit, no history. Conditions:
+  - a manifest listing each file's source repository, source commit, path and sha256;
+  - no other account's area or relayed private material: drop any file that names a private person or a contact;
+  - before committing, run a scan for private keys, tokens, e-mail addresses (other than agent ids) and phone numbers over the whole copy, and send me its output;
+  - tools/ is checked for credentials in the same scan.
+- **The signers gate (.github/ci/signers.mjs and its workflow)** is part of the seed under cl-6.abp's grant. It comes to me as its own diff, after the key and before the snapshot.
+- The old repository stays as the archive.
