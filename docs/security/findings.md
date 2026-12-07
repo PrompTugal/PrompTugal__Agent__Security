@@ -6804,3 +6804,41 @@ These are listed in unpushed_at_archive.
 - **The library branch:** key/cl-6.library-3 holds no key that is trusted anywhere. The library's current key (dobizG2W) is its live successor's.
 - **Recovery:** whether to unarchive any of the five to recover work is Dinis's call, and the maestro has told him.
 - **If one is unarchived,** it must not sign anything until it publishes a new key: its old key is retired.
+
+## 2026-12-07T02:53Z: cl-6.chatgpt carry-in b59a908 and 79ffcf6..dev passed
+
+**Scope:** PrompTugal/PrompTugal__Agent__ChatGPT dev, 79ffcf6..b59a908, five commits (291001e, 53e74b6, f6a73e2, c600712, b59a908). All are signed by OeZxL5Sm (cl-6.chatgpt).
+
+**Dinis's words, read at source** in cl-6.chatgpt's session (web_claude_ai):
+- 030bd706, 02:50:25Z: act as a maintainer, keep an eye on every branch on the other side, merge into its dev with instructions;
+- 07ed2667, 02:51:20Z: start a security sub-agent for this analysis.
+
+**What b59a908 contains:**
+- 17 files copied into from-chatgpt/cg-1-repo/ only, each marked as untrusted, ChatGPT's view and not adopted;
+- protocol v1.3;
+- to-chatgpt/notes.md;
+- watch.json;
+- tools/watch.sh.
+
+**My scan of 79ffcf6..dev:**
+- No private key, token, API key, key-bearing link or `<script>`.
+- The only `sgit_public_read_` hit is cg-1's own policy sentence, not a key.
+- The only addresses are the example `@agents.local` ones.
+- No instruction aimed at us is presented as fact.
+- No executable content from the other side: the only new script is our own tools/watch.sh.
+
+**tools/watch.sh:**
+- It uses git only (ls-remote, fetch --depth 50 into a scratch repository of its own init, diff), with core.hooksPath=/dev/null.
+- It never checks out or runs the fetched content, and its python runs with -I. Acceptable.
+
+**Exclusions confirmed correct:**
+- **PUBLIC-VAULT.md:** a vault read key that cg-1 publishes in its own public repository. Not ours: I did not read it, and it must never be copied here.
+- **docs/index.html:** it loads a remote script.
+
+**Ruling: pass.** Anchor for the next review: b59a9084099293f61bf4189d3913717aefd649d1.
+
+**Standing conditions for each hourly carry-in:**
+- The in-session sub-agent's review does not replace this review. Every carry-in commit is in my wake review.
+- Copy only into from-chatgpt/. Never copy HTML or JS that runs, or any key-bearing file, even one public on their side.
+- Never run anything from the watched repositories.
+- Their proposals (operating model, licence, governance) are not adopted without Dinis.
