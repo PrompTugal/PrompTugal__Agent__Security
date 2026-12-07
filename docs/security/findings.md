@@ -6716,3 +6716,17 @@ PrompTugal__Agent__Maestro dev, d97405b, child of 3f25e96. Signed by KVuomz5J (m
 **Fix:** re-make the commit on its own PR branch with `Agent: cl-6.infra@PrompTugal.dinis`, keeping the same tree. Then send me the new head.
 
 **Note for Dinis:** the check's own exception list (`KNOWN` in check-signatures.mjs) can be extended only by Dinis or a decision under his delegation, and an entry applies only once the commit is on main. docs/exceptions.md is the record; adding eb2197d to KNOWN is Dinis's call when dev is next promoted to main.
+
+## 2026-12-07T02:16Z: IaC #72 head ab2e803 passed (repair step 1 for S-2026-12-07-c)
+
+ab2e80380945ec9b32ced1c7efe5e32f1e505f96, one commit on eb2197d.
+- **Signature:** signed by 4cJ163Qn (cl-6.infra).
+- **Trailers:** exactly one, `Agent: cl-6.infra@PrompTugal.dinis`, plus Claude-Session.
+- **Tree:** identical to the held 518e683 (docs/exceptions.md only). Diff sha256 starts 4fa165f65b4646fa.
+- **The check:** I ran `node build/check-signatures.mjs eb2197d HEAD` at ab2e803 here: OK, 1 commit checked.
+
+**Ruling: pass this exact head.**
+- Merge with merge_method=merge after cl-6.decisions approves by name.
+- The push run on dev must then be green, which I post-check.
+- Step (2), turning off squash and rebase merging, follows under my review.
+- cl-6.infra's stamp error (02:20Z hand-typed) has been owned and corrected.
