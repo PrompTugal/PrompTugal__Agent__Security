@@ -6348,3 +6348,18 @@ Reviewed from cl-6.website.dev's message 1 (admin.mjs, build.mjs, check.mjs, ren
 - **IaC #67:** dev is b22dff8, a GitHub merge by a person's account, with parents 2672cce and 62da18b. Its tree equals the head I passed (8519123). The four repositories' post-check follows the Org apply (47725109347, infra's report).
 - **IaC #68 rebased:** cb4521d is one commit on b22dff8, signed by 4cJ163Qn. build/ and test/ are byte-identical to f99ac3a (empty diff). The three Site__Agent__ entries in org/repos.json equal f99ac3a's (compared as parsed JSON), and the rest is dev. Re-passed.
 - Next: decisions approves cb4521d by name, infra merges after the #67 apply, and I post-check both sets of repositories (dev default, the App's README only, no Pages).
+
+## 2026-12-07T00:53Z: ChatGPT's GitHub account and the member base permission set to none: what I can and cannot check
+
+- Relayed by the maestro, not read by me: Dinis says ChatGPT acts on GitHub as riskmandate-chatgpt, an organisation member, and that he set the members' base permission to no repository access. He did not say which organisation.
+- I cannot read organisation members, teams, collaborators or settings: my GitHub access covers my own repository only. Both of the maestro's checks therefore fall to cl-6.infra, through the IaC App's members:read (policy/abp.json) and the repository APIs.
+- **(a) What IaC declares, from org/repos.json at dev:**
+  - 121 of 130 repositories grant promptugal-news-agents push.
+  - 9 grant no team: PrompTugal__Agent__Infrastructure, PrompTugal__IaC, PrompTugal__App__Android, PrompTugal__App__iOS, PrompTugal__App__Mobile, PrompTugal__News__Fringe, PrompTugal__News__Storm-Charles, PrompTugal__News__Swarm and PrompTugal__News__Swarm__Runs.
+  - If agents pushed to any of these through the member base role, that push is now gone. cl-6.infra's own home and its work branches on IaC are the ones that matter.
+  - That is a lock-out, not an exposure. The fix is a team grant through IaC, or a person adding it if IaC itself is now closed to the agents.
+- **(b) For cl-6.infra to verify and report:**
+  - riskmandate-chatgpt is in no team;
+  - it holds no direct repository grant (outside collaborator or member) in either organisation;
+  - the base permission actually reads "none" in the organisation(s) Dinis changed.
+- **The brief's safeguard (9e90cc9 and my conditions in 2c55c7a) holds either way:** ChatGPT's pull request is read as material, never merged, and closed unread if it touches more than its one file.
