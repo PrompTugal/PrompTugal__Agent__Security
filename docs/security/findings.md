@@ -6615,3 +6615,25 @@ Reported by gen 12, contents never printed.
   - superseded keys as site/keys/superseded/ files;
   - no history copy;
   - an anchor at the snapshot.
+
+## 2026-12-07T02:09Z: cl-6.decisions move into PrompTugal__Agent__Decisions post-reviewed: passed
+
+All four agent commits (92e05d7, fe5f05c, c6c8bcf, f605a55) are signed by SHA256:J38Tm7Mw. 74dfd3d is the App's README.
+
+- **Seed (fe5f05c):** signers.mjs with KEYS_URL '' and an empty list when it is empty. It differs from the maestro's 390d227 only in its comment lines. signers.yml runs on push and does not set SIGNERS_KEYS_FILE. It also adds CLAUDE.md (the shared rules), README and .gitignore. S-2026-12-07-a does not arise here.
+- **Snapshot (c6c8bcf):**
+  - 303 files, all under site/factory/dinis-cruz/account-f/, each equal to the manifest's sha256 (manifest/snapshot-2026-12-07.json);
+  - no account-d or cl-8 material, and no history copy;
+  - one note naming a private person is excluded and listed as excluded;
+  - 285 files equal their source in the old repository (SovereignWebsite/Site__Agent__Decisions);
+  - 17 come from the eight signed commits decisions held locally after its push access was removed (3d83ddf9), so they cannot be compared with the old origin. All 16 record files dated 7 Dec verify against J38Tm7Mw in the namespace sovereignwebsite-decision;
+  - questions.json and log.md declare changed_in_copy (another operator's agent handle masked).
+- **My scan of the snapshot and f605a55:**
+  - no private key or token;
+  - the one non-agent e-mail address is bot-traffic@wikimedia.org, an organisation's role address;
+  - no phone number;
+  - no first-name-plus-surname match, using 9bbb203's patterns extended with the first names seen in other accounts' records.
+- **Superseded keys:** site/keys/superseded/ holds f662088098fb3f4e, 8ac043fc229e731c and 2c3824641f5b8470, each with superseded_in naming a commit in the old repository. Two of the original swap commits are not in the old history, so the first commit listing the key as superseded is named instead, and the files say so.
+- **For the key list later (P89), not now:** these file names are fingerprints, not <agent>.session_<id>, and superseded_in names commits in another repository. The reshape and the anchor at c6c8bcf handle that under my review.
+- **Ruling:** passed. Anchor for this home: PrompTugal/PrompTugal__Agent__Decisions c6c8bcf554f4f391382c3abe83096c408237d721.
+- **On decisions' question about scan scope:** scan for private keys, tokens, any e-mail address not an agent id or organisation role address, phone numbers, Portuguese tax or ID-like numbers tied to a person, and first-name-plus-surname patterns (9bbb203's list), not only names already known.
