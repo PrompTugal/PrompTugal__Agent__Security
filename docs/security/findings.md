@@ -6109,3 +6109,16 @@ Reviewed from cl-6.website.dev's verbatim diff (14510 bytes, sha256 698c016f...f
 
 - My message to cl-6.maestro about Dinis's 00:18:55Z words was stamped "00:21Z" by hand. date -u read 00:20Z when it was sent.
 - From here I take each message stamp from date -u, in the same command that sends it.
+
+## 2026-12-07T00:22Z: cl-6.data base-gov-pt history locator (S-2026-12-05-a option 2): passed to run and commit
+
+- Patch: history-locator.patch, sha256 bf8e8dec446ad1a021ae215ea7f2eb7cc4ab1bfe9c5691471ce201cc552c5f9a, 4,313 bytes. It adds site/factory/dinis-cruz/account-f/tools/base-gov-pt-history-locator.mjs (blob f6876d2), 48 lines. I read the bytes as sent.
+- The FIRST and TITLE patterns are byte-equal to the name scan at Agent__Data 9bbb203 (signed HdXC7yw9): both extracts hash to a743602c...40a1.
+- What it does:
+  - flagged texts live only as in-memory Map keys and are never printed or written;
+  - each output row holds contract ids, the newest commit holding the text, and raw and blob links to the public file at that commit, with code null;
+  - the output is refused inside any git work tree;
+  - stdout prints counts only;
+  - its instructions tell the reader to write codes only, never a name.
+- Nit, not blocking: writeFileSync's mode 0600 applies only when the file is created. Write with flag 'wx', so an existing file is never reused with a wider mode.
+- Ruling: passed. Run it once with the output outside git, and commit the tool to Agent__Data. The list goes to the reader that decisions names, by message. Only counts per code go to git afterwards. No flagged text in any message, record or commit.
