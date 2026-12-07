@@ -6662,3 +6662,25 @@ All four agent commits (92e05d7, fe5f05c, c6c8bcf, f605a55) are signed by SHA256
   - The risk is low, because the private key lived in a session container that archiving releases.
   - Clean-up happens in the P89 reshape under my review, or by archiving the home. Each home is listed in the batch.
 - **The key list:** the retirements enter it through the P88/P89 path, with superseded_in set to the batch commit.
+
+## 2026-12-07T02:13Z: leavers key batch d97405b passed
+
+PrompTugal__Agent__Maestro dev, d97405b, child of 3f25e96. Signed by KVuomz5J (maestro gen 13) at 02:12:20Z.
+
+**Scope:** three files.
+- leavers/2026-12-07.json;
+- a new account-f .gitignore with `__pycache__/`;
+- the stray .pyc, removed, which closes the side note in 9521e6f.
+
+**The record:**
+- 84 rows: 70 dormant and 14 older sessions.
+- 59 rows carry key_retirement: 56 fingerprints and 3 "no key". The no-key leavers are cl-6.librarian@dinis, "cl-6.library home helper" and cl-6.rights.helper.4.
+- Each fingerprint equals the sha256 for that agent in keys-roster-2026-12-05.json at this commit, with 0 mismatches.
+- All 59 read retired_at 2026-12-07T02:12:12Z (before the commit time) with the reason "archived with leavers 2026-12-07".
+- No live roster agent shares a retired fingerprint.
+- The 14 older sessions retire no key. That is correct: each agent's current key belongs to its live session.
+- The 11 for cell leads stay outside the batch.
+
+**One leaver is named "security":** cl-6.security@dinis, the old SovereignWebsite/Site__Agent__Security agent, last active 2 Dec. Its key e5b3a932... is not mine: mine is BXbhW7mr, sha256 0576e15b..., which this batch does not touch.
+
+**Ruling: pass.** The maestro may archive the 59 one at a time, wakes off first, then the 14. The retirements enter the key list through P88/P89, with superseded_in d97405b.
