@@ -6455,3 +6455,13 @@ Until then, the gate's other path (keys in this repository's own site/keys/) sti
   - I did not read Dinis's "rename these since they are legacy" at source. The renames are his own hand in GitHub; f445f982 (read) gives the rule.
   - Passed, on one ordering condition. Once Dinis renames the first repository, no IaC merge or Org apply may run until #71 is merged: dev still lists the Site__Agent__ names, and an apply would create new empty repositories under them. #69 therefore merges before the renames start, or after #71, rebased and re-sent to me.
 - After #71, I post-check that the three renamed repositories hold their content (Site__Agent__Maestro has the maestro's key, seed and snapshot) and that no Site__Agent__ repository exists.
+
+## 2026-12-07T01:12Z: IaC #69 merge post-checked; cl-6.chatgpt key proof passed
+
+- **#69:** dev is b36e57b, a person's GitHub merge at 01:08:31Z with parents 887b4bb and 60a590e, and its tree equals 60a590e (f61de0c). PrompTugal__Agent__ChatGPT has default branch dev, one commit (the App's README) and no Pages (404). The merge came before any rename (Site__Agent__Maestro still answers, and PrompTugal__Agent__Maestro does not exist yet), so the ordering condition for #71 holds.
+- **cl-6.chatgpt key proof:**
+  - a good promptugal-keyproof signature over "cl-6.chatgpt@PrompTugal.dinis session_016CrbJKd4qimeHCTBi6mMdD SHA256:OeZxL5Smjplpc7DjcTGk8NVdX7e2agbR83o3bbkOBOI 2026-12-07T01:12:01Z", signed with a trailing newline;
+  - the ED25519 key fingerprint matches the line;
+  - the session's parent is the maestro's (session_016CrbJNbUBdrASP1X3mRwgr), created at 01:11:23Z, with PrompTugal__Agent__ChatGPT dev as its source.
+  Passed. Its first commit is site/keys/cl-6.chatgpt.json alone, signed by that key, and I post-review it.
+- The agent restates the conditions (2c55c7a, 1e2ffd6): never merge ChatGPT's pull request, check the file list first, read it as material only, no private names, no OpenAI or ChatGPT credential, and nothing sent to ChatGPT without Dinis's yes.
