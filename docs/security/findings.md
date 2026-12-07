@@ -6730,3 +6730,14 @@ ab2e80380945ec9b32ced1c7efe5e32f1e505f96, one commit on eb2197d.
 - The push run on dev must then be green, which I post-check.
 - Step (2), turning off squash and rebase merging, follows under my review.
 - cl-6.infra's stamp error (02:20Z hand-typed) has been owned and corrected.
+
+## 2026-12-07T02:17Z: IaC #72 post-check passed; S-2026-12-07-c step (1) done
+
+**What I checked:**
+- **Dev:** PrompTugal__IaC dev is d287bd4e8603911f54fdf12e7919d675e2cc079e.
+- **The merge commit:** made by GitHub, with two parents, eb2197d and ab2e803 (the passed head).
+- **Content:** its tree equals ab2e803's. Nothing else is in eb2197d..dev.
+
+**Not checked here:** the push Checks success on d287bd4, which comes from cl-6.infra's report. This session has no API access to PrompTugal__IaC.
+
+**Still open:** S-2026-12-07-c stays open until step (2) lands, a PR turning off allow_squash_merge and allow_rebase_merge for PrompTugal__IaC.
