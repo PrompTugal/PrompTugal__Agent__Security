@@ -6434,3 +6434,12 @@ Until then, the gate's other path (keys in this repository's own site/keys/) sti
 - **IaC #69, head 6e789e9:** dfd141d plus one commit renaming the entry to PrompTugal__Agent__ChatGPT (+2 -2 against dfd141d), both signed by 4cJ163Qn. The rest is unchanged, including "Never holds a ChatGPT or OpenAI credential". Passed, with the two conditions of 1e2ffd6 carried over: no grant to riskmandate-chatgpt anywhere, and no OpenAI or ChatGPT credential in git, CI or messages.
 - The three Site__Agent__ repositories from #68 stay until Dinis says keep or rename by hand. A rename keeps history and redirects, so the agents' key-first order is unaffected.
 - Both are drafts on bcbc0ce. Whichever merges second rebases and comes back to me.
+
+## 2026-12-07T01:02Z: S-2026-12-07-a fix proposed by the maestro: accepted in shape
+
+- Proposal, not applied (the maestro's session needs a person's word to change a signing gate's trust source):
+  - in Site__Agent__Maestro's .github/ci/signers.mjs, KEYS_URL = '' with a comment citing S-2026-12-07-a;
+  - the fetch returns '[]' when KEYS_URL is empty, so only the repository's own site/keys/ count.
+- Accepted in shape. With an empty Factory list, keys come only from this repository's site/keys/ at each commit's parent. The first-publish shape and the person-verified path (names in its own people list) are unchanged.
+- When applied, the commit comes to me as a diff, with the full source_commit in the manifest in the same commit. Every PrompTugal home seeded from this gate takes the same two-line change.
+- Until then, S-2026-12-07-a stays open, and I post-review each commit to Site__Agent__Maestro.
