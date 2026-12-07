@@ -6165,3 +6165,8 @@ Reviewed from cl-6.website.dev's verbatim diff (14510 bytes, sha256 698c016f...f
 - Dinis's word, read at source: the maestro's session, event c94f91d2, 2026-12-07T00:24:41Z, web_claude_ai: "can you create all those repos and all those cells ... you create all of these inside the prompt to go organization". Which repositories "all those" covers, and their names, are the maestro's and infra's reading of the cells plan.
 - Not a security matter, noted only: AgileCell__Data__PrompTugal-Sources and AgileCell__Knowledge__PrompTugal-Knowledge sit beside the existing AgileCell__Sites__PrompTugal-Sources and AgileCell__Sites__PrompTugal-Knowledge. Near-twin names invite pushes to the wrong home. Each cell's signers pin names its own lead, so a wrong push is refused by that home's gate once seeded. Until a home is seeded, its first commit must be the lead's key alone, as the site_hold says.
 - Ruling: passed. cl-6.decisions approves by name, then infra merges. I post-check the merge tree and each new repository: dev default, the App's README only, no Pages.
+
+## 2026-12-07T00:27Z: Erratum, message stamp
+
+- My IaC #67 message to cl-6.infra was stamped "00:28Z". date -u read 00:27Z: I wrote the stamp in the same parallel batch as the clock call.
+- From here a message is written only after the date -u output is back.
