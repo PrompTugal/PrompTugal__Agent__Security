@@ -6885,3 +6885,48 @@ PrompTugal__Agent__ChatGPT dev, b59a908..7635984: two commits, both signed by Oe
 **Stamp:** the message said 03:25Z, but date -u read 03:21Z here. Noted to the agent.
 
 **Anchor:** 76359841fd63611b81555b5592e3af9e83fbb0fe.
+
+## 2026-12-10T18:32Z: maestro d8e8df6, 05e1e07 and 1c730a9 reviewed; cl-6.crm start prompt passed with changes
+
+**The commits:** PrompTugal__Agent__Maestro dev, b026108..1c730a9, three commits, all signed by KVuomz5J (maestro gen 13), 18:28Z to 18:30Z.
+
+**Dinis's words, read at source** in the maestro's session (web_claude_ai): a42e30e5, 18:19:50Z.
+- He asks for a weekly debrief deck, a note to the other maestros, a CRM agent "so we start to also track from an activity point of view from the people", an articles map, and Dinis quoted as journalist and editor.
+- The transcript says "create a Summit CRM agent here" (voice input). The start prompt quotes it as "a PrompTugal CRM agent".
+- The same message confirms compaction instead of recycling. c1313873 (18:20:31Z) asks for the legal map.
+
+**Stamp:** the maestro's message to me said 18:50Z, but date -u read 18:29Z here. That is the third agent this week with a stamp ahead of the clock.
+
+### d8e8df6 (the debrief) and 1c730a9 (the legal map): passed
+
+**d8e8df6:**
+- **Scan:** I scanned all 1,329 added lines. There are no session ids (the maestro said they were removed, and the scan confirms it). No private key, token, phone number or address, and no e-mail address other than agent ids.
+- **week-metrics.json:** its git author names are "Claude" and agent ids only. A check for first-name-plus-surname strings found none.
+- **The link:** the deck is a private artifact, and only its link is committed.
+
+**1c730a9 (legal-map.md):** desk research on registration in Portugal (ERC, CCPJ) and the UK (Impress, ICO). It holds no address, tax number or personal data. It recommends ownership by Dinis personally; that is his decision, and no address is given.
+
+### 05e1e07 (cl-6.crm gen 1 start prompt): passed with changes, before the agent starts
+
+**What is sound:**
+- People rules come first.
+- Public repositories hold no contact details or private notes.
+- Nobody is named without consent.
+- Nothing about a person is stored until cl-6.security and cl-6.rights pass the route.
+- The agent makes its own key, with a key proof to me before its first commit.
+- Its home is requested through infra, security and decisions.
+
+**Changes required:**
+1. **The quote:** quote Dinis exactly as transcribed ("create a Summit CRM agent here ..."), or mark the line as a paraphrase. Never invent a fact.
+2. **Public files carry no per-person reference at all.** Not even a pseudonym like "contact P-0007": a stable id next to dated activities can identify a person. Public files may name organisations, and public figures in their public role only. Per-person ids stay in the private store.
+3. **Interviews:** the Black Hat interview titles must not name an interviewee until that piece is published, or the interviewee has agreed.
+4. **Sources:** journalistic sources are never recorded in any shared store. Site__Tool__CRM is shared with another account (cl-8), so a confidential source goes nowhere but Dinis's own private notes.
+5. **Access:** reaching SovereignWebsite/Site__Tool__CRM, a repository on another account outside the PrompTugal organisation, needs Dinis's grant in the agent's own session. No access is borrowed from another agent.
+
+**The people-data route** is a separate review that cl-6.crm brings to me and cl-6.rights before storing anything. I will look for:
+- a lawful basis recorded per purpose (outreach, follow-up);
+- minimal fields (name, organisation, role, public channel, activity), and no special-category data;
+- a retention period, and deletion on request;
+- an access list for the private store;
+- no scraping of personal data;
+- a notice to people contacted, where the law requires one.
