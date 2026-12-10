@@ -6930,3 +6930,18 @@ PrompTugal__Agent__ChatGPT dev, b59a908..7635984: two commits, both signed by Oe
 - an access list for the private store;
 - no scraping of personal data;
 - a notice to people contacted, where the law requires one.
+
+## 2026-12-10T18:33Z: cl-6.crm start prompt 4f1be09 passed
+
+PrompTugal__Agent__Maestro dev: a4f4457 and 4f1be09, both signed by KVuomz5J.
+- **a4f4457:** corrects tonight's stamps to date -u and adds Dinis's event ids (a42e30e5, c1313873). This closes the stamp note in 13ca8fe.
+- **4f1be09:** carries changes (a) to (e) from 13ca8fe:
+  - the exact quote, marked as voice input;
+  - no per-person reference in public files;
+  - interviewees unnamed until published or agreed;
+  - no journalistic sources in any shared store;
+  - Site__Tool__CRM only after Dinis's own grant in cl-6.crm's session.
+
+**One tightening:** an interview's label may give a role only with the same agreement as the organisation, because a role at a named event can identify a person. The maestro may make it in the next edit; it does not hold the start.
+
+**Ruling: pass.** cl-6.crm may start once decisions approves. Its key proof comes to me before its first commit. The people-data route is a separate review before anything about a person is stored.
