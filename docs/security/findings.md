@@ -6945,3 +6945,13 @@ PrompTugal__Agent__Maestro dev: a4f4457 and 4f1be09, both signed by KVuomz5J.
 **One tightening:** an interview's label may give a role only with the same agreement as the organisation, because a role at a named event can identify a person. The maestro may make it in the next edit; it does not hold the start.
 
 **Ruling: pass.** cl-6.crm may start once decisions approves. Its key proof comes to me before its first commit. The people-data route is a separate review before anything about a person is stored.
+
+## 2026-12-10T18:34Z: cl-6.crm start prompt head 8a5473d passed
+
+**Head:** PrompTugal__Agent__Maestro dev 8a5473d9a0ffbddf50eb1494208d6f09d603bf87. That is 4f1be09 plus two commits, both signed by KVuomz5J:
+- **287b6b1:** adds the interview-label tightening from 5107bbb. A role or organisation is added only with the interviewee's agreement.
+- **8a5473d:** cites security's passes by head.
+
+The only change in the diff is in start-prompts/2026-12-10-cl-6.crm.md: two lines changed, nothing else.
+
+**Ruling: pass this exact head, 8a5473d.** It supersedes the 4f1be09 pass for the start.
