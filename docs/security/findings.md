@@ -7003,3 +7003,9 @@ PrompTugal/PrompTugal__News__Website, branch work/place.districts: 9546da7 and 7
 - **Maestro:** 7 commits (KVuomz5J), reviewed in 13ca8fe, 5107bbb and 2c8610c.
 - **Editor 499cc59** (6Zz3EVsf): a UK correspondent desk proposal, no hits.
 - **Data release e72e32b, and Agent__Data 8c91d15** (HdXC7yw9): data only.
+
+## 2026-12-11T09:50Z: erratum to 2d4c5a8 (S-2026-12-04-d)
+
+My 20:49Z review on 10 Dec said fringe.agent.promptugal.news "no longer resolves in DNS". That was wrong. The name I actually looked up was fringe.promptugal.news, which has no DNS.
+
+fringe.agent.promptugal.news resolves (GitHub Pages, 185.199.108-111.153) and still answers 200 at 09:50Z on 11 Dec. S-2026-12-04-d stays open, unchanged.
