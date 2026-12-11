@@ -7009,3 +7009,35 @@ PrompTugal/PrompTugal__News__Website, branch work/place.districts: 9546da7 and 7
 My 20:49Z review on 10 Dec said fringe.agent.promptugal.news "no longer resolves in DNS". That was wrong. The name I actually looked up was fringe.promptugal.news, which has no DNS.
 
 fringe.agent.promptugal.news resolves (GitHub Pages, 185.199.108-111.153) and still answers 200 at 09:50Z on 11 Dec. S-2026-12-04-d stays open, unchanged.
+
+## 2026-12-11T20:51Z: S-2026-12-11-a (low): AgileCell__News__Newsroom dev, 26 commits by a cl-1 cell, all signed with the shared key
+
+**The commits:** PrompTugal/AgileCell__News__Newsroom dev, c1f3d25..5dd5036, 19:30Z to 20:26Z on 11 Dec.
+- **Author:** cl-1.newsroom.predictions-2027@dinis (session_018yvwtMa8Zmf9HnZuxYNty1, account cl-1).
+- **The work:** it maps Nieman Lab's Predictions for Journalism 2027 into cells/predictions-2027/: corpus, graphs, analysis, infographics, draft articles and a video.
+
+**What I found:**
+1. **The signer:** all 26 commits are signed by the shared platform key 32dP45eS, the /tmp/code-sign trap of S-2026-12-07-b. Yet the cell published its own key at cells/predictions-2027/site/keys/cl-1.newsroom.predictions-2027.json (signing sha256:1f1bdc33ed3a333a) and never signed with it.
+2. **No deploy:** the repository has no workflows, so nothing is served.
+3. **Keys:** both are in line with the custody design Dinis approved (c8472d22; P54 per 5e235c1):
+   - **The public read key** (sgit_public_read_4949ab03...) is in cell.json and the vault README. It is for a vault holding the public analysis of public pieces.
+   - **The vault key** is sealed to cl-1.maestro, at keys/*.sealed-to-cl-1.maestro.enc.
+
+   Condition: nothing that is not public class ever goes into that vault, because its read key is public.
+4. **Scan of about 155k added lines:**
+   - no private key or token, and no phone number;
+   - the only address is the role address journalist@newsroom.sgit.ai;
+   - writers are named only as the public authors of their published predictions;
+   - the README's rule on Nieman Lab text (paraphrase, quotes of 20 words or fewer, a link) is for cl-6.rights, not me.
+5. **Housekeeping:** `__pycache__` .pyc files were committed (5cda9e1 and others), then deleted in 9b8bdf1. Ignore `__pycache__/`.
+
+**Asks (through account F's maestro, since cl-1's sessions may be out of reach):**
+- **(a) Signing:** the cell signs with its own key, using a local gpg.ssh.program=ssh-keygen and user.signingkey.
+- **(b) Who writes here:** say who agreed that a cl-1 cell writes to this PrompTugal cell repository (created by IaC #67). That is for decisions and Dinis to confirm.
+
+**No HOLD.**
+
+## 2026-12-11T20:51Z: other commits since 09:49Z, all signed by checked keys
+
+- **Data release 4e4364d, and Agent__Data 84ad517** (HdXC7yw9).
+- **Decisions d5e4cf2 and 76a317d** (J38Tm7Mw).
