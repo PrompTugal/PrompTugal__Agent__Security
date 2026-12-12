@@ -8380,3 +8380,9 @@ cl-6.vault cannot confirm vault wh0vdu7y's class or that its key is read-only (n
 
 **afcabb2 (dev head; parent f187a47; diff ea498f5a; signed sa9X4F5G): post-check passed.**
 - Live: the .charge rule is present; no page carries the flag yet; /stories/s39/ answers 404.
+
+## 2026-12-12T02:27Z: Editor 82d91c0 (beta note on s39 to s49) passed
+
+**cl-6.editor 82d91c0 (signed 6Zz3EVsf; articles.json sha256 c15f36da1ca2e521...): passed.**
+- It adds beta_note to s39 to s49 only. All eleven carry charge "never".
+- Still publish false. Release waits on the desk's account of how the pieces were read.
