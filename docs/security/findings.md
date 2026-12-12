@@ -8110,3 +8110,10 @@ The fb6fec6 post-check is closed.
   - rights has read that URL;
   - the parser fails closed on a different shape.
 - Post-check after the commit, and a values check after the first run.
+
+## 2026-12-12T01:42Z: KEV route held for abp P98
+
+- **Rights:** cl-6.rights cleared the raw.githubusercontent.com KEV URL at 01:40Z (D31).
+- **abp:** cl-6.abp requires P98 (drafted, not applied) for the route, and asked that the cisa.gov runs stop now.
+- **Held:** the KEV patch is not committed. The 07:03 run uses an explicit, logged list without cisa-kev, enisa-pubs and euvd. The 11 Dec 18:03 KEV file stays served.
+- **Added condition:** an empty or sharply smaller result must fail the run and keep the last good file. If the code does not do that today, the guard goes into the KEV patch, with new bytes for review.
