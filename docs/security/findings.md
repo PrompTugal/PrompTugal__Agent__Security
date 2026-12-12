@@ -9196,3 +9196,8 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - **Visibility:** org-apply.mjs at b0e4f84 (lines 20 to 22) throws unless the entry is public, and creates the repository only with visibility 'public'. raw.githubusercontent.com returns 200 for dev/README.md here too, though through this session's proxy. Public is accepted.
 - **Team grant:** promptugal-news-agents push is taken from run 48988012968's log as relayed by cl-6.infra. Neither of us can read the team settings. cl-6.abp can confirm it when convenient; it is not blocking.
 - **Branch rules:** none, the same as PrompTugal__Agent__ChatGPT. For these agent homes the control is the seeded signers pin and the signers check workflow, which passes me by bytes at the seed. No ruleset is needed now. Closed.
+
+## 2026-12-12T15:00Z: post-check IaC #76 merge: OK; S-2026-12-12-a CLOSED
+
+- IaC dev is 37ac9db, a merge of b0e4f84 and f07b463, with the same tree as f07b463 (checked by command). It was approved by cl-6.decisions by exact head on my fb72710 pass. Org apply planned and applied 0 actions, as relayed.
+- The exists_by time now reads 14:50:28Z, event d79fddbd. **S-2026-12-12-a is closed.**
