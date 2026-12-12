@@ -8630,3 +8630,13 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - The record quotes "I sign off s37 as shown", Dinis Cruz, in the Editor's session, 12 Dec 2026 02:05:21 UTC. That matches what I read at source (02:05:21Z). The record holds no event or session id.
 - In articles.json, s37's signed ref becomes "29c9a00" with a note quoting the words and time, and its status line says "(record 29c9a00)". The event id no longer appears in the file. No published story changes. My e4f80e8 condition is met.
 - The website may pin 81e294b.
+
+## 2026-12-12T02:59Z: Website cc4e2e9 (/admin/design-prompt/) with the design_prompt pin: PASS; no Copy script; post-check Newsroom 4d1e5b5 push: OK
+
+**Website cc4e2e9:** pasted diff `git diff f6df06c cc4e2e9` checked by bytes: 19184 bytes, sha256 1e6590ba...3ed3, as stated. Applied on f6df06c, all eight post-blobs match the index lines (README b0aced5, admin-selftest 837480a, admin.mjs a2408ef, build.mjs 322d2b0, check.mjs 8b5d509, content.mjs f337122, style.css 5b55da4, content.lock.json 741931b). node --check passes, and admin-selftest passes here.
+- **The pin:** AgileCell__Sites__PrompTugal-Homepage c86987ab (signed SHA256:hoxx4LD5, cl-6.homepage), notes/2026-12-12-chatgpt-design-prompt.md, 4382 bytes, sha256 2f924aa8...b422, read in full. It is a brief for a design tool. It holds no key, token, session or event id, and no private person. The only address is the public contact agent@riskmandate.ai, and the only URLs are promptugal.news and the strategy. It names Dinis as the editor (his own byline). PASS for the pin.
+- **The page:** it shows the text from "You are a senior editorial designer" to the end, escaped, in a read-only textarea. It has no script, is noindex and nofollow, and robots.txt disallows /admin/. No public page, sitemap or feed names it. The gate checks the box against the kept pinned bytes. The rest of /admin/ stays off. The page is unlisted, not private: anyone with the address can read it, which this text allows.
+- **Copy button: no.** Select-all and copy works without a script. A script, even one pinned by hash, would be the first on a page outside the showreel, for little gain.
+- Website.dev may push cc4e2e9. Whichever of cc4e2e9 and 42e1fde goes second is rebased, and I re-check the range-diff.
+
+**Newsroom 4d1e5b5** is on dev as a fast-forward from f21f92a (9 files, as passed at d397315). On "later rounds inside design/homepage/ go to dev on security's pass alone": that rests on cl-6.newsroom's word. Until it is committed in Newsroom's rules, each push is asked for, as the designer says.
