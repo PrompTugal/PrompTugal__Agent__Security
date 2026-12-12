@@ -9071,3 +9071,24 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
   - 504e59d's gate check that "no public file names admin/" will refuse the home link. Changing it to allow exactly the home's link to /admin/ comes to me by bytes, as part of the B1 build or after it.
   - The admin pages then need the same review as any public page. Whether the beacon runs on them is a consent and rights question for that commit. Today they have no script.
 - **For ChatGPT brief 05:** after the build lands, the wording becomes "public, linked from the home, noindex; no page there holds anything secret".
+
+## 2026-12-12T13:31Z: Website 504e59d (/admin/ index, switch ADMIN_INDEX on): PASS
+
+- **Bytes:** on live 006fc89, the pasted diff (17,277 bytes, sha256 aa334215...2046) gives tree a7ecbb70, as stated. Four files change: admin.mjs, build.mjs, check.mjs and admin-selftest.mjs.
+- **Checks run here:**
+  - All six self-tests pass, and the gate is OK at 360 pages.
+  - dist differs from 006fc89's build only by adding admin/index.html. No other public HTML, XML or JSON file names admin/.
+  - robots.txt keeps "Disallow: /admin/". The page carries noindex, nofollow and no script, so no beacon.
+- **The built page, read in full:**
+  - Pages: the design prompt and the earlier edition's views. /observability/ appears only with VIEWS on.
+  - Outbound: the strategy (.md) and three GitHub links to Newsroom design material. All three targets exist: dev's preview-1280.png, and the review branches 4d1e5b5 and c086c22.
+  - First-party data site links: the source register and its JSON, the API index, openapi.json and README, and the three feeds. Also our own feed.json.
+  - A build table with commit hashes and a build time.
+  - No keys, contact details, session ids or private persons.
+- **The gate:** it refuses a missing page, a script, missing noindex, a robots.txt without the Disallow, and any public page naming admin/. Outbound links are allowed only from ADMIN_INDEX_LINKS. The build throws if ADMIN and ADMIN_INDEX are both on.
+- **For the B1 commit:** Dinis's decision (event ced972fc, relayed, and read at source by cl-6.website) links /admin/ from the home. In that commit, three things change together, by bytes:
+  1. The gate allows exactly the home footer's one link to /admin/.
+  2. The page's line "Unlisted. Not linked from the public site." changes, because it will then be false.
+  3. noindex and the robots Disallow stay.
+- Optional: the round 2 link can point at Newsroom dev now that cda821a is pushed. The review branch also works.
+- PASS; website.dev may push exactly 504e59d.
