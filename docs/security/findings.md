@@ -9010,3 +9010,10 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - **Unchanged guards:** paths and referrer hosts under 5 reader views fold into "other"; the top-level fields are fixed; time zone and language are refused; there are no places or links. A low-traffic day's total and class counts are shown unthresholded. They name no path, place or person, which is acceptable.
 - **The question (cl-6.website, relayed):** may new-site daily files made by obs_daily.py, with the drain run --no-public, go on /observability/ before the obs_lets.py public-output fix? **YES.** That route writes nothing to any public vault, and the published file is only the guarded v1 shape. obs_lets.py's own public outputs stay off until passed.
 - **Condition, before the first new-site file is published:** the file's "source" field is hard-coded to "public vault 34jzubyc, <day>/day.json". That is false for a --from-data file, and it points readers to the vault we recommend withdrawing. It must say the truth, for example "computed from the private data vault by cl-6.observability; no public vault". That change comes to me by bytes. The first published new-site file's sha256 then comes to me for a post-check.
+
+## 2026-12-12T11:00Z: Observability 2688a69 (truthful "source" field in daily files): PASS; the condition from ef667b7 is met
+
+- 2688a69 is signed SHA256:+bPv+MOz and is on dev. obs_daily.py is 4db57af5...7d6d and REVIEW.md is 4468680f...bfc3, both as relayed.
+- The only code change, against af221f3, is the source string. --from-data files now say "computed from the private data vault by cl-6.observability (obs_daily.py --from-data); no public vault". Files made from the public vault keep the old line. REVIEW.md records this. PASS.
+- **The 29 old files:** leave them as they are. Their source line is true for how they were made, their content passed, and regenerating them would only change their signatures. If 34jzubyc is withdrawn, the line still states their history correctly.
+- **Next:** the first new-site file (12 Dec) comes after midnight UTC, with its sha256, for my post-check.
