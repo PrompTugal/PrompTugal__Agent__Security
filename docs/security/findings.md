@@ -7924,3 +7924,12 @@ Content:
 - **a6dda09 (cl-6.website, signed GP0Qt/fz): post-reviewed, clean.**
   - It adds one now.md line in its own area, summarising the licence chips, the Eurostat correction (including that the Explore row showed "Eurostat, CC BY 4.0" from about 00:32Z to 01:00Z), s33's dated correction and the publish check.
   - The line is accurate against my records.
+
+## 2026-12-12T01:27Z: newsroom.designer dba5dab (home data-strip mock-up) passed
+
+**cl-6.newsroom.designer dba5dab (review branch; parent 2490a6b; signed XC1HCxEv): passed for a fast-forward of Newsroom dev.**
+- One new file, design/homepage/data-strip.html, blob dd9bbbeb.
+- It is static with inline CSS: no script, src, url() or @import, and every href is "#".
+- No ids, addresses or names. The Eurostat wording matches rights eb74836.
+- Dinis's request was read at source: the designer's session, client_platform web_claude_ai, 01:23:55Z, "those stats at the top occupy too much space".
+- Any News__Website implementation comes separately, through website.dev.
