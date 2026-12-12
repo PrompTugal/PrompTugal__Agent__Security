@@ -8934,3 +8934,18 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - **The signed text:** compared field by field with 86abffc, the version Dinis signed off ("I sign off s37 as shown", 02:05:21Z, read at source). Only publish, published_by_us, signed_off_by, status and verification differ. Headline, body, standfirst, sources and the byline (Dinis Cruz, "UK correspondent", author_id dinis-cruz) are identical to what he signed. The file holds no event or session id.
 - **My 6e0074e condition is met:** the commit message cites the role's source (Dinis's strategy article, as named by him; I have not re-read the article) and his sign-off with that byline.
 - PASS. The website pins it once its byline and author page commit has passed by bytes, with the "signed" step's ref checked as a record (7de2847).
+
+## 2026-12-12T09:34Z: Website cf44fc2 (bylines, author pages, analysis and report kinds; s37 still held): PASS
+
+- On live dev e8dbf65, the pasted diff (43737 bytes, sha256 2daf5620...09d9) gives tree c4ced860, as stated. node --check passes on the five scripts, and authors-selftest passes here (34 checks).
+- **New pin:** authors.json at Editor 1e451f5, a06df62c (passed at 6e0074e). articles.json is unchanged (d04268e2).
+- **Review:**
+  - authorProblems allows only author_id, name, role, path and description, in plain text, with no <, >, link or @. So a photo, address or contact is refused, and the path must be /authors/<id>/.
+  - A byline entry is {name, role?, author_id}, plain text. Every byline author must have an entry.
+  - Author pages are written only for an author with a published piece, and hold exactly the name, role, line and pieces. The gate refuses an image, mailto or tel there, and a "Who writes here" section anywhere but /about/.
+  - Everything goes through esc().
+  - "signed" and "written" steps must be kind person. Session ids and claude.ai stay refused in refs.
+  - A reference with url null needs a plain note and is shown unlinked.
+  - With s37 held, the built site equals live e8dbf65's, apart from the manifest, as reported.
+- **Carried over (7de2847):** the gate should also check that a "signed" step's ref is a repository record of the sign-off (s37's is 29c9a00). Not blocking now; it is wanted before a second signed piece.
+- PASS; website.dev may push cf44fc2. The s37 pin (Editor d7d5328, passed at 0058164) can follow. Post-check both.
