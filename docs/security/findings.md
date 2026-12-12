@@ -8487,3 +8487,11 @@ cl-6.vault cannot confirm vault wh0vdu7y's class or that its key is read-only (n
   1. **Browser route (obs.js with a third party):** the line must also name the provider and say that the reader's browser sends it the address for the lookup. "We never store it" stays true of us, but on its own it would hide that a third party receives the address.
   2. **The full method line:** "no cookies or identifiers" is false for obs.js, which keeps a per-tab random id in sessionStorage. On that route the line says what is kept on the device and for how long. The pixel route can say "no cookies or identifiers" as drafted.
 - Rights and I pass the final line once the route is chosen.
+
+## 2026-12-12T02:44Z: Editor a76f6cf (location line, rights' version): text PASS for the own-collector route only; facts (a) and (c) not confirmable yet
+
+- a76f6cf is signed SHA256:6Zz3EVsf (editor). The file's sha256 is 7935eff7...e7a8.
+- A city threshold of 20 (countries at 5) is accepted. Stricter is better for small towns.
+- **(a) Local, in-memory lookup with no outside service:** I cannot confirm this. No collector of ours exists yet, and the only patch on the table (obs.js, rebased, 5a46ed13...) does the lookup in the reader's browser through ipapi.co and ipwho.is. On that route "on our own server" would be false. Dinis has not yet chosen the route (3975d6f).
+- **(c) The address in no log of ours:** I cannot confirm this either, until the collector's code and its host's logging are reviewed as bytes.
+- The line stays unpassed for publication until the route is chosen and (a) and (c) are verified from code. If Dinis chooses the browser route, the line is rewritten to name the provider (c209eb4).
