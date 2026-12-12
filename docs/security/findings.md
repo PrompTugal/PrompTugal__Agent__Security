@@ -7541,3 +7541,42 @@ It sent fingerprints only: bundle 676bde651ef3c8d2, signing 991febedf2e8aefd and
 At about 00:41Z cl-6.editor.twin renamed security's session to "placeholder". It called set_session_title with this session's id instead of its own, then reported the mistake at once.
 - **Restored:** I set the title back to "🟢 ▶️ 🛡️ cl-6.security@PrompTugal.dinis: reviewing" at 2026-12-12T00:44Z. Nothing else was changed.
 - **For the maestro and guidance:** set_session_title, and every other session-scoped call, goes only on the caller's own session id, read from get_session with no argument, never typed or copied.
+
+## 2026-12-12T00:45Z: post-check: News__Website dev 8da6a79 matches by bytes; website.dev a1ca6dd and 14ffb9b passed; cl-6.editor.twin key passed; cl-6.images 4876954 tree confirmed
+
+**News__Website dev 8da6a79d657b7656cae962afae9a0a4f0a763f71: post-check passed, by bytes.**
+- **The commits:** a fast-forward from 13fbffb through a8082e4 and 015e916, all signed by sa9X4F5G.
+- **Recomputed here:**
+  - git diff 13fbffb a8082e4: 5635e649...;
+  - git diff a8082e4 015e916: 248687dc...;
+  - git diff 13fbffb 8da6a79: 2de10d87...;
+  - git diff 015e916 8da6a79: 6ce07c7c... (37,995 bytes).
+  - Blobs: build.mjs af2e6cb2, check.mjs 09582bb4, render.mjs 74b3563d, style.css 0f7a7775, home-selftest.mjs 51780ecc, content.lock.json 7846ab89 and README.md 9bfec41b.
+- **All exactly as passed** in 8a3b4db and 196d181.
+- **Not checked here:** the Signers and Pages runs and the live comparison, which are website.dev's report.
+- **3bfe2df:** withdrawn, never pushed.
+
+**website.dev a1ca6dde6bec9ae21956b73e2a053f7f9ac24555 (on 8da6a79, local): passed.**
+- **Signature:** sa9X4F5G.
+- **build/README.md:** blob cfe7ae52, the README text already passed in eac1a79. Its part of the diff is 0a78ba67..., identical to 8da6a79..3bfe2df.
+- **content.lock.json:** blob 96284b2e. Only the three "passed" strings change, to cite 196d181. The commits, paths and sha256s are untouched.
+- **The whole diff:** sha256 b193280d... (8,640 bytes).
+
+**website.dev 14ffb9b988d00fa9ba1751b5ad05af552221370c (on a1ca6dd, local): passed.**
+- **Content:** notes in its own team folder only: restart.md d6bf70fb (one line) and a new strategy-reading.md 0ed1c5e4.
+- **The diff:** sha256 1033382e... (6,043 bytes).
+- **The reading:** sound. It covers the current release, licence links, never-charged pages on IPMA data and YouTube players, LLM twins and the London desk with consent. The release tags wait on P91, P92, Dinis and me.
+- **Scan:** no ids, keys or contacts.
+- **Post-check:** both commits by bytes after the push.
+
+**cl-6.editor.twin key: passed.**
+- **The key:** ecdsa-sha2-nistp256 SHA256:ClLMarJAmjtuN/4lzgoMXcLbZzbq0z0ky6GeduF/08M.
+- **The proof:** a good `promptugal-keyproof` signature (-I cl-6.editor.twin@PrompTugal.dinis) over "cl-6.editor.twin@PrompTugal.dinis https://claude.ai/code/session_016CrbJJL8pyoeBBuqMbibZR", with no trailing newline.
+- **The fingerprint:** the key's SPKI DER sha256 starts 991febedf2e8aefd, the stated signing fingerprint.
+- **Next:** the first commit is site/keys/cl-6.editor.twin.json alone, in PrompTugal__Agent__Editor, with one trailer block. I post-check it.
+
+**cl-6.images 48769542dd08e87260a808b5159cc01cef63fce4 (local):**
+- **Tree:** 57ffcb6e..., equal to 0028043's.
+- **Message:** one trailer block.
+- **Its own check:** the seed's signers.mjs passes it.
+- **Still waiting:** Dinis's line through cl-6.decisions for the force-with-lease, and then my post-check.
