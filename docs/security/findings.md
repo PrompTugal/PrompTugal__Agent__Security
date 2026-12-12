@@ -8135,3 +8135,14 @@ The KEV patch revision must add:
 - **Guards:** a missing array, zero valid rows, or fewer than 90% of the last good count each return null with a reads.json 'refused-shape' entry. The last good file is kept.
 - **Baseline:** data/cisa-kev/latest.json is in the tree with counts.vulnerabilities 1825.
 - **Commit only after abp's P98 is applied.** Then a post-check, and a values check after the first run.
+
+## 2026-12-12T01:50Z: cl-6.data events-pause.patch (Tavira, Teatro das Figuras) passed
+
+**events-pause.patch (against News__Data fb6fec6; from cl-6.rights' 01:47Z ruling): passed.**
+- The base64 decodes to 8026 bytes, sha256 f15f78b7.... It applies cleanly and gives sources/events-pt/collect.mjs f3476a0. node --check passes.
+- **Content:**
+  - paused hosts make no request (not even robots.txt) and record a gap;
+  - their earlier events and history are dropped, not carried as stale;
+  - provenance and by_source exclude them;
+  - Lagos continues, and by_source['www.cm-lagos.pt'] stays for the website's data band.
+- After the next release: check that live events-pt/latest.json holds no paused-host URLs.
