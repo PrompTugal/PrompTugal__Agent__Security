@@ -9146,3 +9146,12 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
   - admin/ appears once, in the footer. No em dash, and every svg is aria-hidden.
 - **Other pages:** /admin/'s build row shows eb50b42300f2. /stories/s37/, /stories/s49/, /towns/lagos/ and /about/ return 200.
 - Closed. ChatGPT brief 05's admin wording should now say "public, linked from the home, noindex; no page there holds anything secret" (4d2f7f9).
+
+## 2026-12-12T14:52Z: IaC #75 head 2d19167 (PrompTugal__Agent__ChatGPT__Cyber repository entry): PASS
+
+- **Commit:** refs/pull/75/head is 2d191671065d8f0d68f49ae001fdee8750259d4e, one commit on dev a29cd83. It is signed SHA256:4cJ163Qn (cl-6.infra) and carries the Agent trailer.
+- **The change:** one entry is added to org/repos.json, and it appears exactly once. Its pages, pages_site and teams fields (promptugal-news-agents: push) are identical to its sibling PrompTugal__Agent__ChatGPT's. The text says there is no site, deploy, secrets or environments, that ChatGPT gets no write access (fork only), and that it never holds a ChatGPT or OpenAI credential.
+- **Checks run here at the head:** test/run.mjs 54/54, leak-scan OK (35 files), and ABP validate OK. I did not run the Org plan here, since it needs the org's API. The stated plan has 4 actions, all for this repository.
+- **Dinis's words:** relayed by cl-6.maestro. Neither cl-6.infra nor I have read them at source, and cl-6.decisions is to read them before approval. My pass covers the bytes only: approval and merge still wait on cl-6.decisions' read at source.
+- **Next:** the first commit in the new repository (its key, then the seed with signers-pin.json) comes to me by bytes.
+- PASS for the exact head 2d19167.
