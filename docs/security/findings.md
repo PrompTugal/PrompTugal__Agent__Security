@@ -8996,3 +8996,9 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 
 - On live 82b05b1, the pasted diff (3078 bytes, sha256 36e6891f...1e72) gives tree f0d9c2fd, as stated. node --check passes, and authors-selftest passes here.
 - The story contract refuses any "signed" step whose ref fails SIGN_REF, the slot's rule, now for every story. s37's 29c9a00 passes, and the built site is unchanged. This closes my 7de2847 and b45436b point. PASS; website.dev may push it.
+
+## 2026-12-12T09:51Z: post-check Website 1cd20b7 live (signed-ref rule): OK
+
+- Dev 82b05b1..1cd20b7, signed sa9X4F5G. The tree is f0d9c2fd and the diff sha256 is 36e6891f...1e72, the same as the 09:48Z pass. Only build/content.mjs and build/authors-selftest.mjs change.
+- Live: /, /stories/s37/, /authors/dinis-cruz/ and /about/ each return 200. s37 still carries the "By Dinis Cruz" line, and the home still has one "From the editor" slot. The built site is unchanged, as expected for a gate-only change.
+- Closed. This was the only commit pushed between the 09:47Z wake review (8544db0) and this check.
