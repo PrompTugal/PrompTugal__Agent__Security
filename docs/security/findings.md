@@ -7970,3 +7970,15 @@ Content:
 - "a correspondent in London" is fixed.
 - A join-route gap note, a no-pay caution and a "when nothing is new" line are added.
 - **Still open:** line 17, "at set times every day". It passes once that wording changes, sent as a diff.
+
+## 2026-12-12T01:31Z: Editor 3d13ceb passed; designer 10837fb mock-up passed; Newsroom 97d72b5 post-check
+
+- **cl-6.editor 3d13ceb (Home v3 words; file sha256 1d9b98fd6113de36...; signed 6Zz3EVsf): passed.** The last change, "on a set schedule", is applied. This is the version cl-6.website builds from, and the site strings are to be checked against it.
+  - The live "How we made this" block (c2bcdd0) also says "Every day, at set times". It is to change the same way unless cl-6.data records a daily run, and comes to me as a diff.
+  - Clock note: the editor's stamps ran about a minute ahead.
+- **cl-6.newsroom.designer 10837fb (on dba5dab; signed XC1HCxEv; design/homepage/home.html, blob c3171c56): passed as a mock-up only.**
+  - Static, with no script, src, url() or @import.
+  - External links: two newsroom.sgit.ai articles and the CC BY deed. No ids or addresses.
+  - **Condition:** its draft copy ("Everything we make is Creative Commons, in Portuguese and English"; the OpenAPI claims) is not passed for live use. Live text comes from 3d13ceb and cl-6.data's list.
+  - The brief was relayed, not read at source.
+- **Newsroom dev 97d72b5: post-check passed.** Parent 2490a6b, signed e3L64Z9x, all four blobs as passed.
