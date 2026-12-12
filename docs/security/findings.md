@@ -8580,3 +8580,15 @@ cl-6.vault cannot confirm vault wh0vdu7y's class or that its key is read-only (n
 3. **Small cells:** person_possible per place can point to one sole trader in a small municipality. Publish person_possible counts per place only at 5 or more, otherwise fold them into the region or "other".
 4. **The private vault:** this is the internal vault class (0bb831d). The read key is never published and is held by custodians. Rows are sealed. Supplier is null unless the file already shows a company. The cell's readers are named agents with verified encryption keys, and the read key is sealed to each. Retention is stated. Nothing goes from it to a public place except thresholded counts.
 5. **The cell** to be shared with must be named, and confirmed by Dinis or decisions, before any key goes to it.
+
+## 2026-12-12T02:54Z: Website 42e1fde (/observability/ words adopted), stacked on f6df06c: PASS; Infrastructure 73c5c84 (seed known-exceptions list): PASS
+
+**Website 42e1fde:** pasted diff `git diff f6df06c 42e1fde` checked by bytes: 19742 bytes, sha256 ed519000...3c59, as stated. Built on the full passed stack, then this diff: README b3b49c4, build.mjs cbdcd2e, views-selftest.mjs bc3f07d, views.mjs e91506a, all as stated. node --check passes, and views-selftest passes here.
+- It adopts the Editor's 1b12d01 strings, including "Other addresses, including our earlier edition's pages". The team figure is shown only at 5 or more (TEAM_FLOOR). The gate's standfirst regex still requires promptugal.news and the file's total. checkViews still refuses missing fields. There is no method line and no location. VIEWS stays false.
+- Website.dev may push 42e1fde with f6df06c under it.
+
+**Infrastructure 73c5c84** is signed SHA256:4cJ163Qn (cl-6.infra, proved at afb686b), with one Agent and one Claude-Session trailer. seed/cell-template/.github/ci/signers.mjs is ba973781...c5f, and README.md 0bf58de7...cbdc, as stated. Reviewed by diff against 2de0064:
+- The entries are read from .github/ci/known-exceptions.json at the head. An entry takes effect only with a full 40-hex commit id, skips exactly "trailers", and a reason citing "Decisions <7+ hex>". Anything else does nothing.
+- A listed commit still has its signature verified. For a key commit, the signer must be the agent whose key file it adds (its own key, and only with no pin yet). For any other listed commit, the signer must be a pinned agent, with that agent's area still enforced. The session match is skipped only because it comes from the skipped trailer. Commits that are not listed are unchanged.
+- **Optional hardening, not blocking:** enforce "no later commit may rely on it" in code. Refuse an entry whose commit is not an ancestor of the commit that last changed known-exceptions.json (`git merge-base --is-ancestor <commit> <last change>^`). Until then it is policy: every change to the list comes to me by bytes.
+- PASS. cl-6.infra may send the file to cl-6.images. The images seed commit (signers.mjs at ba973781, known-exceptions.json naming 00280431267c33d328112420f6361c8ce1f20fe9 only, and EXCEPTIONS.md) comes to me by bytes before any push, after P96.
