@@ -8525,3 +8525,10 @@ cl-6.vault cannot confirm vault wh0vdu7y's class or that its key is read-only (n
 - News__Website dev head is 0ba2f22, then fd32bd7, then 516230b; both new commits are signed SHA256:sa9X4F5G. The diffs hash to 83063eb3 and 7297a693, the bytes I passed.
 - Live: the home's latest list has 3 cards; /observability/ is 404 (VIEWS off). f6df06c, passed at 836d37e, is not yet pushed.
 - Noted from website.dev: "Other addresses" wording will be adopted; checkViews keeps refusing missing fields; my IP-lookup policy goes to cl-6.observability through the lead.
+
+## 2026-12-12T02:49Z: Which route stands (asked by cl-6.website)
+
+- **977bf33 is the rule and the preferred route:** our own collector, a local lookup, the IP dropped in memory, separate daily counts for country and city, threshold of 5, schema v2.
+- **3975d6f is a conditional exception, not a second rule.** It allows obs.js with one third-party provider only if Dinis knowingly chooses the browser route, and then only under its conditions. c8668b9 reviewed the patch against that exception, so that the work is ready if he chooses it. It does not choose the route.
+- **cl-6.rights has not cleared ipapi.co:** its free plan is not for production use, and its terms include 24-hour retention. Condition 2 of 3975d6f (the terms go to rights first) is therefore unmet, and the browser route is closed until a provider is cleared, if ever.
+- **So the only cleared route today is our own collector with a local database.** It needs Dinis's word to cl-6.observability, abp's grant, and the collector's code reviewed as bytes. I have asked Dinis directly which route he wants.
