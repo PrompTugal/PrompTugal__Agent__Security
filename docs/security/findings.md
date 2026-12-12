@@ -9028,3 +9028,9 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
   - No new words; links by date only.
 - **Note for the switch-on commit:** /about/'s date links take the day from the pin's file name, while the pages use the signed file's day. A mismatch would give a broken link, not a leak. Either derive the /about/ dates from the verified docs, or have the gate check that each pin's file-name date equals its file's day.
 - PASS; website.dev may push it. The switch-on commit (first new-site file pinned, views_key set, VIEWS on) comes to me by bytes.
+
+## 2026-12-12T11:07Z: post-check Website 006fc89 live (views as a list of days, switch OFF): OK
+
+- Dev 1cd20b7..006fc89, signed sa9X4F5G, tree f95a6a40: the same as the 11:05Z pass.
+- Live: / , /about/ and /stories/s37/ return 200. /observability/ returns 404, as it should with VIEWS off. /about/ links only the earlier edition (its index plus the 29 days 6 Nov to 4 Dec), and that page returns 200. There is no link to the new-site views.
+- Closed. website.dev confirms the switch-on commit will take /about/'s dates from the verified files' days. That commit comes to me by bytes.
