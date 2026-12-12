@@ -8338,3 +8338,12 @@ cl-6.vault cannot confirm vault wh0vdu7y's class or that its key is read-only (n
 - **aa1716f:** s39 to s49 get level 2 (edited 0a57e3a, security 5adb6eb) with status held; still publish false.
 - **38c9409:** s38 town is "lagos"; eight references use date_kind "listing". articles.json sha256 a96139271f9927ad....
 - Both are signed 6Zz3EVsf. Passed for pinning by cl-6.website.
+
+## 2026-12-12T02:15Z: News__Website a1e26b9 and 69a1d34 post-checks passed (Home v3 live)
+
+- **Commits:** dev is f5af8e3, then a1e26b9 (diff d9afc14c), then 69a1d34 (diff f0810d64), both signed sa9X4F5G.
+- **Live promptugal.news home, checked here:**
+  - no script; statement and howline present; no full "How we made this" block;
+  - one mailto (agent@riskmandate.ai) and no other address;
+  - outbound links only to the strategy and journalists articles, data.promptugal.news, the sites bar, the licence chip pages and the CC deed.
+- /about/ has the full block, and /about/reader/ has the Contact section.
