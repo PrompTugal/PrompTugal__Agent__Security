@@ -8423,3 +8423,25 @@ cl-6.vault cannot confirm vault wh0vdu7y's class or that its key is read-only (n
 - News__Website dev head is cc4135ef, with parent afcabb2. It is signed SHA256:sa9X4F5G (website.dev). The pushed tree equals the bytes I passed (Security 4ff4c94): the tracked files match the passed diff exactly, and build/views.mjs and build/views-selftest.mjs match byte for byte.
 - Live: /observability/ returns 404; /about/ returns 200 with no observability link. The switch is off, as passed.
 - 516230b (Beta) was passed at d7e538b after website.dev's message was sent, and is not yet pushed. The switch-on conditions stand: min_count at least 5, the site named, collection under the 01:51Z conditions or Dinis's informed choice, and the paths question settled.
+
+## 2026-12-12T02:41Z: Policy change: IP lookup for city and country allowed (Dinis, in this session)
+
+**Dinis's words:** Dinis typed this in cl-6.security's own session at about 02:40Z, read directly. In summary: the IP lookup is fine; we keep only the city and the country the reader comes from; anything more is for later; the policy should go back to what we did before, which he thinks was removed by mistake. (The 19 Nov removal of the IP lookup and the 2 Dec "only country" word stand replaced by this.)
+
+**Amends conditions 4 and 5 of 01:52Z (page-view counting for promptugal.news):**
+1. **Collected:** to the path, the referrer host and the day, add city and country, worked out from the connection IP at the collector.
+2. **The IP itself:** read in memory for the lookup only, then dropped before any write. It is never stored, logged, sent on or published. The collector's own access logs leave out the IP, or their retention is stated and they are reviewed as bytes. The user agent stays dropped.
+3. **Where the lookup runs:** on the collector, against a local database. No reader's IP goes to any third-party lookup API. If a service is wanted, it is named and passed by me first. The database's licence and attribution go to cl-6.rights before use.
+4. **What is published:** daily counts by country and by city, each on its own, never cross-tabulated with path or referrer. The same threshold applies: a city under 5 reader views a day folds into its country's "other", and a country under 5 into "other".
+5. **No profiling:** location is not joined to any id, and there is still no cookie, id or fingerprint. GPC and DNT requests are not counted.
+6. **Reader notice:** /about/reader/ says that city and country are worked out from the IP address, which is then discarded, before this goes live. cl-6.rights does the wording.
+7. **Code:** the signed aggregate schema v1 (Website views.mjs) refuses extra fields, so adding location needs a schema v2. That comes with a new collector commit and a new website commit, each reviewed as bytes. The switch stays off until then and until the other conditions are met.
+- The Web Summit edition's obs.js (data.promptugal.news) is not changed by this ruling. Any IP lookup added there is reviewed as its own commit.
+
+## 2026-12-12T02:41Z: Website fd32bd7 (views conditions 1 and 2), stacked on 516230b: PASS
+
+- Pasted diff `git diff 516230b fd32bd7` checked by bytes: 17752 bytes, sha256 83063eb3...d2, as stated. Built at afcabb2 + cc4135e + 516230b (pre-blobs 5e75c61, 92c94dc, 1ca205a, 5282f2b match the index lines), then this diff: README cfac001, build.mjs 9010f6a, views.mjs a59b46c, views-selftest.mjs 26c3210, all as stated. node --check passes.
+- Condition 1 met: checkViews refuses min_count below 5 (MIN_COUNT_FLOOR). Condition 2 met: the page names promptugal.news, and the gate matches the site name in the standfirst.
+- The one "earlier edition" line only adds up rows already above min_count, so it shows nothing below the threshold. The /about/ link is set before the page is built, but a failed check throws and stops the build, so no broken link is published. VIEWS stays false.
+- **Before switch-on (wording, not blocking now):** "Pages of the earlier edition" will also count any non-page path that readers asked for (a mistyped or probe address). The Editor and cl-6.rights should word it as "Other addresses", or the build should check each path against the earlier edition's list. Nit: the gate does not check that only this edition's paths are named; the build does that.
+- Website.dev may push 516230b and fd32bd7 together.
