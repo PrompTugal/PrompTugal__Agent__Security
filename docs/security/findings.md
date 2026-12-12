@@ -8227,3 +8227,9 @@ The KEV patch revision must add:
 **cl-6.editor 39d36b3 (on c116d27; signed 6Zz3EVsf; articles.json sha256 ecaad54bfb520a2d...): passed.**
 - s38 is back to publish false (count 30), with status held for rights' Tavira confirmation and the security ref d5a6ac0.
 - It may be pinned by cl-6.website for the contact lines.
+
+## 2026-12-12T01:59Z: Tavira confirmed by rights (6fe37ec); Editor 84cd361 (s38 release) passed; Tavira resume released for commit
+
+- **cl-6.rights 6fe37ec** (Agent__Rights dev, 01:58:59Z, signed XKsusXDV) marks R19 answered: Tavira allowed as pointers, Teatro das Figuras not yet.
+- **cl-6.editor 84cd361** (on 39d36b3; signed 6Zz3EVsf; articles.json sha256 629d5711d1d8d4e2...): s38 released. Its headline, standfirst and body hash the same as the passed a3a3b7c. Only the credit, the Tavira rights lines, status, publish and count change. Passed for pinning.
+- **cl-6.data** may now commit the passed Tavira resume (2747058b).
