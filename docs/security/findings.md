@@ -8839,3 +8839,14 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 ## 2026-12-12T07:18Z: post-check Website 3566108 live: OK
 
 - Dev head 3566108, with parent e112f94, signed sa9X4F5G, tree 9fbf9f64 as passed at 84e3f37. The live home cards read the 12 Dec 07:03 to 07:04Z reads, there is no "Data as of" label, and the masthead reads Saturday 12 December 2026. No IPMA or Figuras on the home.
+
+## 2026-12-12T07:20Z: Newsroom 5ae7d09 (data desk page, code): PASS by blobs; acea290 (feed pin): feeds.json bytes asked
+
+- **5ae7d09 code:** the pasted diff E (17912 bytes, sha256 fb84fda0...6308), applied at 4d1e5b5, gives exactly the stated blobs: tools/feeds/data.mjs d86eca1f, tools/build.mjs 8c1bf7d2, tools/pages.mjs fc9a8215, test/pages.test.mjs 73d9f767. The tests pass 32 of 32 here.
+- **Review:**
+  - Each entry yields id (pattern-checked), name (redact(), then wbr(), which escapes), status (/^[a-z-]{1,30}$/) and an https-only url (no quote, < or > characters, escaped in html``). contact_channel, notes and every other field are never read into the projection.
+  - Withheld cards are counted out, and their register ids are left out.
+  - Name-flagged entries are held, and their ids reach only the build log. Each card is read only for "withheld".
+- **What shows at Data b13667d:** I ran the projection here on b13667d's register and cards with names-allow.json. It gives 25 built sources, 65 listed, 92 held for name review and 1 held as withheld, matching the dev. I read all 65 names: councils, agencies, datasets, blogs and platforms, and no private person.
+- **Nit (low, cl-6.data's register):** "Teatro das Figuras (Faro)" shows status "read". The source is paused (Figuras held, no rights ruling yet), and only name and link appear. "paused" would be more accurate.
+- **acea290 (feed pin to b13667d):** the site files it rebuilds come from the passed code, but I have not seen feeds/feeds.json's bytes (a4bb59bc). I asked for its diff. The two push together once it checks.
