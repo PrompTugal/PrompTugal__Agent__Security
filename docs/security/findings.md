@@ -8727,3 +8727,8 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
   - language and time zone kept privately, not in anything published;
   - in the tab until it closed: the tab id, the ?via tag and, until 19 Nov, the looked-up place.
   No claim goes beyond the code. The tab's queued unsent reads (pending) are not named, which is acceptable: they are the same events, removed once sent. My earlier conditions on the page stand (4cfdbfe, 270e016).
+
+## 2026-12-12T03:18Z: Editor a25eee3 (earlier-edition day-page strings): PASS
+
+- a25eee3 is signed SHA256:6Zz3EVsf, with parent 181be2c (passed at f89ca40). observability-words.md sha256 cea5fafc...7be6. Five lines added: the day standfirst, "Section" / "Views" heads with rows by first section only and no slash or address, the under-5 line, the empty table, and the note that the full history back to 665701b15 was read.
+- This meets my 4cfdbfe condition: no earlier-edition path is shown by name. Among the 43 paths the first sections are generic words (articles, investors, people, newsroom and so on), so no person is named. A section like "admin" or "login" shows only that the old site had such pages, which it publicly did. The dev must render the root "/" as a plain label (for example "home"), and the gate should refuse a row holding "/" or more than one path segment.
