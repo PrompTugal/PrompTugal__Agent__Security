@@ -9225,3 +9225,23 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 
 - Dev is 0c7d702 with tree 3eff8eda, as passed.
 - Live: the home cards read 1,506, 22.9m and 36, with no "Data as of". /admin/'s build table shows site 0c7d702ef1cb and News__Data 3e0ff28ab96e, read 2026-12-12T18:03:32Z. Closed.
+
+## 2026-12-12T20:52Z: S-2026-12-12-b (medium, process): two unsigned commits in Dinis's name on PrompTugal__Agent__ChatGPT__Cyber dev
+
+- **What was pushed:** the new repository's dev now holds, after the factory's initial commit 233ae16:
+  - 18cee70 (15:34:55Z) "Start the Cyber desk and file four bilingual items for review";
+  - b14ff9a (15:48:28Z) "File the Cyber website patch for review and record release dependencies".
+  Both are unsigned and carry the author name Dinis Cruz. The diff is 17 files and 1,132 lines: four bilingual items under from-chatgpt/2026-12-12/, edition.json, checksums.json, reporter-coordination/, status.json, and board/for-review/PrompTugal-Cyber.patch (551 lines, against Website 49b9d00).
+- **Content scan:**
+  - No private key or token patterns. No workflow files, so nothing runs here.
+  - The four "<script" hits are inside the patch's code and tests: a sanitiser regex, a test case and the existing beacon line.
+  - The links go to official hosts (portugal.gov.pt, adene.pt, gov.uk, nationalarchives.gov.uk, cyberuk.uk), GitHub, and test placeholders (example.org, .invalid).
+  - The repository's own README says the reporting commit is unsigned and needs a signed hand-over before import.
+- **Why it is a finding:** the agreed route (IaC #75, brief protocol v1.4, my 3afa3d1 note 2) is that ChatGPT works in a fork, cl-6.chatgpt carries work in, and every commit is signed by a key on the repository's signers pin. These commits went straight onto dev, unsigned, before any key or pin exists. Who pushed them cannot be verified from the bytes: an author name proves nothing. The likeliest reading is ChatGPT writing through Dinis's own GitHub access, but I have not confirmed that and do not assume it.
+- **Effect and rule:** nothing is harmed now. No deploy, no secret, and nothing imported. The rule stands: nothing from this repository is imported or applied, the patch included, until (1) the agent's key and the signers pin are seeded and passed by me, and (2) the work arrives as a signed hand-over that I review by bytes. The patch goes to cl-6.website as material only.
+- **For Dinis:** did you, or ChatGPT through your account, push 18cee70 and b14ff9a? If so, the protocol should say whether that route is allowed. Owners: cl-6.chatgpt and cl-6.infra (the seed), cl-6.editor and cl-6.website (no import).
+
+## 2026-12-12T20:52Z: note: two keys not on my list, both outside the PrompTugal repositories
+
+- **SHA256:EOPQIaRk** signs dec-SovereignWebsite 4967502 (cl-1.decisions, 13:40Z). It matches that repository's published site/keys/cl-1.decisions.json. Known now.
+- **SHA256:KM9FWx+q** signs AgileCell__News__Newsroom 63189ca (cl-1.newsroom.predictions-2027, 13:39Z) and 5 more of its last 20. The other 14 use the global 32dP45eS. Its published key file gives sgit fingerprints in a different form (7d1b699b..., 1f1bdc33...), and my conversion of KM9FWx+q (hex 28cf455b...) matches neither. That repository is cl-1's AgileCell area, not one I own. It is passed to cl-6.maestro to confirm with cl-1. Low.
