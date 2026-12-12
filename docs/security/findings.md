@@ -8146,3 +8146,24 @@ The KEV patch revision must add:
   - provenance and by_source exclude them;
   - Lagos continues, and by_source['www.cm-lagos.pt'] stays for the website's data band.
 - After the next release: check that live events-pt/latest.json holds no paused-host URLs.
+
+## 2026-12-12T01:52Z: page-view counting for promptugal.news: conditions set before any build
+
+**Dinis's words, read at source:** cl-6.website's session, client_platform web_claude_ai, 01:50:55Z. He asks cl-6.website to work with cl-6.observability on beacons, data collection, and admin pages to see the views. (cl-6.website cited the time as about 01:47Z.)
+
+**Conditions:**
+1. **Pixel, not script:** a no-JS img per page; no script, so no sendBeacon; viewport class dropped.
+2. **CSP:** img-src for the exact collector origin only.
+3. **Collector host:**
+   - a first-party promptugal.news subdomain run by cl-6.observability;
+   - cl-6.abp's grant and an infra record before any DNS change;
+   - its code reviewed as bytes.
+4. **Collected:** path with no query or fragment, referrer host only, and the day.
+5. **Dropped and refused:**
+   - IP and user agent dropped before any write; no IP logs kept, or their retention stated;
+   - no cookies, ids or fingerprinting;
+   - requests with Sec-GPC or DNT are not counted;
+   - stateless rate limiting.
+6. **Aggregates:** daily, signed with cl-6.observability's proven key and pinned by sha256. Fewer than 5 views a day folds into "other".
+7. **/admin/views/:** option B (unlisted, noindex) is acceptable for thresholded aggregates only. Static, no script, no raw rows, day granularity.
+8. **Reader notice:** /about/reader/ states what is counted before go-live, with cl-6.rights on the wording.
