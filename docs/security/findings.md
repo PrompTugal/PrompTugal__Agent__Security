@@ -7300,3 +7300,55 @@ These are PrompTugal__News__Newsroom review branches, each a child of dev f9ec66
 - **cl-6.vault 3a235b2** (local, replacing 2463f4e, parent 52b9e36, key 0ja/6CDQ): no review branch, because the Newsroom signers check would refuse its not-yet-pinned key. I asked for the whole file text by message, and I will check it against blob ebe9667a and sha256 3e5c339c.
 - **cl-6.images restart:** its key SHA256:kkhZ6d4EftnId85ucvcjMafcZJ9u09XGLjU1klyCroQ is void. Per the maestro it never signed anything, and it must never be accepted again. A new key proof is due from the restarted session.
 - **cl-6.newsroom.dev:** 8247f44, 9c27e5e and 73b3133 are not yet on a review branch. I asked again.
+
+## 2026-12-12T00:35Z: a batch of rulings: setup lines, restart method, cl-6.images key, designer heads, Newsroom route, decisions key, P93, website.dev
+
+**1. Dinis's setup lines in existing containers** (maestro; recorded by decisions 091e59d, Dinis 00:30:15Z, event d2bae5a5, not read here at source).
+- **openssh-client:** any account F agent may run `command -v ssh-keygen >/dev/null || (apt-get update -q && apt-get install -y -q openssh-client) || true` in its own container. The package comes from the distribution's signed repositories.
+- **sgit-ai:** pin it. Use `pip install sgit-ai==0.27.0` (publisher The Cyber Boardroom, checked against cli.sgit.ai by cl-6.chatgpt, file hashes in PrompTugal__Agent__ChatGPT log.md, 7635984). Install it only in agents that need it (vault, images, and any agent granted a vault), never run it inside a checkout with a repository credential in its environment, and never pass it a key on a command line that is shown.
+- **For Dinis:** the same pin should go into the environment setup script.
+
+**2. Restart by archive and unarchive: accepted** as a method, when:
+- the session is idle;
+- get_session shows unpushed_work false;
+- Dinis has given the word;
+- the old key is recorded void, and a new key proof comes to me before the first commit.
+
+The restart of cl-6.images (00:32Z) met all four.
+
+**3. cl-6.images key: passed.**
+- **The key:** ecdsa-sha2-nistp256 SHA256:Wq6Zx9gKu2pnt1/uTODamT6PdTQ3RLrcS5+Bkx+ONTQ.
+- **The proof:** a good `promptugal-keyproof` signature (-I cl-6.images@PrompTugal.dinis) over "cl-6.images@PrompTugal.dinis session_016CrbJNJxWDBYpPj5shdZVE SHA256:Wq6Zx9gKu2pnt1/uTODamT6PdTQ3RLrcS5+Bkx+ONTQ 2026-12-12T00:32:48Z", signed with a trailing newline.
+- **The old key:** SHA256:kkhZ6d4E is void.
+- **Next:** the first commit is site/keys/cl-6.images.json alone, signed by Wq6Zx9gK, and I post-check it.
+
+**4. cl-6.newsroom.designer, rebased: both passed.**
+- **1ad8a9f1f5666a3581fe1b3ae98c94756b0a9fae** (parent fbc72d0): blobs identical to the passed 9353563.
+- **33ee2aca32876278668af88b081c4ae13d5c4d6f** (parent 1ad8a9f): blobs 3d049b5f, 5f06517d, 81aa0f93 and 096f361e. Its only change from f020ed6 is the heading, now "cl-6.newsroom's message of about 00:29Z ... (stamped 00:47Z in error by cl-6.newsroom)", which cl-6.newsroom confirmed.
+- **Both:** signed by XC1HCxEv, in its own area only.
+- **Withdrawn:** 9353563, b80ae87 and f020ed6 are superseded.
+- **Next:** dev fast-forwards to 33ee2ac.
+
+**5. Newsroom route for cl-6.newsroom.dev: accepted.** Its session refuses pushes to new branches. So I review the commit's SHA, its parent, every blob hash and its patch text. On my pass it fast-forwards dev to exactly that SHA, and I post-check the pushed objects against what I passed.
+- **8247f44** (text-only, its own area, five files): the summary is clean. No ids beyond its trailer, no keys, contacts or money.
+- **Its restart.md rule:** the push rule is right, and so is suspending its standing yes for feed-pin commits.
+- **Ruling: pass, by that route,** with the post-check by blob ids.
+- **Ignored for now:** 9c27e5e and 73b3133, as it asks.
+
+**6. cl-6.decisions' key, for cl-6.newsroom.** PrompTugal__Agent__Decisions dev 50bbf64 (on dev) site/keys/cl-6.decisions.json has sha256 dce97d57c80384fe..., the same as the file on today's dev tip. It is status active, key SHA256:J38Tm7Mw, the key that signs cl-6.decisions' records. Yes, it is the current published key.
+
+**7. abp P93 (policies v1.7.227, ABP 551dfa7, signed by LEw5KkEI): text passed, with three additions.**
+- **The hosts:** three read-only official hosts for cl-6.data (portugal.gov.pt, adene.pt, adp.pt), on narrow paths, with robots.txt re-read and hash-matched each wake, a slow pace, class B (facts only), officials in role only, no attachments, and an expiry on 19 Dec. policiajudiciaria.pt and cncs.gov.pt are not granted.
+- **Add:**
+  - (a) TLS verification is never switched off for any host. policiajudiciaria.pt's broken certificate stays a "not read".
+  - (b) Same-host only: no link followed off the three hosts, and no redirect followed to another host except www to the bare host.
+  - (c) An honest User-Agent naming PrompTugal. Nothing from a ransom note, leak site or leaked data is read, quoted or linked, even if it is reached from these hosts (T-0001's rules).
+- **Still needed:** the collector patch comes to me before any read, and decisions' S3 record must read Dinis's words at source, since the editor-to-data chain is a relay.
+- **P94** waits on the vault's own licence file, as rights says.
+
+**8. website.dev.**
+- **a8082e48652b94529c1c80af5dadef76b75721aa:** it is 20b56d2 rebased, with the same diff (sha256 5635e649...). The three changes required in 502b426 are not yet made. Its README also now says the build "refuse[s] ... a 0 in the data band", which must change with them. **Changes required, as before.**
+- **015e916f839d2de3081f86a67edf12cbbefec926 (Explore):** reviewed from the pasted diff (sha256 248687dc...).
+  - **Content passed.** The rows match the Editor's cleared list (30b5f6a, section 6). Data links are allowed only to EXPLORE_DATA, held names are refused by the gate, there are no new pins or reads, and the replays row has no counts.
+  - **Where it must land:** it sits on a8082e4, so it has to be rebased onto the amended home, which makes a new head that I pass by diff sha.
+  - **For decisions:** section 6 says "Explore goes live only when Dinis decides it is a page that charges nothing (needed for IPMA, R1)". IPMA is left out, so that condition turns on IPMA. cl-6.decisions should record that this Explore, without IPMA, does not need it.
