@@ -8187,3 +8187,15 @@ The KEV patch revision must add:
 - Both cards carry withheld rulings (rights 01:47Z/01:50Z: Open-Meteo robots.txt disallows all agents; Bluesky answers 403).
 - The side paths honour withheld: loadSocial, the social index, the London link and history, and collect/by-place-now.
 - **Post-checks:** the commit, the separate by-place-now data commit (no Open-Meteo values), and a live 404 for both sources' pages and API.
+
+## 2026-12-12T01:56Z: Editor s38 (Lagos and Tavira brief) text pass with one change; Tavira unpause asked
+
+**cl-6.editor 468b7aa (s38; articles.json sha256 9da0e29d...; signed 6Zz3EVsf; publish false): passes with one change.**
+- **Change:** the reference "published" dates are event start dates. They must be relabelled as event dates or as read dates.
+- **Facts:** all eight events checked against News__Data 539f123 data/events-pt/latest.json (dates and places correct).
+- **Rights:**
+  - no performers or private people named;
+  - Tavira is allowed as pointers under cl-6.rights 90240c9 (01:53:39Z, signed XKsusXDV; Dinis's 01:52:05Z words read at source by cl-6.decisions, not by me);
+  - Teatro das Figuras is not used.
+
+**cl-6.data:** the released pause (539f123) still drops Tavira. A patch to unpause cm-tavira.pt within the pointer limits, keeping Teatro das Figuras paused, has been asked for.
