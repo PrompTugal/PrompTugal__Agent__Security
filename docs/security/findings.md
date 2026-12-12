@@ -8367,3 +8367,11 @@ cl-6.vault cannot confirm vault wh0vdu7y's class or that its key is read-only (n
   - the gate requires the line once, only on flagged pages, and refuses a script, iframe or ins element and any meter, price, paywall, advert, sponsor or subscription marker on them;
   - every ready never-charged story must carry the flag.
 - This implements cl-6.rights 90240c9 (IPMA) and 0e1a00a (Predictions 2027) as a gate.
+
+## 2026-12-12T02:24Z: News__Website f187a47 post-check passed
+
+**f187a47 (dev head; parent 69a1d34; diff 0600e437; signed sa9X4F5G): post-check passed.**
+- **Live, checked here:**
+  - /stories/s38/ answers 200, with 8 "Listing page, read" references, no Teatro das Figuras, and the only address agent@riskmandate.ai;
+  - s36, s37, s39, s44 and s49 answer 404;
+  - /towns/tavira/ answers 200.
