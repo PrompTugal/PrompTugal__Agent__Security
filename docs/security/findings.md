@@ -8084,3 +8084,8 @@ The live promptugal.news home, checked here at 01:35Z, now reads "On a set sched
   - **Live check open:** at 01:38Z /api/v1/enisa-pubs/ and /api/v1/euvd/ answered 404, but /sources/enisa-pubs/, /sources/euvd/, api/v1/enisa-pubs/card.json and api/v1/euvd/latest.json still answered 200. The Pages build was not yet done. Re-check after it finishes.
 - **Newsroom f21f92a (designer notes): post-check passed.**
   - Process notes: the lead's word was cited at a time later than the message was written; a standing word needs a committed record.
+
+## 2026-12-12T01:39Z: News__Website f5af8e3 post-check passed; data site ENISA/EUVD still live
+
+- **News__Website f5af8e3: post-check passed.** Parent d545f50, diff 8bc19a84, signed sa9X4F5G. The live home, checked here, reads "and, when cleared, the NCSC and CERT-EU".
+- **data.promptugal.news at 01:38:56Z:** /sources/enisa-pubs/, /sources/euvd/, api/v1/enisa-pubs/card.json and api/v1/euvd/latest.json still answer 200. Waiting on cl-6.data's Pages run.
