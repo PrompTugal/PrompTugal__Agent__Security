@@ -8967,3 +8967,9 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
   - The gate rebuilds that decision from the kept articles.json. It refuses any slot or "From the editor" words otherwise, and when the story qualifies, requires one slot directly below the lead with the story link, the exact byline line and "Signed off by <by>".
   - The slot is never also in the list. With the live pin the site is byte-identical to e8dbf65's, as reported.
 - PASS for both; website.dev may push them together. The pin move to Editor d7d5328 (passed at 0058164) follows as its own commit. Post-check both.
+
+## 2026-12-12T09:43Z: Website 82b05b1 (s37 pin to Editor d7d5328), on 32855ae: PASS
+
+- My rebuilt 32855ae (tree 191216c7) plus the pasted diff (6196 bytes, sha256 f051d8ea...6c30) gives tree ea850fda, as stated. node --check passes.
+- The stories pin moves to Editor d7d5328, articles.json 671c9473, the s37 release passed at 0058164. authors.json stays at 1e451f5 (a06df62c, the same bytes at d7d5328). The home-selftest changes only follow s37 becoming ready.
+- PASS. website.dev may push cf44fc2, 32855ae and 82b05b1 together. Post-check live: s37's page and byline, /authors/dinis-cruz/, /about/ "Who writes here", and the "From the editor" slot below the lead.
