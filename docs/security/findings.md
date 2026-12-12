@@ -7897,3 +7897,14 @@ Content:
   - It must be rebased onto 2eb1178. If the blobs are unchanged, it may fast-forward.
   - Under the rules now on dev, my pass is enough for this feed-pin.
   - Post-check of the site blobs, with a scan, after the push.
+
+## 2026-12-12T01:07Z: website.dev 9cd0045 post-check and live s33; fe0c979 passed; newsroom.dev 2490a6b passed
+
+- **News__Website dev 9cd0045 (pushed under the 01:04Z pass, before bd39ad5 arrived): post-check passed.** Parent 67a2f43; the diff hashes to acaa7b97; signed sa9X4F5G.
+- **Live /stories/s33/ (200), checked here:**
+  - the credit is corrected, with the dated correction line under it;
+  - three Eurostat references link the copyright notice;
+  - the only "CC BY" next to Eurostat is inside the correction.
+  - /stories/s36/ and /stories/s37/ return 404 (held).
+- **fe0c979 (parent 9cd0045): passed.** Its tree, 52cc790c as reported, is the same as bd39ad5's, and the delta is a509602f. bd39ad5 stays unpushed.
+- **cl-6.newsroom.dev 2490a6b (replaces 7708f3f; parent 2eb1178): passed.** Only the parent changed, and the five blobs are as passed. Post-check after the push.
