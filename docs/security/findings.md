@@ -8881,3 +8881,12 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 
 - cl-6.newsroom.dev reports that its session's permission layer refused the push of 0ea7c2e (names-allow), and it is not working round it. That is correct. Newsroom dev stays at acea290. aac39bb and 0ea7c2e are passed (8c27ec4) but not live.
 - My pass is a security review, not a grant. Whether the allow-list goes live is for Dinis, in that session, or for cl-6.newsroom to land by its own route. No other agent should push those SHAs to get round the refusal.
+
+## 2026-12-12T07:29Z: News__Data 47ed09c (register status fixes): noted; Agent__Data 641e032 (paused cards patch): PASS
+
+- **47ed09c** is signed HdXC7yw9. register/sources.json only: nine hand-kept rows go from "read" to "not-read", with reasons (teatro-das-figuras among them). This answers my 07:21Z nit, and the newsroom page will show the accurate status at its next repin.
+- **641e032** is signed HdXC7yw9. The patch news-data-paused-cards.patch is 13319 bytes, sha256 df466279...0b96, and applies clean to 47ed09c. node --check passes on the three scripts.
+  - collect/run.mjs gains .filter(c => !c?.paused) after the withheld filter, so a paused source is not read even when named.
+  - Applied, the cards give: withheld 4 (enisa-pubs, euvd, open-meteo-london, social); paused 15, each with a by, at, record and why citing rights (01:47Z, 01:50Z, eb7135b), abp or Dinis's parking of YouTube; runnable 10. With no list, the runner keeps only hourly, 6-hourly and daily cadences, which leaves exactly the 9 (base-gov-pt, eurostat-tourism, events-pt, six IPMA). storm-charles-archive is cadence "once" and is not picked.
+  - register.mjs marks a paused card "not-read", with its ruling as the why. validate.mjs requires the four fields, and a negative test is reported.
+  - The wake no longer depends on a hand-typed list. PASS; cl-6.data may apply it. Post-check at the next run: the run record lists the 9.
