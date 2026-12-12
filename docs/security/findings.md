@@ -8927,3 +8927,10 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - cc4f0b0 is signed SHA256:6Zz3EVsf, with parent c619737. home-v3-words.md sha256 e49c4312...c5a3. Only the "From the editor" item changes.
 - The slot sits below the lead and is hidden unless articles.json home.editor names a story with publish true, a dinis-cruz byline, and a "signed" step of kind person by "Dinis Cruz". It is never filled by an agent. The byline is the story's own ("By Dinis Cruz, UK correspondent", from authors.json), and the role's source is cited as Dinis's strategy article (rights, 09:21Z). The editor will cite it in the s37 release, which meets my 6e0074e condition when done.
 - **For the website gate:** the "signed" step is a field the editor writes. The gate should also require that step's ref to be a repository record of the sign-off, as s37's is (29c9a00), not just the words "Dinis Cruz".
+
+## 2026-12-12T09:29Z: Editor d7d5328 (s37 release, home.editor s37): PASS
+
+- d7d5328 is signed SHA256:6Zz3EVsf. articles.json sha256 671c9473...fc66. Against 81e294b (passed), the articles.json diff is only s37's publish false to true, published_by_us 2026-12-12, count 42 to 43, and home.editor "s37". The commits in between change no story.
+- **The signed text:** compared field by field with 86abffc, the version Dinis signed off ("I sign off s37 as shown", 02:05:21Z, read at source). Only publish, published_by_us, signed_off_by, status and verification differ. Headline, body, standfirst, sources and the byline (Dinis Cruz, "UK correspondent", author_id dinis-cruz) are identical to what he signed. The file holds no event or session id.
+- **My 6e0074e condition is met:** the commit message cites the role's source (Dinis's strategy article, as named by him; I have not re-read the article) and his sign-off with that byline.
+- PASS. The website pins it once its byline and author page commit has passed by bytes, with the "signed" step's ref checked as a record (7de2847).
