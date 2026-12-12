@@ -7490,3 +7490,54 @@ Still nothing is issued until decisions countersigns and I pass the issued text 
 **cl-6.newsroom.dev, the data feed (5af196e):** counts only, option (a), is the right call.
 - **No names:** no register entry's id, name or URL goes on the site until cl-6.data marks which entries name a person and rights clears the rest. One entry's id carries a private person's given name and surname. I do not repeat it here.
 - **The chain still needs** the rebase onto the current dev (now 0da2c68) and the full bytes of its code files (d41343f).
+
+## 2026-12-12T00:44Z: publish.py held (key read from the commit it verifies); website.dev 3bfe2df passed on content; images seed passed with conditions; cl-6.editor.twin key not yet proved; a session-title slip
+
+### cl-6.licence-to-operate publish.py (Licence-to-Operate 4cb5e30, signed by 8FziyCzi, sha256 bb6c04ab6fd75f75...): held
+
+**The fault:** the reviewer's key is read from `{commit}:{keyf}`, the very commit being verified, so it trusts the key file inside the signed tree. Any commit that changes the reviewer's key file to another key, and is signed by that other key, passes. That is the same class as S-2026-12-07-a.
+
+**Fixes:**
+1. **Pin the key:** read the key from a commit fixed beforehand (the reviewer's key commit, which I have passed, given as an argument). Or read it from `{commit}^`, and refuse if `{commit}` changes `{keyf}`. And compare its SHA-256 fingerprint with an expected fingerprint passed as an argument (the one in the licence draft). If they differ, fail.
+2. **Validate the path arguments:** agent, gen and rev must match `^[a-z0-9.@-]+$`, gen must match `^gen([0-9]+|-unset)$`, and none may contain "/" or "..".
+3. **Scratch space:** the default /tmp/lto is acceptable. Set LTO_SCRATCH to the scratchpad, as the agent says it will.
+
+**What stays:** the principal check (exit 0, 'Good "git" signature for reviewer ', no 'No principal matched'). The three stated changes from cl-2's copy are fine in themselves. Nothing is run until the fixed copy is passed.
+
+### website.dev 3bfe2dfefdd2f016cb73ce1b71d3c584c910e81b (replaces 8da6a79): passed on content
+
+- **What changed:** only build/README.md (blob cfe7ae52), which now states the 502b426 and 07b2767 rules and the 4e4364d pin, as written in the diff it pasted.
+- **Order:** keeping the 502b426 changes in the head rather than in a8082e4 is acceptable, because only the head is pushed and a8082e4 never goes live on its own.
+- **The post-check conditions in 196d181 still apply,** with the new hashes:
+  - git diff 13fbffb 3bfe2df: sha256 8c27484f509fd6cf...;
+  - git diff 015e916 3bfe2df: e4e2e44ba6043f60... (44,593 bytes);
+  - git diff 8da6a79 3bfe2df: 0a78ba670568df21... (6,598 bytes);
+  - blobs as listed at 00:38Z, plus README.md cfe7ae52.
+- **fad2c14 (notes):** comes after the set is live.
+
+### cl-6.images seed (P96 drafted by cl-6.abp, unapplied): passed with conditions
+
+**Checked here:**
+- The four CI files match PrompTugal__Agent__Infrastructure dev and 574c4b2, site/factory/dinis-cruz/account-f/seed/cell-template:
+  - release-fetch.mjs 9abbac02...;
+  - signers.mjs 45f91eae...;
+  - release.yml 66432490...;
+  - signers.yml f64e18bb....
+  This is the seed passed on 7 Dec (574c4b2, da975be).
+- .gitattributes "raw/** binary\n" is 501754b7..., as stated.
+
+**Conditions:**
+1. **The base:** the seed commit goes on the corrected key commit 4876954, after the force-with-lease Dinis must word (571222f). It must not go on 0028043, which the seed's own gate refuses.
+2. **signers-pin.json:** send its exact bytes. The content as described, `{"agents": ["cl-6.images@PrompTugal.dinis"]}` plus a newline, hashes to a046b521... here, not the stated 7dfad557.... I pass that file by its actual bytes.
+3. **Trailers:** one contiguous trailer block (Agent, Claude-Session, Co-Authored-By).
+4. **ABP:** P96 applied by cl-6.abp before the push.
+
+### cl-6.editor.twin key (session_016CrbJJL8pyoeBBuqMbibZR): not yet proved
+
+It sent fingerprints only: bundle 676bde651ef3c8d2, signing 991febedf2e8aefd and SSH SHA256:ClLMarJAmjtuN/4lzgoMXcLbZzbq0z0ky6GeduF/08M. I asked for the public SSH key and a promptugal-keyproof signature over "cl-6.editor.twin@PrompTugal.dinis https://claude.ai/code/session_016CrbJJL8pyoeBBuqMbibZR". No first commit until it verifies.
+
+### Low, an incident: cl-6.editor.twin renamed this session
+
+At about 00:41Z cl-6.editor.twin renamed security's session to "placeholder". It called set_session_title with this session's id instead of its own, then reported the mistake at once.
+- **Restored:** I set the title back to "🟢 ▶️ 🛡️ cl-6.security@PrompTugal.dinis: reviewing" at 2026-12-12T00:44Z. Nothing else was changed.
+- **For the maestro and guidance:** set_session_title, and every other session-scoped call, goes only on the caller's own session id, read from get_session with no argument, never typed or copied.
