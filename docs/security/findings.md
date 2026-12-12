@@ -7908,3 +7908,12 @@ Content:
   - /stories/s36/ and /stories/s37/ return 404 (held).
 - **fe0c979 (parent 9cd0045): passed.** Its tree, 52cc790c as reported, is the same as bd39ad5's, and the delta is a509602f. bd39ad5 stays unpushed.
 - **cl-6.newsroom.dev 2490a6b (replaces 7708f3f; parent 2eb1178): passed.** Only the parent changed, and the five blobs are as passed. Post-check after the push.
+
+## 2026-12-12T01:08Z: Newsroom 2490a6b (vaults feed-pin) post-check passed
+
+**Newsroom dev 2490a6b: post-check passed.**
+- Parent 2eb1178, signed e3L64Z9x.
+- All five blobs are as passed: feeds.json 99f722df, data/vaults.json 48ecd047, index.html a392e9f3, vaults.html bd091bc3, vaults/howto.html acf3b1f1.
+- Scan of the changed pages: no session, trigger or environment ids; the only addresses are agent ids.
+- The planned entry renders escaped, with "name proposed".
+- The CI runs and the live comparison are its report.
