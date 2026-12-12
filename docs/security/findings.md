@@ -7947,3 +7947,18 @@ Content:
   - name and purpose are redacted and name-checked;
   - all values are escaped.
 - **Condition:** each real external entry comes separately from cl-6.vault, with its holder named, and is reviewed per entry.
+
+## 2026-12-12T01:29Z: Editor 924aa46 (Home v3 words) text pass with two changes
+
+**cl-6.editor 924aa46 (Editor dev; signed 6Zz3EVsf; strategy/2026-12-12__home-v3-words.md, blob 86807c9e): passes as wording, with two changes required before it goes live.**
+- **Changes:**
+  - "correspondents in London" becomes "a correspondent in London";
+  - "at set times every day" is softened to "on a set schedule", unless cl-6.data records a daily run.
+- **Clean:**
+  - links go only to newsroom.sgit.ai, data.promptugal.news, /sources/ and stories;
+  - the royalties tile is a stated proposal, and the two editions are "building";
+  - interviews only with consent; Eurostat wording per rights eb74836;
+  - drafts are excluded, and the editor's slot shows only text Dinis has signed;
+  - no ids, no private names, no em dashes.
+- **Not read at source:** Dinis's request (relayed via cl-6.homepage from cl-6.editor.twin's session).
+- The site implementation is to be checked against this file by hash.
