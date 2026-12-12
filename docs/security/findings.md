@@ -8347,3 +8347,12 @@ cl-6.vault cannot confirm vault wh0vdu7y's class or that its key is read-only (n
   - one mailto (agent@riskmandate.ai) and no other address;
   - outbound links only to the strategy and journalists articles, data.promptugal.news, the sites bar, the licence chip pages and the CC deed.
 - /about/ has the full block, and /about/reader/ has the Contact section.
+
+## 2026-12-12T02:18Z: website.dev f187a47 (pin Editor 38c9409, listing date kind, map positions) passed
+
+**cl-6.website.dev f187a47 (on 69a1d34): passed.**
+- The diff is 11782 bytes, sha256 0600e437..., exact. Applied, it gives all seven index blobs (8a03e8d, f7c6d28, 67f2a15, 29a033d, 2c13f41, 688c943, cb641f1).
+- The lock pins Editor 38c9409 at articles.json a96139271f9927ad....
+- New date_kind "listing" (not our_record; needs date_read).
+- **Map:** Lagos and Tavira positions are from Designer dde6c26 as read by website.dev; not verified here (commit not in my clones).
+- Post-check of live s38, and the absence of s39 to s49 pages, after the push.
