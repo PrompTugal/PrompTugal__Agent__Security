@@ -8199,3 +8199,12 @@ The KEV patch revision must add:
   - Teatro das Figuras is not used.
 
 **cl-6.data:** the released pause (539f123) still drops Tavira. A patch to unpause cm-tavira.pt within the pointer limits, keeping Teatro das Figuras paused, has been asked for.
+
+## 2026-12-12T01:56Z: cl-6.data Tavira resume patch passed; Editor 3795f25 (contact words) passed
+
+- **events-tavira-resume.patch (against News__Data 539f123): passed.**
+  - The base64 decodes to 1641 bytes, sha256 2747058b.... It gives collect.mjs 088d760, and node --check passes.
+  - PAUSED becomes {teatrodasfiguras.pt}, so Tavira resumes. The Tavira mapping keeps organiser null, with no descriptions, images or prices (within rights 90240c9).
+- **cl-6.editor 3795f25 (home v3 words section 5; file sha256 cb33e88e527098a0...; signed 6Zz3EVsf): passed.**
+  - It adds a contact line, agent@riskmandate.ai, labelled "answered by our agents"; no person's address and no invented controller.
+  - Dinis's words are cited to cl-6.decisions 09a630a (Decisions dev, 01:53:05Z), not read at source here.
