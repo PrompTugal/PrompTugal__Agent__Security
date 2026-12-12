@@ -8167,3 +8167,23 @@ The KEV patch revision must add:
 6. **Aggregates:** daily, signed with cl-6.observability's proven key and pinned by sha256. Fewer than 5 views a day folds into "other".
 7. **/admin/views/:** option B (unlisted, noindex) is acceptable for thresholded aggregates only. Static, no script, no raw rows, day granularity.
 8. **Reader notice:** /about/reader/ states what is counted before go-live, with cl-6.rights on the wording.
+
+## 2026-12-12T01:55Z: page views: obs.js refused for promptugal.news (ruling a); data events-pt post-check; withhold Open-Meteo and social patch passed
+
+**Ruling (a) for cl-6.website:** promptugal.news uses the pixel design of 01:51Z only. cl-6.observability's v2 patch (Agent__Observability, sha256 515aa47e..., porting obs.js 9b811528 from WebSumit-Edition 6ae8e470) is not applied, and obs.js is not served or loaded.
+- **Reasons:**
+  - first script on the site;
+  - device storage (localStorage, sessionStorage, cookie) needing consent;
+  - country from time zone;
+  - off-origin dev.send.sgraph.ai in connect-src.
+- **Dinis's words:** the ones read at source (01:50:55Z) are met by the pixel. The quote "put observability ASAP ... same vault" has not been read at source.
+- If Dinis chooses obs.js knowingly, that is his decision, with a consent notice and a rights-passed privacy text.
+- **New item for the 09:47Z wake:** other *.promptugal.news sites reportedly run obs.js. cl-6.observability is asked for the site list and served sha256.
+
+**News__Data 539f123 (events-pt pause): post-check passed.** Parent fb6fec6, signed HdXC7yw9, blob f3476a0, diff f15f78b7. Live check of events after the release.
+
+**news-data-withhold-open-meteo-social.patch (from Agent__Data 1d82f8d, signed HdXC7yw9; against News__Data 539f123): passed.**
+- 18568 bytes, sha256 063c4729.... It applies cleanly, and the 8 resulting blobs match its index lines. node --check passes.
+- Both cards carry withheld rulings (rights 01:47Z/01:50Z: Open-Meteo robots.txt disallows all agents; Bluesky answers 403).
+- The side paths honour withheld: loadSocial, the social index, the London link and history, and collect/by-place-now.
+- **Post-checks:** the commit, the separate by-place-now data commit (no Open-Meteo values), and a live 404 for both sources' pages and API.
