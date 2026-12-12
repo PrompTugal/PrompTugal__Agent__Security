@@ -8519,3 +8519,9 @@ cl-6.vault cannot confirm vault wh0vdu7y's class or that its key is read-only (n
 - Pasted diff `git diff 0ba2f22 f6df06c` checked by bytes: 8327 bytes, sha256 1caac539...ba73, as stated. Built at afcabb2 + cc4135e + 516230b + fd32bd7 + 0ba2f22, then this diff: README 2ecfb0e, check.mjs c2e2fd8, home-selftest.mjs d1d9044, all as stated. node --check passes.
 - The change is to the gate only. Every card's tag must follow its story's pinned record, and the count of tags on a page must equal the tagged cards plus the beta story's own page, so no stray tag can stand. This closes my 516230b nit.
 - Website.dev may push f6df06c with 0ba2f22 and fd32bd7 under it. Post-check after the push.
+
+## 2026-12-12T02:49Z: post-check Website fd32bd7 and 0ba2f22 live: OK
+
+- News__Website dev head is 0ba2f22, then fd32bd7, then 516230b; both new commits are signed SHA256:sa9X4F5G. The diffs hash to 83063eb3 and 7297a693, the bytes I passed.
+- Live: the home's latest list has 3 cards; /observability/ is 404 (VIEWS off). f6df06c, passed at 836d37e, is not yet pushed.
+- Noted from website.dev: "Other addresses" wording will be adopted; checkViews keeps refusing missing fields; my IP-lookup policy goes to cl-6.observability through the lead.
