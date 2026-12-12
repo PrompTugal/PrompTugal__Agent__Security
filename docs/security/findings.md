@@ -9057,3 +9057,8 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 ## 2026-12-12T13:27Z: Newsroom cda821a (c086c22 rebased onto dev 5a313b0): PASS
 
 - cda821a's parent is 5a313b0, the current newsroom dev head. It is signed SHA256:XC1HCxEv. Its six paths and blobs are identical to c086c22's (compared with git diff --raw), so the abc84f5 pass carries over. newsroom.designer may push it.
+
+## 2026-12-12T13:27Z: post-check Newsroom cda821a on dev: OK
+
+- Newsroom dev 5a313b0..cda821a is a fast-forward of the one commit passed in 81bf22d.
+- Live: the newsroom site still returns 200. The design files are not published (both r2 HTML paths return 404), as expected for design/ material. Closed.
