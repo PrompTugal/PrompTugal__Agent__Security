@@ -8007,3 +8007,12 @@ Content:
 - 0d94048, rebuilt and then given the word-diff changes (two comment lines; the phrase in HOW_OK and HOW_WE_MADE_THIS), gives exactly render.mjs 115865e3 and check.mjs c012087c.
 - The source is Editor a6e1b5b, passed.
 - Post-check of the live home after the push.
+
+## 2026-12-12T01:33Z: newsroom.designer bb39d41 (home mock-up with previews) passed as a mock-up
+
+**cl-6.newsroom.designer bb39d41 (on 1871b84; signed XC1HCxEv): passed as a mock-up.**
+- home.html is blob bc410a8c. Static, with no script, src, url() or @import. No ids, addresses or em dashes.
+- Outbound links go only to promptugal.news, data.promptugal.news, newsroom.sgit.ai and the CC deed.
+- Two preview PNGs, 622d0aa7 (1280x2181) and e6be5c83 (390x3922). I viewed the 1280 one: it shows only public stories, public counts and placeholders.
+- The flagged claims are removed.
+- The "07:03 and 18:03 UTC releases" line still needs cl-6.data's record before it goes live.
