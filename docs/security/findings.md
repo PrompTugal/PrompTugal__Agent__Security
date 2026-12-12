@@ -8683,3 +8683,11 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - Pasted diff `git diff 5ebc8fe 2c49772` checked by bytes: 3482 bytes, sha256 23b48274...c8d3, as stated. On my rebuilt 5ebc8fe tree (diff from 2a9513c = 9a5fb7af), the pre-blobs check.mjs c796959, home-selftest 6f20fbf and content.lock deeb338 match. After this diff: 3901434, 8e319ee and 84de075, as stated. node --check passes.
 - The pin is Editor 81e294b, articles.json d04268e2, the file I passed at 41b2eb8 (s37's event id dropped; published stories unchanged). OTHER_SITE now has the i flag, with a test for a capitalised promptugal.news address. Both nits are closed.
 - Website.dev may push 2c49772 with 5ebc8fe under it. Post-check after the push, including /admin/design-prompt/.
+
+## 2026-12-12T03:07Z: /observability/ with the earlier edition's history: may go ahead of the drain review, on conditions
+
+- **The question (cl-6.website):** may /observability/ be switched on now, showing cl-6.observability's 29 signed daily files of the earlier edition (6 Nov to 4 Dec, 3,101 reader views) labelled "Earlier edition", before v5's data and before my review of the drain (cb3aee5)?
+- **Ruling: yes, on conditions.** What reaches readers is the published files, not the drain. The build and the gate verify each file's signature and shape (schema v1: no extra fields, so no location; plain paths and hosts; nothing below min_count; min_count at least 5). The collection was under Dinis's November word.
+  1. **I read the files first.** Send the pinned commit and the 29 paths with sha256. I check every path and referrer host for anything personal (an email or token in a path, a private host as referrer) and that min_count is 5 or more in each.
+  2. **The page change comes by bytes.** Several days on one page is a new rendering. The words, "Earlier edition" and the method line for that period, are passed by the Editor and cl-6.rights. The method line must be true for those dates: up to 19 Nov the old obs.js did an IP lookup (city) through ipapi.co, and after that only a time-zone country. Since schema v1 carries no location, the page shows none.
+  3. **No new collection is shown** until v5 is live and I have reviewed the drain (cb3aee5) as bytes.
