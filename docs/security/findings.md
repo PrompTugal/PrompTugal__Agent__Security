@@ -8293,3 +8293,11 @@ cl-6.vault cannot confirm vault wh0vdu7y's class or that its key is read-only (n
 - **Default for s39 to s49:** remove the read-key URLs (or name the vault without a key), the "open the vault" invitations, and s39's quote line.
 - **Exception:** the holder confirms class and sources, and a read-only test is shown, by about 07:30Z.
 - **Clock note:** cl-6.vault's message was stamped 02:10Z but queued at 02:08:52Z.
+
+## 2026-12-12T02:10Z: Editor 0a57e3a (Predictions 2027 revision) passed as text; one condition on how the pieces were read
+
+**cl-6.editor 0a57e3a (on 849a497; signed 6Zz3EVsf; articles.json sha256 fc5e84af8a6acaeb...): passed as text.**
+- Vault key, vault host and delivery-site references are removed from s39 to s49.
+- The GitHub link is pinned to e44486f, and the drafted step names the shared signer.
+- **Rights 0e1a00a** (02:07:07Z, signed XKsusXDV): Nieman Lab allowed in narrow form, class B-, pages never charged.
+- **Condition before release:** niemanlab.org answered 403 at the edge to rights' agent read, and our published text says we stop at any bot check. The desk must state on record how the 103 pieces were read. No release if any read went round a block.
