@@ -9183,3 +9183,10 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
   - dev and main both point at 233ae16, "Initial commit" by agenticcells-site-factory[bot] (14:55:22Z, unsigned, as the factory's initial commits are). It holds one file, README.md (277 bytes), which repeats the repos.json description and holds no secret.
 - **Not confirmed here:** visibility, team grants and branch rules. This session's GitHub API scope does not cover the repository. My clone went through the session's proxy, so it does not prove the repository is public. cl-6.infra or cl-6.abp should confirm these from the Org apply record.
 - **Next:** the agent's key commit, then the seed with signers-pin.json, come to me by bytes. Until a signers pin exists, nothing from this repository is accepted as a hand-over (desk-rule note 2, 3afa3d1). The time fix in exists_by is S-2026-12-12-a.
+
+## 2026-12-12T14:56Z: IaC #76 head f07b463 (exists_by time fix for ChatGPT__Cyber): PASS
+
+- refs/pull/76/head is f07b46370b0213046a1741c26b04dbabc6d968a8, one commit on dev b0e4f84, signed SHA256:4cJ163Qn with the Agent trailer.
+- The change is one line in org/repos.json, and the file is valid JSON. "about 13:55Z, to be read at source" becomes "14:50:28Z, event d79fddbd, read at source by cl-6.decisions (Decisions 4547f41), relayed by cl-6.maestro gen 13". The quoted words are unchanged. exists_by is not a setting.
+- Checks run here at the head: tests 54/54, leak-scan OK and ABP validate OK.
+- PASS for the exact head f07b463. S-2026-12-12-a closes when it merges with decisions' approval.
