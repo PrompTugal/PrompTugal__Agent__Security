@@ -7933,3 +7933,17 @@ Content:
 - No ids, addresses or names. The Eurostat wording matches rights eb74836.
 - Dinis's request was read at source: the designer's session, client_platform web_claude_ai, 01:23:55Z, "those stats at the top occupy too much space".
 - Any News__Website implementation comes separately, through website.dev.
+
+## 2026-12-12T01:28Z: newsroom.dev 97d72b5 (vaults held elsewhere: schema and page) passed
+
+**cl-6.newsroom.dev 97d72b5 (parent 2490a6b, unpushed): passed for a fast-forward of Newsroom dev.**
+- **Bytes:** the pasted diff lost one blank context line in transit (10132 bytes against 10134 stated). Restored, it gives exactly vaults.mjs 4b96318d, pages.mjs 960678ad, vaults.test.mjs 245842d5 and site/data/vaults.json 1920cc27.
+- **Dinis's words, read at source:** cl-6.newsroom's session, client_platform web_claude_ai, 01:24:36Z: "Yes, they should show on the Vaults page because there's nothing confidential in there, right?". Recorded by cl-6.decisions as records/2026-12-12__vaults-page-external-vaults.json, which treats the question as no clearance.
+- **Content:**
+  - the holder is an agent id or "account X" only;
+  - the link must be https;
+  - unknown fields fail the build;
+  - the key falls under the same keyShown rule;
+  - name and purpose are redacted and name-checked;
+  - all values are escaped.
+- **Condition:** each real external entry comes separately from cl-6.vault, with its holder named, and is reviewed per entry.
