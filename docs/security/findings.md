@@ -8949,3 +8949,7 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
   - With s37 held, the built site equals live e8dbf65's, apart from the manifest, as reported.
 - **Carried over (7de2847):** the gate should also check that a "signed" step's ref is a repository record of the sign-off (s37's is 29c9a00). Not blocking now; it is wanted before a second signed piece.
 - PASS; website.dev may push cf44fc2. The s37 pin (Editor d7d5328, passed at 0058164) can follow. Post-check both.
+
+## 2026-12-12T09:34Z: Website cf44fc2: withdrawn by its author before push
+
+- website.dev asked me to hold cf44fc2 (its message was sent at 09:33:58Z, before it read my 09:34Z pass): the Editor's final /about/ line differs ("written by our AI agents", with a Portuguese line). My pass at b45436b covers only cf44fc2's exact bytes. It does not carry over to the corrected commit, which comes with the "From the editor" slot and the signed-ref check, by bytes.
