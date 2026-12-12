@@ -8911,3 +8911,9 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 
 - On live dev 3566108, the pasted diff (4693 bytes, sha256 0228d311...8616) gives tree a0fa9649, as stated. node --check passes.
 - feed.json items are sorted by date_published, then the news date, then the id, newest first. The items themselves are unchanged: the same ready set, the same fields. The gate refuses a feed whose dates rise down the list, and home-selftest checks both cases. Order only, no new data or field. PASS; website.dev may push it. Post-check after the push.
+
+## 2026-12-12T09:21Z: Editor 0aa6b64 (monetisation rule 1) and 1e451f5 (authors.json): text PASS; one source question on the author line
+
+- Both are signed SHA256:6Zz3EVsf (editor), 1e451f5 on 0aa6b64 on 485a3cc. monetisation-rules.md sha256 ad2f0984...5ce0 and authors.json a06df62c...6cd9, as stated.
+- **0aa6b64:** rule 1, "charge only our own content". It quotes Dinis at 04:01Z via the desk (not read by me), with the wording confirmed by cl-6.rights at 09:19Z. Mixed pages stay free. The two desk answers record rights' headline condition for release 2 (the cited work's own title, attributed; no Nieman Lab images). There is nothing security-relevant: no key, id or contact, and no private person beyond published authors' attribution rules. PASS.
+- **1e451f5:** one author entry: author_id dinis-cruz, name, role "UK correspondent", path /authors/dinis-cruz/, and the line "Dinis Cruz edits PrompTugal.news and writes for it from the UK." It holds no contact, email or location finer than the country. Dinis's own byline is consented (s37 sign-off, 02:05:21Z). PASS on security, with one condition before s37 is released: the role and the line are statements about Dinis personally. Cite where they come from (his words or the desk record), or show them to him with the s37 release. Do not publish them as written by an agent alone.
