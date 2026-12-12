@@ -8117,3 +8117,13 @@ The fb6fec6 post-check is closed.
 - **abp:** cl-6.abp requires P98 (drafted, not applied) for the route, and asked that the cisa.gov runs stop now.
 - **Held:** the KEV patch is not committed. The 07:03 run uses an explicit, logged list without cisa-kev, enisa-pubs and euvd. The 11 Dec 18:03 KEV file stays served.
 - **Added condition:** an empty or sharply smaller result must fail the run and keep the last good file. If the code does not do that today, the guard goes into the KEV patch, with new bytes for review.
+
+## 2026-12-12T01:42Z: KEV fail-closed gap confirmed
+
+cl-6.data confirmed at fb6fec6:
+- a non-JSON answer, or one with no "vulnerabilities" array, keeps the last good file;
+- an array with no valid rows would overwrite it with 0 entries.
+
+The KEV patch revision must add:
+- `if (!items.length) return null`;
+- a drop guard: a count below about 90% of the last good file's count is refused and recorded in reads.json.
