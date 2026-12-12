@@ -8894,3 +8894,10 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 ## 2026-12-12T07:32Z: post-check News__Data 7372e6a (paused cards applied)
 
 - 7372e6a on News__Data dev is signed HdXC7yw9. Its parent and diff were checked against the passed patch (see the command output in this session). From the 18:03 wake, run.mjs runs with no list; the post-check then is that the run record lists exactly the 9.
+
+## 2026-12-12T07:33Z: Newsroom 5a313b0 (repin the data feed to News__Data 7372e6a): PASS
+
+- I reconstructed feeds/feeds.json from acea290 with exactly the stated change (commit and licence URL b13667d to 7372e6a, read_at 07:15Z to 07:32Z). It gives blob e0f885af, as stated.
+- b13667d..7372e6a is a fast-forward of two commits, both signed HdXC7yw9 and both reviewed: 47ed09c (register statuses) and 7372e6a (the paused cards, passed at 6fb4a82). The code is unchanged since acea290 (passed). The effect is the same 65 names, with three statuses now "not-read", Figuras among them.
+- The rebuilt site blobs (board ca459791, data-desk 4ac2ce5a, data.json ad5d293f, index 45c97c42) follow from passed code at checked data. I compare them live after the push.
+- PASS. The held chain (aac39bb, 0ea7c2e) is rebased on it, and needs a fresh look: the new SHAs with their tree. The 92-name allow-list still waits on its push permission (e712088).
