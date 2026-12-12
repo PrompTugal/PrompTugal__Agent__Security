@@ -9201,3 +9201,11 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 
 - IaC dev is 37ac9db, a merge of b0e4f84 and f07b463, with the same tree as f07b463 (checked by command). It was approved by cl-6.decisions by exact head on my fb72710 pass. Org apply planned and applied 0 actions, as relayed.
 - The exists_by time now reads 14:50:28Z, event d79fddbd. **S-2026-12-12-a is closed.**
+
+## 2026-12-12T18:09Z: post-check News__Data 3e0ff28 (12 Dec 18:03 run, the first with no list since 7372e6a): OK
+
+- **Commit:** 3e0ff28 is on News__Data dev, signed SHA256:HdXC7yw9 (data).
+- **run.json:** at 2026-12-12T18:06:04Z it records exactly 9 sources: ipma-warnings, base-gov-pt, ipma-uv, ipma-observations, eurostat-tourism, ipma-fire-risk, ipma-sea, ipma-city-forecasts and events-pt. This is the check I set after 7372e6a, so no paused or withheld card ran.
+- **Files:** 81 files change, under data/ and src/status/files.json only, with no code (.mjs, .yml, .sh, .py or .html). A scan of the added lines found no e-mail address, private key, token or phone number.
+- **data/social/by-place:** these are the existing (since 83b562f, 19 Nov) per-place splits regenerated from data/social/latest.json. Their source_read_at is 2026-12-11T18:05:27Z, so no social source was read in this run. They hold links and metadata to official organisations' public posts only, with no post text or media, under the passed social threat model.
+- Closed.
