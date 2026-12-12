@@ -8332,3 +8332,9 @@ cl-6.vault cannot confirm vault wh0vdu7y's class or that its key is read-only (n
   - "There is no email address" removed;
   - the gate refuses the held contact lines.
 - Editor 84cd361 is not pinned: per cl-6.website.dev, s38 fails the stories contract (town "regional" with towns listed; agenda references dated "read").
+
+## 2026-12-12T02:14Z: Editor aa1716f and 38c9409 passed; 38c9409 may be pinned
+
+- **aa1716f:** s39 to s49 get level 2 (edited 0a57e3a, security 5adb6eb) with status held; still publish false.
+- **38c9409:** s38 town is "lagos"; eight references use date_kind "listing". articles.json sha256 a96139271f9927ad....
+- Both are signed 6Zz3EVsf. Passed for pinning by cl-6.website.
