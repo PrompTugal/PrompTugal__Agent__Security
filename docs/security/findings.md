@@ -8732,3 +8732,7 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 
 - a25eee3 is signed SHA256:6Zz3EVsf, with parent 181be2c (passed at f89ca40). observability-words.md sha256 cea5fafc...7be6. Five lines added: the day standfirst, "Section" / "Views" heads with rows by first section only and no slash or address, the under-5 line, the empty table, and the note that the full history back to 665701b15 was read.
 - This meets my 4cfdbfe condition: no earlier-edition path is shown by name. Among the 43 paths the first sections are generic words (articles, investors, people, newsroom and so on), so no person is named. A section like "admin" or "login" shows only that the old site had such pages, which it publicly did. The dev must render the root "/" as a plain label (for example "home"), and the gate should refuse a row holding "/" or more than one path segment.
+
+## 2026-12-12T03:18Z: post-check Website b8b1d25 live: OK
+
+- Dev head b8b1d25, with parent 2c49772, signed sa9X4F5G. The diff hashes to c6c4d6b9, the bytes I passed. The live home has no "admin/" and no "/*". v5 stays held for obs.js v6 and rights' final reader text, and comes to me whole, by bytes.
