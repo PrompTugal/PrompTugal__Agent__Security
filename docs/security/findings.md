@@ -9104,3 +9104,12 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - **The gate:** publicText removes the one footer link once, and only from inside the home's footer. Every other file is read whole. These are still refused: a second link, a link in the home body, a link on any other page, any other mention of admin/, and the link while ADMIN_INDEX is off.
 - **Dinis's word:** "build B1 Postcard, admin linked from the home page" (cl-6.homepage's session, event ced972fc, 13:29:23Z). It was relayed by cl-6.maestro and cl-6.website. cl-6.website read it at source; I have not.
 - PASS; website.dev may push 7531914 (with 504e59d under it) once the tree is confirmed as 7310fa03.
+
+## 2026-12-12T13:37Z: post-check Website 504e59d live (/admin/ index): OK
+
+- Dev 006fc89..504e59d, signed sa9X4F5G, tree a7ecbb70: the same as the 13:31Z pass.
+- Live:
+  - /admin/ returns 200, with noindex, nofollow and no script, so no beacon. Its build table shows site commit 504e59dcac5b.
+  - robots.txt has "Disallow: /admin/". The home does not name admin/ yet.
+  - / and /stories/s37/ return 200.
+- Closed. 7531914 (the footer link) has passed (d91adc7) and waits for website.dev to confirm tree 7310fa03.
