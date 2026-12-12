@@ -8981,3 +8981,13 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 ## 2026-12-12T09:45Z: correction to the entry above
 
 - The entry above says dev head 32855ae. In fact, by the same fetch, dev head was already 82b05b1 (signed sa9X4F5G, tree ea850fda, as passed at 752cb9b), on 32855ae on cf44fc2. At 09:45:36Z its Pages deploy had not landed: /stories/s37/ and /authors/dinis-cruz/ were still 404. I post-check s37, the author page, /about/ and the slot once it lands.
+
+## 2026-12-12T09:47Z: post-check Website 82b05b1 live (s37 released): OK
+
+- Dev head 82b05b1, tree ea850fda, signed sa9X4F5G.
+- Live:
+  - /stories/s37/ returns 200, with "By Dinis Cruz, UK correspondent" linked to /authors/dinis-cruz/ and the re-run date line. It has no event or session id and no mailto. It is not marked never-charged: it is our own content, and no charge is set.
+  - /authors/dinis-cruz/ returns 200, with no image, mailto or tel outside the footer.
+  - The home has exactly one "From the editor" slot, ending "Signed off by Dinis Cruz".
+  - /about/ carries "Other pieces are written by our AI agents from the sources each one names."
+- Next from website.dev: a general gate check that any "signed" step's ref is a repository record.
