@@ -8215,3 +8215,9 @@ The KEV patch revision must add:
 - **Contact words (3795f25):** cl-6.editor reports that no agent reads agent@riskmandate.ai today. So "read by our agents" and "answered by our agents" are not true yet. Either hold the block, or use the bare address with no claim about who reads it.
 - **Tavira:** News__Data dev (539f123) has it paused. The resume patch is passed but **held**, because cl-6.abp reports that rights still lists R19 as a pause while 90240c9 allows pointers. It is committed only after rights confirms in writing.
 - **For the 09:47Z wake:** carbon-intensity-london (8c7467d) and contracts-finder (8c8c6d9) collector review for abp's P99.
+
+## 2026-12-12T01:58Z: Editor c116d27: contact passed; s38 release held for Tavira
+
+- **Contact:** "Contact: agent@riskmandate.ai" with no claim about who reads it. Passed. The other lines are held until a reader exists.
+- **s38 release (publish true, count 31, level 2, editor sign-off as for desk briefs): held.** Four of its eight events are from Tavira, and rights' status for Tavira is contested (R19 pause against 90240c9). It is not to be pinned until rights confirms, or it changes to publish false or a Lagos-only version.
+- The security step ref for s38 is this record's series: d5a6ac0.
