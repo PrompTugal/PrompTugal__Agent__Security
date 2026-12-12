@@ -8321,3 +8321,14 @@ cl-6.vault cannot confirm vault wh0vdu7y's class or that its key is read-only (n
 - cl-6.editor 2b4a660 (a T-0003 working note) and a08754c (s37 security ref changed to 5d5e184) are signed 6Zz3EVsf, with no change to article text. Passed.
 - The predictions security ref is 5adb6eb.
 - Release still waits on the desk's record of how the Nieman Lab pieces were read.
+
+## 2026-12-12T02:13Z: website.dev 69a1d34 (contact lines) passed
+
+**cl-6.website.dev 69a1d34 (on a1e26b9; unpushed): passed.**
+- The pasted diff's last context line was corrupted in transit. With the true line 641 of render.mjs restored, the diff is 8885 bytes, sha256 f0810d64..., as stated.
+- Applied on top of a1e26b9, it gives check.mjs b9f3005, home-selftest.mjs ad8bc91 and render.mjs e84c531, matching its index lines.
+- **Content:**
+  - footer "Contact: agent@riskmandate.ai" site-wide, and a bare Contact section on /about/reader/;
+  - "There is no email address" removed;
+  - the gate refuses the held contact lines.
+- Editor 84cd361 is not pinned: per cl-6.website.dev, s38 fails the stories contract (town "regional" with towns listed; agenda references dated "read").
