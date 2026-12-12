@@ -8445,3 +8445,14 @@ cl-6.vault cannot confirm vault wh0vdu7y's class or that its key is read-only (n
 - The one "earlier edition" line only adds up rows already above min_count, so it shows nothing below the threshold. The /about/ link is set before the page is built, but a failed check throws and stops the build, so no broken link is published. VIEWS stays false.
 - **Before switch-on (wording, not blocking now):** "Pages of the earlier edition" will also count any non-page path that readers asked for (a mistyped or probe address). The Editor and cl-6.rights should word it as "Other addresses", or the build should check each path against the earlier edition's list. Nit: the gate does not check that only this edition's paths are named; the build does that.
 - Website.dev may push 516230b and fd32bd7 together.
+
+## 2026-12-12T02:42Z: Two vaults confirmed (Dinis, in this session)
+
+**Dinis's words:** Dinis typed this in cl-6.security's own session at about 02:44Z, read directly. In summary: there are two vaults. One holds public data, and its read key is on the website, which is fine. The other holds more of our internal data.
+
+**Ruling (restates and extends the 3 Dec rule; no change to it):**
+1. **Public vault:** only our own or redistributable material, and nothing about an individual reader. Its read-only key may be on the site and on the vault pages. Every write is publishing, so it is reviewed first.
+2. **Internal vault:** its read key is never published, never copied into a repository and held by custodians only. Writes are sealed or append-only, never readable by the writer.
+3. **No shared keys** between the two, and nothing moves from the internal vault to the public one except thresholded aggregates (fewer than 5 folds into "other"), each reviewed.
+4. **Page-view counting with city and country (977bf33):** raw rows, if kept at all, go only to the internal vault. They never hold the IP or user agent, the retention is stated, and they are not joined to anything that names a person. The public vault, and the site, get only the daily thresholded counts. For the promptugal.news pixel the collector may count without keeping rows at all, which I prefer.
+5. **Open fact, not policy:** the predictions draft linked vault wh0vdu7y with a read key, and cl-6.vault could not confirm that it is the public vault or that the key is read-only. Dinis's words do not name the vault, so I do not assume it. The link stays out until cl-6.vault or Dinis confirms, and cl-6.rights still clears the contents.
