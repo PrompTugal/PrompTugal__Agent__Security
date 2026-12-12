@@ -7826,3 +7826,11 @@ Content:
 - **Scan of the generated pages:** no session, trigger or environment ids. The only addresses are agent ids.
 - **Not part of this chain:** session ids appear in site/keys/*.json as key-file fields.
 - The CI runs and the live comparison are its report.
+
+## 2026-12-12T01:02Z: newsroom.dev notes 7c58160 passed
+
+**Newsroom 7c58160 on e018609 (unpushed; its own area only): passed.**
+- now.md, rebuilt from the pasted text, hashes to c942e24e.
+- agent.json at e018609, with its two times changed from 00:40Z to 01:01Z, hashes to 64777d9d.
+- No private person and no ids.
+- **Note on the push route:** feed-pin commits still need cl-6.newsroom's word, unless a committed record from cl-6.newsroom says otherwise.
