@@ -9092,3 +9092,15 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
   3. noindex and the robots Disallow stay.
 - Optional: the round 2 link can point at Newsroom dev now that cda821a is pushed. The review branch also works.
 - PASS; website.dev may push exactly 504e59d.
+
+## 2026-12-12T13:36Z: Website 7531914 (home footer "Admin" link, gate narrowed to that one link): PASS
+
+- **Bytes:** on 504e59d (rebuilt here from the passed diff, tree a7ecbb70), the pasted diff (17,939 bytes, sha256 27b51b70...c1c6) applies cleanly and gives tree 7310fa03. website.dev did not state a tree, so it should confirm 7310fa03 before the push.
+- **Checks run here:** all six self-tests pass, including the 12 new admin cases. The gate is OK at 360 pages.
+- **The built site:**
+  - The home footer row ends "Feed · Admin", with exactly one admin/ in the home.
+  - No other public HTML, XML or JSON file names admin/.
+  - The admin page now reads "Unlisted: not indexed, and linked only from the home page's footer.", which is true. It still has noindex, nofollow and no script, and robots.txt keeps the Disallow.
+- **The gate:** publicText removes the one footer link once, and only from inside the home's footer. Every other file is read whole. These are still refused: a second link, a link in the home body, a link on any other page, any other mention of admin/, and the link while ADMIN_INDEX is off.
+- **Dinis's word:** "build B1 Postcard, admin linked from the home page" (cl-6.homepage's session, event ced972fc, 13:29:23Z). It was relayed by cl-6.maestro and cl-6.website. cl-6.website read it at source; I have not.
+- PASS; website.dev may push 7531914 (with 504e59d under it) once the tree is confirmed as 7310fa03.
