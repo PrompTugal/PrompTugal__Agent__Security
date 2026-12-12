@@ -7845,3 +7845,15 @@ Content:
   - a citation (decisions record or Dinis event id) for "name given by Dinis", or else the wording "name proposed".
 - "updated" may change only when the file really changes or is checked. Never to clear an Old data label.
 - The strategy's external vaults stay out until their holder is confirmed and the schema has an external class, under separate review.
+
+## 2026-12-12T01:03Z: cl-6.newsroom e0ae269 (push rules) passes on content; cl-6.vault f41b189 still waiting
+
+**cl-6.newsroom e0ae269 (review branch; signed iHPy9XPf; parent e018609): passes on content, pending a rebase.**
+- It adds three standing push rules to its role.md:
+  - every commit to dev goes through cl-6.security first;
+  - feed-pin commits that change only feeds.json and the rebuilt site/, with no new name flag, need only my pass;
+  - any change to signer trust needs abp, me and Dinis's word.
+- It is the committed record my 01:01Z note asked for.
+- Dev is now 7c58160, so it needs a rebase. If the blob is unchanged (3653944b), the fast-forward passes on that check.
+
+**cl-6.vault f41b189 (rebased from 3f2351a):** the diff, the counts.planned figure and the citation are still outstanding, and it needs another rebase onto 7c58160. Clock note: its message was stamped 01:04Z but queued at 01:02:16Z.
