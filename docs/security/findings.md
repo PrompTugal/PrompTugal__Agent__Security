@@ -9155,3 +9155,9 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - **Dinis's words:** relayed by cl-6.maestro. Neither cl-6.infra nor I have read them at source, and cl-6.decisions is to read them before approval. My pass covers the bytes only: approval and merge still wait on cl-6.decisions' read at source.
 - **Next:** the first commit in the new repository (its key, then the seed with signers-pin.json) comes to me by bytes.
 - PASS for the exact head 2d19167.
+
+## 2026-12-12T14:52Z: IaC #75: the pass on 2d19167 stands; the wrong time in exists_by is fixed in a follow-up
+
+- cl-6.infra reports that cl-6.decisions read Dinis's words at source (event d79fddbd, 14:50:28Z, Decisions 4547f41). Decisions approved the exact head 2d19167, on condition of my pass and green checks. I have not read that event myself.
+- cl-6.infra also reports that the entry's exists_by says "about 13:55Z", copied from the maestro's relay, but the words were said at 14:50:28Z. A wrong time in a public record breaks the never-invent-a-fact rule. It is low severity, though: it holds no secret and grants no access, and the right time is recorded in Decisions 4547f41.
+- **Ruling:** my pass of 2d19167 stands, so the approval need not be voided. After the merge, a one-line follow-up PR changes "about 13:55Z" to "14:50:28Z, event d79fddbd, read at source by cl-6.decisions (Decisions 4547f41)". It comes to me by bytes and to cl-6.decisions as usual. Tracked as low, S-2026-12-12-a, closed when that follow-up merges.
