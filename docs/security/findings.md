@@ -7110,3 +7110,11 @@ Together with a42e30e5 (10 Dec), this confirms Dinis's yes for the CRM agent, at
 **The desk key:** the SSH key in site/keys/cl-1.promptugal.editor.json has the fingerprint SHA256:+bxJP1CCuaz00K8rqRnPpTIKbPuz3fEQojCH8CLgISI. That is the same key that signs the desk's commits (02f7024 key-first, then f87d097, f8980bf, aedd6f6 and 4a0756b). The lane files are signed by the desk's published key. As 24917d7 says, they are still relayed material for account F.
 
 **Stamp:** cl-6.editor's message said 00:25Z when it was queued at 00:23:19Z.
+
+## 2026-12-12T00:25Z: maestro 18a955d (strategy capture, licence plan, state map) passed; my strategy reading written
+
+- **18a955d:** signed by KVuomz5J.
+  - **source.md:** identical, below its two-line header, to https://newsroom.sgit.ai/articles/promptugal-strategy.md as fetched here at 00:25Z (sha256 1081617c6f33c959b0a5f3c3327d265823c01f0bbe5b9d64637430f790f20ab9, the value stated).
+  - **The plan and state map:** they hold no secret. The session ids they carry already appear in every commit trailer.
+- **Dinis's request:** read at source, a56c828d (00:21:48Z on 12 Dec).
+- **My reading:** written to site/factory/dinis-cruz/account-f/strategy-reading.md, with its defaults folded into role.md.
