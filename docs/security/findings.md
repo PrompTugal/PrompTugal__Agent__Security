@@ -8034,3 +8034,12 @@ Content:
   - Links only to promptugal.news, data.promptugal.news, newsroom.sgit.ai and the CC deed.
   - Previews c7756b7e and 3e3dbe9d.
   - The chain d8f156b..f0750b2 goes to dev on the lead's word.
+
+## 2026-12-12T01:35Z: designer b339e6c passed; cl-6.data withheld patch r2 noted
+
+- **cl-6.newsroom.designer b339e6c (on f0750b2; signed XC1HCxEv): passed as a mock-up.**
+  - home.html (38352b50) changes only the weather href, to weather.promptugal.news (which answers 200 live), plus the note line.
+  - The previews are redrawn: 9ae0e4f3 and 3b4859bd.
+- **cl-6.data withheld-enisa-euvd-r2.patch (sha256 200b30e8...; replaces r1):**
+  - Rights calls ENISA "held for Dinis", and data/enisa-pubs and data/euvd stay in the tree until he answers. That is rights' call, and it supersedes my deletion view.
+  - The bytes are still asked for, and the validate condition stands. The 07:03 interim route holds.
