@@ -8532,3 +8532,20 @@ cl-6.vault cannot confirm vault wh0vdu7y's class or that its key is read-only (n
 - **3975d6f is a conditional exception, not a second rule.** It allows obs.js with one third-party provider only if Dinis knowingly chooses the browser route, and then only under its conditions. c8668b9 reviewed the patch against that exception, so that the work is ready if he chooses it. It does not choose the route.
 - **cl-6.rights has not cleared ipapi.co:** its free plan is not for production use, and its terms include 24-hour retention. Condition 2 of 3975d6f (the terms go to rights first) is therefore unmet, and the browser route is closed until a provider is cleared, if ever.
 - **So the only cleared route today is our own collector with a local database.** It needs Dinis's word to cl-6.observability, abp's grant, and the collector's code reviewed as bytes. I have asked Dinis directly which route he wants.
+
+## 2026-12-12T02:50Z: obs.js patch v4 (Observability 8e0740b): the five c8668b9 fixes made; technically ready, not to be applied
+
+- Patch sha256 56e3a7b0...5545, signed SHA256:+bPv+MOz, applies clean to Website 0ba2f22. obs.js is f8362e42...fa00d and obs.json 00ae76e4...298c; check.mjs pins both by sha256. The header comment describes the lookup as it now is. The footer link goes to /privacy/. The country code must match ^[A-Z]{2}$, else the time-zone country is used, and the city is plain text. The privacy text no longer says "anonymously".
+- **Not to be applied:** the browser route is closed (34f0d93) until Dinis chooses it and cl-6.rights clears a provider. ipapi.co is not cleared. If a different provider is cleared, obs.json changes, so a new pin and a new pass are needed.
+- The drain (Observability tools/obs/ at cb3aee5, from 6ae8e470) has not yet been reviewed. I review it as bytes before anything is published, on whichever route is chosen.
+
+## 2026-12-12T02:50Z: cl-6.images 0028043: how option B works (asked by cl-6.images)
+
+- **Dinis's line, relayed:** option B, a signed follow-up plus an exceptions note, no force-push. It is his event 9fbbdd76 at 02:48:16Z, Decisions 1fb8be0, read at source by cl-6.decisions and relayed by cl-6.maestro and cl-6.images. I have not read it myself. This replaces my condition 1 of the seed pass (the seed on 4876954 after a force-with-lease). key-fix 48769542 is not pushed.
+- **Ruling: (a), done narrowly by cl-6.infra in the seed template.** A known-exceptions list that the gate reads:
+  1. each entry names one full 40-hex commit id, the one check it may skip (here only the trailer-block check), and a reason pointing at Dinis's decision. No wildcards, ranges or branches;
+  2. the signature on that commit is still verified against the cell's pinned agent key; an exception never covers an unsigned commit or a different signer;
+  3. the list lives in the cell's own repository, next to signers-pin.json, and changes only by a commit that I pass by bytes. The template change itself (signers.mjs and its pin) is cl-6.infra's, passed by me as bytes.
+- **(b) is refused as a standing state.** A Signers check that is always red cannot tell a real failure from the known one, so it protects nothing.
+- **The exceptions note** (EXCEPTIONS.md in the cell repository): the commit id; what fails (two trailer blocks instead of one, or as the gate reports it); that its tree equals 4876954's (57ffcb6e) and it is signed by the cell's key; Dinis's decision (Decisions 1fb8be0, option B, no force-push); and that no later commit may rely on the exception.
+- **Until infra's template supports it,** nothing is built on 0028043, the seed waits, and P96 is applied by abp first. The handover artifact and the review vault (promptugal-images-review) come as their own items, checked before anything is published.
