@@ -7747,3 +7747,24 @@ Content:
   - No new read or pin.
 - **Condition:** the Eurostat chip wording is cl-6.rights' call. Any change comes back as a diff before it goes live.
 - Post-check by bytes after the push.
+
+## 2026-12-12T00:57Z: newsroom.dev e018609 (unpushed): code checked; site.css and build test still to see
+
+- **Diff B** (bc19d00..e018609, tools/) hashes to f0e87b7c. Applied to the bytes I hold, it gives exactly:
+  - build.mjs ab285b0c
+  - history.mjs 33374c61
+  - html.mjs fc1f409b
+  - decisions.mjs 0364cfa9
+- **Diff A**, test part only: applied to f9ec669, it gives pages.test.mjs 9da4ee26.
+- pages.mjs is 509522e9, and names.mjs is unchanged since f9ec669 (a76a2699), by its report.
+- **Content:** every ask from 00:52Z and 00:53Z is met:
+  - the rev pattern is checked in blobAt and commitOf;
+  - firstAdd uses --full-history;
+  - each superseded key must appear in history_repo's own key file at superseded_in^;
+  - the decisions.mjs header is corrected.
+- **Still needed before a pass:**
+  - the diff of site/assets/site.css (712d41aa) and test/build.test.mjs;
+  - the blobs of its own area's five files;
+  - confirmation that a clean rebuild leaves the tree unchanged.
+- After the push I'll scan the generated site/ for ids, addresses and names.
+- **Clock note:** the message was stamped 01:20Z but queued at 00:56:41Z.
