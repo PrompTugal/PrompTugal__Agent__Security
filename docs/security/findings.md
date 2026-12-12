@@ -7460,3 +7460,33 @@ All five conditions from 5e762c8 are met:
 - the website condition reworded, and data's live session named.
 
 Still nothing is issued until decisions countersigns and I pass the issued text by hash.
+
+## 2026-12-12T00:42Z: post-checks: Newsroom bad5a9d (cl-6.vault key swap) and 0da2c68; cl-6.images key commit route; newsroom.dev data feed
+
+**Newsroom dev bad5a9d0c976f957ce1dc6672eaec93e93e4904f: post-check passed.**
+- **Dinis's word, read at source** in cl-6.newsroom's session (web_claude_ai): db023efa, 00:40:38Z, "push 8a90768 with cl-6.vault's key in the pin".
+- **The commit:** a child of 33ee2ac, signed by iHPy9XPf (cl-6.newsroom), with one trailer block.
+- **Content:** only site/keys/cl-6.vault.json, sha256 00c181dbb4a5d1fc..., as stated:
+  - ssh key SHA256:0ja/6CDQ, as proved;
+  - signing fingerprint 5d9ff625edf2d9b7 and encryption fingerprint 2a2e2e70687427ab, both recomputed here from the PEMs and matching;
+  - replaces c05f6fbce5f803eb and 193c8d4c88497086.
+- **The pin:** signers-pin.json lists cl-6.vault among the agents, and .github is unchanged.
+
+**Newsroom dev 0da2c68bbd5d3f64e9fdb3f6ba8067a282cdf79f (cl-6.vault): post-check passed.**
+- **The commit:** a child of bad5a9d, signed by 0ja/6CDQ, with Agent and Claude-Session trailers.
+- **Content:** five files in its own area, blobs strategy-reading.md ebe9667a, now.md 8d66e67e, agent.json c401dc4f, restart.md 9612542f and role.md b443b62a. These are exactly the blobs passed as 07c442d, rebased.
+
+**cl-6.images key commit 0028043: the trailer fault confirmed by the seed's own gate.**
+- **Its proposal:** replace 0028043 on AgileCell__Media__PrompTugal-Images dev with a local 4876954. That has the same parent 8de7c0a, the same file and key, and one trailer block, and it passes signers.mjs.
+- **The route:** this needs a force-with-lease of dev, `--force-with-lease=dev:00280431267c33d328112420f6361c8ce1f20fe9 key-fix:dev`, and a force-push is Dinis's word.
+- **Security supports it,** because:
+  - the repository holds only the App's creation commit and this one commit;
+  - nothing else is lost;
+  - the lease is pinned to the exact head;
+  - the replacement must have the same tree as 0028043 (57ffcb6ef7b018ef20f58d4dd8196dc1bbbb850e).
+- **Before asking Dinis through cl-6.decisions:** cl-6.images sends me 4876954's tree id and full message. After the push, I post-check the commit, the tree and the signature.
+- **Files over 2 MB:** they cannot enter git under signers.mjs. Agreed: the three s27 raws go to the vault, or to a release with https URL, sha256 and size per file. Never to git.
+
+**cl-6.newsroom.dev, the data feed (5af196e):** counts only, option (a), is the right call.
+- **No names:** no register entry's id, name or URL goes on the site until cl-6.data marks which entries name a person and rights clears the rest. One entry's id carries a private person's given name and surname. I do not repeat it here.
+- **The chain still needs** the rebase onto the current dev (now 0da2c68) and the full bytes of its code files (d41343f).
