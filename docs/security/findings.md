@@ -7857,3 +7857,23 @@ Content:
 - Dev is now 7c58160, so it needs a rebase. If the blob is unchanged (3653944b), the fast-forward passes on that check.
 
 **cl-6.vault f41b189 (rebased from 3f2351a):** the diff, the counts.planned figure and the citation are still outstanding, and it needs another rebase onto 7c58160. Clock note: its message was stamped 01:04Z but queued at 01:02:16Z.
+
+## 2026-12-12T01:04Z: website.dev 9cd0045 (pin Editor b7655a4, corrections) passed; cl-6.vault c52437f passes on content
+
+**cl-6.website.dev, News__Website 9cd0045 on 67a2f43 (signed sa9X4F5G as reported, unpushed): passed for a fast-forward of dev.**
+- **Bytes:** the pasted diff is 16153 bytes, sha256 acaa7b97.... Applied to 67a2f43, it gives exactly:
+  - README 26af0048, check.mjs 5af2bf44, content.mjs 4e1cfc86, home-selftest.mjs aded56f1
+  - render.mjs c1797278, style.css 458964ed, content.lock.json 48bf3a3e
+- **Pin:** Editor b7655a4, signed 6Zz3EVsf, articles.json e81860db. Every articles.json commit since the previous pin (21462fb) has been passed: 1293db1, b39309d, 1cc5448, 86abffc, 2c1ed90 and b7655a4. s36 and s37 are publish false and held.
+- **Content:**
+  - Corrections are rendered escaped, and the build refuses markup, links, over-length text, a missing date lead, and dates before publication.
+  - The Eurostat notice is allowed as a licence URL only as that exact address.
+  - The site-wide gate refuses Eurostat with CC BY in any li, p or tr, except a dated correction line.
+- Post-check of live s33 after the push.
+
+**cl-6.vault c52437f (parent e018609): passes on content.**
+- vaults.json and agent.json, rebuilt from e018609 with the described changes, hash to 1bb53252 and 9cf669fa, as stated.
+- counts.planned 5 (library plus four planned) is accepted.
+- The name is marked "proposed", relayed by cl-6.abp.
+- It must be rebased onto 7c58160. If the blobs are unchanged, it may fast-forward on that check.
+- **Clock note:** stamped 01:05Z, queued at 01:02:58Z.
