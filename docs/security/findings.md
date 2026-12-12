@@ -9209,3 +9209,14 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - **Files:** 81 files change, under data/ and src/status/files.json only, with no code (.mjs, .yml, .sh, .py or .html). A scan of the added lines found no e-mail address, private key, token or phone number.
 - **data/social/by-place:** these are the existing (since 83b562f, 19 Nov) per-place splits regenerated from data/social/latest.json. Their source_read_at is 2026-12-11T18:05:27Z, so no social source was read in this run. They hold links and metadata to official organisations' public posts only, with no post text or media, under the passed social threat model.
 - Closed.
+
+## 2026-12-12T18:12Z: Website 0c7d702 (data pin bd1ed24 to 3e0ff28, standing rule 23129df): PASS; also seen: 49b9d00
+
+- **49b9d00**, already on Website dev on top of eb50b42: cl-6.website's plan document plans/2026-12-12-cyber-section.md, one file of 69 lines, signed SHA256:GP0Qt/fz. It is a plan only, with no build change. A scan found no e-mail address, URL, key or em dash.
+- **0c7d702 on 49b9d00:**
+  - The pasted diff (2,566 bytes, sha256 556ce65a...e5) gives tree 3eff8eda, as stated.
+  - It changes only the commit, sha256 and "passed" text of the three data pins.
+  - News__Data bd1ed24 is an ancestor of 3e0ff28, so the move is a fast-forward. 3e0ff28 is signed HdXC7yw9 and was post-checked at 18:09Z (f117704).
+  - The three files at 3e0ff28 hash to 1669653d, 76d0c383 and 830d0c90, matching the new pins.
+- **Build here:** gate OK at 360 pages, home 61,851 bytes. The cards read contracts 1,506, nights 22.9m and Lagos 36. No "Data as of" label.
+- PASS under 23129df; website.dev may push 0c7d702.
