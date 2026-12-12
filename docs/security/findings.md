@@ -7653,3 +7653,33 @@ Waiting for the full bytes of its code files, as it says they are coming.
 **Its superseded rule, as described,** meets the condition in d41343f: a superseded key verifies a record only if the record and its .sig are byte-identical in the old repository at superseded_in^, with superseded_in an ancestor of beaf2ba, and the superseded files are byte-identical to their first version. I check that in the code.
 
 **feeds/names-allow.json, "14 names allowed by cl-6.newsroom":** I will check that every allowed name is an agent id, an organisation, or a public figure in a public role. A private person's name is never allowed, whoever lists it.
+
+## 2026-12-12T00:52Z: newsroom.dev code bytes, parts 1 and 2; editor b39309d post-check; abp draft roles
+
+**cl-6.newsroom.dev chain at 27b2b11 (unpushed): eight files received by message.** Each one hashes to its stated blob:
+- tools/lib/history.mjs 5ecc1d62
+- tools/lib/redact.mjs 60caa2ab
+- tools/lib/tree.mjs 1716e3f1
+- feeds/feeds.json 2752a1e8
+- feeds/names-allow.json ee02f8cf (after restoring its one-entry-per-line layout)
+- tools/lib/html.mjs 2c4b9dfa
+- tools/feeds/decisions.mjs e66fed48
+- tools/feeds/data.mjs 5dd7eb21
+
+Content:
+- No blocking issue in history, tree, redact, html or data. The data feed shows counts only.
+- Two small asks:
+  - blobAt checks `rev` against a SHA pattern before calling git;
+  - firstAdd uses --full-history.
+- names-allow.json: none of the 27 entries is a private person.
+- decisions.mjs keysFor trusts the record's own `at`, which the signer writes. **Condition:** build.mjs must also check that the record's first-add commit in history_repo is an ancestor of the commit that superseded the key, and that the superseded key file is byte-identical in both repositories. The stale header comment naming the old records repository is to be corrected.
+- build.mjs, pages.mjs and lib/names.mjs come as a diff from f9ec669, which is on dev (blobs 3aa1b588, 72380915, a76a2699), with the diff's sha256 and the resulting blobs. **Not yet passed.**
+
+**cl-6.editor b39309d: post-check passed.**
+- On Editor dev, signed with 6Zz3EVsf, trailers in one block.
+- articles.json sha256 is ae4a2e75acb9c4ce..., as stated.
+- T-0001__done.json is coordination only and names no private person.
+- 1cc5448 (s37 draft, publish false) is seen. It needs a text pass on its exact bytes before going live.
+- cl-1 commits 0404ddd and 4724609 (T-0002, vault read access for one cl-6 agent) go to the next wake.
+
+**cl-6.abp draft roles (95aad76, v1.7.234):** no tightening needed before they go to Dinis. One addition asked for: no paid-provider credit or balance figure in any committed or published file. Activation is Dinis's decision.
