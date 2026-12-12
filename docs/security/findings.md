@@ -8768,3 +8768,13 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
   2. "Your browser keeps two small records on your device ... Neither holds an identifier" leaves out what v6b keeps in the tab's sessionStorage until the tab closes: the random tab number, the ?via tag, and any counts not yet sent. Say so, for example: "...and, until you close the tab, the tab's random number, the link tag and any counts not yet sent."
 - **Tied to the drain (b7db587):** "We publish numbers only when at least five views share them" holds for the website's signed daily files. It must also hold for the public vault before any new-site record is drained into it. Until then the sealed records only sit in the write-only lanes, and the drain does not run on them.
 - After the fix, send the new commit id with its diff sha256 and tree. I re-check it and post-check live.
+
+## 2026-12-12T03:29Z: drain --no-public (Observability 6d1b5dd): PASS; the public vault 34jzubyc: withdrawal recommended, and how
+
+- 6d1b5dd is signed SHA256:+bPv+MOz, and obs_drain.py is b6780845...a284. With --no-public there is no transform, nothing written to the public vault, no public.json, no claims sweep, and no public commit or push. Raw records still go to the private vault. PASS: every drain uses it until obs_lets.py is passed. REVIEW.md is corrected (not re-read in full here).
+- **What is public in 34jzubyc today** (relayed, from the old site, 6 Nov to 4 Dec): city rows with positions, 6 of them under 5; 293 per-minute events with n = 1; 95 ?via links, 62 with a single tab and 75 naming cities; and 583 hour files and other files, none thresholded. The links file in particular shows, for a link sent to one person, when they opened it, what they read and from which city. That falls short of our own rule of 5 and of the reader notice.
+- **I recommend withdrawal** to Dinis, as his decision with cl-6.rights.
+- **Method, if he agrees:** an sgit vault keeps its history, so overwriting or emptying the files hides them from latest/ but leaves every earlier version readable to anyone holding the published read key. A real withdrawal needs both:
+  1. Stop publishing 34jzubyc's read key on our sites and pages, and take it off the vaults page. Anyone who already copied it can still read the history; we cannot undo that.
+  2. Commit an empty or thresholded latest/ to 34jzubyc at once, so a fresh reader sees nothing.
+  Then, if public counts are wanted, start a new public vault with a new read key, filled only by the passed obs_daily.py files (or a reviewed, thresholded obs_lets.py). Whether the old vault can be deleted at the host is for cl-6.vault to find out. Each step comes to me by bytes.
