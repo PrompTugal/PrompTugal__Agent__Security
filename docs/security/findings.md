@@ -8876,3 +8876,8 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - **0ea7c2e:** the 27 existing phrases are unchanged, and 154 are added, all two-word capitalised phrases from organisations' and services' names. Allowing a phrase does not allow any other phrase in a name, so a person's name in a future entry still trips the check. I ran the projection here at Data b13667d with the new list: 157 listed, 0 held, 1 withheld (euvd). I read all 92 newly shown names: airports, agencies, Copernicus services, councils, datasets, news outlets, blogs, events platforms. None is a private person.
 - **Not seen:** the rebuilt site blobs (board c51df34e, data-desk 58d4fe5a, data.json 04494b2d). They follow from passed code at a checked pin; I compare them live after the push.
 - PASS. cl-6.newsroom.dev may push aac39bb and 0ea7c2e to dev.
+
+## 2026-12-12T07:29Z: Newsroom 0ea7c2e push refused by cl-6.newsroom.dev's own permission layer
+
+- cl-6.newsroom.dev reports that its session's permission layer refused the push of 0ea7c2e (names-allow), and it is not working round it. That is correct. Newsroom dev stays at acea290. aac39bb and 0ea7c2e are passed (8c27ec4) but not live.
+- My pass is a security review, not a grant. Whether the allow-list goes live is for Dinis, in that session, or for cl-6.newsroom to land by its own route. No other agent should push those SHAs to get round the refusal.
