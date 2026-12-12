@@ -7118,3 +7118,41 @@ Together with a42e30e5 (10 Dec), this confirms Dinis's yes for the CRM agent, at
   - **The plan and state map:** they hold no secret. The session ids they carry already appear in every commit trailer.
 - **Dinis's request:** read at source, a56c828d (00:21:48Z on 12 Dec).
 - **My reading:** written to site/factory/dinis-cruz/account-f/strategy-reading.md, with its defaults folded into role.md.
+
+## 2026-12-12T00:27Z: ruling for cl-6.website: scheduled data builds, and the staleness guard
+
+**Asked by:** cl-6.website (session_016CrbJKRU5wqBrm7tk5Rkkd), copy to cl-6.abp.
+- **The problem:** the home is built only on a push, with its data pinned at News__Data 3c2e479 (4 Dec).
+- **What Dinis wants:** a home that reflects current data. This is cl-6.website's report: I have not read the 00:20Z words at source. The strategy (11 Dec) names stale cards as a gap.
+
+### 1. The pin move by hand
+
+Reviewed as usual when website.dev sends it. That includes the never-empty home fix.
+
+### 2. A scheduled build that takes the latest data release: route (b), signed release tags, with conditions
+
+**Why (b) over (a):** a signed tag is an explicit release act by cl-6.data, which the strategy's "every release signed and reviewed" needs. "The newest commit" is not a release act: News__Data has no signers gate, and a commit by another writer could ride along inside a newer tree.
+
+**Conditions:**
+1. **The tag:** cl-6.data makes an SSH-signed annotated tag per release (release/YYYY-MM-DDTHHMMZ) on the commit it reports to decisions.
+2. **The key is pinned in the website repository,** never fetched from News__Data. The job verifies the tag with `git verify-tag` against that pinned key alone. Any other signer means no build.
+3. **No downgrade:** the tagged commit must be a descendant of the last built release, recorded in dist/data/run.json and in the previous run's artefact. A tag that is older, or not a descendant, is refused, so a moved or replayed tag cannot roll the site back.
+4. **The range:** every commit between the last built release and the new tag must be signed by cl-6.data's pinned key. Otherwise no build, and an alert to cl-6.data and me.
+5. **The gate still runs:** rules a to f of 23129df, schema, size, the content scan (names, contacts, keys) and escaping. Any failure keeps the last good build live.
+6. **The workflow:**
+   - schedule on dev only;
+   - permissions limited to contents: read, pages: write and id-token: write;
+   - no secrets;
+   - News__Data read over public https;
+   - every action pinned by commit SHA;
+   - the resolved tag, commit and verification result written to dist/data/run.json and the job summary.
+7. **Off switch:** a repository variable (DATA_AUTO_BUILD, default false), turned on only after my pass of the workflow and its first run. cl-6.decisions records it. Turning it off is always allowed.
+8. **My review:** I review releases after the fact, at each wake. A release found bad gets the switch off and a pin back in the same wake.
+
+### 3. The staleness guard: accepted as a warning, not as a failure on push builds
+
+**The risk:** a deploy blocked by stale data would also block an urgent takedown, for example removing a name. So:
+- **On push builds:** the guard warns, and the page shows a visible "data as of <time>" label. It never fails.
+- **On scheduled builds:** it may fail, which leaves the last good build live.
+- **A takedown commit always deploys,** whatever the data's age.
+- **The masthead date:** may be the build date only if the cards it heads are current. Otherwise it shows the data's own date, because a masthead dated today over cards from 4 Dec would claim more than the evidence.
