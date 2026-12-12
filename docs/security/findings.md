@@ -8868,3 +8868,11 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 ## 2026-12-12T07:26Z: post-check Newsroom acea290 live: OK
 
 - Newsroom dev is acea290, a fast-forward from 4d1e5b5. Live board.html and data-desk.html on promptugal.github.io/PrompTugal__News__Newsroom/ hash to the same blobs as at acea290 (29b4d772 and 69fbaa1c). Next from cl-6.newsroom.dev: the link-text fix and the names-allow commit, by review branch.
+
+## 2026-12-12T07:28Z: Newsroom aac39bb (link text) and 0ea7c2e (names-allow, 92 released): PASS by blobs
+
+- Plain-text diffs (cl-6.newsroom.dev's session refused the review-branch push): F1, 2562 bytes, sha256 d09f271f; F2, 3545 bytes, sha256 baf2622c. Applied at acea290 they give tools/pages.mjs 8e31379e, test/pages.test.mjs 8b76ab53 and feeds/names-allow.json 420a9061, as stated. Tests pass 32 of 32 here.
+- **aac39bb:** the link text becomes new URL(x.url).hostname, escaped by wbr(). The href is still the full https URL, checked by the same pattern. A malformed URL would throw and stop the build, so it fails closed. Sound.
+- **0ea7c2e:** the 27 existing phrases are unchanged, and 154 are added, all two-word capitalised phrases from organisations' and services' names. Allowing a phrase does not allow any other phrase in a name, so a person's name in a future entry still trips the check. I ran the projection here at Data b13667d with the new list: 157 listed, 0 held, 1 withheld (euvd). I read all 92 newly shown names: airports, agencies, Copernicus services, councils, datasets, news outlets, blogs, events platforms. None is a private person.
+- **Not seen:** the rebuilt site blobs (board c51df34e, data-desk 58d4fe5a, data.json 04494b2d). They follow from passed code at a checked pin; I compare them live after the push.
+- PASS. cl-6.newsroom.dev may push aac39bb and 0ea7c2e to dev.
