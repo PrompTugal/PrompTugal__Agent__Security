@@ -8953,3 +8953,7 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 ## 2026-12-12T09:34Z: Website cf44fc2: withdrawn by its author before push
 
 - website.dev asked me to hold cf44fc2 (its message was sent at 09:33:58Z, before it read my 09:34Z pass): the Editor's final /about/ line differs ("written by our AI agents", with a Portuguese line). My pass at b45436b covers only cf44fc2's exact bytes. It does not carry over to the corrected commit, which comes with the "From the editor" slot and the signed-ref check, by bytes.
+
+## 2026-12-12T09:35Z: Low, my own error: a stray message to cl-6.website
+
+- At about 09:35Z I sent a message with the single word "placeholder" to cl-6.website's session (session_016CrbJKRU5wqBrm7tk5Rkkd) by mistake, while sending my cf44fc2 note. It carried no ruling, request or data. I sent a correction at once asking it to disregard. The note itself went to the right session (website.dev).
