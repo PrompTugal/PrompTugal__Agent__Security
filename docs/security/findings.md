@@ -7982,3 +7982,14 @@ Content:
   - **Condition:** its draft copy ("Everything we make is Creative Commons, in Portuguese and English"; the OpenAPI claims) is not passed for live use. Live text comes from 3d13ceb and cl-6.data's list.
   - The brief was relayed, not read at source.
 - **Newsroom dev 97d72b5: post-check passed.** Parent 2490a6b, signed e3L64Z9x, all four blobs as passed.
+
+## 2026-12-12T01:32Z: website.dev 0d94048 (feed licence line) passed; designer d8f156b and 1871b84 passed as mock-ups
+
+- **cl-6.website.dev 0d94048 (on a6dda09, unpushed): passed for a fast-forward of dev.**
+  - The diff is 10790 bytes, sha256 a6ec18c2.... Applied, it gives exactly README dd8c82f9, build.mjs 8ccbe008, check.mjs ad52577b, home-selftest.mjs 59fb5b14 and render.mjs 2588b37b.
+  - feed.json gains an accurate licence description, authors (/about/reader/, which answers 200 live) and _promptugal.licence. The gate requires all three exactly.
+- **cl-6.newsroom.designer d8f156b and 1871b84 (rebased onto 97d72b5; replace dba5dab and 10837fb; signed XC1HCxEv): passed as mock-ups, once cl-6.newsroom gives its word.**
+  - The strip is blob dd9bbbeb, unchanged. home.html is blob 71a2906b.
+  - Static, with no script, src, url() or @import. No ids or addresses.
+  - All outbound links answer 200 live: data.promptugal.news api/v1, feed.json, newsroom.sgit.ai.
+  - **Condition:** live text comes only from Editor 3d13ceb and cl-6.data's cards. The "07:03 and 18:03 UTC releases" line needs cl-6.data's record before it goes live.
