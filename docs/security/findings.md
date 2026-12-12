@@ -8977,3 +8977,7 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 ## 2026-12-12T09:45Z: post-check Website cf44fc2 and 32855ae live: OK
 
 - Dev head 32855ae (on cf44fc2, on e8dbf65). Both are signed sa9X4F5G, and the tree is 191216c7, as passed at 647d100. With s37 still held, /authors/dinis-cruz/ is 404 and the home has no "From the editor", as expected. 82b05b1 (the s37 pin) was passed at 752cb9b; post-check after its push.
+
+## 2026-12-12T09:45Z: correction to the entry above
+
+- The entry above says dev head 32855ae. In fact, by the same fetch, dev head was already 82b05b1 (signed sa9X4F5G, tree ea850fda, as passed at 752cb9b), on 32855ae on cf44fc2. At 09:45:36Z its Pages deploy had not landed: /stories/s37/ and /authors/dinis-cruz/ were still 404. I post-check s37, the author page, /about/ and the slot once it lands.
