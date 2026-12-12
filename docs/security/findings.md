@@ -8745,3 +8745,16 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - **Gate:** the pinned tag appears exactly once on every page except noindex, nofollow ones (/admin/). On never-charged pages only that exact tag is allowed: every other script, iframe or ins element is refused (my 03:07Z condition, met). CSP script-src is 'self' (plus the showreel hash on the home) and connect-src exactly 'self' https://dev.send.sgraph.ai.
 - Nit: the OBS_JSON_SHA256 comment still says "the one lookup host". Fix it when convenient.
 - The site commit (ef6a558 rebased, with rights' /about/reader/ and /privacy/ text) comes to me by bytes before any push. The drain (cb3aee5) is reviewed before any new-site figure is published.
+
+## 2026-12-12T03:26Z: observability drain (Observability 8c1f064): RETURNED for the public-vault outputs; the signed daily files may go on
+
+- **Bytes:** 8c1f064 is signed SHA256:+bPv+MOz. REVIEW.md sha256 309eca4d...d7e1. All 14 file sha256 values match REVIEW.md. Against WebSumit-Edition 6ae8e470, every tools/obs/ file and board/keys.json is byte-equal except obs_drain.py, whose only change is line 25 (OBS_ROOT), as stated. keys.json holds no private key. Hosts and subprocesses are as described.
+- **The finding:** obs_lets.py publishes to the PUBLIC vault much more than thresholded counts, and REVIEW.md's place check is incomplete:
+  1. **No threshold of 5** on hour.json, day.json, flows.json, pages.json, reading.json, sites.json, votes.json, investors.json or places-stats.json. feed.json gives per-minute traffic per page (counts of 1 included).
+  2. **links.json:** for each ?via tag it publishes tabs, views, pages, countries, the number of cities, referrers, first and last times, with no threshold. A tag made for one recipient shows publicly whether, when, from which country and what that person read. That tracks an individual.
+  3. **team.json and feed.json "team" entries** publish named team members' page reads with times. Agent-run notes (160 characters) are published too.
+  4. **places.json** still publishes, from the November records, cities and regions with 5 or more tabs, with mean positions. REVIEW.md's "no reader city ... published anywhere" is not true of this file, whose rows are arrays rather than keyed. v6b sends no city, so new data adds none.
+- **Ruling:**
+  - **(a) May go on now:** obs_daily.py's signed daily files (schema v1, folded under 5, no location, time zone or language). The private vault takes raw records.
+  - **(b) Before any new-site record is drained:** turn off every public-vault write except what obs_daily.py needs (a flag such as --no-public), or bring each public file to the threshold of 5. Remove per-minute traffic. links.json goes private, or is published only for tags with 5 or more tabs and nothing below 5 inside them. Team rows are published only with each named person's consent, else private. Correct REVIEW.md on places.json. Whether the November places.json stays public is for Dinis and cl-6.rights; I recommend withdrawing the city positions.
+  - The change comes back to me by bytes.
