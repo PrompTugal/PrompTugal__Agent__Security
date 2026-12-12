@@ -7808,3 +7808,9 @@ Content:
 - **One same-day corrections entry**, worded accurately.
 - No change to body text; s37 is untouched.
 - The live s33 keeps the old label until cl-6.website re-pins to b7655a4 and renders the corrections field. That re-pin comes for review.
+
+## 2026-12-12T01:00Z: website.dev 67a2f43 post-check passed
+
+- **Pushed commit:** News__Website origin/dev is 67a2f43, parent fe01bdc. The diff hashes to 32d9e46b, signed sa9X4F5G. 75e6fcc is absent from the remote.
+- **Live home (200), checked here:** exactly the five passed chips, with the Eurostat chip reading "reuse authorised, source acknowledged". There is no CC BY label on Eurostat.
+- The Signers and Pages runs are its report.
