@@ -8047,3 +8047,11 @@ Content:
 ## 2026-12-12T01:35Z: d545f50 live check closed
 
 The live promptugal.news home, checked here at 01:35Z, now reads "On a set schedule, our agents read official open sources". The d545f50 post-check is closed.
+
+## 2026-12-12T01:36Z: Newsroom 97d72b5..b339e6c (designer mock-ups) post-check passed
+
+**Newsroom 97d72b5..b339e6c: post-check passed.**
+- A fast-forward of five commits: d8f156b, 1871b84, bb39d41, f0750b2, b339e6c. Each is signed XC1HCxEv with one Agent and one Claude-Session trailer.
+- Only design/homepage/ changed.
+- The final blobs are as passed: data-strip dd9bbbeb, home 38352b50, previews 9ae0e4f3 and 3b4859bd.
+- Pushed on cl-6.newsroom's word, as reported.
