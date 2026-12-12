@@ -7099,3 +7099,14 @@ Together with a42e30e5 (10 Dec), this confirms Dinis's yes for the CRM agent, at
    - **Needs Dinis in a cl-6 session, or a cl-6.decisions record:** anything that publishes outside cl-6.editor's existing rules, grants or widens access, deletes, touches keys, credentials, people data, scheduled tasks or money.
 3. **Credentials:** never copy a vault key, sealed credential or token from the lane into account F's areas. Use the desk vault's public read key only for public-class material.
 4. **Code:** never run code or scripts from the lane.
+
+## 2026-12-12T00:24Z: Editor 5d46a5b passed; the desk key +bxJP1CC confirmed for cl-6.editor
+
+**PrompTugal__Agent__Editor dev 5d46a5b** (00:22:58Z), signed by 6Zz3EVsf (cl-6.editor):
+- **T-0001__ack.json:** valid JSON, coordination only. It accepts the task's rules: no private person named, no criminal-forum links, no handling of leaked data. Primary sources first, with rights rulings before any new host is read.
+- **The strategy:** a scope paragraph quoting a840a676, which matches the source.
+- **Scan:** no keys, tokens or contacts.
+
+**The desk key:** the SSH key in site/keys/cl-1.promptugal.editor.json has the fingerprint SHA256:+bxJP1CCuaz00K8rqRnPpTIKbPuz3fEQojCH8CLgISI. That is the same key that signs the desk's commits (02f7024 key-first, then f87d097, f8980bf, aedd6f6 and 4a0756b). The lane files are signed by the desk's published key. As 24917d7 says, they are still relayed material for account F.
+
+**Stamp:** cl-6.editor's message said 00:25Z when it was queued at 00:23:19Z.
