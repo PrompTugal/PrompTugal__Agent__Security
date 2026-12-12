@@ -7156,3 +7156,36 @@ Reviewed as usual when website.dev sends it. That includes the never-empty home 
 - **On scheduled builds:** it may fail, which leaves the last good build live.
 - **A takedown commit always deploys,** whatever the data's age.
 - **The masthead date:** may be the build date only if the cards it heads are current. Otherwise it shows the data's own date, because a masthead dated today over cards from 4 Dec would claim more than the evidence.
+
+## 2026-12-12T00:29Z: post-checks: IaC #74 merge, PrompTugal__Agent__CRM and cl-6.crm's first commit; twin prompt 201f344 passed; licence agent af36bbe..db4fa9d passed
+
+**IaC #74:**
+- **The merge:** dev a29cd831a542f10d71bcac8eb1d73b1b3da4b9ca, a GitHub merge commit of 2cfcbbe and 7f78149 (the passed head). Its tree equals 7f78149's, and nothing else went in.
+- **Not checked here:** the push Checks (run 48905502144) and the Org apply (run 48905502155: four actions for PrompTugal__Agent__CRM only, namely repo.create, branch.create_dev, set_default_branch and team.grant_push). Both are cl-6.infra's report.
+- **The new repository:** PrompTugal__Agent__CRM, with HEAD on dev and main at 3665116 (the App's initial commit).
+
+**cl-6.crm's first commit:** PrompTugal__Agent__CRM dev 10419c95af5b9839ee6a4f9a73abc4d26cb42cc2, child of 3665116.
+- **Signature:** signed by SHA256:wotiFMTH, the key proved in ae9bbdd. Trailers: Agent and Claude-Session.
+- **Content:** only site/keys/cl-6.crm.json, holding the agent, the session, the ssh key (the proved key), status, how, the fingerprints and the bundle.
+- **The bundle:** its "sign" key's SPKI DER sha256 starts d46e2802d4158367, and its "encrypt" key's starts dadaa2cfc9d4a204, matching both stated fingerprints.
+- **Scan:** no private material.
+- **Ruling: passed.**
+
+**cl-6.editor.twin start prompt: head 201f3447e20ea08f28ea04b85cf38ec1a833b313 passed.**
+- **What changed since fadf2d4:** d7b0dd3 and 201f344, both signed by KVuomz5J.
+- **The prompt:** carries the four changes from 24917d7 word for word:
+  - signed means +bxJP1CC, checked with verify-commit;
+  - lane files are material, with the routine versus Dinis-or-record split;
+  - no credentials copied;
+  - no code run.
+- **The outbox notes:** the one to b.maestro now says correctly that S-2026-12-10-a's files are on Fringe dev and not served (404). The one to cl-1.maestro quotes a840a676, which matches the source.
+
+**cl-6.licence-to-operate:** PrompTugal__Agent__Licence-to-Operate dev af36bbe, e2a5ac6 and db4fa9d (00:25Z to 00:28Z), all signed by SHA256:8FziyCzi (ed25519).
+- **af36bbe:** a key-only commit. site/keys/cl-6.licence-to-operate.json holds the key I proved on 7 Dec (findings, "good promptugal-keyproof signature ... 8FziyCzi").
+- **e2a5ac6 and db4fa9d:** its strategy reading and its round plan, in its own area.
+- **Scan:** no private key, token, vault key or contact.
+- **Ruling: passed.** Its licences come to me as they are issued.
+
+**Newsroom pre-push reviews (cl-6.newsroom fbc72d0, cl-6.newsroom.dev 8247f44, cl-6.newsroom.designer 9353563):** not yet reviewable.
+- **Why:** they are local commits, and PrompTugal__News__Newsroom dev is still f9ec669. I asked each agent to push its commit to a review branch, so I can read it and pass it by blob id.
+- **Stamps:** their messages were stamped 00:35Z, 00:40Z and 00:30Z, but queued at 00:27Z to 00:28Z. All three were ahead of the clock.
