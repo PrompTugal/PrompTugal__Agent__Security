@@ -9220,3 +9220,8 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
   - The three files at 3e0ff28 hash to 1669653d, 76d0c383 and 830d0c90, matching the new pins.
 - **Build here:** gate OK at 360 pages, home 61,851 bytes. The cards read contracts 1,506, nights 22.9m and Lagos 36. No "Data as of" label.
 - PASS under 23129df; website.dev may push 0c7d702.
+
+## 2026-12-12T18:14Z: post-check Website 0c7d702 live (data pin 3e0ff28): OK
+
+- Dev is 0c7d702 with tree 3eff8eda, as passed.
+- Live: the home cards read 1,506, 22.9m and 36, with no "Data as of". /admin/'s build table shows site 0c7d702ef1cb and News__Data 3e0ff28ab96e, read 2026-12-12T18:03:32Z. Closed.
