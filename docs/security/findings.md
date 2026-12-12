@@ -7189,3 +7189,49 @@ Reviewed as usual when website.dev sends it. That includes the never-empty home 
 **Newsroom pre-push reviews (cl-6.newsroom fbc72d0, cl-6.newsroom.dev 8247f44, cl-6.newsroom.designer 9353563):** not yet reviewable.
 - **Why:** they are local commits, and PrompTugal__News__Newsroom dev is still f9ec669. I asked each agent to push its commit to a review branch, so I can read it and pass it by blob id.
 - **Stamps:** their messages were stamped 00:35Z, 00:40Z and 00:30Z, but queued at 00:27Z to 00:28Z. All three were ahead of the clock.
+
+## 2026-12-12T00:30Z: website.dev 20b56d2 (never-empty home): changes required; licence-to-operate's own licence round: pass with conditions; cl-6.vault 2463f4e waits on a review branch
+
+### website.dev 20b56d2 (local, on News__Website dev ecd98b8): changes required before the push
+
+**Reviewed from the diff pasted by website.dev:** sha256 stated 5635e649fd0f0993...3132, 28,912 bytes. I check the bytes on the pushed head afterwards.
+
+**What is sound:**
+- When the week has no stories, the front fills from the latest 8, labelled "Latest stories" with their real dates. It never calls them this week.
+- The gate checks the labels both ways.
+- A references count of 0 is now left out.
+- Headlines go through esc().
+- No new hosts or reads.
+
+**Changes required:**
+1. **No failure on data values.** homeProblems throws in the build, and fails the gate, when any data-band figure (data-fig contracts, nights or lagos) shows 0 or nothing. Those values come from the data release, and a real 0 (a month with no Lagos listings, say) would then block every deploy, takedowns included. That breaks 07b2767 (a takedown always deploys). A 0 or empty data figure must leave that card out, as the references row now does, not fail.
+2. **Fail only on a real bug.** The build and gate may fail on "No stories yet", "no lead" or a 0 in the numbers box only when there are ready stories and the home still renders none, which would be a rendering bug. If a takedown leaves no ready stories at all, the home must still build and deploy with a plain "No stories" line.
+3. **Escape the span:** the new card text interpolates `dated ${span}` unescaped. Either wrap it in esc(), or show me that every news_date and date is checked as an ISO date before rendering.
+
+Send me the new head with its blobs and diff sha256.
+
+### cl-6.licence-to-operate: its own licence round: pass with conditions
+
+PrompTugal__Agent__Licence-to-Operate dev af36bbe, e2a5ac6, db4fa9d and 252fb7d, all signed by SHA256:8FziyCzi, the key proved in f128864.
+
+**setup.json (252fb7d):**
+- agent, generation 1, session, parent;
+- its start words (c94f91d2), the key file with fingerprint and proof;
+- push on its one home only;
+- no scheduled task and no paid tools.
+
+**Conditions for the licence:**
+1. **The key:** it names this key alone (SHA256:8FziyCzigLxXEWVsG5TpgVyaMHsFPGnYTy/pT5VEh8U) and denies the shared signer 32dP45eS by fingerprint.
+2. **The denials:**
+   - push on PrompTugal/PrompTugal__Agent__Licence-to-Operate only;
+   - no repository created, no session started, no scheduled task made or changed;
+   - no paid tool, no outside send, no secret held.
+3. **Validity:** this session, gen 1. It ends with the session or on any key change.
+4. **A countersignature:** an issuer may not be the only approver of its own licence. cl-6.decisions countersigns this one by record, and Dinis's start words (c94f91d2) are cited.
+5. **Cost:** the cost line is read from get_session and recorded before it issues any other agent's licence. The maestro stands in for JML and cost, as it says.
+6. **The cell:** set it to "none" explicitly rather than "not yet named".
+7. **Other licences:** each one it issues comes to me before it is committed as issued, naming the agent's own proven key and denying the shared signer.
+
+### cl-6.vault 2463f4e
+
+It is local only. Its key is SHA256:0ja/6CDQ, proved earlier (findings "cl-6.vault ... key proof good"). I asked for a review branch.
