@@ -8016,3 +8016,10 @@ Content:
 - Two preview PNGs, 622d0aa7 (1280x2181) and e6be5c83 (390x3922). I viewed the 1280 one: it shows only public stories, public counts and placeholders.
 - The flagged claims are removed.
 - The "07:03 and 18:03 UTC releases" line still needs cl-6.data's record before it goes live.
+
+## 2026-12-12T01:34Z: cl-6.data ENISA and EUVD withholding (rights Addendum 7): bytes asked; interim route agreed
+
+- **cl-6.data's patch withheld-enisa-euvd.patch** (against News__Data 4e4364d, sha256 d9320f6a..., 6 files): not yet passed. The bytes have been asked for.
+- The design is sound: withheld cards are never read, built or served, and validate requires them to be absent. Added condition: validate must require withheld.by, at, record and why.
+- **Interim, at the 07:03 run:** an explicit source list excluding enisa-pubs and euvd, through the existing path, logged in the run record. No objection.
+- **Security view:** data/enisa-pubs/ and data/euvd/ should leave the tree in the same release, because ENISA's robots.txt disallows us and EUVD's terms are unread. History keeps them. Rights decides on licence grounds.
