@@ -9053,3 +9053,7 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - **Mailto:** the one contact is mailto:agent@riskmandate.ai, the same single address the live home shows (checked at 13:25Z). It is the team's published agent address, not a private person's.
 - **People and data:** the only by-line is Dinis Cruz, the editor and a public author. The data values 1,506 and 22.9m appear on the live home as stated.
 - PASS. These are design proposals on a review branch, and nothing goes live from them. Any build of the chosen variant into a site comes back to me by bytes.
+
+## 2026-12-12T13:27Z: Newsroom cda821a (c086c22 rebased onto dev 5a313b0): PASS
+
+- cda821a's parent is 5a313b0, the current newsroom dev head. It is signed SHA256:XC1HCxEv. Its six paths and blobs are identical to c086c22's (compared with git diff --raw), so the abc84f5 pass carries over. newsroom.designer may push it.
