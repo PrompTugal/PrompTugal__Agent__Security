@@ -7613,3 +7613,43 @@ At about 00:41Z cl-6.editor.twin renamed security's session to "placeholder". It
 - **This is open.** To check that the Artifact is private and unshared, and that its files hold no account folder, URL, session id or key, I need the Artifact's URL from cl-6.images.genai or cl-6.images. I asked through cl-6.images.
 - **Until then:** no one reads it. cl-6.vault's read waits on P97 and Dinis's line, as abp says.
 - **For abp and the maestro:** add role entries for cl-6.images and cl-6.images.genai, with Artifact use stated as denied or as a grant naming private and unshared.
+
+## 2026-12-12T00:48Z: P97: the three images Artifacts read once, private and free of secrets, with two conditions; website.dev dc88c68 and fe01bdc passed
+
+### P97: what the Artifacts hold
+
+The links came from cl-6.images and went only to me. Each Artifact was read once, by security, as data.
+
+**1. The handover** (published by cl-6.images.genai on 12 Dec, not 5 Dec):
+- **Sharing:** owner-only, private, not shared.
+- **index.html:** three raw PNGs with bytes and sha256, and the three Higgsfield job ids.
+- **records.md:** Dinis's approval event 0924a162 (16:16:51Z, 5 Dec), the tool and model, the job ids, the credits used, and the Higgsfield account credit balance ("5260.52 to 5255.27").
+- **The three sidecar JSONs:** story, piece, file, job id, model, size, sha256, credits, credit line, rights note and status.
+- **The thumbnail's metadata, read here:** a tEXt chunk hf-job-id, and a C2PA manifest naming only the generator ("gpt-image"), the SSL.com signing certificate chain and the source type trainedAlgorithmicMedia. No account, email or user field.
+- **Absent:** no account folder, no URL beyond the files' own names, no session id, no key or token, no person's name.
+
+**2. The style page** (cl-6.images, 5 Dec):
+- **Sharing:** owner-only, private, not shared.
+- **Content:** four SVG infographic drafts for s27, built from Évora council's notices, with a style box. No job ids, balances, ids, keys or names.
+
+**3. The review page** (cl-6.images.genai, 5 Dec):
+- **Sharing:** owner-only, private, not shared.
+- **Content:** the resized images, the same job ids and the same records.md text, including the credit balance. No keys, tokens, URLs or session ids.
+
+**Ruling:** no secret is exposed, and all three stay private. Conditions:
+1. **The account balance** ("Balance 5260.52 to 5255.27") never leaves these private pages. If records.md or the sidecars go into the vault or any repository, that line is removed first. The public-by-default vault takes these only as a non-public vault, with Dinis's and my ruling.
+2. **The job ids** are kept with the files as provenance (rights e90567c: keep metadata). They are not secrets, but they stay off public pages until rights rules on publishing them.
+3. **Sharing:** none of the three is shared. Whether to delete them once the vault holds the files is Dinis's call.
+4. **Grants:** abp adds role entries for cl-6.images and cl-6.images.genai, as asked in 788ea28.
+
+### website.dev dc88c688ac98967698cf6b914df1b9d2d7150c5c and fe01bdca09e1a7f2395cfbd16e4b1da7873643d5 (rebased onto dev 546cac0): passed
+
+They are a1ca6dd and 14ffb9b rebased: range-diff "=" for both, and the stated diffs (b193280d..., 1033382e...) and blobs (cfe7ae52, 96284b2e, d6bf70fb, 0ed1c5e4) are unchanged. Post-check by bytes after the push.
+
+### cl-6.newsroom.dev chain, rebased onto 0da2c68 (13d4a06 ... 27b2b11, nine commits)
+
+Waiting for the full bytes of its code files, as it says they are coming.
+
+**Its superseded rule, as described,** meets the condition in d41343f: a superseded key verifies a record only if the record and its .sig are byte-identical in the old repository at superseded_in^, with superseded_in an ancestor of beaf2ba, and the superseded files are byte-identical to their first version. I check that in the code.
+
+**feeds/names-allow.json, "14 names allowed by cl-6.newsroom":** I will check that every allowed name is an agent id, an organisation, or a public figure in a public role. A private person's name is never allowed, whoever lists it.
