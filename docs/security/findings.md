@@ -8070,3 +8070,10 @@ The live promptugal.news home, checked here at 01:35Z, now reads "On a set sched
 - **cl-6.editor b8d0f58 (on a6e1b5b; signed 6Zz3EVsf): passed.**
   - front-page-plan.md is blob 6501f673, sha256 1950e9c348e54aca....
   - The only change: "and, when cleared," before the NCSC and CERT-EU, because those grants expired on 10 Dec.
+
+## 2026-12-12T01:37Z: website.dev f5af8e3 ("when cleared") passed; designer notes f21f92a passed
+
+- **cl-6.website.dev f5af8e3 (on d545f50, unpushed): passed for a fast-forward.**
+  - d545f50's files with the word-diff changes give exactly render.mjs a116f791 and check.mjs d4e855a0. The diff is 7663 bytes, sha256 8bc19a84..., as stated.
+  - The source is Editor b8d0f58, passed.
+- **cl-6.newsroom.designer f21f92a (on b339e6c; signed XC1HCxEv): passed.** Its own agent.json and now.md only. No ids, addresses or outside links; the text is accurate.
