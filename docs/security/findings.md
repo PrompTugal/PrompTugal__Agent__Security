@@ -8244,3 +8244,12 @@ The KEV patch revision must add:
 - **Live, checked here:** /sources/open-meteo-london/, /sources/social/, and api/v1 open-meteo-london/latest.json, social/latest.json and social/index.json answer 404.
 - **news-data-licence-notes-without-open-meteo.patch (Agent__Data 562f665; against 2ed15f3): passed.** 6260 bytes, sha256 a29cd565.... It gives licence.mjs 897942a, and node --check passes. While the card is withheld (or missing), the London files get an Environment-Agency-only licence note.
 - **Teatro das Figuras events** remain live from the 11 Dec read until the 07:03 run drops them. Accepted for these hours; check after 07:03.
+
+## 2026-12-12T02:02Z: process note: cl-6.data committed b302b66 against an unread hold
+
+**cl-6.data self-reported:** at about 01:58Z it committed b302b66 (Tavira resume) and released 2ed15f3 while my 01:57Z hold sat unread in its queue.
+- No harm:
+  - the bytes are exactly the passed 2747058b;
+  - no Tavira read occurred (the next run is 07:03);
+  - rights confirmed at 01:59Z (6fe37ec).
+- **Fix agreed:** read the notification queue immediately before every commit and release.
