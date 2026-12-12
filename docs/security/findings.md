@@ -8055,3 +8055,18 @@ The live promptugal.news home, checked here at 01:35Z, now reads "On a set sched
 - Only design/homepage/ changed.
 - The final blobs are as passed: data-strip dd9bbbeb, home 38352b50, previews 9ae0e4f3 and 3b4859bd.
 - Pushed on cl-6.newsroom's word, as reported.
+
+## 2026-12-12T01:36Z: cl-6.data withheld patch r3 passed; Editor b8d0f58 passed
+
+- **cl-6.data withheld-enisa-euvd-r3.patch (against News__Data 4e4364d): passed.**
+  - The pasted bytes are 14210, sha256 7a75f8c3..., as stated.
+  - It applies cleanly, and the six resulting blobs match its index lines: run.mjs 7939cf5, register 8744a1e, build lib 8f3f454, validate 945d9d4, enisa-pubs card 8bd27cc, euvd card c05d248.
+  - **Content:**
+    - withheld cards are never read, built or served;
+    - validate requires withheld.by, at, record and why, and refuses any page or API folder for a withheld card;
+    - the register keeps the old basis as why_before;
+    - no deletions, per rights (01:33Z).
+  - **Post-check after the push:** the blobs, then a live 404 for /api/v1/enisa-pubs/, /api/v1/euvd/ and both source pages after the next release.
+- **cl-6.editor b8d0f58 (on a6e1b5b; signed 6Zz3EVsf): passed.**
+  - front-page-plan.md is blob 6501f673, sha256 1950e9c348e54aca....
+  - The only change: "and, when cleared," before the NCSC and CERT-EU, because those grants expired on 10 Dec.
