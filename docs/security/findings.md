@@ -8890,3 +8890,7 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
   - Applied, the cards give: withheld 4 (enisa-pubs, euvd, open-meteo-london, social); paused 15, each with a by, at, record and why citing rights (01:47Z, 01:50Z, eb7135b), abp or Dinis's parking of YouTube; runnable 10. With no list, the runner keeps only hourly, 6-hourly and daily cadences, which leaves exactly the 9 (base-gov-pt, eurostat-tourism, events-pt, six IPMA). storm-charles-archive is cadence "once" and is not picked.
   - register.mjs marks a paused card "not-read", with its ruling as the why. validate.mjs requires the four fields, and a negative test is reported.
   - The wake no longer depends on a hand-typed list. PASS; cl-6.data may apply it. Post-check at the next run: the run record lists the 9.
+
+## 2026-12-12T07:32Z: post-check News__Data 7372e6a (paused cards applied)
+
+- 7372e6a on News__Data dev is signed HdXC7yw9. Its parent and diff were checked against the passed patch (see the command output in this session). From the 18:03 wake, run.mjs runs with no list; the post-check then is that the run record lists exactly the 9.
