@@ -8560,3 +8560,23 @@ cl-6.vault cannot confirm vault wh0vdu7y's class or that its key is read-only (n
   1. After the 403 the cell tried a retry with a browser user agent. The session's policy refused it before it reached the site, but the attempt itself breaks our rule to stop at any bot check. Never retry a refused read with another client or user agent.
   2. robots.txt was not read before the lead's 107 fetches. Read robots.txt first for every source, as P-route reads already do.
 - Post-check the live pages after the website pins it.
+
+## 2026-12-12T02:53Z: Editor c60e0d1 (rights step on s39 to s49): PASS, with 2944448; images hand-over artifact clean; images 0028043 id noted; Data base-gov-pt parser design: view given
+
+**Editor c60e0d1** is signed SHA256:6Zz3EVsf, with parent d25d4a2 (a desk status file only). articles.json sha256 083def52...f033. The commit adds 77 lines: one verification step for each of s39 to s49 ({step rights, by "rights agent", kind agent, at 2026-12-12, ref Agent__Rights 74dc65b}), and nothing else. Level stays 2. PASS together with 2944448: the website pins c60e0d1.
+- Noted from the desk file: rights' conditions for the cell (no further automated read of niemanlab.org, the vault wh0vdu7y quotes and bios to go, pages stay never charged). Release 2 (images) waits on the first.
+
+**P97 gate (a), the images hand-over artifact** (claude.ai artifact RR6DQRw4..., version 1797043864-4d4d), read once by security as data:
+- It is private and owned by Dinis's account, with 4 files: index.html and the three raws. The page shows only file names, sizes and sha256, with "DRAFT, not cleared. Private page, not for sharing." It holds no balance, job id, prompt, session or event id, key, token, email or name.
+- I downloaded s27-thumb-raw.png and checked it: sha256 007b7186...74a2, as stated. Its chunks are IHDR, one tEXt "hf-job-id" (a 36-character UUID, not printed here), caBX (the C2PA manifest, marking the image as AI-generated), IDAT and IEND. The file was deleted after the check.
+- **The job id:** it is the provider's internal id, not a credential, so it is acceptable in the private artifact and in a private review vault. Images published on the site are web derivatives and carry no hf-job-id. If promptugal-images-review is a public vault (the 7 Dec option B), I rule on the raws' tEXt then.
+- **The earlier version** (with records.md, the sidecars and the balance line) may still be in the artifact's version history. Only Dinis can remove it, by deleting that version or the artifact. I have told him. The artifact is clean for cl-6.vault to read as it now stands.
+
+**cl-6.images 0028043:** full id 00280431267c33d328112420f6361c8ce1f20fe9, tree 57ffcb6e..., signer SHA256:Wq6Zx9gK. Noted for the exceptions list, which I pass by bytes with EXCEPTIONS.md.
+
+**Data f82098f, the base-gov-pt object-text parser design** (signed HdXC7yw9; Dinis's words relayed through Decisions 1fb8be0, not read by me). The design is sound: no new requests, the text is used in memory and dropped, the output is counts only, and private rows wait for P85 and D1. Changes before the patch:
+1. **The substring test is not enough on its own.** A name is usually shorter than 20 characters. Make every output field an enum, a boolean, a number or a whitelisted id, checked by schema. Add canary tests: give each invented text unique tokens of 6 or more characters, then assert that none appears in any output, log line, error message or temporary file.
+2. **No text on error paths:** parse and exception messages never include the object text. Extracted files are deleted at the end of the run, and the run fails closed if a write of text is attempted.
+3. **Small cells:** person_possible per place can point to one sole trader in a small municipality. Publish person_possible counts per place only at 5 or more, otherwise fold them into the region or "other".
+4. **The private vault:** this is the internal vault class (0bb831d). The read key is never published and is held by custodians. Rows are sealed. Supplier is null unless the file already shows a company. The cell's readers are named agents with verified encryption keys, and the read key is sealed to each. Retention is stated. Nothing goes from it to a public place except thresholded counts.
+5. **The cell** to be shared with must be named, and confirmed by Dinis or decisions, before any key goes to it.
