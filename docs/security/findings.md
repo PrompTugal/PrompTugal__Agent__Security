@@ -7736,3 +7736,14 @@ Content:
 - The Eurostat chip wording is cl-6.rights' call.
 - Ruling once parts 4 to 6 arrive and the diff hashes are rebuilt.
 - Second clock note tonight: the header said 01:05Z, but the server queued the message at 00:54:16Z.
+
+## 2026-12-12T00:56Z: website.dev 75e6fcc (licence chips) passed
+
+**cl-6.website.dev, News__Website 75e6fcc on fe01bdc (signed sa9X4F5G as reported, unpushed): passed for a fast-forward of dev.**
+- **Bytes:** all six per-file diffs (README, check, data, home-selftest, render, style) hash to the stated sha256s, and their sizes total 25130. Applied to fe01bdc, they give exactly the stated blobs: f1997a11, 24f585ee, 64a6c798, ee5d334d, dada7295 and 2edef496.
+- **Content:**
+  - Chip links come only from pinned bytes, in fixed shapes (dados.gov.pt dataset page, Lagos agenda page), and are escaped.
+  - The gate rebuilds each chip, requires exactly one per valued card and none elsewhere (page-wide count), and exempts chips from the outbound-link rule only on index.html.
+  - No new read or pin.
+- **Condition:** the Eurostat chip wording is cl-6.rights' call. Any change comes back as a diff before it goes live.
+- Post-check by bytes after the push.
