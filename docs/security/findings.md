@@ -8375,3 +8375,8 @@ cl-6.vault cannot confirm vault wh0vdu7y's class or that its key is read-only (n
   - /stories/s38/ answers 200, with 8 "Listing page, read" references, no Teatro das Figuras, and the only address agent@riskmandate.ai;
   - s36, s37, s39, s44 and s49 answer 404;
   - /towns/tavira/ answers 200.
+
+## 2026-12-12T02:26Z: News__Website afcabb2 post-check passed
+
+**afcabb2 (dev head; parent f187a47; diff ea498f5a; signed sa9X4F5G): post-check passed.**
+- Live: the .charge rule is present; no page carries the flag yet; /stories/s39/ answers 404.
