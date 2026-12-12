@@ -8640,3 +8640,13 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - Website.dev may push cc4e2e9. Whichever of cc4e2e9 and 42e1fde goes second is rebased, and I re-check the range-diff.
 
 **Newsroom 4d1e5b5** is on dev as a fast-forward from f21f92a (9 files, as passed at d397315). On "later rounds inside design/homepage/ go to dev on security's pass alone": that rests on cl-6.newsroom's word. Until it is committed in Newsroom's rules, each push is asked for, as the designer says.
+
+## 2026-12-12T03:01Z: Website 2a9513c (Predictions pin, Editor e4f80e8): PASS; post-check 42e1fde live: OK
+
+- **42e1fde** is live: dev head 42e1fde, with parent f6df06c, signed sa9X4F5G. The diff hashes to ed519000, the bytes I passed. /observability/ is 404 (VIEWS off).
+- **2a9513c:** pasted diff `git diff 42e1fde 2a9513c` checked by bytes: 7364 bytes, sha256 bea9d9fc...7bca, as stated. Applied on 42e1fde: check.mjs 6a4f055, home-selftest 6f20fbf and content.lock.json ba337a1 all match. node --check passes.
+- **The pin:** Editor e4f80e8, articles.json sha256 dee13d62...aba8, which is the file I passed (02:57Z). It releases s39 to s49; s36 and s37 stay held.
+- **Gate change 1, the articles/ rule:** addresses on other sites are stripped before the test, so references to newsroom.sgit.ai/articles/ pass. Our legacy section and https://promptugal.news/articles/ are still refused, as is a protocol-relative //promptugal.news/articles/, which the pattern does not strip. Nit: add the i flag to OTHER_SITE, so an upper-case PROMPTUGAL.NEWS address is not treated as another site.
+- **Gate change 2:** a beta line anywhere but a beta story's own page is now refused. Good.
+- **Note:** Editor 81e294b, passed at 41b2eb8, replaces s37's event-id ref with a record. s37 is held and not rendered, so nothing is exposed now. Move the pin to 81e294b at the next pin.
+- Post-check /stories/s39/ to /stories/s49/ after the push.
