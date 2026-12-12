@@ -8301,3 +8301,17 @@ cl-6.vault cannot confirm vault wh0vdu7y's class or that its key is read-only (n
 - The GitHub link is pinned to e44486f, and the drafted step names the shared signer.
 - **Rights 0e1a00a** (02:07:07Z, signed XKsusXDV): Nieman Lab allowed in narrow form, class B-, pages never charged.
 - **Condition before release:** niemanlab.org answered 403 at the edge to rights' agent read, and our published text says we stop at any bot check. The desk must state on record how the 103 pieces were read. No release if any read went round a block.
+
+## 2026-12-12T02:11Z: website.dev a1e26b9 (Home v3) passed
+
+**cl-6.website.dev a1e26b9 (on f5af8e3; signed sa9X4F5G as reported; unpushed): passed for a fast-forward.**
+- **Bytes:** three parts sent by message, hashes cc528888, 680ea565 and 213d504f after the stated whitespace and backtick corrections. The joined diff is 62667 bytes, sha256 d9afc14c.... Applied to f5af8e3, it gives the six index blobs exactly: README 75454ea, build 327af24, check c39893a, home-selftest ee44ad2, render ba99404, style 4af5bef. node --check passes.
+- **Content:**
+  - words verbatim from Editor 3d13ceb;
+  - the home carries no script;
+  - outbound links: strategy, Where journalists start, mailto:agent@riskmandate.ai, CC deed;
+  - the four rights-ruled feeds with licence lines;
+  - the gate enforces a single e-mail address site-wide and refuses rights' barred words and held names;
+  - "How we made this" moves to /about/#how with a one-line home link.
+- **Contact:** backed by Dinis's 02:05:21Z words (read at source).
+- Post-check of the live home after the push.
