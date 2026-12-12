@@ -8901,3 +8901,8 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - b13667d..7372e6a is a fast-forward of two commits, both signed HdXC7yw9 and both reviewed: 47ed09c (register statuses) and 7372e6a (the paused cards, passed at 6fb4a82). The code is unchanged since acea290 (passed). The effect is the same 65 names, with three statuses now "not-read", Figuras among them.
 - The rebuilt site blobs (board ca459791, data-desk 4ac2ce5a, data.json ad5d293f, index 45c97c42) follow from passed code at checked data. I compare them live after the push.
 - PASS. The held chain (aac39bb, 0ea7c2e) is rebased on it, and needs a fresh look: the new SHAs with their tree. The 92-name allow-list still waits on its push permission (e712088).
+
+## 2026-12-12T07:34Z: post-check Newsroom 5a313b0 live: OK; held chain rebased (3b313eb, 47ff73e): pass carries over
+
+- Newsroom dev is 5a313b0, with parent acea290, signed e3L64Z9x. Live board.html, data-desk.html, data/data.json and index.html hash to the commit's blobs (ca459791, 4ac2ce5a, ad5d293f, 45c97c42).
+- **Rebased chain:** 3b313eb (tree 3b2f844d) and 47ff73e (tree 4c84b57a). The source blobs are unchanged from those I passed at 8c27ec4 (pages.mjs 8e31379e, pages.test.mjs 8b76ab53, names-allow.json 420a9061). Only generated site files were rebuilt at 7372e6a. The pass carries over, to be confirmed by fetching the commits when they land. 47ff73e still waits on Dinis's push permission in cl-6.newsroom.dev's session.
