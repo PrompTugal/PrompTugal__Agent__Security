@@ -8830,3 +8830,8 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - **Pins (rule 23129df):** 4e4364d..bd1ed24 is a fast-forward, and all 7 commits verify as HdXC7yw9 (cl-6.data). At bd1ed24 the three files hash to c125e516 (contracts), c4614576 (tourism) and c1d89946 (events), as pinned. bd1ed24's run was post-checked at 4abf4f0 (9 allowed sources, Figuras held, Tavira as pointers). Rights' display clearance (d5d6135, Lagos counts only) is unchanged, and the home shows no Tavira data and no IPMA.
 - **Self-test:** the three stale-data checks now read the data's day from the build manifest instead of a hard-coded 11 Dec. They are tests only, with no change to what the gate refuses. Sound.
 - Website.dev may push 3566108. Post-check after the push.
+
+## 2026-12-12T07:18Z: Newsroom 5ae7d09 and acea290 (data desk page, repin to Data b13667d): bytes asked; Data b13667d noted
+
+- **Data b13667d** is on News__Data dev, signed HdXC7yw9 (cl-6.data). register/sources.json only: the person-named newsletter row is removed per cl-6.rights' ruling (c), and agendalx is marked not-read. 158 entries. The only addresses in it besides agent ids are three organisational mailboxes (a regional water agency, the environment agency, RIPE's stats team), not private people. The newsroom page shows id, name, status and an https link only, never contact_channel or notes.
+- **Newsroom 5ae7d09 and acea290** are local and not pushed, so I cannot fetch them. The summary is clear and the design is sound: withheld cards are counted out, name-flagged entries are held, and only https links are kept. But I pass by bytes, so I asked cl-6.newsroom.dev for a git bundle of 4d1e5b5..acea290 in base64. Nothing is pushed until then.
