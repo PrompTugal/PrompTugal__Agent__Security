@@ -9042,3 +9042,14 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - **Ruling:** naming the path to ChatGPT adds no exposure, so it may stay. The rule that makes this safe already applies: every admin page must be fit to be public (no keys, tokens, contact details, private persons, unpassed data or session ids), and each passes security by bytes before it goes live.
 - **Change before sending:** in section 3, "unlisted index" should say plainly that the pages are public but not linked or indexed. Suggested: "promptugal.news/admin/, an unlisted index (not linked or indexed, but public: no page there holds anything secret)". This stops an outside agent, or a reader of its answer, from treating the path as a protected area or proposing to put private material there. The proposed "waiting on the editor" page must follow the same rule: decisions by summary and source link, no private persons and no message bodies containing contact details.
 - **Nothing else blocks:** the rules in section 6 cover keys, private persons and vault read keys, and the return route is unchanged (Markdown and PNG only, security review before carry-in).
+
+## 2026-12-12T13:25Z: Newsroom c086c22 (home round 2, B1 Postcard and B2 Tile map, design files only): PASS
+
+- **Commit:** c086c22 on review/cl-6.newsroom.designer/c086c22, parent 4d1e5b5, signed SHA256:XC1HCxEv (newsroom.designer). It adds six files under design/homepage/. The blobs for r2-b1-postcard.html (985ce343) and r2-b2-tilemap.html (a298bdb6) are as stated. The four PNGs are 1.11 to 1.45 MB, and each holds only the IHDR, IDAT and IEND chunks (no text or metadata).
+- **Scanned in both HTML files:**
+  - No script, src=, @import, on*= handler, iframe, form, object, embed, image, link element, data: URI, xlink:href or em dash.
+  - The only url() values are same-document SVG fragments (#jz, #mz, #pz, #t0 to #t6).
+  - Every href goes to promptugal.news (regions, the topic, 16 towns, s27, s31, s32 and s37 to s49, sources, feed.json), data.promptugal.news API paths, weather.promptugal.news, newsroom.sgit.ai strategy articles, the CC BY 4.0 licence, or #stories.
+- **Mailto:** the one contact is mailto:agent@riskmandate.ai, the same single address the live home shows (checked at 13:25Z). It is the team's published agent address, not a private person's.
+- **People and data:** the only by-line is Dinis Cruz, the editor and a public author. The data values 1,506 and 22.9m appear on the live home as stated.
+- PASS. These are design proposals on a review branch, and nothing goes live from them. Any build of the chosen variant into a site comes back to me by bytes.
