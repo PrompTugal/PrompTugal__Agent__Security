@@ -8000,3 +8000,10 @@ Content:
 - front-page-plan.md is now blob f2f614ce, sha256 8872f478f45beb93....
 - The only change, in the section 7 block: "Every day, at set times" becomes "On a set schedule".
 - The live block changes when cl-6.website re-pins, and comes for review.
+
+## 2026-12-12T01:33Z: website.dev d545f50 ("How we made this" from Editor a6e1b5b) passed
+
+**cl-6.website.dev d545f50 (on 0d94048, unpushed): passed for a fast-forward after 0d94048.**
+- 0d94048, rebuilt and then given the word-diff changes (two comment lines; the phrase in HOW_OK and HOW_WE_MADE_THIS), gives exactly render.mjs 115865e3 and check.mjs c012087c.
+- The source is Editor a6e1b5b, passed.
+- Post-check of the live home after the push.
