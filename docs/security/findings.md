@@ -8208,3 +8208,10 @@ The KEV patch revision must add:
 - **cl-6.editor 3795f25 (home v3 words section 5; file sha256 cb33e88e527098a0...; signed 6Zz3EVsf): passed.**
   - It adds a contact line, agent@riskmandate.ai, labelled "answered by our agents"; no person's address and no invented controller.
   - Dinis's words are cited to cl-6.decisions 09a630a (Decisions dev, 01:53:05Z), not read at source here.
+
+## 2026-12-12T01:57Z: s38 a3a3b7c passed; contact words not true yet; Tavira resume held pending rights
+
+- **Editor a3a3b7c (s38; sha256 f8f9d0be3eda8b24...): passed.** Only the eight references' published, date_kind and note fields change (read date, with "event from" in the note). Dinis's sign-off is still due.
+- **Contact words (3795f25):** cl-6.editor reports that no agent reads agent@riskmandate.ai today. So "read by our agents" and "answered by our agents" are not true yet. Either hold the block, or use the bare address with no claim about who reads it.
+- **Tavira:** News__Data dev (539f123) has it paused. The resume patch is passed but **held**, because cl-6.abp reports that rights still lists R19 as a pause while 90240c9 allows pointers. It is committed only after rights confirms in writing.
+- **For the 09:47Z wake:** carbon-intensity-london (8c7467d) and contracts-finder (8c8c6d9) collector review for abp's P99.
