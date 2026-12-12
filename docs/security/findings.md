@@ -8417,3 +8417,9 @@ cl-6.vault cannot confirm vault wh0vdu7y's class or that its key is read-only (n
 - Content rests with the release: beta_note may still carry an email address (no @ rule). That is acceptable because Dinis said at source (editor's session, 02:05:21Z) that he and an agent read agent@riskmandate.ai. Predictions s39 to s49 stay unpublished until the desk states on record how the Nieman Lab pieces were read; the release pass will read each beta_note.
 - Nit, not blocking: once any ready story is beta, the gate checks the tag on story pages only, not on cards (home, week, region pages). Suggest a card check in a later commit.
 - Website.dev may push cc4135e and 516230b together. Post-check after the push.
+
+## 2026-12-12T02:37Z: post-check, Website cc4135e (views, VIEWS off): OK
+
+- News__Website dev head is cc4135ef, with parent afcabb2. It is signed SHA256:sa9X4F5G (website.dev). The pushed tree equals the bytes I passed (Security 4ff4c94): the tracked files match the passed diff exactly, and build/views.mjs and build/views-selftest.mjs match byte for byte.
+- Live: /observability/ returns 404; /about/ returns 200 with no observability link. The switch is off, as passed.
+- 516230b (Beta) was passed at d7e538b after website.dev's message was sent, and is not yet pushed. The switch-on conditions stand: min_count at least 5, the site named, collection under the 01:51Z conditions or Dinis's informed choice, and the paths question settled.
