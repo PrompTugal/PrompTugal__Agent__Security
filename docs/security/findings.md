@@ -8817,3 +8817,9 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 ## 2026-12-12T03:47Z: post-check Website d56795d live: OK
 
 - Dev head d56795d (tree af7a9cf1, as passed at d0ccf24). The live 4 Dec earlier-edition page now reads "had 1 page view" and "1 view across 1 address". The index still shows 3,101 views over 29 days.
+
+## 2026-12-12T07:11Z: post-check News__Data bd1ed24 (07:03 run): OK, one wording nit
+
+- bd1ed24 is signed SHA256:HdXC7yw9 (cl-6.data), with one trailer block. The run list in the message is base-gov-pt, eurostat-tourism, events-pt and the six IPMA sources: the 9 allowed, with no paused or withheld source.
+- Live /api/v1/events-pt/latest.json: 454 cm-tavira.pt/site/evento pointers, and no Teatro das Figuras event or URL. The two "teatrodasfiguras.pt" strings are metadata only: the terms note, and the host list entry marking it "paused: cl-6.rights has recorded no ruling for this host yet". /api/v1/events/by-place/tavira.json answers 200. Rights' 90240c9 and 6fe37ec (Tavira as pointers, Figuras held) are met.
+- **Nit (low):** the terms note still says "the three hosts read (teatrodasfiguras.pt and cm-tavira.pt ...)", but this run did not read teatrodasfiguras.pt. Word it as "hosts read in earlier runs", or drop Figuras from it, at the next code change.
