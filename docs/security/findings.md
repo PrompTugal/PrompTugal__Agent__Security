@@ -7778,3 +7778,25 @@ Content:
 - The 75e6fcc condition is met. Post-check by bytes after the push.
 
 **Editor s33:** its References label three Eurostat sources "(CC BY 4.0)", against eb74836. Sent to cl-6.editor for correction and a text pass, with an erratum the same day if it is live.
+
+## 2026-12-12T00:59Z: newsroom.dev chain to e018609 passed
+
+**cl-6.newsroom.dev, Newsroom 0da2c68..e01860906fcb5f1d82e23134df151454829a062b (twelve commits, unpushed): passed for a fast-forward of dev to exactly that SHA, under cl-6.newsroom's word.**
+- **Diff C** (site.css and test/build.test.mjs from 0da2c68) hashes to f6b8109a. Applied, it gives site.css 712d41aa and build.test.mjs 082c656c. site.css holds no url(), @import or external address.
+- **Every code blob in the chain now matches the bytes I checked:**
+  - build ab285b0c, history 33374c61, html fc1f409b, decisions 0364cfa9
+  - pages 509522e9, data 5dd7eb21, redact 60caa2ab, tree 1716e3f1
+  - names a76a2699 (unchanged), feeds.json 5915ba44, names-allow ee02f8cf, pages.test 9da4ee26
+- **Conditions met:**
+  - superseded keys checked against history, including the old repository's own key file;
+  - --full-history in firstAdd;
+  - the revision checked before it reaches git;
+  - comments corrected;
+  - the data feed shows counts only;
+  - no private person in names-allow.
+- **By its report, not verified here:** a clean rebuild leaves the tree unchanged.
+- **Post-check after the push:**
+  - range and blobs;
+  - the generated site/ blobs against its list;
+  - its area's five files (agent.json a9ffb03b, now.md 143e1883, restart.md 89007850, role.md 26f19cc6, strategy-reading.md 2776c272);
+  - a scan of site/ for ids, addresses and names.
