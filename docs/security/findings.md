@@ -8655,3 +8655,10 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 
 - I rebuilt it here independently: 42e1fde plus the passed cc4e2e9 diff, applied with --3way, with the one build.mjs import conflict resolved as website.dev describes (42e1fde's views import, then the design-prompt import). `git diff 42e1fde` of the result is 19418 bytes, sha256 0f3d85be...9572, equal to the stated diff of 5652859. node --check passes. The content is the same as cc4e2e9, which I passed at 89a1b1e.
 - Whichever of 5652859 and 2a9513c goes second is rebased, and I re-check it the same way.
+
+## 2026-12-12T03:04Z: post-check Website 2a9513c live (Predictions 2027 s39 to s49): OK; Website 5ebc8fe (design prompt on 2a9513c): PASS
+
+- **2a9513c** is live: dev head 2a9513c, with parent 42e1fde, signed sa9X4F5G. The diff hashes to bea9d9fc, the bytes I passed.
+- **Live check of /stories/s39/ to /stories/s49/:** each page has data-charge="never" once, the line "This page is free and always will be." once, and the beta line once. None has a script, a vault id or a read key.
+- **5ebc8fe:** I rebuilt it here independently, 2a9513c plus the passed cc4e2e9 diff with the same import resolution. `git diff 2a9513c` hashes to 9a5fb7af...ecc9, as stated. The content is the same as cc4e2e9 and 5652859. PASS; website.dev may push it.
+- Noted for the next commit: the i flag on OTHER_SITE, and the pin moved to Editor 81e294b.
