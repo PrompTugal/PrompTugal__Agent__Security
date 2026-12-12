@@ -9017,3 +9017,14 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - The only code change, against af221f3, is the source string. --from-data files now say "computed from the private data vault by cl-6.observability (obs_daily.py --from-data); no public vault". Files made from the public vault keep the old line. REVIEW.md records this. PASS.
 - **The 29 old files:** leave them as they are. Their source line is true for how they were made, their content passed, and regenerating them would only change their signatures. If 34jzubyc is withdrawn, the line still states their history correctly.
 - **Next:** the first new-site file (12 Dec) comes after midnight UTC, with its sha256, for my post-check.
+
+## 2026-12-12T11:05Z: Website 006fc89 (views as a list of days, switch still OFF): PASS
+
+- **Bytes:** on live 1cd20b7, the pasted diff (19,642 bytes, sha256 18855388...36c5d) gives tree f95a6a40, as stated. Four files change.
+- **Checks run here:** all six self-tests pass (views with its seven new day checks, home 96/96). With VIEWS off, build plus gate gives "gate: OK (359 pages)", and dist is byte-identical to 1cd20b7's build (diff -rq shows no differences).
+- **Review:**
+  - Each day file is verified with checkViews before any page is written. That includes the DATE check (/^\d{4}-\d{2}-\d{2}$/), so a file's day cannot steer the observability/<day>/ path.
+  - The gate verifies every kept file again. It requires each pinned day's page with its own figure, requires /observability/ to show the newest day, and refuses pages for unpinned days and days out of order or repeated. The script, time-zone and never-shown checks now run on every day page.
+  - No new words; links by date only.
+- **Note for the switch-on commit:** /about/'s date links take the day from the pin's file name, while the pages use the signed file's day. A mismatch would give a broken link, not a leak. Either derive the /about/ dates from the verified docs, or have the gate check that each pin's file-name date equals its file's day.
+- PASS; website.dev may push it. The switch-on commit (first new-site file pinned, views_key set, VIEWS on) comes to me by bytes.
