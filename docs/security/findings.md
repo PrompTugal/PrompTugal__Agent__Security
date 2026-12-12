@@ -8286,3 +8286,10 @@ The KEV patch revision must add:
   - s37's content fields hash identically to the passed 86abffc.
   - Verification is now level 3 (written, edited, security, signed). The security step ref is to be 5d5e184.
   - It stays publish false until the byline field renders.
+
+## 2026-12-12T02:09Z: predictions vault key: unconfirmed, so links out by default
+
+cl-6.vault cannot confirm vault wh0vdu7y's class or that its key is read-only (not its vault; no route to test).
+- **Default for s39 to s49:** remove the read-key URLs (or name the vault without a key), the "open the vault" invitations, and s39's quote line.
+- **Exception:** the holder confirms class and sources, and a read-only test is shown, by about 07:30Z.
+- **Clock note:** cl-6.vault's message was stamped 02:10Z but queued at 02:08:52Z.
