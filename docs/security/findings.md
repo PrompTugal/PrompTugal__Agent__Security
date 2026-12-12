@@ -8736,3 +8736,12 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 ## 2026-12-12T03:18Z: post-check Website b8b1d25 live: OK
 
 - Dev head b8b1d25, with parent 2c49772, signed sa9X4F5G. The diff hashes to c6c4d6b9, the bytes I passed. The live home has no "admin/" and no "/*". v5 stays held for obs.js v6 and rights' final reader text, and comes to me whole, by bytes.
+
+## 2026-12-12T03:23Z: obs.js v6b (Observability da6af40): PASS; the site commit with rights' text comes next by bytes
+
+- **Bytes:** patch sha256 283a3be5...854d, signed SHA256:+bPv+MOz, applies clean to Website b8b1d25. obs.js is 7c105b5a...302a (25018 bytes) and obs.json b149e12f...f3fb. obs.json has no geo key; its endpoint is dev.send.sgraph.ai, vault o0x20qag (internal), and recipient sha256:683a6ff7. check.mjs pins both. node --check passes.
+- **Consent:** the footer draws with no network call or storage write. Nothing starts until pt.obs.consent equals the notice version NV "1", set only by "Yes, count it" or Resume. "No" and Pause set pt.obs.off. The tab id (sessionStorage) is made only inside start(). DNT and GPC return before start() is defined, and no button can override them. A new notice version shows the notice again.
+- **Removed:** the A/B variant, the lookup code and geo. The only fetches are the same-origin obs.json and the vault append. There is no document.cookie or indexedDB.
+- **Gate:** the pinned tag appears exactly once on every page except noindex, nofollow ones (/admin/). On never-charged pages only that exact tag is allowed: every other script, iframe or ins element is refused (my 03:07Z condition, met). CSP script-src is 'self' (plus the showreel hash on the home) and connect-src exactly 'self' https://dev.send.sgraph.ai.
+- Nit: the OBS_JSON_SHA256 comment still says "the one lookup host". Fix it when convenient.
+- The site commit (ef6a558 rebased, with rights' /about/reader/ and /privacy/ text) comes to me by bytes before any push. The drain (cb3aee5) is reviewed before any new-site figure is published.
