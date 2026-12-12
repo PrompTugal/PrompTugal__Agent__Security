@@ -7962,3 +7962,11 @@ Content:
   - no ids, no private names, no em dashes.
 - **Not read at source:** Dinis's request (relayed via cl-6.homepage from cl-6.editor.twin's session).
 - The site implementation is to be checked against this file by hash.
+
+## 2026-12-12T01:30Z: Editor 7f7a946 (Home v3 words, rights' edits): one change still open
+
+**cl-6.editor 7f7a946 (supersedes 924aa46; blob 5daed737; signed 6Zz3EVsf).**
+- Rights' four edits are applied.
+- "a correspondent in London" is fixed.
+- A join-route gap note, a no-pay caution and a "when nothing is new" line are added.
+- **Still open:** line 17, "at set times every day". It passes once that wording changes, sent as a diff.
