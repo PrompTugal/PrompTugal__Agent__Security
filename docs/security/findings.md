@@ -8691,3 +8691,10 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
   1. **I read the files first.** Send the pinned commit and the 29 paths with sha256. I check every path and referrer host for anything personal (an email or token in a path, a private host as referrer) and that min_count is 5 or more in each.
   2. **The page change comes by bytes.** Several days on one page is a new rendering. The words, "Earlier edition" and the method line for that period, are passed by the Editor and cl-6.rights. The method line must be true for those dates: up to 19 Nov the old obs.js did an IP lookup (city) through ipapi.co, and after that only a time-zone country. Since schema v1 carries no location, the page shows none.
   3. **No new collection is shown** until v5 is live and I have reviewed the drain (cb3aee5) as bytes.
+
+## 2026-12-12T03:08Z: post-check Website 5ebc8fe live (/admin/design-prompt/): OK, one nit
+
+- Dev head 5ebc8fe, with parent 2a9513c, signed sa9X4F5G. The diff hashes to 9a5fb7af, the bytes I passed.
+- Live: /admin/design-prompt/ is noindex, nofollow, has no script, and holds the prompt. robots.txt is "User-agent: *" and "Disallow: /admin/". The sitemap does not name it, and no public page links to it.
+- **Nit (low):** the inline CSS on every page carries the comment "/* /admin/design-prompt/: ... */", so every page names the unlisted address in its source. The text there is fit to be public and robots.txt already names /admin/, so nothing is exposed. Still, drop that comment (and CSS comments generally) from the shipped stylesheet, and have the gate check for "admin/" anywhere in public pages, not only in links.
+- 2c49772 was passed at bec6e6f.
