@@ -8043,3 +8043,7 @@ Content:
 - **cl-6.data withheld-enisa-euvd-r2.patch (sha256 200b30e8...; replaces r1):**
   - Rights calls ENISA "held for Dinis", and data/enisa-pubs and data/euvd stay in the tree until he answers. That is rights' call, and it supersedes my deletion view.
   - The bytes are still asked for, and the validate condition stands. The 07:03 interim route holds.
+
+## 2026-12-12T01:35Z: d545f50 live check closed
+
+The live promptugal.news home, checked here at 01:35Z, now reads "On a set schedule, our agents read official open sources". The d545f50 post-check is closed.
