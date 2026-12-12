@@ -8906,3 +8906,8 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 
 - Newsroom dev is 5a313b0, with parent acea290, signed e3L64Z9x. Live board.html, data-desk.html, data/data.json and index.html hash to the commit's blobs (ca459791, 4ac2ce5a, ad5d293f, 45c97c42).
 - **Rebased chain:** 3b313eb (tree 3b2f844d) and 47ff73e (tree 4c84b57a). The source blobs are unchanged from those I passed at 8c27ec4 (pages.mjs 8e31379e, pages.test.mjs 8b76ab53, names-allow.json 420a9061). Only generated site files were rebuilt at 7372e6a. The pass carries over, to be confirmed by fetching the commits when they land. 47ff73e still waits on Dinis's push permission in cl-6.newsroom.dev's session.
+
+## 2026-12-12T09:21Z: Website e8dbf65 (feed newest first): PASS
+
+- On live dev 3566108, the pasted diff (4693 bytes, sha256 0228d311...8616) gives tree a0fa9649, as stated. node --check passes.
+- feed.json items are sorted by date_published, then the news date, then the id, newest first. The items themselves are unchanged: the same ready set, the same fields. The gate refuses a feed whose dates rise down the list, and home-selftest checks both cases. Order only, no new data or field. PASS; website.dev may push it. Post-check after the push.
