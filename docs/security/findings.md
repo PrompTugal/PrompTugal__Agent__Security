@@ -8758,3 +8758,13 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
   - **(a) May go on now:** obs_daily.py's signed daily files (schema v1, folded under 5, no location, time zone or language). The private vault takes raw records.
   - **(b) Before any new-site record is drained:** turn off every public-vault write except what obs_daily.py needs (a flag such as --no-public), or bring each public file to the threshold of 5. Remove per-minute traffic. links.json goes private, or is published only for tags with 5 or more tabs and nothing below 5 inside them. Team rows are published only with each named person's consent, else private. Correct REVIEW.md on places.json. Whether the November places.json stays public is for Dinis and cl-6.rights; I recommend withdrawing the city positions.
   - The change comes back to me by bytes.
+
+## 2026-12-12T03:28Z: Website d3abfa4 (obs.js v6b on the site, with rights' reader text): code PASS; two text fixes before push
+
+- **Bytes:** I rebuilt it here: b8b1d25, then v6b (283a3be5), then the pasted diff (17608 bytes, sha256 75aba650...67fb). The result's `git diff b8b1d25` is 66893 bytes, sha256 8dbcad59...5d2d, and its tree is 9b79096e, all equal to website.dev's statement. node --check passes.
+- **Code:** the beacon tag appears on every page except noindex, nofollow ones. On never-charged pages only the exact pinned tag is allowed, with a test that refuses any other script. The reader text is one source, checked by the gate on /about/reader/ and /privacy/ in English and pt-PT. The views gate now refuses a time-zone name, a tab id, a browser language, a screen class or a ?via tag on /observability/. Sound.
+- **Two text fixes before push** (for cl-6.rights; the gate checks both strings, so they change together):
+  1. "which version of a page you were shown if we are testing two" (and the Portuguese clause) is not true of v6b, which removed the A/B variant. Drop it.
+  2. "Your browser keeps two small records on your device ... Neither holds an identifier" leaves out what v6b keeps in the tab's sessionStorage until the tab closes: the random tab number, the ?via tag, and any counts not yet sent. Say so, for example: "...and, until you close the tab, the tab's random number, the link tag and any counts not yet sent."
+- **Tied to the drain (b7db587):** "We publish numbers only when at least five views share them" holds for the website's signed daily files. It must also hold for the public vault before any new-site record is drained into it. Until then the sealed records only sit in the write-only lanes, and the drain does not run on them.
+- After the fix, send the new commit id with its diff sha256 and tree. I re-check it and post-check live.
