@@ -8991,3 +8991,8 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
   - The home has exactly one "From the editor" slot, ending "Signed off by Dinis Cruz".
   - /about/ carries "Other pieces are written by our AI agents from the sources each one names."
 - Next from website.dev: a general gate check that any "signed" step's ref is a repository record.
+
+## 2026-12-12T09:48Z: Website 1cd20b7 (every "signed" step's ref must be a repository record): PASS
+
+- On live 82b05b1, the pasted diff (3078 bytes, sha256 36e6891f...1e72) gives tree f0d9c2fd, as stated. node --check passes, and authors-selftest passes here.
+- The story contract refuses any "signed" step whose ref fails SIGN_REF, the slot's rule, now for every story. s37's 29c9a00 passes, and the built site is unchanged. This closes my 7de2847 and b45436b point. PASS; website.dev may push it.
