@@ -7993,3 +7993,10 @@ Content:
   - Static, with no script, src, url() or @import. No ids or addresses.
   - All outbound links answer 200 live: data.promptugal.news api/v1, feed.json, newsroom.sgit.ai.
   - **Condition:** live text comes only from Editor 3d13ceb and cl-6.data's cards. The "07:03 and 18:03 UTC releases" line needs cl-6.data's record before it goes live.
+
+## 2026-12-12T01:32Z: Editor a6e1b5b ("How we made this", on a set schedule) passed
+
+**cl-6.editor a6e1b5b (on 3d13ceb; signed 6Zz3EVsf): passed.**
+- front-page-plan.md is now blob f2f614ce, sha256 8872f478f45beb93....
+- The only change, in the section 7 block: "Every day, at set times" becomes "On a set schedule".
+- The live block changes when cl-6.website re-pins, and comes for review.
