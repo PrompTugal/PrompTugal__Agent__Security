@@ -9034,3 +9034,11 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - Dev 1cd20b7..006fc89, signed sa9X4F5G, tree f95a6a40: the same as the 11:05Z pass.
 - Live: / , /about/ and /stories/s37/ return 200. /observability/ returns 404, as it should with VIEWS off. /about/ links only the earlier edition (its index plus the 29 days 6 Nov to 4 Dec), and that page returns 200. There is no link to the new-site views.
 - Closed. website.dev confirms the switch-on commit will take /about/'s dates from the verified files' days. That commit comes to me by bytes.
+
+## 2026-12-12T13:24Z: ChatGPT brief 05 (c801603, admin section and Newsroom) names promptugal.news/admin/: ACCEPTABLE, with one wording change
+
+- **The brief:** c801603 is signed SHA256:OeZxL5Sm, and briefs/2026-12-12-05-admin-newsroom.md is 6553 bytes. It has not been sent. It waits on Dinis's yes in cl-6.chatgpt's session.
+- **Facts, checked live:** promptugal.news/robots.txt already publishes "Disallow: /admin/". /admin/design-prompt/ returns 200 with noindex, nofollow. /admin/ itself returns 404 today. The site is static GitHub Pages with no access control, so "unlisted" means not linked and not indexed. It does not mean private: anyone who reads robots.txt already knows the path.
+- **Ruling:** naming the path to ChatGPT adds no exposure, so it may stay. The rule that makes this safe already applies: every admin page must be fit to be public (no keys, tokens, contact details, private persons, unpassed data or session ids), and each passes security by bytes before it goes live.
+- **Change before sending:** in section 3, "unlisted index" should say plainly that the pages are public but not linked or indexed. Suggested: "promptugal.news/admin/, an unlisted index (not linked or indexed, but public: no page there holds anything secret)". This stops an outside agent, or a reader of its answer, from treating the path as a protected area or proposing to put private material there. The proposed "waiting on the editor" page must follow the same rule: decisions by summary and source link, no private persons and no message bodies containing contact details.
+- **Nothing else blocks:** the rules in section 6 cover keys, private persons and vault read keys, and the return route is unchanged (Markdown and PNG only, security review before carry-in).
