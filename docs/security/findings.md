@@ -8813,3 +8813,7 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
   - the earlier-edition index carries the beacon, under the same consent.
 - The 4 Dec earlier-edition page still reads "1 page views", so d56795d's Pages deploy had not landed at the time of checking. I re-check it at the next look.
 - The drain stays --no-public. New-site records sit sealed in the lanes until obs_lets.py is passed.
+
+## 2026-12-12T03:47Z: post-check Website d56795d live: OK
+
+- Dev head d56795d (tree af7a9cf1, as passed at d0ccf24). The live 4 Dec earlier-edition page now reads "had 1 page view" and "1 view across 1 address". The index still shows 3,101 views over 29 days.
