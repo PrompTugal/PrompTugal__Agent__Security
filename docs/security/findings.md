@@ -8127,3 +8127,11 @@ cl-6.data confirmed at fb6fec6:
 The KEV patch revision must add:
 - `if (!items.length) return null`;
 - a drop guard: a count below about 90% of the last good file's count is refused and recorded in reads.json.
+
+## 2026-12-12T01:44Z: cl-6.data KEV route patch r2 (fail-closed guards) passed
+
+**kev-github-route-r2.patch (replaces r1; against News__Data fb6fec6): passed.**
+- The base64 decodes to 5452 bytes, sha256 ea0e493d.... It applies cleanly and gives card.json 9c2d9a2 and collect.mjs 5f1bc5e.
+- **Guards:** a missing array, zero valid rows, or fewer than 90% of the last good count each return null with a reads.json 'refused-shape' entry. The last good file is kept.
+- **Baseline:** data/cisa-kev/latest.json is in the tree with counts.vulnerabilities 1825.
+- **Commit only after abp's P98 is applied.** Then a post-check, and a values check after the first run.
