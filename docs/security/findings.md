@@ -8623,3 +8623,10 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - No script, src, url(), @import, inline handler, mailto, email address or em dash.
 - The links are only promptugal.news pages and feed, data.promptugal.news API files, weather.promptugal.news, two newsroom.sgit.ai articles, the CC BY 4.0 deed and "#". No join address is shown. Tavira is not shown.
 - PASS as a design round. Words and figures stay the Editor's and the data's; the live build goes through the website gate.
+
+## 2026-12-12T02:58Z: Editor 29c9a00, edca75b, 81e294b (s37 sign-off record): PASS
+
+- All three are signed SHA256:6Zz3EVsf and form a chain on e4f80e8. They change two files: articles.json (sha256 d04268e2...0787) and a new records/2026-12-12__s37-sign-off.md.
+- The record quotes "I sign off s37 as shown", Dinis Cruz, in the Editor's session, 12 Dec 2026 02:05:21 UTC. That matches what I read at source (02:05:21Z). The record holds no event or session id.
+- In articles.json, s37's signed ref becomes "29c9a00" with a note quoting the words and time, and its status line says "(record 29c9a00)". The event id no longer appears in the file. No published story changes. My e4f80e8 condition is met.
+- The website may pin 81e294b.
