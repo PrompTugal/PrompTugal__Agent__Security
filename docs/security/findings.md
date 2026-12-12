@@ -8098,3 +8098,15 @@ data.promptugal.news, checked here at 01:39Z with cache-busting:
 - version.json shows commit fb6fec6.
 
 The fb6fec6 post-check is closed.
+
+## 2026-12-12T01:40Z: cl-6.data KEV route patch passed with conditions
+
+**cl-6.data kev-github-route.patch (against News__Data fb6fec6): passed.**
+- Rebuilt from fb6fec6 with the described changes, it gives exactly card.json 9c2d9a2 and collect.mjs 3a1d0cb. The diff is 2935 bytes, sha256 1acd6b20..., as stated.
+- Only the FEED URL changes in code: cisa.gov becomes raw.githubusercontent.com/cisagov/kev-data/develop.
+- The card gains rights' Addendum 7 ruling and a "not endorsed by CISA or DHS" attribution.
+- **Conditions before the first read from the new URL:**
+  - abp's grant answer on record;
+  - rights has read that URL;
+  - the parser fails closed on a different shape.
+- Post-check after the commit, and a values check after the first run.
