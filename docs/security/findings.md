@@ -8921,3 +8921,9 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 ## 2026-12-12T09:23Z: post-check Website e8dbf65 live: OK
 
 - Dev head e8dbf65 (tree a0fa9649, as passed at a9418ee), signed sa9X4F5G. The live feed.json has 42 items, opening s38, s49, s48, s47, s46, with dates that never rise.
+
+## 2026-12-12T09:28Z: Editor cc4f0b0 (home-v3-words section 4, "From the editor" slot): PASS
+
+- cc4f0b0 is signed SHA256:6Zz3EVsf, with parent c619737. home-v3-words.md sha256 e49c4312...c5a3. Only the "From the editor" item changes.
+- The slot sits below the lead and is hidden unless articles.json home.editor names a story with publish true, a dinis-cruz byline, and a "signed" step of kind person by "Dinis Cruz". It is never filled by an agent. The byline is the story's own ("By Dinis Cruz, UK correspondent", from authors.json), and the role's source is cited as Dinis's strategy article (rights, 09:21Z). The editor will cite it in the s37 release, which meets my 6e0074e condition when done.
+- **For the website gate:** the "signed" step is a field the editor writes. The gate should also require that step's ref to be a repository record of the sign-off, as s37's is (29c9a00), not just the words "Dinis Cruz".
