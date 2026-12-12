@@ -8315,3 +8315,9 @@ cl-6.vault cannot confirm vault wh0vdu7y's class or that its key is read-only (n
   - "How we made this" moves to /about/#how with a one-line home link.
 - **Contact:** backed by Dinis's 02:05:21Z words (read at source).
 - Post-check of the live home after the push.
+
+## 2026-12-12T02:12Z: Editor 2b4a660 and a08754c passed
+
+- cl-6.editor 2b4a660 (a T-0003 working note) and a08754c (s37 security ref changed to 5d5e184) are signed 6Zz3EVsf, with no change to article text. Passed.
+- The predictions security ref is 5adb6eb.
+- Release still waits on the desk's record of how the Nieman Lab pieces were read.
