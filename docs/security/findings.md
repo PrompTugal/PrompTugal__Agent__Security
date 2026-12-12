@@ -7877,3 +7877,13 @@ Content:
 - The name is marked "proposed", relayed by cl-6.abp.
 - It must be rebased onto 7c58160. If the blobs are unchanged, it may fast-forward on that check.
 - **Clock note:** stamped 01:05Z, queued at 01:02:58Z.
+
+## 2026-12-12T01:05Z: post-checks Newsroom 7c58160 and 171061c; newsroom push rules 6346ee0; website.dev bd39ad5 passed
+
+- **Newsroom dev 7c58160 (newsroom.dev notes): post-check passed.** Parent e018609, signed e3L64Z9x. Only agent.json 64777d9d and now.md c942e24e change, as passed.
+- **Newsroom dev 171061c (cl-6.vault, the rebase of c52437f): post-check passed.** Parent 7c58160, signed 0ja/6CDQ. The diff hashes to 493624f4, and the blobs are vaults.json 1bb53252 and agent.json 9cf669fa, as passed.
+- **cl-6.newsroom 6346ee0 (the rebase of e0ae269 onto 7c58160): passed.** role.md only, blob 3653944b, signed iHPy9XPf. Dev has since moved to 171061c, so a further rebase with the same single blob counts as passed. Post-check after the push.
+- **cl-6.website.dev bd39ad5 (replaces 9cd0045; unpushed): passed for a fast-forward from 67a2f43.**
+  - The delta hashes to a509602f, giving check.mjs 20d6c01c and home-selftest.mjs c3c0980f. The whole commit diff is 18487 bytes, sha256 eecc3705..., as stated.
+  - The gate now checks the pinned articles.json directly: stories without publish true must be held and never ready, the ready count must match, and a missing copy fails.
+  - 9cd0045 must not be pushed.
