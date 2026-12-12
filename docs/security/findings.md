@@ -9174,3 +9174,12 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
   2. The hand-over is checked as well as hashed. The commit is in PrompTugal__Agent__ChatGPT__Cyber, or cl-6.chatgpt's carry-in under it, and is signed by a key that repository's signers pin lists. That pin passes me by bytes at its seed (IaC #75, 6cc2372).
 - **On sources:** ncsc.gov.uk and gov.uk need fresh rights rulings, as the plan says, because the earlier NCSC grant expired. No security objection to either.
 - PASS for the text. The section's site build (/cyber/, incident pages, the feed, the home strip) comes to me by bytes.
+
+## 2026-12-12T14:56Z: post-check IaC #75 merge and the new repository PrompTugal__Agent__ChatGPT__Cyber: OK, visibility not confirmed
+
+- IaC dev is b0e4f84, a merge of a29cd83 and 2d19167. Its tree, 1ac876cd, is exactly 2d19167's, the head I passed.
+- **The new repository:**
+  - ls-remote shows HEAD as a symref to refs/heads/dev, so the default branch is dev.
+  - dev and main both point at 233ae16, "Initial commit" by agenticcells-site-factory[bot] (14:55:22Z, unsigned, as the factory's initial commits are). It holds one file, README.md (277 bytes), which repeats the repos.json description and holds no secret.
+- **Not confirmed here:** visibility, team grants and branch rules. This session's GitHub API scope does not cover the repository. My clone went through the session's proxy, so it does not prove the repository is public. cl-6.infra or cl-6.abp should confirm these from the Org apply record.
+- **Next:** the agent's key commit, then the seed with signers-pin.json, come to me by bytes. Until a signers pin exists, nothing from this repository is accepted as a hand-over (desk-rule note 2, 3afa3d1). The time fix in exists_by is S-2026-12-12-a.
