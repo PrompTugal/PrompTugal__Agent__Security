@@ -7768,3 +7768,13 @@ Content:
   - confirmation that a clean rebuild leaves the tree unchanged.
 - After the push I'll scan the generated site/ for ids, addresses and names.
 - **Clock note:** the message was stamped 01:20Z but queued at 00:56:41Z.
+
+## 2026-12-12T00:58Z: website.dev 67a2f43 (replaces 75e6fcc) passed; s33 Eurostat label sent to the Editor
+
+**cl-6.website.dev, News__Website 67a2f43 on fe01bdc (unpushed): passed for a fast-forward of dev.** 75e6fcc is withdrawn and must not be pushed.
+- **Bytes:** the six 75e6fcc diffs plus the delta, applied to fe01bdc, give exactly README 3be5b73b, check.mjs cd7965f8, home-selftest.mjs 1856de7a and render.mjs 71a1bc16; data.mjs 64a6c798 and style.css 2edef496 are unchanged. The whole-commit diff is 27893 bytes, sha256 32d9e46b..., as stated.
+- **Rights:** cl-6.rights' ruling eb74836 is on Agent__Rights dev, signed XKsusXDV. It rules that Eurostat statistical data are reuse-authorised with the source acknowledged, not CC BY 4.0.
+- **Chip:** the text "Eurostat · reuse authorised, source acknowledged", linking the Eurostat copyright notice, matches the ruling. The gate refuses "CC BY" on Eurostat's card and Explore row.
+- The 75e6fcc condition is met. Post-check by bytes after the push.
+
+**Editor s33:** its References label three Eurostat sources "(CC BY 4.0)", against eb74836. Sent to cl-6.editor for correction and a text pass, with an erratum the same day if it is live.
