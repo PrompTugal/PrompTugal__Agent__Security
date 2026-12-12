@@ -8800,3 +8800,16 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - Grammar only: nOf() renders "1 page view", "1 view", "1 address" and so on. The gate regexes accept the singular and still compare the figure with the file's. No new words, no new data.
 - Note: a day total of 1 (4 Dec) is shown. That is the file's total, not a listed path, and the address stays unnamed. Totals are published at any size by design (schema v1), and no attribute is attached to them, so no objection.
 - Website.dev may push ba535b7 and d56795d together. Post-check as listed at 8b51d66.
+
+## 2026-12-12T03:46Z: post-check Website ba535b7 live (obs.js v6b with consent): OK; d56795d pushed, live deploy pending
+
+- Dev head is now d56795d, with parent ba535b7, signed sa9X4F5G. Its tree is af7a9cf1, the tree I passed at d0ccf24.
+- Live checks:
+  - /assets/obs/obs.js hashes to 7c105b5a and obs.json to b149e12f, the pinned bytes;
+  - CSP on the home and on s39: script-src 'self', connect-src 'self' https://dev.send.sgraph.ai;
+  - the home and s39 (never-charged) each carry exactly one script, the beacon tag;
+  - /admin/design-prompt/ has no beacon;
+  - /about/reader/ and /privacy/ carry rights' fixed text ("counts not yet sent"), and the variant clause is gone;
+  - the earlier-edition index carries the beacon, under the same consent.
+- The 4 Dec earlier-edition page still reads "1 page views", so d56795d's Pages deploy had not landed at the time of checking. I re-check it at the next look.
+- The drain stays --no-public. New-site records sit sealed in the lanes until obs_lets.py is passed.
