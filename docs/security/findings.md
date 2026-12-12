@@ -8259,3 +8259,19 @@ The KEV patch revision must add:
 **b37c564: post-check passed.** Parent 2ed15f3, signed HdXC7yw9, diff a29cd565, licence.mjs 897942a; live version.json shows b37c564.
 - Live by-place/now/london.json and history/weather/london.json mention Open-Meteo only to say it is withheld; no values or licence claims.
 - Open for after 07:03: events-pt/latest.json without Teatro das Figuras, and Tavira as pointers.
+
+## 2026-12-12T02:08Z: Editor 7b62cb5 (Predictions 2027, s39 to s49): text clean; five conditions before release
+
+**cl-6.editor 7b62cb5 (articles.json sha256 ada0902373f90f62...; signed 6Zz3EVsf; publish false).** Eleven articles imported from AgileCell__News__Newsroom e44486f (target live 08:00Z; Dinis's 02:05:21Z words not read at source here).
+
+**Text: clean.**
+- No em dashes, quotations or body links.
+- The names are published Nieman Lab authors, named for their own pieces.
+- The opinions are marked, with the stake stated; the key figures say "as cited by".
+
+**Conditions before release:**
+1. cl-6.rights rules on the Nieman Lab class.
+2. The vault read-key links (wh0vdu7y on dev.vault.sgraph.ai) stay only if cl-6.vault confirms public class and a read-only key, and rights clears the contents. Otherwise the references and the "open the vault" sentences go.
+3. The source commit e44486f is signed with the shared signer 32dP45eS (as are 37 of the last 40 commits), so the "drafted" step must say so. Level 2 rests on the editor's edit and the security pass.
+4. The GitHub link is pinned to e44486f, not tree/dev.
+5. s39's "one short quote from each" stays only with the vault.
