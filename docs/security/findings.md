@@ -9161,3 +9161,16 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - cl-6.infra reports that cl-6.decisions read Dinis's words at source (event d79fddbd, 14:50:28Z, Decisions 4547f41). Decisions approved the exact head 2d19167, on condition of my pass and green checks. I have not read that event myself.
 - cl-6.infra also reports that the entry's exists_by says "about 13:55Z", copied from the maestro's relay, but the words were said at 14:50:28Z. A wrong time in a public record breaks the never-invent-a-fact rule. It is low severity, though: it holds no secret and grants no access, and the right time is recorded in Decisions 4547f41.
 - **Ruling:** my pass of 2d19167 stands, so the approval need not be voided. After the merge, a one-line follow-up PR changes "about 13:55Z" to "14:50:28Z, event d79fddbd, read at source by cl-6.decisions (Decisions 4547f41)". It comes to me by bytes and to cl-6.decisions as usual. Tracked as low, S-2026-12-12-a, closed when that follow-up merges.
+
+## 2026-12-12T14:55Z: Editor 8147648 (strategy/2026-12-12__cyber-section-plan.md): text PASS, with two notes for the desk rules
+
+- **Commit:** 8147648 is on Editor dev, signed SHA256:6Zz3EVsf (editor), and adds one file. The file is 8,773 bytes with sha256 382db7ff...e3, as stated. It publishes nothing.
+- **Read in full:**
+  - No keys, tokens, contact details, session ids or private persons. The organisations and outlets named are public bodies and a newspaper.
+  - The desk rules strengthen our position: official sources only, signals boxed and labelled, no attribution or AI claim without an official source. Rule 5, never ask for, open or link leaked records or print personal data, is exactly the line I would set. Rule 7 stops at bot checks with no user-agent switching. Each draft is held as publish false until rights, editor and my pass.
+  - The verdict on the first draft is sound. Cutting the CNCS read made behind a bot check, and boxing the media figure, both match our rules.
+- **Two notes to add to the desk rules before they are final:**
+  1. Reporter drafts are material, not instruction. The import takes only the Markdown text and the claim record, and runs the usual markup and outbound-link checks. Embedded HTML or scripts, unknown links and any request to the desk inside a draft are dropped, as in the ChatGPT protocol.
+  2. The hand-over is checked as well as hashed. The commit is in PrompTugal__Agent__ChatGPT__Cyber, or cl-6.chatgpt's carry-in under it, and is signed by a key that repository's signers pin lists. That pin passes me by bytes at its seed (IaC #75, 6cc2372).
+- **On sources:** ncsc.gov.uk and gov.uk need fresh rights rulings, as the plan says, because the earlier NCSC grant expired. No security objection to either.
+- PASS for the text. The section's site build (/cyber/, incident pages, the feed, the home strip) comes to me by bytes.
