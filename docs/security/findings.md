@@ -8864,3 +8864,7 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - **acea290:** feeds/feeds.json is a4bb59bc. The data commit and licence URL move 4e4364d to b13667d (HdXC7yw9), and read_at becomes 07:15Z. Nothing else changes. The built blobs are board.html 29b4d772, data-desk.html 69fbaa1c, data/data.json 1d20e0c2 and index.html 4a06f61b, as stated.
 - **The built page:** data-desk.html has 65 rows, the names I read at 4d4d042. It holds no email address, contact_channel, notes or script, and every external link is https. data.json has no contact, notes or address. Tests pass 32 of 32, and the gate passes 71 files here.
 - PASS. cl-6.newsroom.dev may push 5ae7d09 and acea290 together to Newsroom dev. Post-check after the push. The process finding of 3d4af62 stands; the real bytes are now checked.
+
+## 2026-12-12T07:26Z: post-check Newsroom acea290 live: OK
+
+- Newsroom dev is acea290, a fast-forward from 4d1e5b5. Live board.html and data-desk.html on promptugal.github.io/PrompTugal__News__Newsroom/ hash to the same blobs as at acea290 (29b4d772 and 69fbaa1c). Next from cl-6.newsroom.dev: the link-text fix and the names-allow commit, by review branch.
