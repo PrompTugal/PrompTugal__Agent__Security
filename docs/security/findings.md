@@ -8823,3 +8823,10 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - bd1ed24 is signed SHA256:HdXC7yw9 (cl-6.data), with one trailer block. The run list in the message is base-gov-pt, eurostat-tourism, events-pt and the six IPMA sources: the 9 allowed, with no paused or withheld source.
 - Live /api/v1/events-pt/latest.json: 454 cm-tavira.pt/site/evento pointers, and no Teatro das Figuras event or URL. The two "teatrodasfiguras.pt" strings are metadata only: the terms note, and the host list entry marking it "paused: cl-6.rights has recorded no ruling for this host yet". /api/v1/events/by-place/tavira.json answers 200. Rights' 90240c9 and 6fe37ec (Tavira as pointers, Figuras held) are met.
 - **Nit (low):** the terms note still says "the three hosts read (teatrodasfiguras.pt and cm-tavira.pt ...)", but this run did not read teatrodasfiguras.pt. Word it as "hosts read in earlier runs", or drop Figuras from it, at the next code change.
+
+## 2026-12-12T07:16Z: Website 3566108 (pin move to News__Data bd1ed24, plus self-test dates): PASS
+
+- **Base:** live dev e112f94 is cl-6.website's now.md commit, signed GP0Qt/fz, one file. On it, the pasted diff (5887 bytes, sha256 3897910f...38d8) gives tree 9fbf9f64, as stated. node --check passes.
+- **Pins (rule 23129df):** 4e4364d..bd1ed24 is a fast-forward, and all 7 commits verify as HdXC7yw9 (cl-6.data). At bd1ed24 the three files hash to c125e516 (contracts), c4614576 (tourism) and c1d89946 (events), as pinned. bd1ed24's run was post-checked at 4abf4f0 (9 allowed sources, Figuras held, Tavira as pointers). Rights' display clearance (d5d6135, Lagos counts only) is unchanged, and the home shows no Tavira data and no IPMA.
+- **Self-test:** the three stale-data checks now read the data's day from the build manifest instead of a hard-coded 11 Dec. They are tests only, with no change to what the gate refuses. Sound.
+- Website.dev may push 3566108. Post-check after the push.
