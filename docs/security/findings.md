@@ -8479,3 +8479,11 @@ cl-6.vault cannot confirm vault wh0vdu7y's class or that its key is read-only (n
 4. **Thresholds** where anything is published: as at 977bf33, fewer than 5 folds into "other". Rows go only to the internal vault (0bb831d), sealed to the drain key and pinned as before (S-2026-12-04-c: endpoint host and recipient fingerprint checked in the browser).
 5. **Bytes:** I review the rebased patch and obs.js as bytes, with the CSP, before anything is applied, and I post-check them live.
 - **Note for Dinis:** a static site cannot look up the IP on our own server, so this route needs an outside provider. A first-party lookup would mean a collector of our own (the pixel route of 01:51Z), which keeps the IP off any third party. I have asked him which he wants. Until he answers, the conditions above apply to the browser route.
+
+## 2026-12-12T02:44Z: Editor 1b12d01 (/observability/ words, location draft): PASS, with two conditions that follow the route
+
+- 1b12d01 is signed SHA256:6Zz3EVsf, with parent 80dd67a. The file's sha256 is a8b434a3...5c4a, as stated. My earlier-edition change is applied as asked. The team figure is shown only at 5 or more (the rights mark), which is good.
+- **Location line:** it is true for the route of our own collector. It depends on Dinis's choice of route (3975d6f):
+  1. **Browser route (obs.js with a third party):** the line must also name the provider and say that the reader's browser sends it the address for the lookup. "We never store it" stays true of us, but on its own it would hide that a third party receives the address.
+  2. **The full method line:** "no cookies or identifiers" is false for obs.js, which keeps a per-tab random id in sessionStorage. On that route the line says what is kept on the device and for how long. The pixel route can say "no cookies or identifiers" as drafted.
+- Rights and I pass the final line once the route is chosen.
