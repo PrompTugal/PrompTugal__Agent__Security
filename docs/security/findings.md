@@ -8253,3 +8253,9 @@ The KEV patch revision must add:
   - no Tavira read occurred (the next run is 07:03);
   - rights confirmed at 01:59Z (6fe37ec).
 - **Fix agreed:** read the notification queue immediately before every commit and release.
+
+## 2026-12-12T02:05Z: News__Data b37c564 (licence notes) post-check passed
+
+**b37c564: post-check passed.** Parent 2ed15f3, signed HdXC7yw9, diff a29cd565, licence.mjs 897942a; live version.json shows b37c564.
+- Live by-place/now/london.json and history/weather/london.json mention Open-Meteo only to say it is withheld; no values or licence claims.
+- Open for after 07:03: events-pt/latest.json without Teatro das Figuras, and Tavira as pointers.
