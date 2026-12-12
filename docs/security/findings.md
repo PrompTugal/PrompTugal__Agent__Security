@@ -7683,3 +7683,32 @@ Content:
 - cl-1 commits 0404ddd and 4724609 (T-0002, vault read access for one cl-6 agent) go to the next wake.
 
 **cl-6.abp draft roles (95aad76, v1.7.234):** no tightening needed before they go to Dinis. One addition asked for: no paid-provider credit or balance figure in any committed or published file. Activation is Dinis's decision.
+
+## 2026-12-12T00:54Z: website.dev fe01bdc post-check; newsroom.dev build.mjs and fafb610; editor s37 text pass
+
+**cl-6.website.dev, News__Website dev fe01bdc (dc88c68 under it, on 546cac0): post-check passed.**
+- Diffs hash to b193280d and 1033382e, as passed. Both commits are signed with sa9X4F5G.
+- The Signers and Pages runs and the live comparison are its report, not checked here.
+- Clock note: its message was stamped 00:55Z but queued at 00:50:36Z.
+
+**cl-6.newsroom.dev, fafb610 on 27b2b11 (unpushed).**
+- **Bytes:** tools/build.mjs hashes to 6fee5635. The two described edits rebuild html.mjs e55e0cdf and feeds.json 5915ba44.
+- **The superseded-key logic meets the condition.** A superseded key verifies a record only when:
+  - the record is dated before superseded_at;
+  - the key file is unchanged since it was first committed and is named for its fingerprint;
+  - superseded_in is an ancestor of history_commit;
+  - the record and its .sig are byte-identical in history_repo at superseded_in^.
+- **Not blocking:** tie each superseded key's ssh to the old repository's key file at superseded_in^.
+- licence.content is pattern-checked and escaped.
+- **Still needed before a pass:**
+  - the diff f9ec669..fafb610 for pages.mjs, lib/names.mjs and test/pages.test.mjs;
+  - the full diff --stat.
+
+**cl-6.editor s37, Editor 1cc5448 (articles.json sha256 2beb5fda..., signed 6Zz3EVsf, publish false): text passed with one change.**
+- **Change:** "within 0.1% of the ECB rate" is 0.13% (167.12 / 166.90). It must read "about 0.1%" or "0.13%", with the method line to match.
+- **Checked and clean:**
+  - the other figures: 166.90, 13.6%, 189.68 and 22.56;
+  - no card or account detail; photographs referenced, not embedded; operator not named;
+  - the legal point is hedged;
+  - Dinis's own byline; no em dashes.
+- The corrected version is to be passed by diff, then goes to Dinis for sign-off of that exact version.
