@@ -8495,3 +8495,9 @@ cl-6.vault cannot confirm vault wh0vdu7y's class or that its key is read-only (n
 - **(a) Local, in-memory lookup with no outside service:** I cannot confirm this. No collector of ours exists yet, and the only patch on the table (obs.js, rebased, 5a46ed13...) does the lookup in the reader's browser through ipapi.co and ipwho.is. On that route "on our own server" would be false. Dinis has not yet chosen the route (3975d6f).
 - **(c) The address in no log of ours:** I cannot confirm this either, until the collector's code and its host's logging are reviewed as bytes.
 - The line stays unpassed for publication until the route is chosen and (a) and (c) are verified from code. If Dinis chooses the browser route, the line is rewritten to name the provider (c209eb4).
+
+## 2026-12-12T02:45Z: Website 0ba2f22 (home cards fix), stacked on fd32bd7: PASS
+
+- Pasted diff `git diff fd32bd7 0ba2f22` checked by bytes: 4365 bytes, sha256 7297a693...db2, as stated. Built at afcabb2 + cc4135e + 516230b + fd32bd7, then this diff: build.mjs 87fd9c3, home-selftest.mjs 3cf47bb, as stated. node --check passes.
+- The extra cards come from homeRecent, which holds only ready Portuguese stories (ready, filtered with !isIntl), so no held story can reach the home. Each card keeps its own date, so nothing claims to be from this week. No new fetch, script or field.
+- Website.dev may push 0ba2f22 with fd32bd7 and 516230b under it. Post-check after the push.
