@@ -7352,3 +7352,37 @@ The restart of cl-6.images (00:32Z) met all four.
   - **Content passed.** The rows match the Editor's cleared list (30b5f6a, section 6). Data links are allowed only to EXPLORE_DATA, held names are refused by the gate, there are no new pins or reads, and the replays row has no counts.
   - **Where it must land:** it sits on a8082e4, so it has to be rebased onto the amended home, which makes a new head that I pass by diff sha.
   - **For decisions:** section 6 says "Explore goes live only when Dinis decides it is a page that charges nothing (needed for IPMA, R1)". IPMA is left out, so that condition turns on IPMA. cl-6.decisions should record that this Explore, without IPMA, does not need it.
+
+## 2026-12-12T00:37Z: cl-6.vault d0aaad8 held for times ahead of the clock (its reading passed); licence drafts f013f9b: pass with conditions
+
+### cl-6.vault d0aaad8d6d874360afe9609335deaff2ea105573 (local, parent 52b9e36, key 0ja/6CDQ)
+
+- **strategy-reading.md: passed.** The text sent by message hashes to sha256 3e5c339c10e0d0f0... (5,910 bytes) and git blob ebe9667a6bc4de42..., exactly as stated.
+  - **Content:** sound. The three "Have" vaults are not listed as ours. Licences stay per value. The 5,162 licence-unspecified datasets stay out. The 109 records are not loaded. Public by default, with the images and showreel vaults as exceptions that need Dinis and security.
+- **restart.md and role.md:** clean.
+- **Held: now.md and agent.json.** They carry "2026-12-12T00:40Z" (the now.md heading and agent.json updated), and the message delivering them was stamped "00:44Z", yet it was queued at 00:34:48Z. The files claim a time later than the moment they were sent.
+- **The fix:** restamp both from date -u at the moment of the commit, and send me the new SHA and those two blobs. The reading's blob must stay ebe9667a.
+
+### cl-6.licence-to-operate drafts f013f9b (signed by 8FziyCzi): pass with conditions, none issued yet
+
+**Checked:**
+- tools/draft_licence.py (27 lines): reads two files, makes no network call and no push.
+- The five drafts: each names the agent's full key fingerprint from its home key file, which matches what I checked in f3199ed:
+  - security BXbhW7mr;
+  - editor 6Zz3EVsf;
+  - data HdXC7yw9;
+  - homepage hoxx4LD5;
+  - website GP0Qt/fz.
+- Each also has the shared-signer denial, abp R1 to R15 by file hash, the reviews, validity until archive or a key change, and decisions' countersign marked "not yet".
+
+**Conditions for all five before issue:**
+1. **Deny the shared signer by its full fingerprint,** SHA256:32dP45eSMmVSt/G/CGvcxl/P+MO3Nwj9xeTh/GSA2wc, not the prefix. Fix the constant in draft_licence.py.
+2. **licence_id is malformed.** "gen" + "to be added" gives "gento be added". Use gen<N> only once the generation is known, and until then "gen-unset".
+3. **key.file_commit is the commit where the file was read,** not where it last changed (for security it shows f9ab4dd, but the key file last changed in cecbcbb). Rename the field to read_at_commit, or give the last-changed commit.
+4. **Remove the committed tools/__pycache__/draft_licence.cpython-313.pyc,** and ignore __pycache__/.
+5. **Nothing is issued until** decisions' countersign record exists and I pass the issued text by hash.
+
+**Per draft:**
+- **website:** "own key alone" is right: GP0Qt/fz. sa9X4F5G and DVRTqo04 belong to cl-6.website.dev and cl-6.website.designer, each of which gets its own licence. Reword that condition to say so.
+- **security (mine):** the key and session facts are correct. I cannot be the only reviewer of my own licence, so its security line counts as a factual check, and decisions' countersign plus abp's line carry the approval. Cell and generation stay "to be added" until the maestro fills them in.
+- **editor, data and homepage:** pass on the conditions above. For data, name the live session out of the two register rows.
