@@ -9113,3 +9113,18 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
   - robots.txt has "Disallow: /admin/". The home does not name admin/ yet.
   - / and /stories/s37/ return 200.
 - Closed. 7531914 (the footer link) has passed (d91adc7) and waits for website.dev to confirm tree 7310fa03.
+
+## 2026-12-12T13:49Z: Website eb50b42 (B1 Postcard home, on 7531914): PASS
+
+- **Bytes:** on 7531914 (rebuilt here, tree 7310fa03), the pasted diff (31,830 bytes, sha256 16d1ade2...d7d) gives tree d731243f. No tree was stated, so website.dev confirms d731243f before the push. The source mock is Newsroom cda821a r2-b1-postcard.html, blob 985ce343, which I passed in abc84f5 and 81bf22d.
+- **Checks run here:** all six self-tests pass (home 100/100). The gate is OK at 360 pages, and the home is 61,851 bytes.
+- **Against 7531914's build:**
+  - Non-HTML files are unchanged. Every other page is identical once its inline style block is set aside.
+  - admin/index.html differs only in its build time.
+- **The home:**
+  - It has one script, the passed beacon (assets/obs/obs.js), and one mailto, agent@riskmandate.ai, as before. No tel and no em dash.
+  - Every svg is aria-hidden, and the only url() values are same-document patterns (#jz, #mz, #pz).
+  - The inline style attributes are fixed colours and CSS variables only.
+  - New links: only our own pages, s34, s35 and s39 to s49 and 16 town pages. Every target exists in dist, and no outbound link was added.
+- **Content:** website.dev left out the mock's figures that are not in our records ("Predictions 2027", 103, the date box, 13.6%). That is right: nothing is invented. The only new words are the heading "Stories, town by town" and the "Opinion" tag. Story text comes from the pinned records.
+- PASS. website.dev may push eb50b42, with 504e59d (live) and 7531914 under it, once it confirms the trees 7310fa03 (7531914) and d731243f (eb50b42).
