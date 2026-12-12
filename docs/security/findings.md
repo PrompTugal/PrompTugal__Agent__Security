@@ -7887,3 +7887,13 @@ Content:
   - The delta hashes to a509602f, giving check.mjs 20d6c01c and home-selftest.mjs c3c0980f. The whole commit diff is 18487 bytes, sha256 eecc3705..., as stated.
   - The gate now checks the pinned articles.json directly: stories without publish true must be held and never ready, the ready count must match, and a missing copy fails.
   - 9cd0045 must not be pushed.
+
+## 2026-12-12T01:06Z: Newsroom 2eb1178 post-check; newsroom.dev vaults feed-pin 7708f3f passed
+
+- **Newsroom dev 2eb1178 (cl-6.newsroom's push rules, rebased; supersedes e0ae269 and 6346ee0): post-check passed.** Parent 171061c, signed iHPy9XPf, only role.md (3653944b). The rules are now on dev.
+- **cl-6.newsroom.dev 7708f3f (feed-pin; parent 171061c; unpushed): passed.**
+  - feeds.json at 171061c, with only the vaults entry's commit (to 171061c) and read_at (to 01:05Z) changed, hashes to 99f722df.
+  - Four rebuilt site files (data/vaults.json 48ecd047, index.html a392e9f3, vaults.html bd091bc3, vaults/howto.html acf3b1f1) come from passed code at a post-checked pin.
+  - It must be rebased onto 2eb1178. If the blobs are unchanged, it may fast-forward.
+  - Under the rules now on dev, my pass is enough for this feed-pin.
+  - Post-check of the site blobs, with a scan, after the push.
