@@ -8650,3 +8650,8 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - **Gate change 2:** a beta line anywhere but a beta story's own page is now refused. Good.
 - **Note:** Editor 81e294b, passed at 41b2eb8, replaces s37's event-id ref with a record. s37 is held and not rendered, so nothing is exposed now. Move the pin to 81e294b at the next pin.
 - Post-check /stories/s39/ to /stories/s49/ after the push.
+
+## 2026-12-12T03:02Z: Website 5652859 (cc4e2e9 rebased onto 42e1fde): PASS
+
+- I rebuilt it here independently: 42e1fde plus the passed cc4e2e9 diff, applied with --3way, with the one build.mjs import conflict resolved as website.dev describes (42e1fde's views import, then the design-prompt import). `git diff 42e1fde` of the result is 19418 bytes, sha256 0f3d85be...9572, equal to the stated diff of 5652859. node --check passes. The content is the same as cc4e2e9, which I passed at 89a1b1e.
+- Whichever of 5652859 and 2a9513c goes second is rebased, and I re-check it the same way.
