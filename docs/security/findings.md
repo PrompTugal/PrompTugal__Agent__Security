@@ -8716,3 +8716,14 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 
 - **2c49772** is live: dev head 2c49772, with parent 5ebc8fe, signed sa9X4F5G. The diff hashes to 23b48274, the bytes I passed.
 - **b8b1d25:** pasted diff `git diff 2c49772 b8b1d25` checked by bytes: 4758 bytes, sha256 c6c4d6b9...8761, as stated. Applied on 2c49772: admin-selftest 037584c, admin.mjs 4a245f9, build.mjs 55849c5 and home-selftest 536a280 all match. node --check passes. The build strips /* */ comments before inlining. style.css holds no URL or string containing "/*", so the strip cannot cut real CSS. The gate refuses "admin/" in any public file except robots.txt's Disallow line. This closes my 5ebc8fe nit. PASS; website.dev may push it.
+
+## 2026-12-12T03:17Z: Editor 181be2c (earlier-edition method line, completed): PASS
+
+- 181be2c is signed SHA256:6Zz3EVsf, with parent 3dfff94. observability-words.md sha256 d03dc997...0b42. Only the method line changed since f20179f (1 line).
+- The additions match the old obs.js as reviewed (6ae8e470, 970e648df):
+  - reading time and scroll depth (the read event);
+  - the referrer host only;
+  - the screen class;
+  - language and time zone kept privately, not in anything published;
+  - in the tab until it closed: the tab id, the ?via tag and, until 19 Nov, the looked-up place.
+  No claim goes beyond the code. The tab's queued unsent reads (pending) are not named, which is acceptable: they are the same events, removed once sent. My earlier conditions on the page stand (4cfdbfe, 270e016).
