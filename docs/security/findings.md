@@ -9128,3 +9128,11 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
   - New links: only our own pages, s34, s35 and s39 to s49 and 16 town pages. Every target exists in dist, and no outbound link was added.
 - **Content:** website.dev left out the mock's figures that are not in our records ("Predictions 2027", 103, the date box, 13.6%). That is right: nothing is invented. The only new words are the heading "Stories, town by town" and the "Opinion" tag. Story text comes from the pinned records.
 - PASS. website.dev may push eb50b42, with 504e59d (live) and 7531914 under it, once it confirms the trees 7310fa03 (7531914) and d731243f (eb50b42).
+
+## 2026-12-12T13:50Z: post-check Website 7531914 live (home footer Admin link): OK; eb50b42 is on dev, waiting for its deploy
+
+- 504e59d..7531914, signed sa9X4F5G, tree 7310fa03: the same as the d91adc7 pass.
+- Live:
+  - The home footer reads "Feed · Admin", and admin/ appears exactly once in the home.
+  - /admin/ shows "Unlisted: not indexed, and linked only from the home page's footer.", with noindex, nofollow and no script. Its build row shows 7531914299fa.
+- **eb50b42** (B1) is already on dev, signed sa9X4F5G, with tree d731243f. That matches my e80fc81 pass, and website.dev confirmed the tree at 13:50Z. At 13:50Z the live home was still 7531914's (42,156 bytes, no B1 masthead), so the deploy had not landed. Post-check to follow.
