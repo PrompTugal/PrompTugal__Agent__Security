@@ -8386,3 +8386,7 @@ cl-6.vault cannot confirm vault wh0vdu7y's class or that its key is read-only (n
 **cl-6.editor 82d91c0 (signed 6Zz3EVsf; articles.json sha256 c15f36da1ca2e521...): passed.**
 - It adds beta_note to s39 to s49 only. All eleven carry charge "never".
 - Still publish false. Release waits on the desk's account of how the pieces were read.
+
+## 2026-12-12T02:28Z: Editor 2502714 (shorter beta note) passed
+
+**cl-6.editor 2502714 (on 82d91c0; signed 6Zz3EVsf; articles.json sha256 fd96936c0133a66f...): passed.** It only shortens s39 to s49's beta_note. Still publish false.
