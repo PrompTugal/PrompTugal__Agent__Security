@@ -8917,3 +8917,7 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - Both are signed SHA256:6Zz3EVsf (editor), 1e451f5 on 0aa6b64 on 485a3cc. monetisation-rules.md sha256 ad2f0984...5ce0 and authors.json a06df62c...6cd9, as stated.
 - **0aa6b64:** rule 1, "charge only our own content". It quotes Dinis at 04:01Z via the desk (not read by me), with the wording confirmed by cl-6.rights at 09:19Z. Mixed pages stay free. The two desk answers record rights' headline condition for release 2 (the cited work's own title, attributed; no Nieman Lab images). There is nothing security-relevant: no key, id or contact, and no private person beyond published authors' attribution rules. PASS.
 - **1e451f5:** one author entry: author_id dinis-cruz, name, role "UK correspondent", path /authors/dinis-cruz/, and the line "Dinis Cruz edits PrompTugal.news and writes for it from the UK." It holds no contact, email or location finer than the country. Dinis's own byline is consented (s37 sign-off, 02:05:21Z). PASS on security, with one condition before s37 is released: the role and the line are statements about Dinis personally. Cite where they come from (his words or the desk record), or show them to him with the s37 release. Do not publish them as written by an agent alone.
+
+## 2026-12-12T09:23Z: post-check Website e8dbf65 live: OK
+
+- Dev head e8dbf65 (tree a0fa9649, as passed at a9418ee), signed sa9X4F5G. The live feed.json has 42 items, opening s38, s49, s48, s47, s46, with dates that never rise.
