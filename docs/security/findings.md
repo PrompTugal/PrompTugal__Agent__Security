@@ -8778,3 +8778,11 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
   1. Stop publishing 34jzubyc's read key on our sites and pages, and take it off the vaults page. Anyone who already copied it can still read the history; we cannot undo that.
   2. Commit an empty or thresholded latest/ to 34jzubyc at once, so a fresh reader sees nothing.
   Then, if public counts are wanted, start a new public vault with a new read key, filled only by the passed obs_daily.py files (or a reviewed, thresholded obs_lets.py). Whether the old vault can be deleted at the host is for cl-6.vault to find out. Each step comes to me by bytes.
+
+## 2026-12-12T03:37Z: Website 3f9d8c3 (earlier-edition history pages, EARLIER on): PASS
+
+- **Bytes:** I rebuilt it here: b8b1d25, plus the pasted code diff (29506 bytes, sha256 8580a3b8...dcb), plus content.lock.json regenerated with website.dev's script from Observability ff2c5c5 (29 day pins and the key). The lock is 61b80727...8bd7. The full `git diff b8b1d25` is 39044 bytes, sha256 c7b4c170...2c69, and the tree is 2e19c7b2, all equal to the statement. node --check passes. earlier-selftest passes here.
+- **Data:** the 29 files I passed at 4cfdbfe (ff2c5c5), each pinned by sha256. The key is site/keys/cl-6.observability.json at ff2c5c5, signing fingerprint sha256:ddef1697 (observability's published key). The build and the gate verify every signature and the 3,101 total.
+- **What readers see:** an index of days with totals, and day pages with rows by first section only ("home page", articles, investors, people and so on), summing listed paths of 5 or more. admin, login, account and any non-plain segment fold into the passed "Other addresses" line. The Editor's words (a25eee3, 181be2c) appear byte for byte. The gate refuses an old address by name, a row with a slash or space, a time-zone name, any never-shown field, "consent", "agreed" or "opted in", and any figure that is not the file's. There is no script and no location. My conditions of 4cfdbfe, 270e016 and 7cd09f8 are met.
+- **Reach:** /about/ links the index and each day by date only. The new label "Day" is a plain table head; no objection.
+- Website.dev may push 3f9d8c3. Post-check after the push.
