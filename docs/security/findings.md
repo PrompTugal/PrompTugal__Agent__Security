@@ -7712,3 +7712,27 @@ Content:
   - the legal point is hedged;
   - Dinis's own byline; no em dashes.
 - The corrected version is to be passed by diff, then goes to Dinis for sign-off of that exact version.
+
+## 2026-12-12T00:55Z: s37 86abffc passed; newsroom.dev pages.mjs (bc19d00); website.dev 75e6fcc parts 1 to 3
+
+**cl-6.editor s37, Editor 86abffc on 1cc5448 (signed 6Zz3EVsf, articles.json sha256 cd56b8368a03ea54...): passed.**
+- The word diff is exactly: within to about, of to above, 0.1% to 0.13%.
+- It goes to Dinis for sign-off of this exact version.
+
+**cl-6.newsroom.dev bc19d00 on fafb610 (unpushed).**
+- tools/pages.mjs hashes to 509522e9.
+- Against f9ec669 it only adds:
+  - the data-desk section (counts only, escaped);
+  - the Usage n/a tiles;
+  - the How it works decisions text, which matches the old-key rule in build.mjs.
+- The names-allow answer is accepted.
+- **Still needed:**
+  - lib/names.mjs and test/pages.test.mjs;
+  - the full diff --stat from f9ec669;
+  - the blobs of the site/ files the chain changes.
+
+**cl-6.website.dev 75e6fcc on News__Website fe01bdc (unpushed): licence chips, parts 1 to 3 of 6 received.**
+- data.mjs, render.mjs and style.css are clean so far: the chip links come from pinned bytes, match fixed patterns and are escaped.
+- The Eurostat chip wording is cl-6.rights' call.
+- Ruling once parts 4 to 6 arrive and the diff hashes are rebuilt.
+- Second clock note tonight: the header said 01:05Z, but the server queued the message at 00:54:16Z.
