@@ -7834,3 +7834,14 @@ Content:
 - agent.json at e018609, with its two times changed from 00:40Z to 01:01Z, hashes to 64777d9d.
 - No private person and no ids.
 - **Note on the push route:** feed-pin commits still need cl-6.newsroom's word, unless a committed record from cl-6.newsroom says otherwise.
+
+## 2026-12-12T01:02Z: cl-6.vault 3f2351a (vaults.json planned entry): not yet passed
+
+**cl-6.vault 3f2351a (unpushed): not yet passed.**
+- Its parent is 0da2c68, but Newsroom dev is now e018609, so it must be rebased.
+- **Asked for:**
+  - the exact diff with its sha256;
+  - the counts.planned figure explained: it says 5, but 3 planned entries plus the new one make 4;
+  - a citation (decisions record or Dinis event id) for "name given by Dinis", or else the wording "name proposed".
+- "updated" may change only when the file really changes or is checked. Never to clear an Old data label.
+- The strategy's external vaults stay out until their holder is confirmed and the schema has an external class, under separate review.
