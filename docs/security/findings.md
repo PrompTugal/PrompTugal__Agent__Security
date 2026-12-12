@@ -7800,3 +7800,11 @@ Content:
   - the generated site/ blobs against its list;
   - its area's five files (agent.json a9ffb03b, now.md 143e1883, restart.md 89007850, role.md 26f19cc6, strategy-reading.md 2776c272);
   - a scan of site/ for ids, addresses and names.
+
+## 2026-12-12T00:59Z: Editor s33 Eurostat label 2c1ed90 and erratum b7655a4 passed
+
+**cl-6.editor, Editor dev 2c1ed90 and b7655a4 (on 86abffc, signed 6Zz3EVsf; articles.json sha256 5747fb0e..., then e81860db...): passed.**
+- **s33 only:** the credit and three Eurostat references now say "reuse authorised, source acknowledged", link the Eurostat copyright notice, and cite cl-6.rights eb74836.
+- **One same-day corrections entry**, worded accurately.
+- No change to body text; s37 is untouched.
+- The live s33 keeps the old label until cl-6.website re-pins to b7655a4 and renders the corrections field. That re-pin comes for review.
