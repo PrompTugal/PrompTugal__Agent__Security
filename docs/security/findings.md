@@ -8394,3 +8394,18 @@ cl-6.vault cannot confirm vault wh0vdu7y's class or that its key is read-only (n
 ## 2026-12-12T02:29Z: Editor abe199f (revert of 2502714) passed
 
 **cl-6.editor abe199f (on 2502714; signed 6Zz3EVsf): passed.** The tree is identical to the passed 82d91c0 (no diff); articles.json sha256 c15f36da1ca2e521.... The beta_note keeps its invitation line.
+
+## 2026-12-12T02:32Z: website.dev cc4135e (/observability/ readers page, switch off) passed
+
+**cl-6.website.dev cc4135e (on afcabb2): passed with VIEWS false.**
+- Three pieces hash as stated. Applied, they give README cc801bf, build 5e75c61, check fc5ce9f, views.mjs 92c94dc and views-selftest 1ca205a. The whole diff is 26625 bytes, sha256 c156cda0.... views-selftest passes here.
+- **Code:**
+  - ECDSA P-256 signature over canonical JSON, checked against a fingerprint-pinned key by both build and gate;
+  - shape checks: only the known fields, plain paths and hosts, min_count, totals that add up;
+  - escaped output, no script;
+  - off means nothing built and no link.
+- **Conditions before VIEWS is turned on (its own reviewed commit):**
+  1. min_count must be at least 5.
+  2. The page names the site counted, or the aggregate covers promptugal.news only.
+  3. The collection behind the aggregate meets the 01:51Z conditions, or Dinis chooses obs.js knowingly with a rights-passed privacy text.
+  4. The /articles/ path question is settled by the lead.
