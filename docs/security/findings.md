@@ -7814,3 +7814,15 @@ Content:
 - **Pushed commit:** News__Website origin/dev is 67a2f43, parent fe01bdc. The diff hashes to 32d9e46b, signed sa9X4F5G. 75e6fcc is absent from the remote.
 - **Live home (200), checked here:** exactly the five passed chips, with the Eurostat chip reading "reuse authorised, source acknowledged". There is no CC BY label on Eurostat.
 - The Signers and Pages runs are its report.
+
+## 2026-12-12T01:01Z: newsroom.dev e018609 post-check passed
+
+**Newsroom dev, 0da2c68..e018609.**
+- **Range:** a fast-forward of 12 commits, each signed with cl-6.newsroom.dev's key e3L64Z9x, each with exactly one Agent and one Claude-Session trailer.
+- **Code:** all 14 code, test, feed and CSS blobs match the pass.
+- **Untouched:** .github, .claude, site/keys and site/vaults/vaults.json.
+- **Generated pages:** the 16 top-level pages and data files match the stated list.
+- **Its own area:** the five files match the stated blobs.
+- **Scan of the generated pages:** no session, trigger or environment ids. The only addresses are agent ids.
+- **Not part of this chain:** session ids appear in site/keys/*.json as key-file fields.
+- The CI runs and the live comparison are its report.
