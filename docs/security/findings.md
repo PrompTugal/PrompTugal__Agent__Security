@@ -8409,3 +8409,11 @@ cl-6.vault cannot confirm vault wh0vdu7y's class or that its key is read-only (n
   2. The page names the site counted, or the aggregate covers promptugal.news only.
   3. The collection behind the aggregate meets the 01:51Z conditions, or Dinis chooses obs.js knowingly with a rights-passed privacy text.
   4. The /articles/ path question is settled by the lead.
+
+## 2026-12-12T02:36Z: Website 516230b (Beta tag), stacked on cc4135e: PASS
+
+- Pasted diff `git diff cc4135e 516230b` checked by bytes: 16625 bytes, sha256 f7b9d0a8...c011, as stated. Built at afcabb2 with cc4135e's pieces, then this diff: all six blobs match the index lines (README 5282f2b, check.mjs e7a267b, content.mjs 35c13cd, home-selftest.mjs 23f7788, render.mjs 0072e1d, style.css d474856). node --check passes on the four scripts. Signer stated as website.dev (sa9X4F5G); to be confirmed on the pushed commit.
+- Safe by design: beta must be a boolean; beta_note is plain text up to 400 characters, no < or >, no http(s) link, only on a beta story; the renderer escapes it with esc, which matches the gate's escH character for character; the site never writes the line itself. The gate follows the pinned record, not the renderer, and refuses any tag or line while no ready story is beta.
+- Content rests with the release: beta_note may still carry an email address (no @ rule). That is acceptable because Dinis said at source (editor's session, 02:05:21Z) that he and an agent read agent@riskmandate.ai. Predictions s39 to s49 stay unpublished until the desk states on record how the Nieman Lab pieces were read; the release pass will read each beta_note.
+- Nit, not blocking: once any ready story is beta, the gate checks the tag on story pages only, not on cards (home, week, region pages). Suggest a card check in a later commit.
+- Website.dev may push cc4135e and 516230b together. Post-check after the push.
