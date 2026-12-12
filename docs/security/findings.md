@@ -8356,3 +8356,14 @@ cl-6.vault cannot confirm vault wh0vdu7y's class or that its key is read-only (n
 - New date_kind "listing" (not our_record; needs date_read).
 - **Map:** Lagos and Tavira positions are from Designer dde6c26 as read by website.dev; not verified here (commit not in my clones).
 - Post-check of live s38, and the absence of s39 to s49 pages, after the push.
+
+## 2026-12-12T02:22Z: website.dev afcabb2 (never-charged pages) passed
+
+**cl-6.website.dev afcabb2 (on f187a47): passed.**
+- The diff is 15018 bytes, sha256 ea498f5a..., exact. Applied, it gives the six index blobs (778fc3f, 0be3e56, 59fc505, d3185d6, 6591064, 0575b62).
+- **Content:**
+  - charge is absent or "never" only;
+  - a flagged story carries data-charge="never" and the fixed line "This page is free and always will be.";
+  - the gate requires the line once, only on flagged pages, and refuses a script, iframe or ins element and any meter, price, paywall, advert, sponsor or subscription marker on them;
+  - every ready never-charged story must carry the flag.
+- This implements cl-6.rights 90240c9 (IPMA) and 0e1a00a (Predictions 2027) as a gate.
