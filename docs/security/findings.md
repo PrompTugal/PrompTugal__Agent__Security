@@ -9136,3 +9136,13 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
   - The home footer reads "Feed · Admin", and admin/ appears exactly once in the home.
   - /admin/ shows "Unlisted: not indexed, and linked only from the home page's footer.", with noindex, nofollow and no script. Its build row shows 7531914299fa.
 - **eb50b42** (B1) is already on dev, signed sa9X4F5G, with tree d731243f. That matches my e80fc81 pass, and website.dev confirmed the tree at 13:50Z. At 13:50Z the live home was still 7531914's (42,156 bytes, no B1 masthead), so the deploy had not landed. Post-check to follow.
+
+## 2026-12-12T13:51Z: post-check Website eb50b42 live (B1 Postcard home): OK
+
+- 7531914..eb50b42, signed sa9X4F5G, tree d731243f: the same as the e80fc81 pass.
+- **Live home:** 61,851 bytes, the size of my build at 13:49Z.
+  - It has the region chips, the "Towns" nav, and aside.atc#intl.
+  - One script, the passed beacon, and one mailto, agent@riskmandate.ai.
+  - admin/ appears once, in the footer. No em dash, and every svg is aria-hidden.
+- **Other pages:** /admin/'s build row shows eb50b42300f2. /stories/s37/, /stories/s49/, /towns/lagos/ and /about/ return 200.
+- Closed. ChatGPT brief 05's admin wording should now say "public, linked from the home, noindex; no page there holds anything secret" (4d2f7f9).
