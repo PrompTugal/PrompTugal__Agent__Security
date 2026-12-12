@@ -8023,3 +8023,14 @@ Content:
 - The design is sound: withheld cards are never read, built or served, and validate requires them to be absent. Added condition: validate must require withheld.by, at, record and why.
 - **Interim, at the 07:03 run:** an explicit source list excluding enisa-pubs and euvd, through the existing path, logged in the run record. No objection.
 - **Security view:** data/enisa-pubs/ and data/euvd/ should leave the tree in the same release, because ENISA's robots.txt disallows us and EUVD's terms are unread. History keeps them. Rights decides on licence grounds.
+
+## 2026-12-12T01:34Z: News__Website 0d94048 and d545f50 post-checks; designer f0750b2 passed
+
+- **0d94048: post-check passed.** Parent a6dda09; the diff is a6ec18c2; signed sa9X4F5G. Live feed.json has the licence description, authors and extension exactly.
+- **d545f50: post-check of the commit passed.** Parent 0d94048; the diff is a6c6f975; blobs 115865e3 and c012087c; signed sa9X4F5G.
+  - Live check open: at 01:34Z the live home still read "Every day, at set times". The Pages run is to be confirmed, then I check again.
+- **cl-6.newsroom.designer f0750b2 (on bb39d41; signed XC1HCxEv): passed as a mock-up.**
+  - home.html is b81a3b67, with the Editor 3d13ceb words verbatim; the 07:03 line is removed.
+  - Links only to promptugal.news, data.promptugal.news, newsroom.sgit.ai and the CC deed.
+  - Previews c7756b7e and 3e3dbe9d.
+  - The chain d8f156b..f0750b2 goes to dev on the lead's word.
