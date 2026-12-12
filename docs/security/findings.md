@@ -8973,3 +8973,7 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - My rebuilt 32855ae (tree 191216c7) plus the pasted diff (6196 bytes, sha256 f051d8ea...6c30) gives tree ea850fda, as stated. node --check passes.
 - The stories pin moves to Editor d7d5328, articles.json 671c9473, the s37 release passed at 0058164. authors.json stays at 1e451f5 (a06df62c, the same bytes at d7d5328). The home-selftest changes only follow s37 becoming ready.
 - PASS. website.dev may push cf44fc2, 32855ae and 82b05b1 together. Post-check live: s37's page and byline, /authors/dinis-cruz/, /about/ "Who writes here", and the "From the editor" slot below the lead.
+
+## 2026-12-12T09:45Z: post-check Website cf44fc2 and 32855ae live: OK
+
+- Dev head 32855ae (on cf44fc2, on e8dbf65). Both are signed sa9X4F5G, and the tree is 191216c7, as passed at 647d100. With s37 still held, /authors/dinis-cruz/ is 404 and the home has no "From the editor", as expected. 82b05b1 (the s37 pin) was passed at 752cb9b; post-check after its push.
