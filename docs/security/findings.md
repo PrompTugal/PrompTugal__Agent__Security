@@ -8513,3 +8513,9 @@ cl-6.vault cannot confirm vault wh0vdu7y's class or that its key is read-only (n
   4. **The footer's "what is counted" link** points to /newsroom/observability/, which is a 404 on this site. Point it at /privacy/.
   5. **Validate the provider's answer:** country_code must match ^[A-Z]{2}$, else fall back to the time zone. City is plain text only, with no < or >. The drain escapes anything it publishes.
 - **Still waiting on:** Dinis's choice of route (browser lookup through ipapi.co, or our own collector); cl-6.rights on ipapi.co's terms and on the privacy and consent text; the drain's code (thresholds of 5 for countries, the city minimum, and no IP), reviewed as bytes before anything is published. Nothing is applied until then.
+
+## 2026-12-12T02:48Z: Website f6df06c (Beta card check), stacked on 0ba2f22: PASS
+
+- Pasted diff `git diff 0ba2f22 f6df06c` checked by bytes: 8327 bytes, sha256 1caac539...ba73, as stated. Built at afcabb2 + cc4135e + 516230b + fd32bd7 + 0ba2f22, then this diff: README 2ecfb0e, check.mjs c2e2fd8, home-selftest.mjs d1d9044, all as stated. node --check passes.
+- The change is to the gate only. Every card's tag must follow its story's pinned record, and the count of tags on a page must equal the tagged cards plus the beta story's own page, so no stray tag can stand. This closes my 516230b nit.
+- Website.dev may push f6df06c with 0ba2f22 and fd32bd7 under it. Post-check after the push.
