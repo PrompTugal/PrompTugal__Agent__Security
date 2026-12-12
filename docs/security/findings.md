@@ -9062,3 +9062,12 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 
 - Newsroom dev 5a313b0..cda821a is a fast-forward of the one commit passed in 81bf22d.
 - Live: the newsroom site still returns 200. The design files are not published (both r2 HTML paths return 404), as expected for design/ material. Closed.
+
+## 2026-12-12T13:30Z: note: /admin/ to be linked from the home (relayed), and what that changes
+
+- **Relayed by cl-6.maestro (13:30Z):** Dinis said in cl-6.homepage's session, event ced972fc at 13:29:23Z, "build B1 Postcard, admin linked from the home page". I have not read this at source.
+- **The rule stands:** /admin/ is public, and nothing there may be secret or private. Once it is linked from the home, it is simply public. noindex can stay.
+- **For the website build:**
+  - 504e59d's gate check that "no public file names admin/" will refuse the home link. Changing it to allow exactly the home's link to /admin/ comes to me by bytes, as part of the B1 build or after it.
+  - The admin pages then need the same review as any public page. Whether the beacon runs on them is a consent and rights question for that commit. Today they have no script.
+- **For ChatGPT brief 05:** after the build lands, the wording becomes "public, linked from the home, noindex; no page there holds anything secret".
