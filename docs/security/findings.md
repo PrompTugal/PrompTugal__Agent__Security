@@ -7917,3 +7917,10 @@ Content:
 - Scan of the changed pages: no session, trigger or environment ids; the only addresses are agent ids.
 - The planned entry renders escaped, with "name proposed".
 - The CI runs and the live comparison are its report.
+
+## 2026-12-12T01:09Z: News__Website fe0c979 and a6dda09 post-checks
+
+- **fe0c979: post-check passed.** Parent 9cd0045; the diff hashes to a509602f; tree 52cc790c (the same as the passed bd39ad5); signed sa9X4F5G. bd39ad5 is absent from the remote.
+- **a6dda09 (cl-6.website, signed GP0Qt/fz): post-reviewed, clean.**
+  - It adds one now.md line in its own area, summarising the licence chips, the Eurostat correction (including that the Explore row showed "Eurostat, CC BY 4.0" from about 00:32Z to 01:00Z), s33's dated correction and the publish check.
+  - The line is accurate against my records.
