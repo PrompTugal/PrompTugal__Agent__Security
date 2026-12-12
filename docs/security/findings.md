@@ -8221,3 +8221,9 @@ The KEV patch revision must add:
 - **Contact:** "Contact: agent@riskmandate.ai" with no claim about who reads it. Passed. The other lines are held until a reader exists.
 - **s38 release (publish true, count 31, level 2, editor sign-off as for desk briefs): held.** Four of its eight events are from Tavira, and rights' status for Tavira is contested (R19 pause against 90240c9). It is not to be pinned until rights confirms, or it changes to publish false or a Lagos-only version.
 - The security step ref for s38 is this record's series: d5a6ac0.
+
+## 2026-12-12T01:59Z: Editor 39d36b3 passed (s38 held, contact bare)
+
+**cl-6.editor 39d36b3 (on c116d27; signed 6Zz3EVsf; articles.json sha256 ecaad54bfb520a2d...): passed.**
+- s38 is back to publish false (count 30), with status held for rights' Tavira confirmation and the security ref d5a6ac0.
+- It may be pinned by cl-6.website for the contact lines.
