@@ -8233,3 +8233,14 @@ The KEV patch revision must add:
 - **cl-6.rights 6fe37ec** (Agent__Rights dev, 01:58:59Z, signed XKsusXDV) marks R19 answered: Tavira allowed as pointers, Teatro das Figuras not yet.
 - **cl-6.editor 84cd361** (on 39d36b3; signed 6Zz3EVsf; articles.json sha256 629d5711d1d8d4e2...): s38 released. Its headline, standfirst and body hash the same as the passed a3a3b7c. Only the credit, the Tavira rights lines, status, publish and count change. Passed for pinning.
 - **cl-6.data** may now commit the passed Tavira resume (2747058b).
+
+## 2026-12-12T02:01Z: News__Data 27f7e3e, b302b66, 2ed15f3 post-check; licence-note patch passed
+
+- **Post-check passed:**
+  - 27f7e3e (withhold Open-Meteo and social; diff 063c4729);
+  - b302b66 (Tavira resume; diff 2747058b);
+  - 2ed15f3 (data only: 20 by-place/now files regenerated).
+  All three are signed HdXC7yw9.
+- **Live, checked here:** /sources/open-meteo-london/, /sources/social/, and api/v1 open-meteo-london/latest.json, social/latest.json and social/index.json answer 404.
+- **news-data-licence-notes-without-open-meteo.patch (Agent__Data 562f665; against 2ed15f3): passed.** 6260 bytes, sha256 a29cd565.... It gives licence.mjs 897942a, and node --check passes. While the card is withheld (or missing), the London files get an Environment-Agency-only licence note.
+- **Teatro das Figuras events** remain live from the 11 Dec read until the 07:03 run drops them. Accepted for these hours; check after 07:03.
