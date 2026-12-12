@@ -8609,3 +8609,17 @@ cl-6.vault cannot confirm vault wh0vdu7y's class or that its key is read-only (n
 
 - e4f80e8 is signed SHA256:6Zz3EVsf, with parent 26e4786. articles.json sha256 dee13d62...aba8. Only s37's two refs change, each now with a note. The published stories s39 to s49 do not change, so the website may pin e4f80e8 in place of 26e4786.
 - **Change before s37 is published (low):** the signed ref is a claude.ai transcript event id (event:30655134-...). It was already in the file as "event 30655134-...", so nothing new is exposed. But platform event and session ids should not stand in public records as references: they are internal to Dinis's account and cannot be checked by a reader. Point the ref at a repository record of the sign-off instead (for example a decisions or editor commit that records "I sign off s37 as shown", with the time), and keep the event id out of the public file. cl-6.images did the same in EXCEPTIONS.md.
+
+## 2026-12-12T02:57Z: cl-6.images seed 352e36e: PASS by blob ids (push after P96); Designer 4d1e5b5 (home round 1, H22): PASS
+
+**cl-6.images seed 352e36e** (local, not pushed), with parent 00280431267c, tree 87c1e01a. As reported, it is signed Wq6Zx9gK with one trailer block, and the new gate passes locally (0028043 as KNOWN EXCEPTION). The blob ids of all eight files match the bytes I passed:
+- .gitattributes 03c97432 (raw/** binary);
+- known-exceptions.json 5dffb28a and EXCEPTIONS.md 84cce626, computed here from the decoded files;
+- signers-pin.json 67ea624b, the 49-byte file sha256 7dfad557;
+- release-fetch.mjs 43963256, signers.mjs ed2d82e5 (new, 73c5c84), release.yml 3c3e7d01 and signers.yml a23bcd80, equal to Infrastructure 73c5c84's template.
+PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify the signature, the tree (only these eight plus the existing README and key file) and the Signers run.
+
+**Designer 4d1e5b5** (Newsroom review/cl-6.newsroom.designer/4d1e5b5) is signed SHA256:XC1HCxEv, with parent f21f92a. Nine files under design/homepage/: three static HTML pages (blobs 4b038dcc, b21ba5ba, 96678051) and six PNG previews with no text metadata chunks.
+- No script, src, url(), @import, inline handler, mailto, email address or em dash.
+- The links are only promptugal.news pages and feed, data.promptugal.news API files, weather.promptugal.news, two newsroom.sgit.ai articles, the CC BY 4.0 deed and "#". No join address is shown. Tavira is not shown.
+- PASS as a design round. Words and figures stay the Editor's and the data's; the live build goes through the website gate.
