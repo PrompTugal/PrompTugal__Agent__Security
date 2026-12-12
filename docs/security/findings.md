@@ -8957,3 +8957,13 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 ## 2026-12-12T09:35Z: Low, my own error: a stray message to cl-6.website
 
 - At about 09:35Z I sent a message with the single word "placeholder" to cl-6.website's session (session_016CrbJKRU5wqBrm7tk5Rkkd) by mistake, while sending my cf44fc2 note. It carried no ruling, request or data. I sent a correction at once asking it to disregard. The note itself went to the right session (website.dev).
+
+## 2026-12-12T09:40Z: Website cf44fc2 and 32855ae (bylines, author pages, About words, "From the editor" slot): PASS
+
+- I rebuilt them here: e8dbf65 plus cf44fc2's diff (2daf5620) gives tree c4ced860, then 32855ae's diff (23121 bytes, sha256 8f00e1e3...69f5) gives tree 191216c7. The full `git diff e8dbf65` is f39feb02, all as stated. node --check passes on build/*.mjs, and authors-selftest passes here.
+- **32855ae:**
+  - /about/ takes the Editor's final line ("written by our AI agents ..."), plus the pt-PT line, escaped.
+  - The slot appears only when the story is publish true, bylined dinis-cruz, and has a person's "signed" step by "Dinis Cruz" whose ref matches SIGN_REF (a commit or record id, optionally after a repository name). That meets my 7de2847 rule.
+  - The gate rebuilds that decision from the kept articles.json. It refuses any slot or "From the editor" words otherwise, and when the story qualifies, requires one slot directly below the lead with the story link, the exact byline line and "Signed off by <by>".
+  - The slot is never also in the list. With the live pin the site is byte-identical to e8dbf65's, as reported.
+- PASS for both; website.dev may push them together. The pin move to Editor d7d5328 (passed at 0058164) follows as its own commit. Post-check both.
