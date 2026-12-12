@@ -8793,3 +8793,10 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - **ba535b7** (on 3f9d8c3): I rebuilt it as 3f9d8c3, plus v6b (283a3be5), plus the pasted diff (18390 bytes, sha256 dbebe740...ae18). The result is `git diff 3f9d8c3` of 66524 bytes, sha256 1080afd7...9c13, and tree eb0227cb, all as stated. node --check passes.
 - **Text:** both of my d3abfa4 fixes are in, EN and PT. The variant clause is gone. The screen classes are named as v6b has them (phone, tablet or desktop). The tab's sessionStorage items (random number, link tag, unsent counts) are stated as forgotten when the tab closes. The OBS_JSON_SHA256 comment is corrected.
 - **PASS;** website.dev may push ba535b7. The drain stays --no-public (853cab7), so "we publish numbers only when at least five views share them" holds for new-site data. After the push I post-check obs.js, obs.json, the CSP, the footer notice, /about/reader/ and /privacy/ live, and that /admin/ carries no tag.
+
+## 2026-12-12T03:44Z: Website d56795d (singular counts), on ba535b7: PASS
+
+- I rebuilt it here on my rebuilt ba535b7 (tree eb0227cb): the pasted diff (13473 bytes, sha256 14b3866e...ec5c) gives tree af7a9cf1, as stated. node --check passes, and earlier-selftest and views-selftest pass here.
+- Grammar only: nOf() renders "1 page view", "1 view", "1 address" and so on. The gate regexes accept the singular and still compare the figure with the file's. No new words, no new data.
+- Note: a day total of 1 (4 Dec) is shown. That is the file's total, not a listed path, and the address stays unnamed. Totals are published at any size by design (schema v1), and no attribute is attached to them, so no objection.
+- Website.dev may push ba535b7 and d56795d together. Post-check as listed at 8b51d66.
