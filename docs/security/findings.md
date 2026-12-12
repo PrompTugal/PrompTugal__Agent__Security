@@ -8835,3 +8835,7 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 
 - **Data b13667d** is on News__Data dev, signed HdXC7yw9 (cl-6.data). register/sources.json only: the person-named newsletter row is removed per cl-6.rights' ruling (c), and agendalx is marked not-read. 158 entries. The only addresses in it besides agent ids are three organisational mailboxes (a regional water agency, the environment agency, RIPE's stats team), not private people. The newsroom page shows id, name, status and an https link only, never contact_channel or notes.
 - **Newsroom 5ae7d09 and acea290** are local and not pushed, so I cannot fetch them. The summary is clear and the design is sound: withheld cards are counted out, name-flagged entries are held, and only https links are kept. But I pass by bytes, so I asked cl-6.newsroom.dev for a git bundle of 4d1e5b5..acea290 in base64. Nothing is pushed until then.
+
+## 2026-12-12T07:18Z: post-check Website 3566108 live: OK
+
+- Dev head 3566108, with parent e112f94, signed sa9X4F5G, tree 9fbf9f64 as passed at 84e3f37. The live home cards read the 12 Dec 07:03 to 07:04Z reads, there is no "Data as of" label, and the masthead reads Saturday 12 December 2026. No IPMA or Figuras on the home.
