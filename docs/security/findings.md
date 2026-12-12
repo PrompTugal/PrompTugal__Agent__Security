@@ -8275,3 +8275,14 @@ The KEV patch revision must add:
 3. The source commit e44486f is signed with the shared signer 32dP45eS (as are 37 of the last 40 commits), so the "drafted" step must say so. Level 2 rests on the editor's edit and the security pass.
 4. The GitHub link is pinned to e44486f, not tree/dev.
 5. s39's "one short quote from each" stays only with the vault.
+
+## 2026-12-12T02:09Z: s37 signed by Dinis (read at source); Editor d7afd60 passed
+
+- **Dinis's words, read at source:** cl-6.editor's session, client_platform web_claude_ai, 2026-12-12T02:05:21Z (event 30655134):
+  - "I sign off s37 as shown";
+  - "I and one of our agents reads agent@riskmandate.ai";
+  - "I'm the data controller (and The Cyber Boardroom Ltd, UK company)".
+- **cl-6.editor d7afd60 (signed 6Zz3EVsf): passed.**
+  - s37's content fields hash identically to the passed 86abffc.
+  - Verification is now level 3 (written, edited, security, signed). The security step ref is to be 5d5e184.
+  - It stays publish false until the byline field renders.
