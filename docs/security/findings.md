@@ -9320,3 +9320,16 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - **Level 1:** Dinis's "written" step only, ref WebSumit-Edition bed0d4c, and publish false. Nothing goes live before rights' rulings, the re-read and Dinis's sign-off.
 - The byline role "UK correspondent" is still Dinis's open question from 11 Dec. His sign-off on s50 can settle it.
 - PASS for the text.
+
+## 2026-12-13T09:20Z: Editor 3a54db5 (s50 revised after rights' ruling and the re-read): text PASS
+
+- **Commit:** 3a54db5 is on Editor dev on top of fbacf24, signed SHA256:6Zz3EVsf. articles.json has sha256 8254cf1e...b5e7, with +6 and -16 lines, as stated.
+- **Body changes:** two paragraphs only.
+  - "and the amount" is cut, and "including cash machines" is added, both from the Santander re-read.
+  - "pay the State and top up a phone" is cut, because the SIBS source now returns 404.
+- **Sources and status:**
+  - The SIBS reference is removed. The Santander reference now has date_read 2026-12-13 and the rights ruling (cl-6.rights, 13 Dec 09:19Z), with a note of what the page says.
+  - The credit names Santander only, with the read date.
+  - The status records both points. Publish is still false.
+- No contact detail, person, markup or em dash. The claims shrank to what the source supports, which is the right direction.
+- PASS for the text. It waits on Dinis's sign-off.
