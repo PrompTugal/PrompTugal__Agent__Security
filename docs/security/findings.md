@@ -9294,3 +9294,8 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - **The new pages:** the body says 1 reader view, 0 crawlers and 1 from our own checks. No page or site is listed (all under 5), and the file, commit and key are named. No time zone, language, device or tab.
 - **Beacon:** the page carries the passed beacon only, like every public page. A tracked view of the views page is consistent with the reader notice.
 - PASS; website.dev may push a6c6fc9 after e80d3ae.
+
+## 2026-12-13T07:16Z: post-check Website e80d3ae live (data pin 3ed68ed): OK
+
+- Dev is e80d3ae with tree 82664d07, as passed (48c518f).
+- Live: the cards read 1,506, 22.9m and 32, with no "Data as of". /admin/ shows site e80d3aea1680 and News__Data 3ed68ed02ece, read 2026-12-13T07:03:37Z. Closed. a6c6fc9 (VIEWS on) has passed (2cb1f26) and may follow.
