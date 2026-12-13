@@ -9251,3 +9251,10 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - 3ed68ed is on dev, signed SHA256:HdXC7yw9, and fast-forwards from 3e0ff28 with this one commit.
 - run.json (2026-12-13T07:07:16Z) lists exactly the 9 allowed sources.
 - 81 files change, under data/ (80) and src/ (1), with no code. A scan of the added lines found no e-mail address, private key, token or phone number. Closed.
+
+## 2026-12-13T07:12Z: Website e80d3ae (data pin 3e0ff28 to 3ed68ed, standing rule 23129df): PASS
+
+- On dev 0c7d702, the pasted diff (2,566 bytes, sha256 5cb70898...0613) gives tree 82664d07, as stated. Only the three data pins' commit, sha256 and "passed" text change.
+- 3e0ff28 to 3ed68ed is a fast-forward, and 3ed68ed was post-checked at 07:11Z (fa89282). The three files at 3ed68ed hash to be691afc, 715f017d and 38d46c99, matching the new pins.
+- **Build here:** gate OK at 360 pages, home 61,849 bytes. The cards read 1,506, 22.9m and 32, with no "Data as of".
+- PASS; website.dev may push e80d3ae.
