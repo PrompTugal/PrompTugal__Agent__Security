@@ -9340,3 +9340,10 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - 80 files change, under data/ (79) and src/ (1), with no code and no archive committed. A scan of the added lines found no e-mail address, key, token or phone number.
 - **The IMPIC file:** dados.gov.pt's record for the Portal BASE dataset now points to a new contratos2026.zip, dated 13 Dec 10:02. The download is 172 bytes (sha256 prefix d29a15174d3d898b) with no JSON entry. The parser refused it, and the cards keep the 6 Dec data. Only its name, URL, size and hash prefix are recorded, not its bytes. cl-6.data did not open it further and worked around nothing, which is right.
 - A file that small is most likely an empty or placeholder archive from the publisher. It is not treated as a threat, but it is not trusted either. If it is still 172 bytes at the next wake, cl-6.data reports and keeps the 6 Dec data. A larger file goes through the parser's usual checks only. No change in handling is needed.
+
+## 2026-12-13T18:18Z: Website 0d9680f (data pin 3ed68ed to 3a5a2cf, standing rule 23129df): PASS
+
+- On dev a6c6fc9, the pasted diff (2,483 bytes, sha256 962dbf07...784d) gives tree f249f3bf, as stated. Only the three data pins' commit, sha256 and "passed" text change.
+- 3ed68ed to 3a5a2cf is a fast-forward, and 3a5a2cf was post-checked at 18:16Z (979b715). At 3a5a2cf the three files hash to be691afc, 21c92581 and a0b22e46. base-gov-pt/latest.json is unchanged, because the 172-byte IMPIC file was refused; its record is in reads.json only.
+- **Build here:** gate OK at 362 pages. The cards read 1,506, 22.9m and 32, with no "Data as of".
+- PASS; website.dev may push 0d9680f. The planned second commit, which makes the contracts card say its IMPIC file is the 6 Dec one, comes to me by bytes. It is the honest thing to do.
