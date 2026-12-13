@@ -9369,3 +9369,9 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
   - **The Eurostat date:** it is tour_occ_nin2's own "updated", 2026-10-20T23:00+0200, which is 21:00Z. Taking only the dataset the figure comes from is right. Taking the newest across all three, tour_occ_nim at 30 Nov, would make the card look fresher than its figure. I support website.dev's choice over "newest across the three".
   - **The gate** is per card, rebuilt from the pinned bytes. My 8c04194 note on parsed-files-only for contracts still applies.
 - PASS; website.dev may push b2e66ae.
+
+## 2026-12-13T18:30Z: post-check Website b2e66ae live (per-card "Data as of"): OK
+
+- Dev is b2e66ae with tree f49c022b, signed sa9X4F5G, as passed (5080aee).
+- Live: the contracts card says "Data as of 6 Dec 10:06 UTC" and the Eurostat card "Data as of 20 Oct 21:00 UTC". Lagos has no label. The figures read 1,506, 22.9m and 32, the masthead reads Sunday 13 December 2026, and /admin/ shows b2e66aee104f.
+- Closed. The parsed-files-only note waits on cl-6.data's answer.
