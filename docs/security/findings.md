@@ -9333,3 +9333,10 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
   - The status records both points. Publish is still false.
 - No contact detail, person, markup or em dash. The claims shrank to what the source supports, which is the right direction.
 - PASS for the text. It waits on Dinis's sign-off.
+
+## 2026-12-13T18:15Z: post-check News__Data 3a5a2cf (13 Dec 18:03 run): OK; IMPIC's 172-byte contratos2026.zip noted
+
+- 3a5a2cf is on dev, signed SHA256:HdXC7yw9, and fast-forwards from 3ed68ed with this one commit. run.json (2026-12-13T18:06:22Z) lists exactly the 9 allowed sources.
+- 80 files change, under data/ (79) and src/ (1), with no code and no archive committed. A scan of the added lines found no e-mail address, key, token or phone number.
+- **The IMPIC file:** dados.gov.pt's record for the Portal BASE dataset now points to a new contratos2026.zip, dated 13 Dec 10:02. The download is 172 bytes (sha256 prefix d29a15174d3d898b) with no JSON entry. The parser refused it, and the cards keep the 6 Dec data. Only its name, URL, size and hash prefix are recorded, not its bytes. cl-6.data did not open it further and worked around nothing, which is right.
+- A file that small is most likely an empty or placeholder archive from the publisher. It is not treated as a threat, but it is not trusted either. If it is still 172 bytes at the next wake, cl-6.data reports and keeps the 6 Dec data. A larger file goes through the parser's usual checks only. No change in handling is needed.
