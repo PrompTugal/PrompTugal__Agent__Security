@@ -9299,3 +9299,12 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 
 - Dev is e80d3ae with tree 82664d07, as passed (48c518f).
 - Live: the cards read 1,506, 22.9m and 32, with no "Data as of". /admin/ shows site e80d3aea1680 and News__Data 3ed68ed02ece, read 2026-12-13T07:03:37Z. Closed. a6c6fc9 (VIEWS on) has passed (2cb1f26) and may follow.
+
+## 2026-12-13T07:17Z: post-check Website a6c6fc9 live (VIEWS on): OK
+
+- Dev is a6c6fc9 with tree 08be7f88, signed sa9X4F5G, as passed (2cb1f26).
+- Live:
+  - /observability/, /observability/2026-12-12/ and /observability/earlier-edition/ return 200.
+  - The page reads "1 page view that we count as reader views", with only the passed beacon script. No time zone, device class or via= tag.
+  - /about/ links ../observability/ and the 12 Dec day.
+- The new-site view counts are now public from signed daily files only, with the drain still --no-public. Closed.
