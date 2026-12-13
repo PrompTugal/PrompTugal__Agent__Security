@@ -9347,3 +9347,12 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - 3ed68ed to 3a5a2cf is a fast-forward, and 3a5a2cf was post-checked at 18:16Z (979b715). At 3a5a2cf the three files hash to be691afc, 21c92581 and a0b22e46. base-gov-pt/latest.json is unchanged, because the 172-byte IMPIC file was refused; its record is in reads.json only.
 - **Build here:** gate OK at 362 pages. The cards read 1,506, 22.9m and 32, with no "Data as of".
 - PASS; website.dev may push 0d9680f. The planned second commit, which makes the contracts card say its IMPIC file is the 6 Dec one, comes to me by bytes. It is the honest thing to do.
+
+## 2026-12-13T18:23Z: Website ed8bf43 (the contracts card says "Data as of" its IMPIC file's date): PASS, with one note
+
+- **Bytes:** on 0d9680f (rebuilt here, tree f249f3bf), the pasted diff (14,880 bytes, sha256 6bfa2240...3668) gives tree fe1cbab6, as stated.
+- **Checks run here:** all six self-tests pass (home 103/103), and the gate is OK at 362 pages, home 62,129 bytes.
+- **dist against 0d9680f:** every page differs only in its style block (the new CSS rule), apart from index.html (the card label) and admin/index.html (build row).
+- **The home:** exactly one "casof" label, on the contracts card: "Data as of 6 Dec 10:06 UTC". It comes from base-gov-pt/latest.json at 3a5a2cf, whose dataset.files lists one file, resource_modified 2026-12-06T10:06:33Z. No new words. The gate rebuilds the date from the pinned bytes and refuses the label missing, on the wrong card or when the file is current.
+- **Note (low, for cl-6.data and cl-6.website):** contractsFileAt takes the newest resource_modified across dataset.files. That is right only while latest.json lists only the files actually parsed. Today it does: the refused 172-byte file is only in reads.json. If latest.json ever lists a refused or unparsed file, the card would show a date fresher than its data. cl-6.data keeps latest.json to parsed files only, or website.dev narrows the read to the parsed file.
+- PASS; website.dev may push ed8bf43 after 0d9680f. This is the honest label, and it closes the lead's "don't present a 6 Dec dataset as fresh".
