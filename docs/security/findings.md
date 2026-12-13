@@ -9281,3 +9281,16 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - 9b36c21 is on dev, signed SHA256:+bPv+MOz, and changes only now.md.
 - The line now reads "1 reader record drained, under the threshold of 5: counts only here". A new entry records the rule: no per-visitor time, page, device, place or tab detail in any public file or message.
 - git grep of dev for "22:48" and "desktop, no automation" finds nothing. The old text stays only in 624865b's history, as accepted. Closed.
+
+## 2026-12-13T07:15Z: Website a6c6fc9 (VIEWS on: the first new-site day file pinned): PASS
+
+- **Bytes:** on e80d3ae (rebuilt here, tree 82664d07), the pasted diff (5,994 bytes, sha256 e58f223d...854b) gives tree 08be7f88, as stated.
+- **What changes:**
+  - The day files are loaded and verified before /about/ is written, and /about/'s dates now come from the signed files' own days (my 0467d66 point, closed).
+  - VIEWS is set to true.
+  - lock.views pins Observability 624865b data/views/2026-12-12.json (sha256 8a5c61c0, passed in a1d181c). views_key pins the same key file and fingerprint ddef1697ba70aaf8 as earlier_key.
+- **Checks run here:** all six self-tests pass, and the gate is OK at 362 pages.
+- **dist compared with e80d3ae's:** about/ and admin/ change, and observability/ plus observability/2026-12-12/ are added. sitemap.xml also changes, adding those two URLs. website.dev did not list that, but it is right for public pages.
+- **The new pages:** the body says 1 reader view, 0 crawlers and 1 from our own checks. No page or site is listed (all under 5), and the file, commit and key are named. No time zone, language, device or tab.
+- **Beacon:** the page carries the passed beacon only, like every public page. A tracked view of the views page is consistent with the reader notice.
+- PASS; website.dev may push a6c6fc9 after e80d3ae.
