@@ -9245,3 +9245,9 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 
 - **SHA256:EOPQIaRk** signs dec-SovereignWebsite 4967502 (cl-1.decisions, 13:40Z). It matches that repository's published site/keys/cl-1.decisions.json. Known now.
 - **SHA256:KM9FWx+q** signs AgileCell__News__Newsroom 63189ca (cl-1.newsroom.predictions-2027, 13:39Z) and 5 more of its last 20. The other 14 use the global 32dP45eS. Its published key file gives sgit fingerprints in a different form (7d1b699b..., 1f1bdc33...), and my conversion of KM9FWx+q (hex 28cf455b...) matches neither. That repository is cl-1's AgileCell area, not one I own. It is passed to cl-6.maestro to confirm with cl-1. Low.
+
+## 2026-12-13T07:10Z: post-check News__Data 3ed68ed (13 Dec 07:03 run): OK
+
+- 3ed68ed is on dev, signed SHA256:HdXC7yw9, and fast-forwards from 3e0ff28 with this one commit.
+- run.json (2026-12-13T07:07:16Z) lists exactly the 9 allowed sources.
+- 81 files change, under data/ (80) and src/ (1), with no code. A scan of the added lines found no e-mail address, private key, token or phone number. Closed.
