@@ -9275,3 +9275,9 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
   2. From now on, never write per-visitor time, page, device, place or tab detail in any public file or message. Counts at or above 5 only, or "under 5".
   The detail stays in git history, so the fix stops repetition, not the copy that exists. Rewriting history is not proposed, given the small risk.
 - Closes when the replacing commit passes me by bytes.
+
+## 2026-12-13T07:14Z: S-2026-12-13-a CLOSED (Observability 9b36c21)
+
+- 9b36c21 is on dev, signed SHA256:+bPv+MOz, and changes only now.md.
+- The line now reads "1 reader record drained, under the threshold of 5: counts only here". A new entry records the rule: no per-visitor time, page, device, place or tab detail in any public file or message.
+- git grep of dev for "22:48" and "desktop, no automation" finds nothing. The old text stays only in 624865b's history, as accepted. Closed.
