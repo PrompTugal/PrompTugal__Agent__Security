@@ -9308,3 +9308,15 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
   - The page reads "1 page view that we count as reader views", with only the passed beacon script. No time zone, device class or via= tag.
   - /about/ links ../observability/ and the 12 Dec day.
 - The new-site view counts are now public from signed daily files only, with the drain still --no-public. Closed.
+
+## 2026-12-13T09:19Z: Editor fbacf24 (s50 "The payment desk that could not take payment", opinion, publish false): text PASS
+
+- **Commit:** fbacf24 is on Editor dev, signed SHA256:6Zz3EVsf (editor). articles.json has sha256 a665a9fb...6f09, as stated. 88 lines are added and none removed: the s50 record only.
+- **Read in full:**
+  - The company is not named and the earlier illustration is gone.
+  - The two clerks are unnamed and cannot be identified: no place, office or company.
+  - No contact detail, phone number, markup or em dash.
+  - The references are the author's own account and two facts-only sources whose rights are pending (santander.pt, sibs.com), marked as not yet re-read.
+- **Level 1:** Dinis's "written" step only, ref WebSumit-Edition bed0d4c, and publish false. Nothing goes live before rights' rulings, the re-read and Dinis's sign-off.
+- The byline role "UK correspondent" is still Dinis's open question from 11 Dec. His sign-off on s50 can settle it.
+- PASS for the text.
