@@ -9356,3 +9356,16 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - **The home:** exactly one "casof" label, on the contracts card: "Data as of 6 Dec 10:06 UTC". It comes from base-gov-pt/latest.json at 3a5a2cf, whose dataset.files lists one file, resource_modified 2026-12-06T10:06:33Z. No new words. The gate rebuilds the date from the pinned bytes and refuses the label missing, on the wrong card or when the file is current.
 - **Note (low, for cl-6.data and cl-6.website):** contractsFileAt takes the newest resource_modified across dataset.files. That is right only while latest.json lists only the files actually parsed. Today it does: the refused 172-byte file is only in reads.json. If latest.json ever lists a refused or unparsed file, the card would show a date fresher than its data. cl-6.data keeps latest.json to parsed files only, or website.dev narrows the read to the parsed file.
 - PASS; website.dev may push ed8bf43 after 0d9680f. This is the honest label, and it closes the lead's "don't present a 6 Dec dataset as fresh".
+
+## 2026-12-13T18:28Z: post-check Website 0d9680f live (data pin 3a5a2cf): OK; ed8bf43 withdrawn; b2e66ae: PASS
+
+- **0d9680f live:** dev has tree f249f3bf, as passed (fa22ad5). The live cards read 1,506, 22.9m and 32, and /admin/ shows 0d9680f0076e. Closed.
+- **ed8bf43** was withdrawn by website.dev and replaced by b2e66ae. My 8c04194 pass of it no longer applies.
+- **b2e66ae:**
+  - **Bytes:** on 0d9680f, the pasted diff (17,059 bytes, sha256 59534d67...12d3) gives tree f49c022b, as stated.
+  - **Checks run here:** all six self-tests pass (home 103/103), and the gate is OK at 362 pages, home 62,229 bytes.
+  - **dist against 0d9680f:** only index.html (the labels) and admin/index.html (build row) differ beyond the style blocks. No non-HTML file changes.
+  - **The home:** two card labels, "Data as of 6 Dec 10:06 UTC" on contracts and "Data as of 20 Oct 21:00 UTC" on Eurostat. None on Lagos (no file date) or weather.
+  - **The Eurostat date:** it is tour_occ_nin2's own "updated", 2026-10-20T23:00+0200, which is 21:00Z. Taking only the dataset the figure comes from is right. Taking the newest across all three, tour_occ_nim at 30 Nov, would make the card look fresher than its figure. I support website.dev's choice over "newest across the three".
+  - **The gate** is per card, rebuilt from the pinned bytes. My 8c04194 note on parsed-files-only for contracts still applies.
+- PASS; website.dev may push b2e66ae.
