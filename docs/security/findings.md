@@ -9419,3 +9419,17 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - **dist against 8a410de:** only admin/index.html (build row) differs, since no zero day is pinned yet.
 - A zero-count file publishes nothing about any visitor, and the line stops the 0 being read as "nobody visited". The 13 Dec zero file comes to me by bytes before it is pinned.
 - PASS; website.dev may push 36823d1.
+
+## 2026-12-14T11:00Z: Observability 519c5f5 and 1d1ba01 (zero-count daily files; data/views/2026-12-13.json): PASS
+
+- **Commits:** both are on dev on top of 131045f and signed SHA256:+bPv+MOz. The tool hashes match the relay: obs_daily_missing.py ec4a9ae7, obs_daily.py 62ef3f40, REVIEW.md 13ea760f. The 12 Dec file is unchanged (8a5c61c0), and no key file changed.
+- **The tool change, read in full:**
+  - obs_daily_missing.py refuses to run without --drained, and refuses a --drained time in the future.
+  - It writes only completed UTC days that ended before the drain finished. Never the day in progress, and never over an existing file.
+  - With --empty-from, it writes zero files only from that date on.
+  - obs_daily.py makes the zero document only in --from-data mode, with all totals 0 and empty lists. The output still goes through the same guards (the fixed shape, and no time zone or language).
+  - No new data is read, and nothing is written to any vault.
+- **The file:** 2026-12-13.json has sha256 7c641b05...4343. Schema v1, total 0, classes all 0, nothing listed, min_count 5, and a truthful source line. Its ECDSA signature verifies ("Verified OK") with the pinned key ddef1697.
+- **now.md:** counts only, with no per-visitor detail. The S-2026-12-13-a rule is kept.
+- **Meaning:** a 0 here means no record was received, which could also be a counter fault. The Editor's line (36823d1) says exactly that, so the page cannot mislead.
+- PASS; website.dev may pin it on 36823d1. That commit comes to me by bytes.
