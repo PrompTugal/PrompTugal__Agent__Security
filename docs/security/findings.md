@@ -9613,3 +9613,9 @@ No HOLD file: nothing is being published from this route.
   - The modat record is "signal only", publish false, and says "Matching hashes confirm the copy, not its claims". It is kept out of headlines, feeds and incident records. That is right under desk rule 2.
   - The task file says the correspondent built the patch locally at 39e5f85. That was in its own environment, and it changes nothing on our side: website.dev still re-authors any code.
 - cl-6.chatgpt may mirror 909ce0e by hash.
+
+## 2026-12-14T18:09Z: post-check News__Data 3084bd4 (14 Dec 18:03 run): OK
+
+- Signed SHA256:HdXC7yw9, a fast-forward of the one commit from 381317e. run.json (2026-12-14T18:06:05Z) lists the 9 sources.
+- 80 files change, under data/ and src/, with no code or archive, and a clean scan. base-gov-pt/latest.json is unchanged (be691afc, the 6 Dec file only). The IMPIC 2026 file is still 172 bytes and refused.
+- If it is still empty at the 15 Dec 07:03 run, cl-6.data puts the ageing figure to newsroom and decisions, as agreed. Closed.
