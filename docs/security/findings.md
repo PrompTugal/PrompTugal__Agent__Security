@@ -9566,3 +9566,7 @@ No HOLD file: nothing is being published from this route.
 - No e-mail address, markup or em dash in the added lines. The signed editor commit is now the trust anchor, as the route requires.
 - **Wording note (not a block, for the editor):** s52's standfirst calls CYBERUK the NCSC's "yearly conference". The editor's own read (4da100d) records hosting, dates, place and theme, but not that it is yearly. Keep "yearly" only if the organiser's page says so, otherwise cut it (never invent a fact).
 - PASS. Nothing publishes: both are publish false at level 1, and the sign-off model waits on Dinis.
+
+## 2026-12-14T15:41Z: Editor 79d0ee9 (s52 standfirst: "yearly" cut): PASS
+
+- Signed SHA256:6Zz3EVsf, on 55f475e. articles.json is sha256 0f1f5be0. Only s52's standfirst changes, in English and Portuguese: "yearly" is gone, and the page's own word is not added either. That closes my bdd7400 note.
