@@ -9410,3 +9410,12 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
   - /observability/ reads "1 page view that we count as a reader view".
   - /admin/ shows 8a410def4539.
 - Closed.
+
+## 2026-12-14T10:59Z: Website 36823d1 (the Editor's line for a day with 0): PASS
+
+- **Bytes:** on dev 8a410de, the pasted diff (7,652 bytes, sha256 ed2cae64...34f8) gives tree 63bb0196, as stated.
+- **The words:** they match Editor 79aaaad (signed SHA256:6Zz3EVsf, observability-words.md): "0 means our counter recorded no reader views on this day. It is not a count of everyone who visited the site."
+- **Checks run here:** all six self-tests pass, including the zero cases. A signed zero file verifies and its page passes; the page without the line, and the line on a day with views, are both refused. The gate is OK at 362 pages.
+- **dist against 8a410de:** only admin/index.html (build row) differs, since no zero day is pinned yet.
+- A zero-count file publishes nothing about any visitor, and the line stops the 0 being read as "nobody visited". The 13 Dec zero file comes to me by bytes before it is pinned.
+- PASS; website.dev may push 36823d1.
