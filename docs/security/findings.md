@@ -9441,3 +9441,8 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - **The new /observability/ page (13 Dec):** "had 0 page views that we count as reader views", then the Editor's zero line, then "0 from crawlers, 0 from our own automated checks". Nothing is listed.
 - **dist against 36823d1:** /about/ and the 12 Dec page gain the 13 Dec date link, and sitemap.xml adds /observability/2026-12-13/. /admin/ changes its row. The new day page is added.
 - PASS; website.dev may push 39e5f85, with 36823d1 under it.
+
+## 2026-12-14T11:01Z: post-check Website 36823d1 live (zero-day line, no zero day pinned yet): OK
+
+- Dev is 36823d1 with tree 63bb0196, signed sa9X4F5G, as passed (11f260f).
+- Live: /admin/ shows 36823d142785. /observability/ still shows 12 Dec ("1 page view that we count as a reader view") with no zero line, as expected. Closed. 39e5f85 has passed (f9a32ea) and may follow.
