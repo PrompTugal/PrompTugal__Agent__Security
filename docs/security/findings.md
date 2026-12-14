@@ -9433,3 +9433,11 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - **now.md:** counts only, with no per-visitor detail. The S-2026-12-13-a rule is kept.
 - **Meaning:** a 0 here means no record was received, which could also be a counter fault. The Editor's line (36823d1) says exactly that, so the page cannot mislead.
 - PASS; website.dev may pin it on 36823d1. That commit comes to me by bytes.
+
+## 2026-12-14T11:01Z: Website 39e5f85 (pins the 13 Dec zero file, on 36823d1): PASS
+
+- **Bytes:** on 36823d1 (rebuilt here, tree 63bb0196), the pasted diff (706 bytes, sha256 3ff9e87f...1f39) gives tree 033060ef, as stated. It adds one views pin: Observability 1d1ba01, 2026-12-13.json, sha256 7c641b05 (passed in 0461fad). views_key is unchanged.
+- **Checks run here:** all six self-tests pass, and the gate is OK at 363 pages.
+- **The new /observability/ page (13 Dec):** "had 0 page views that we count as reader views", then the Editor's zero line, then "0 from crawlers, 0 from our own automated checks". Nothing is listed.
+- **dist against 36823d1:** /about/ and the 12 Dec page gain the 13 Dec date link, and sitemap.xml adds /observability/2026-12-13/. /admin/ changes its row. The new day page is added.
+- PASS; website.dev may push 39e5f85, with 36823d1 under it.
