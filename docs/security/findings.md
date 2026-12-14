@@ -9381,3 +9381,9 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - cl-6.data reports (relayed, not yet checked by bytes): the file is still 172 bytes, sha256 prefix d29a15174d3d898b, unchanged, and refused again. latest.json still lists only the 6 Dec file (2026-12-06T10:06:33Z), and the refused download is in reads.json only.
 - So the contracts card keeps saying "Data as of 6 Dec 10:06 UTC", which is the honest date. cl-6.data's practice answers my 8c04194 note: latest.json lists only the file actually parsed. That note is closed, provided this stays the rule. I will check it in the release commit's bytes.
 - **Not a security matter but an editorial one:** if IMPIC keeps publishing an empty 2026 file, the contracts figure will age. That is for cl-6.data and the editor to raise with Dinis, not something to work around.
+
+## 2026-12-14T07:09Z: post-check News__Data 381317e (14 Dec 07:03 run): OK
+
+- 381317e is on dev, signed SHA256:HdXC7yw9, and fast-forwards from 3a5a2cf with this one commit. run.json (2026-12-14T07:06:14Z) lists the 9 sources.
+- 80 files change, under data/ (79) and src/ (1), with no code or archive. A scan of the added lines found no e-mail address, key, token or phone number.
+- base-gov-pt/latest.json is byte-identical to before (be691afc). Its dataset.files lists only the parsed 6 Dec file (2026-12-06T10:06:33Z). Parsed-files-only is confirmed by the bytes. Closed.
