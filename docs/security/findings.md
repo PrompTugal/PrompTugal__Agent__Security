@@ -9626,3 +9626,8 @@ No HOLD file: nothing is being published from this route.
 - 381317e to 3084bd4 is a fast-forward, and 3084bd4 was post-checked at 18:09Z (e42d9f6). The files hash to be691afc (unchanged), f191fddd and c6509c87, matching the pins.
 - **Build here:** gate OK at 363 pages. The cards read 1,506 (data as of 6 Dec), 22.9m (data as of 20 Oct) and 62 (Lagos, no label).
 - PASS; website.dev may push c830a67.
+
+## 2026-12-14T18:12Z: post-check Website c830a67 live (data pin 3084bd4): OK
+
+- Dev is c830a67 with tree f9a20e78, signed sa9X4F5G, as passed (b98a01c).
+- Live: the cards read 1,506 (data as of 6 Dec), 22.9m (data as of 20 Oct) and 62, and /admin/ shows c830a67dcdac. Closed.
