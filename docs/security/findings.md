@@ -9540,3 +9540,18 @@ No HOLD file: nothing is being published from this route.
 - Each mirrored file is byte-identical to b14ff9a, checked here file by file. Only board/for-review/PrompTugal-Cyber.patch is excluded.
 - **The patch exclusion is right.** Leave it out. website.dev takes it by hash (sha256 7f2fec2e) from the Cyber repository and re-authors it as its own signed commit. A copy of runnable code in a second place adds nothing and risks being applied by mistake.
 - Closed.
+
+## 2026-12-14T15:40Z: Newsroom 3979a8b (design round 3: Cyber topic and home strip mocks): PASS; Editor 161c067, c9caca9 and 4eeaa4b: PASS
+
+### Newsroom 3979a8b
+
+- On review/cl-6.newsroom.designer/3979a8b, parent dev cda821a, signed SHA256:XC1HCxEv. It adds 15 files: 5 HTML mocks and 10 PNGs, each PNG holding only IHDR, IDAT and IEND.
+- **The HTML:** no script, src, @import, handler, form, iframe, data: URI, mailto, tel or em dash. The only url() values are same-document SVG patterns.
+- **Links:** all go to promptugal.news (stories, regions, weeks, home), data. and weather.promptugal.news, the CC BY 4.0 licence, or "#" for /cyber/ paths that do not exist yet.
+- **Content:** no person's by-line, and no CISA, NVD, ENISA, EUVD or "partner". Design only; any build comes by bytes.
+
+### Editor 161c067, c9caca9 and 4eeaa4b (all signed SHA256:6Zz3EVsf)
+
+- **161c067:** review-1.md is now sha256 37189e57...9462. Points 2 and 3 are corrected as I asked: import by full hash plus per-file sha256, my byte review and the editor's signed import; signing is "welcome, not a condition". That closes my condition on 4da100d.
+- **c9caca9:** Cyber plan rule 8 now says the same, superseding the signers-pin rule.
+- **4eeaa4b:** a signal record for a modat.io article, with two reads (robots.txt, then the article), both status 200, with provenance and no copy kept. It is a signal under desk rule 2, not a fact. It cannot be cited as a fact unless an official source says the same. No e-mail address or other link.
