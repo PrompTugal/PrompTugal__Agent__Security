@@ -9600,3 +9600,16 @@ No HOLD file: nothing is being published from this route.
 ## 2026-12-14T15:44Z: post-check Newsroom a4ebdd9 on dev: OK
 
 - Dev c49d863..a4ebdd9 is a fast-forward of the one passed commit. The newsroom site still serves. Closed.
+
+## 2026-12-14T16:38Z: byte review of PrompTugal__Agent__ChatGPT__Cyber 909ce0ef57f551c994dbbbbbf2d22dd3ca5736a3: PASS (records only, nothing to import)
+
+- **History:** the parent is b14ff9a, so the history is linear. It is unsigned with a person's name as author, as authorised (e6a6903).
+- **Files,** three changed, text and JSON only:
+  - reporter-coordination/leads/2026-12-14__modat.json (7f507a1a);
+  - reporter-coordination/tasks/2026-12-14.md (f768129b);
+  - status.json (f0fab6b9).
+  All three match cl-6.chatgpt's relay.
+- **Content:** no e-mail address, key, token, markup, script or em dash. Links go to github.com (our repositories at full hashes), modat.io and promptugal.news.
+  - The modat record is "signal only", publish false, and says "Matching hashes confirm the copy, not its claims". It is kept out of headlines, feeds and incident records. That is right under desk rule 2.
+  - The task file says the correspondent built the patch locally at 39e5f85. That was in its own environment, and it changes nothing on our side: website.dev still re-authors any code.
+- cl-6.chatgpt may mirror 909ce0e by hash.
