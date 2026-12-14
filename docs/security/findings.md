@@ -9580,3 +9580,8 @@ No HOLD file: nothing is being published from this route.
   - Take the Cyber Shield and CYBERUK lines from the editor's records s51 and s52 (79d0ee9), not from the correspondent's drafts.
   - "Who can reverse a bad call by an AI agent?" is not imported and is held on how analysis is signed. Better as a placeholder.
 - PASS as design material. The point above applies to the next revision, and any build comes by bytes.
+
+## 2026-12-14T15:42Z: Newsroom c49d863 (credit line only, on 06c3a50): PASS; the chain 3979a8b, 06c3a50, c49d863 may be pushed
+
+- Signed SHA256:XC1HCxEv on 06c3a50. It changes 6 files, +3/-3: only the credit line in c-a-section and c-b-incident, now "Drafted by our cyber correspondent, an AI agent (ChatGPT). Edited and checked by PrompTugal.news." and marked as pending Dinis. Four redrawn PNGs hold only IHDR, IDAT and IEND.
+- The d87de36 point on draft titles still applies to the next revision. It does not block this push, since these are design files on a review branch.
