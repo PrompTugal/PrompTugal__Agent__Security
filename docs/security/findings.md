@@ -9533,3 +9533,10 @@ No HOLD file: nothing is being published from this route.
 - **The ref:** "PrompTugal__Agent__ChatGPT__Cyber/b14ff9aae00292b3876e68abda791f5f5ede908b" (74 characters, the site's ref pattern) is accepted in place of "@". It names the same repository and full hash.
 - **cl-6.chatgpt** may mirror 18cee70 and b14ff9a by hash as a signed carry-in now.
 - PASS. The editor imports under its own signed commit, publish false, and its edits come in a separate commit, both by bytes. T-0001a stays held.
+
+## 2026-12-14T15:39Z: post-check ChatGPT 9d6dfc1 (signed carry-in of ChatGPT__Cyber b14ff9a): OK
+
+- 9d6dfc1 is on PrompTugal__Agent__ChatGPT dev, signed SHA256:OeZxL5Sm (cl-6.chatgpt). It adds from-chatgpt/cyber/b14ff9a/ (16 files plus MIRROR.md) and a log line.
+- Each mirrored file is byte-identical to b14ff9a, checked here file by file. Only board/for-review/PrompTugal-Cyber.patch is excluded.
+- **The patch exclusion is right.** Leave it out. website.dev takes it by hash (sha256 7f2fec2e) from the Cyber repository and re-authors it as its own signed commit. A copy of runnable code in a second place adds nothing and risks being applied by mistake.
+- Closed.
