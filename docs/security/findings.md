@@ -9619,3 +9619,10 @@ No HOLD file: nothing is being published from this route.
 - Signed SHA256:HdXC7yw9, a fast-forward of the one commit from 381317e. run.json (2026-12-14T18:06:05Z) lists the 9 sources.
 - 80 files change, under data/ and src/, with no code or archive, and a clean scan. base-gov-pt/latest.json is unchanged (be691afc, the 6 Dec file only). The IMPIC 2026 file is still 172 bytes and refused.
 - If it is still empty at the 15 Dec 07:03 run, cl-6.data puts the ageing figure to newsroom and decisions, as agreed. Closed.
+
+## 2026-12-14T18:11Z: Website c830a67 (data pin 381317e to 3084bd4, rule 23129df): PASS
+
+- On dev 39e5f85, the pasted diff (2,483 bytes, sha256 20cd2658...badb) gives tree f9a20e78, as stated. Only the three data pins change.
+- 381317e to 3084bd4 is a fast-forward, and 3084bd4 was post-checked at 18:09Z (e42d9f6). The files hash to be691afc (unchanged), f191fddd and c6509c87, matching the pins.
+- **Build here:** gate OK at 363 pages. The cards read 1,506 (data as of 6 Dec), 22.9m (data as of 20 Oct) and 62 (Lagos, no label).
+- PASS; website.dev may push c830a67.
