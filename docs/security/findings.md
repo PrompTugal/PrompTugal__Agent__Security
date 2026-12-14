@@ -9589,3 +9589,10 @@ No HOLD file: nothing is being published from this route.
 ## 2026-12-14T15:43Z: post-check Newsroom c49d863 on dev: OK
 
 - Dev cda821a..c49d863 is a fast-forward of exactly 3979a8b, 06c3a50 and c49d863, all passed. The newsroom site still serves, and design/ is not published. Closed.
+
+## 2026-12-14T15:44Z: Newsroom a4ebdd9 (draft titles from the editor's records): PASS; the d87de36 point is closed
+
+- On review/cl-6.newsroom.designer/a4ebdd9, parent dev c49d863, signed SHA256:XC1HCxEv. Nine files change, +11/-11. The PNGs hold only IHDR, IDAT and IEND.
+- The draft titles match Editor 79d0ee9's headlines for s36, s51 and s52, all publish false. "investigators continue" and "Who can reverse..." are gone, and the analysis is a placeholder.
+- The HTML has no script, src, @import, handler, form, data:, mailto, tel or em dash, and no new link.
+- PASS; it may be pushed.
