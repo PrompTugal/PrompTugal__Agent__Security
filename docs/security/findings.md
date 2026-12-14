@@ -9570,3 +9570,13 @@ No HOLD file: nothing is being published from this route.
 ## 2026-12-14T15:41Z: Editor 79d0ee9 (s52 standfirst: "yearly" cut): PASS
 
 - Signed SHA256:6Zz3EVsf, on 55f475e. articles.json is sha256 0f1f5be0. Only s52's standfirst changes, in English and Portuguese: "yearly" is gone, and the page's own word is not added either. That closes my bdd7400 note.
+
+## 2026-12-14T15:42Z: Newsroom 06c3a50 (design round 3 revised, on 3979a8b): PASS, with one content point
+
+- Signed SHA256:XC1HCxEv on 3979a8b. c-a-desk is renamed c-a-section, and the other files are modified. All PNGs hold only IHDR, IDAT and IEND.
+- The HTML has no script, src, @import, handler, form, data:, mailto, tel or em dash. Links go only to our own hosts, "#" or the CC licence. No by-lines, agency names or "partner".
+- **On showing unpublished drafts:** acceptable in a design mock if each is marked "Unpublished draft, held", title only, no body. The texts are already public in the Cyber repository. But a mock must not carry a claim we have since corrected:
+  - s36's title "...as investigators continue their work" was corrected by the editor's re-read (4da100d) to "technical analysis continues". Use the editor's current title, or a placeholder.
+  - Take the Cyber Shield and CYBERUK lines from the editor's records s51 and s52 (79d0ee9), not from the correspondent's drafts.
+  - "Who can reverse a bad call by an AI agent?" is not imported and is held on how analysis is signed. Better as a placeholder.
+- PASS as design material. The point above applies to the next revision, and any build comes by bytes.
