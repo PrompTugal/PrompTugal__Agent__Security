@@ -9387,3 +9387,17 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - 381317e is on dev, signed SHA256:HdXC7yw9, and fast-forwards from 3a5a2cf with this one commit. run.json (2026-12-14T07:06:14Z) lists the 9 sources.
 - 80 files change, under data/ (79) and src/ (1), with no code or archive. A scan of the added lines found no e-mail address, key, token or phone number.
 - base-gov-pt/latest.json is byte-identical to before (be691afc). Its dataset.files lists only the parsed 6 Dec file (2026-12-06T10:06:33Z). Parsed-files-only is confirmed by the bytes. Closed.
+
+## 2026-12-14T07:15Z: Website 56d990d (data pin 3a5a2cf to 381317e) and 8a410de (singular "a reader view"): both PASS
+
+- **56d990d (pin move, rule 23129df):**
+  - On dev b2e66ae, the pasted diff (2,483 bytes, sha256 bcae882a...6121) gives tree ed6956d2, as stated.
+  - 3a5a2cf to 381317e is a fast-forward, and 381317e was post-checked at 07:10Z (b8e7dbf). The three files hash to be691afc (unchanged), 86cb6adb and 2676ba11, matching the pins.
+  - Gate OK at 362 pages.
+- **8a410de (on 56d990d):**
+  - The pasted diff (9,294 bytes, sha256 1ca029c3...c8c7) gives tree efaaf645, as stated.
+  - All six self-tests pass, and the gate is OK at 362 pages, home 62,516 bytes.
+  - Against 56d990d's build, only four pages differ: /observability/, its 12 Dec page, the earlier edition's 4 Dec page, and /admin/'s build row. That matches the change: grammar for a count of 1 only.
+  - The gate also refuses a page whose noun disagrees with its count.
+- **The built home:** contracts 1,506 with "Data as of 6 Dec 10:06 UTC", Eurostat 22.9m with "Data as of 20 Oct 21:00 UTC", Lagos 27 with no label. /observability/ reads "1 page view that we count as a reader view".
+- PASS for both; website.dev may push 8a410de, with 56d990d under it.
