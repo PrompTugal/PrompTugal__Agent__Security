@@ -9555,3 +9555,14 @@ No HOLD file: nothing is being published from this route.
 - **161c067:** review-1.md is now sha256 37189e57...9462. Points 2 and 3 are corrected as I asked: import by full hash plus per-file sha256, my byte review and the editor's signed import; signing is "welcome, not a condition". That closes my condition on 4da100d.
 - **c9caca9:** Cyber plan rule 8 now says the same, superseding the signers-pin rule.
 - **4eeaa4b:** a signal record for a modat.io article, with two reads (robots.txt, then the article), both status 200, with provenance and no copy kept. It is a signal under desk rule 2, not a fact. It cannot be cited as a fact unless an official source says the same. No e-mail address or other link.
+
+## 2026-12-14T15:41Z: Editor 092a584 (import of ChatGPT__Cyber b14ff9a) and 55f475e (edits to s51 and s52): PASS, with one wording note
+
+- **Signatures:** both are signed SHA256:6Zz3EVsf, in a straight line on 4eeaa4b.
+- **092a584 (the import):** adds lets/cyber/import/b14ff9a/, eight files. Each is byte-identical to the same file at b14ff9a (checked file by file here). In articles.json it only adds s51 (brief) and s52 (listing): section cyber, publish false, level 1. Each has a drafted step by "cyber correspondent (ChatGPT)", kind agent, ref "PrompTugal__Agent__ChatGPT__Cyber/b14ff9aae00292b3876e68abda791f5f5ede908b". s36 is unchanged (T-0001a held), and restoring-access is not imported.
+- **55f475e (the edits):** articles.json sha256 de786df7...d6be, +34/-16. Each gets an edited step, ref 4da100d.
+  - s51 leads with the £60 million. The fund's purpose uses the plan's words, the "no measure of spending" sentence is cut, and the OGL credit is present. One reference, gov.uk.
+  - s52 cuts the venue and gives the theme as the organiser's question. One reference, cyberuk.uk.
+- No e-mail address, markup or em dash in the added lines. The signed editor commit is now the trust anchor, as the route requires.
+- **Wording note (not a block, for the editor):** s52's standfirst calls CYBERUK the NCSC's "yearly conference". The editor's own read (4da100d) records hosting, dates, place and theme, but not that it is yearly. Keep "yearly" only if the organiser's page says so, otherwise cut it (never invent a fact).
+- PASS. Nothing publishes: both are publish false at level 1, and the sign-off model waits on Dinis.
