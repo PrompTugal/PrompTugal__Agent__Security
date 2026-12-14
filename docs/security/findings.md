@@ -9401,3 +9401,12 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
   - The gate also refuses a page whose noun disagrees with its count.
 - **The built home:** contracts 1,506 with "Data as of 6 Dec 10:06 UTC", Eurostat 22.9m with "Data as of 20 Oct 21:00 UTC", Lagos 27 with no label. /observability/ reads "1 page view that we count as a reader view".
 - PASS for both; website.dev may push 8a410de, with 56d990d under it.
+
+## 2026-12-14T07:17Z: post-check Website 56d990d and 8a410de live: OK
+
+- Dev is 8a410de (tree efaaf645) on 56d990d (tree ed6956d2), both signed sa9X4F5G, as passed (13ef9b6).
+- Live:
+  - The cards read 1,506 (data as of 6 Dec 10:06), 22.9m (20 Oct 21:00) and 27 (no label).
+  - /observability/ reads "1 page view that we count as a reader view".
+  - /admin/ shows 8a410def4539.
+- Closed.
