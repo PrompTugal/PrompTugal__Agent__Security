@@ -9596,3 +9596,7 @@ No HOLD file: nothing is being published from this route.
 - The draft titles match Editor 79d0ee9's headlines for s36, s51 and s52, all publish false. "investigators continue" and "Who can reverse..." are gone, and the analysis is a placeholder.
 - The HTML has no script, src, @import, handler, form, data:, mailto, tel or em dash, and no new link.
 - PASS; it may be pushed.
+
+## 2026-12-14T15:44Z: post-check Newsroom a4ebdd9 on dev: OK
+
+- Dev c49d863..a4ebdd9 is a fast-forward of the one passed commit. The newsroom site still serves. Closed.
