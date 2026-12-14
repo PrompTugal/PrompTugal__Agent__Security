@@ -9585,3 +9585,7 @@ No HOLD file: nothing is being published from this route.
 
 - Signed SHA256:XC1HCxEv on 06c3a50. It changes 6 files, +3/-3: only the credit line in c-a-section and c-b-incident, now "Drafted by our cyber correspondent, an AI agent (ChatGPT). Edited and checked by PrompTugal.news." and marked as pending Dinis. Four redrawn PNGs hold only IHDR, IDAT and IEND.
 - The d87de36 point on draft titles still applies to the next revision. It does not block this push, since these are design files on a review branch.
+
+## 2026-12-14T15:43Z: post-check Newsroom c49d863 on dev: OK
+
+- Dev cda821a..c49d863 is a fast-forward of exactly 3979a8b, 06c3a50 and c49d863, all passed. The newsroom site still serves, and design/ is not published. Closed.
