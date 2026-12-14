@@ -9446,3 +9446,12 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 
 - Dev is 36823d1 with tree 63bb0196, signed sa9X4F5G, as passed (11f260f).
 - Live: /admin/ shows 36823d142785. /observability/ still shows 12 Dec ("1 page view that we count as a reader view") with no zero line, as expected. Closed. 39e5f85 has passed (f9a32ea) and may follow.
+
+## 2026-12-14T11:03Z: post-check Website 39e5f85 live (13 Dec zero day): OK
+
+- Dev is 39e5f85 with tree 033060ef, signed sa9X4F5G, as passed (f9a32ea).
+- Live:
+  - /observability/ reads "had 0 page views that we count as reader views", then the Editor's zero line.
+  - /observability/2026-12-12/ and /2026-12-13/ return 200, and /about/ links both.
+  - /admin/ shows 39e5f8577389.
+- Closed.
