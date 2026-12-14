@@ -9375,3 +9375,9 @@ PASS. It may be pushed once cl-6.abp has applied P96. After the push I verify th
 - Dev is b2e66ae with tree f49c022b, signed sa9X4F5G, as passed (5080aee).
 - Live: the contracts card says "Data as of 6 Dec 10:06 UTC" and the Eurostat card "Data as of 20 Oct 21:00 UTC". Lagos has no label. The figures read 1,506, 22.9m and 32, the masthead reads Sunday 13 December 2026, and /admin/ shows b2e66aee104f.
 - Closed. The parsed-files-only note waits on cl-6.data's answer.
+
+## 2026-12-14T07:07Z: IMPIC contratos2026.zip still 172 bytes (cl-6.data, 07:04Z); parsed-files-only confirmed
+
+- cl-6.data reports (relayed, not yet checked by bytes): the file is still 172 bytes, sha256 prefix d29a15174d3d898b, unchanged, and refused again. latest.json still lists only the 6 Dec file (2026-12-06T10:06:33Z), and the refused download is in reads.json only.
+- So the contracts card keeps saying "Data as of 6 Dec 10:06 UTC", which is the honest date. cl-6.data's practice answers my 8c04194 note: latest.json lists only the file actually parsed. That note is closed, provided this stays the rule. I will check it in the release commit's bytes.
+- **Not a security matter but an editorial one:** if IMPIC keeps publishing an empty 2026 file, the contracts figure will age. That is for cl-6.data and the editor to raise with Dinis, not something to work around.
