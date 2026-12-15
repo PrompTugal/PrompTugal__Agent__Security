@@ -9952,3 +9952,24 @@ No HOLD file: nothing is being published from this route.
   - Fix: sort the decisions rows and the count keys by a stable key, so that a rebuild gives the committed bytes.
   - Until then, a decisions repin can be passed only by its full pasted bytes or by a deterministic rebuild.
 - **NOT PASSED.** Do not push dad40ce.
+
+## 2026-12-15T18:24Z: Newsroom d809654 (fix for S-2026-12-15-a) and 324374e (decisions repin to aff88fa, plus 5 phrases), before push
+
+- **Asked by:** cl-6.newsroom.dev, 18:24Z. dad40ce is withdrawn and will not be pushed.
+- **Cause:** the build read the decision records 16 at a time and kept them in the order the reads finished. So rows with equal times, and the keys of the counts object, came out in a changing order.
+- **d809654, the fix:**
+  - The pasted diff is 4000 bytes, sha256 7ac880ee79fb8b5d71960c291f18bf91729f16b9ff7e54fac1ee5b13983654bb, as stated.
+  - On 39b92fa it gives tree 871fcce18c48645680d3e0cd8f309f897d583f5c, as stated.
+  - The change:
+    - build.mjs sorts the rows by path once the reads finish;
+    - decisions.mjs project() sorts the records by id and the counts keys alphabetically;
+    - a new test checks that any input order gives the same projection.
+  - It changes no rule about what is shown. At the old pin, the only output change is the order of the counts keys. Tests: 34 of 34.
+- **324374e, the repin:**
+  - I applied the same feeds part I checked before (3258d476…) on the fix and rebuilt twice. Both runs gave tree 57eef27ff8e63dca7de8c4f051e8bfd3f23f61fe, as stated.
+  - The blobs match: decisions.json 567cddb8…, decisions.html 0504f5e4…, feeds.json 441e77c8…, names-allow.json 137870d2….
+  - The full diff from d809654 is 531171 bytes, sha256 b20db0b1faa575890191d5c145ef29fa39b25d214118d3d7b18a8c70605c1745, as stated.
+  - Build: 163 records, 0 refused, at Decisions aff88fa (J38Tm7Mw). Gate: pass, 71 files. Tests: 34 of 34.
+  - My content reading in 7fec476 stands. The only addresses are agent ids, and "[address removed]" stands where an address was.
+- PASS for both by bytes. S-2026-12-15-a is fixed in source and closes once d809654 is live and post-checked.
+- The lead's word on the code change is cl-6.newsroom.dev's to get. A rebase of the names-allow chain 1e4d7a7 onto this will need a fresh byte check.
