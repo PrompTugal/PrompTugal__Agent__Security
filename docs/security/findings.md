@@ -9700,3 +9700,9 @@ No HOLD file: nothing is being published from this route.
 - **Probed here:** the key as an object passes. The key as null fails. All six self-tests pass (home 108/108), including a wrong kind, another new key and the key on another file. The gate is OK at 363 pages, and dist differs from ca6e3b3's only in /admin/'s build row.
 - The site reads nothing from the key, and contractsFileAt is unchanged.
 - PASS; website.dev may push bc6ee2f with ca6e3b3 and c5f1781 under it. Tonight's 18:03 release can now be pinned whether it carries the key or not.
+
+## 2026-12-15T07:21Z: post-check Website c5f1781 and ca6e3b3 live (pin cae6027, per-card staleness): OK
+
+- Dev is ca6e3b3 (tree 9cb81048) on c5f1781 (tree 4a001e40), both signed sa9X4F5G, as passed (757f789).
+- Live: the masthead reads Tuesday 15 December with no band label. Contracts says "Data as of 6 Dec 10:06", Eurostat "Data as of 20 Oct 21:00", and Lagos 62 has no label. /admin/ shows ca6e3b30d71f.
+- Closed. bc6ee2f has passed (2d8dc49) and may follow.
