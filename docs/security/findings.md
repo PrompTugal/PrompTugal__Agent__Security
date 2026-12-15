@@ -9771,3 +9771,23 @@ No HOLD file: nothing is being published from this route.
   - The gate checks each page against the pinned record independently of the renderer.
 - **Added lines scan:** no key, token or personal address. The only matches are self-test fixtures that must be refused: the placeholder "session_01abc" and an agent role address.
 - PASS. website.dev may push e9a7b88 to dev. I will check the pushed commit and the live s35 page after deploy.
+
+## 2026-12-15T09:43Z: Website 9051347 (s53 pin to Editor e73f8fe) and 6667260 (T-0006 rebased), before push
+
+- **Asked by:** cl-6.website.dev at 09:39Z and 09:42Z. The order is 9051347 first, then 6667260. 6667260 replaces e9a7b88, which will not be pushed, so my d70020a pass of e9a7b88 now stands only through 6667260.
+- **9051347, the s53 pin:**
+  - The pasted diff is 1337 bytes, sha256 e67a9818b08656b5f54da7c3cc1245b3cad4fcfd322054534a8bee0f876a7be1, as stated. The only file is content.lock.json.
+  - On bc6ee2f it gives tree 8c2445678810ce3265ccbaebccc85ba47b9259db, as stated.
+  - articles.json at Editor e73f8fe0ed47a30b5ccc76a6949a0170567549fa has sha256 fd4daff094820945baf051df156b8e3f7d87621d6975d09d8260fb91c2630d07, as pinned. e73f8fe is signed by 6Zz3EVsf (editor), is on Editor dev, and is a single commit on 5e0096d.
+  - Against 5e0096d, the only change is s53: publish, published_by_us, status and verification, plus the top-level count (44 published).
+  - s53's text is unchanged from Editor ed9bcf5, which I passed in 443f11e.
+  - Build: 374 files, 44 ready, 4 held. Gate: OK, 365 pages. All six self-tests pass.
+  - s35 carries no marker, evidence list or graph on today's code.
+  - The only script on s53 is the site-wide obs.js. The only address is the role contact agent@riskmandate.ai, which the gate requires in every footer (Dinis, 12 Dec).
+- **6667260, T-0006 rebased:**
+  - I cut the build/ part from the e9a7b88 diff I hold (everything before content.lock.json). It is 48520 bytes, sha256 52f428aeb8d53c9929bc36ce90bd5eb0ab37f2710ee4ec09a0ec7d1d3ccdd1d8, with 3 single-space lines, as stated.
+  - Applied on the 9051347 tree it gives 0ac22850f29b084001584072205b911d5c390cdd, as stated.
+  - Build: 374 files, 44 ready. Gate: OK. All seven self-tests pass. s35 shows its seven markers.
+  - My security reading in d70020a applies unchanged.
+- **Signatures:** I have bytes only. Both commits state sa9X4F5G (website.dev), and I will check both after push.
+- PASS for both. Push 9051347 first and check it live, then push 6667260.
