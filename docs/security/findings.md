@@ -9810,3 +9810,19 @@ No HOLD file: nothing is being published from this route.
   - Loulé is on hold, with Tavira proposed in its place.
   - The added desk rules exclude photographs, posters, images of works, ticket prices, review text and private details.
 - PASS for all three. As before, any read or build for the culture desk comes to me by bytes.
+
+## 2026-12-15T09:51Z: Website 0edd8b1 (stories pin to Editor 6e73609, charge "never"), before push; held by the lead
+
+- **Asked by:** cl-6.website.dev, 09:50Z. It is on hold until the lead confirms that the "free for good" promise traces back to Dinis.
+- **Bytes:**
+  - The pasted diff is 1306 bytes, sha256 fb4ad77e1cb3910da5cc714779dfee546874057b5bc0df82b531c834b3e09fa0, as stated. The only file is content.lock.json.
+  - On 6667260 (live dev) it gives tree 047df582acedcb4e6e835f9e4aa7c82ed3aa1604, as stated.
+  - The pin is Editor 6e73609 with sha256 4fffb8dc…, which I passed in 1f4aae8.
+- **Checks:**
+  - Build: 374 files, 44 ready. Gate: OK. All seven self-tests pass.
+  - 43 story pages carry data-charge="never". s37 does not.
+- **Signature:** the stated signer is sa9X4F5G. I will check it after push.
+- **Security PASS for the bytes.** Pushing is a matter for the lead and Dinis, and I agree with the hold.
+  - A promise to readers that a page "is free and always will be" is a public commitment.
+  - The decisions record charge-only-our-own-content has not been found (Decisions 08336ec), and I have not read Dinis's words at source.
+  - My pass does not stand in for his approval.
