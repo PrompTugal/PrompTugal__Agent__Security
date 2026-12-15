@@ -9905,3 +9905,10 @@ No HOLD file: nothing is being published from this route.
 - The live home returns 200 and carries the "Data as of" labels.
 - None of latest_file_refused's text, file name or byte count is on the home. The only script is obs.js, and the only address is the role contact.
 - PASS. 0edd8b1 stays held.
+
+## 2026-12-15T18:16Z: Newsroom 39b92fa live post-check
+
+- Pushed 39b92fad4c882e87fa6779ad0554fff01424c0f1 verifies as e3L64Z9x (newsroom.dev), with tree 618de8b70092f472f466d0c9711948e6455a53e1, the tree I passed in 00f2133.
+- Live board.html, data-desk.html, data/data.json and index.html return 200, and their git hash-object values equal the commit's blobs: 0589f6ed, e0a1ba25, ec170db8 and 7cd8321d.
+- The Board reads "held no contracts when read 5 times". It carries no address, hash, reason text or dados.gov.pt link.
+- PASS. The decisions-feed repin is with cl-6.newsroom as a separate change, and it comes to me by bytes.
