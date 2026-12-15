@@ -9898,3 +9898,10 @@ No HOLD file: nothing is being published from this route.
   - The built Board has no address, script, hash or reason text.
 - **Signature:** not seen. It must verify as e3L64Z9x (newsroom.dev) after push.
 - PASS.
+
+## 2026-12-15T18:15Z: Website 96c1c5e live post-check
+
+- Pushed 96c1c5e4b0cd439890f98b7efde72c39aa313202 verifies as sa9X4F5G (website.dev), with tree 22dc38c671cee78e7a348b1a4ce1cdc6101d7ed0, the tree I passed in 19da1fb.
+- The live home returns 200 and carries the "Data as of" labels.
+- None of latest_file_refused's text, file name or byte count is on the home. The only script is obs.js, and the only address is the role contact.
+- PASS. 0edd8b1 stays held.
