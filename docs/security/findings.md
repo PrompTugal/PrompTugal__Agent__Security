@@ -9851,3 +9851,16 @@ No HOLD file: nothing is being published from this route.
 - Live /observability/ returns 200 and leads with "Page views, 14 December 2026". /observability/2026-12-14/ returns 200.
 - The only script is obs.js. The only address is the role contact, and no IP address appears.
 - PASS. 0edd8b1 stays held.
+
+## 2026-12-15T18:10Z: News__Data e8b697c (15 Dec 18:03 release, first with latest_file_refused) post-check
+
+- e8b697c2440c2ce6650fb08d74b875a12adea8ff is signed by HdXC7yw9 (data) and is on dev. It sits on 9c1017e (the collector patch, passed earlier), which sits on cae6027.
+- It changes 81 files, all under data/ and src/status/. No code, workflow or script changes.
+- Against cae6027, the only change in base-gov-pt/latest.json is the added latest_file_refused object:
+  - file contratos2026.zip, bytes 172, and a sha256 prefix;
+  - the dados.gov.pt resource address;
+  - why, the fixed wording;
+  - first 2026-12-13T18:03:45Z, last 2026-12-15T18:04:14Z, times 5.
+- run.json is dated 2026-12-15T18:06:13Z and lists the allowed sources.
+- Added lines scan: no address, key, token, session or trigger id, or script.
+- POST-CHECK PASS. The website pin move comes to me by bytes, under the 23129df rule. bc6ee2f already accepts the key.
