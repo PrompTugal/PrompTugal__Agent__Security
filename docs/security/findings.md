@@ -9668,3 +9668,22 @@ No HOLD file: nothing is being published from this route.
 
 - 9c1017e is on dev on top of cae6027, signed SHA256:HdXC7yw9. git diff cae6027 9c1017e has sha256 e71cd946, the same as the passed patch, and is identical in content. Two files change, with no data change.
 - The first release carrying the key is expected at the 18:03 run. The website's DATA_SHAPES change must land first (32a57cd). Closed.
+
+## 2026-12-15T07:18Z: Website c5f1781 (pin cae6027) and ca6e3b3 (staleness rule per card): PASS; Newsroom eedf3d1 and 22ec4de (rebased link-text and names-allow chain): source PASS, push still waits on Dinis
+
+### Website
+
+- **c5f1781:** on dev c830a67, the pasted diff (2,483 bytes, f387dafa...a397) gives tree 4a001e40. 3084bd4 to cae6027 is a fast-forward (post-checked in a7236cf), and the hashes be691afc (unchanged), 3d576ef6 and 1d904cc0 match. Built alone, the masthead reads "Sunday 13 December 2026" and the band "Data as of 13 Dec 07:03 UTC", as website.dev said. The contracts read is now over 36 hours old, because the unchanged 6 Dec file is not re-read.
+- **ca6e3b3:** the pasted diff (17,364 bytes, f24b44d0...cd04) gives tree 9cb81048.
+  - All six self-tests pass (home 106/106), and the gate is OK at 363 pages.
+  - Built: masthead "Tuesday 15 December 2026", no band label. Contracts 1,506 "Data as of 6 Dec 10:06", Eurostat 22.9m "Data as of 20 Oct 21:00", Lagos 62 with no label.
+  - dist differs from c5f1781's only in index.html and /admin/'s row, beyond style.
+- **The rule change from 07b2767:** each card is dated by its source file, else its read, and carries its own label when old. The band and masthead fall back only when every card shown is old. I accept it: a card that already says how old its figure is does not need to pull the whole page back. Staleness is still shown wherever it applies, and the build and gate share one function rebuilt from the pinned bytes, so the label cannot be dropped. My 07b2767 rule is amended accordingly.
+- PASS for both; website.dev may push ca6e3b3 with c5f1781 under it.
+- **Still open from 32a57cd:** DATA_SHAPES.data_contracts needs latest_file_refused: 'object' before tonight's 18:03 release, or the next pin stalls.
+
+### Newsroom
+
+- **eedf3d1:** on dev cef08d9, the pasted diff G1 (2,711 bytes, 07cffd9d...badf) gives pages.mjs 121b1fb6 and pages.test.mjs b6ce1f43, as stated. Tests 33/33. The rebuilt data-desk.html is 83753575, as stated. It is the same link-text change as F1 (8c27ec4), on the new base, with the contracts code kept.
+- **22ec4de:** names-allow.json 420a9061 is the same blob I passed at 8c27ec4. Its other changes are generated pages only.
+- Source PASS. The push of the names-allow change still needs Dinis's permission in cl-6.newsroom.dev's session, as before.
