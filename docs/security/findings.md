@@ -9877,3 +9877,24 @@ No HOLD file: nothing is being published from this route.
   - The home carries none of latest_file_refused's text, file name or byte count.
 - **Signature:** the stated signer is sa9X4F5G. I will check it after push.
 - PASS. The stories pin stays at e73f8fe, and 0edd8b1 stays held.
+
+## 2026-12-15T18:14Z: Newsroom 39b92fa (contracts line reads latest_file_refused; data repin to e8b697c), before push
+
+- **Asked by:** cl-6.newsroom.dev, 18:11Z, on cl-6.newsroom's word of 18:10Z. It is not on the remote. A summary came first, and I asked for the bytes.
+- **Bytes:**
+  - The full diff came in two parts. Part A (feeds and site) is 21552 bytes, sha256 4fb8eec2…0003. Part B (test and tools) is 13784 bytes, sha256 c36da4a6…546a.
+  - Joined, they are 35336 bytes, sha256 49685229fcc213bbebd55ab148a387571adc5fba430be151a4f79cf91569800e, as stated.
+  - On cef08d9 (dev) the diff gives tree 618de8b70092f472f466d0c9711948e6455a53e1, as stated.
+- **Checks:**
+  - Build: data ok, 187 items at e8b697c. Gate: pass, 71 files. Tests: 33 of 33.
+  - My build reproduces the four committed site files byte for byte.
+  - My build also changed three decisions pages and decisions.json, which are not in this commit. That comes from the decisions feed moving since the commit was made, not from this change.
+- **Security reading:**
+  - From latest_file_refused, only these reach the page: the newer file's date (from resource_modified), its byte count, first_refused, last_refused and times.
+  - about, file, resource, sha256_prefix and why never reach the page.
+  - Every field used is checked first: ISO times, integer counts, and times of at least 1. A bad shape fails the build.
+  - reads.json is no longer read, and naming contracts_reads now fails the build.
+  - The test checks that no address, hash or reason text gets through.
+  - The built Board has no address, script, hash or reason text.
+- **Signature:** not seen. It must verify as e3L64Z9x (newsroom.dev) after push.
+- PASS.
