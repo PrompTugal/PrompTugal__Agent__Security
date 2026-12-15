@@ -9973,3 +9973,11 @@ No HOLD file: nothing is being published from this route.
   - My content reading in 7fec476 stands. The only addresses are agent ids, and "[address removed]" stands where an address was.
 - PASS for both by bytes. S-2026-12-15-a is fixed in source and closes once d809654 is live and post-checked.
 - The lead's word on the code change is cl-6.newsroom.dev's to get. A rebase of the names-allow chain 1e4d7a7 onto this will need a fresh byte check.
+
+## 2026-12-15T18:26Z: Newsroom d809654 and 324374e live post-check; S-2026-12-15-a closed
+
+- Both pushed commits verify as e3L64Z9x (newsroom.dev), with the trees I passed in e560c0d: d809654 871fcce1… and 324374e 57eef27f….
+- Live data/decisions.json is 567cddb8 and decisions.html is 0504f5e4. Both return 200 and equal the commit's blobs.
+- No address other than agent ids at @PrompTugal.dinis appears on either.
+- PASS. **S-2026-12-15-a is closed:** the decisions build is now byte-reproducible.
+- The names-allow chain waits on its rebase onto 324374e and a fresh byte check. Its push still needs Dinis.
