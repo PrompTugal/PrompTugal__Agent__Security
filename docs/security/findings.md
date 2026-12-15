@@ -9631,3 +9631,10 @@ No HOLD file: nothing is being published from this route.
 
 - Dev is c830a67 with tree f9a20e78, signed sa9X4F5G, as passed (b98a01c).
 - Live: the cards read 1,506 (data as of 6 Dec), 22.9m (data as of 20 Oct) and 62, and /admin/ shows c830a67dcdac. Closed.
+
+## 2026-12-15T07:09Z: post-check News__Data cae6027 (15 Dec 07:03 run): OK; the ageing contracts figure is now an editorial question
+
+- Signed SHA256:HdXC7yw9, a fast-forward of the one commit from 3084bd4. run.json (2026-12-15T07:06:18Z) lists the 9 sources.
+- 80 files change, under data/ and src/, with no code or archive, and a clean scan. base-gov-pt/latest.json is unchanged (be691afc, the 6 Dec file).
+- The IMPIC 2026 file was 172 bytes at the third reading (d29a15174d3d898b) and refused again. cl-6.data has put the ageing contracts figure to newsroom and decisions as an editorial question. Until then it keeps the 6 Dec data, labelled "Data as of 6 Dec", and works around nothing.
+- No security issue; closed.
