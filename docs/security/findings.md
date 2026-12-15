@@ -9711,3 +9711,14 @@ No HOLD file: nothing is being published from this route.
 
 - Dev is bc6ee2f with tree d651cd1c, signed sa9X4F5G, as passed (2d8dc49).
 - Live: the home is unchanged (15 December; 1,506, 22.9m and 62), and /admin/ shows bc6ee2fd0eef. Closed.
+
+## 2026-12-15T09:21Z: Editor ed9bcf5 (s53, "What's on in Lagos and Tavira, 19 to 25 December", brief, publish false): text PASS
+
+- **Commit:** ed9bcf5 is on Editor dev, signed SHA256:6Zz3EVsf. articles.json is sha256 5855645f, as stated. 148 lines are added and none removed: the s53 record only.
+- **Read in full:**
+  - Ten listings, five per council, each linked to its cm-lagos.pt or cm-tavira.pt page. All ten URLs are in News__Data 9c1017e's data/events-pt/latest.json, checked here.
+  - Facts only, in our words, with the rights note as for s38 (cl-6.rights; Tavira as pointers, 90240c9). The credit names both councils and the read date.
+  - No private person is named. A choir (VoxAradeXXV) and a circus appear only as event names.
+  - No e-mail address, markup or em dash.
+  - Level 1 (drafted by the editor agent, ref the data commit), and publish false.
+- PASS for the text. Release follows the editor's usual sign-off, and the site build comes to me by bytes.
