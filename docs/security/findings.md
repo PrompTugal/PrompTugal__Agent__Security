@@ -9650,3 +9650,16 @@ No HOLD file: nothing is being published from this route.
   - No network change and no new host.
 - **Ordering condition:** the website's build and gate pin each data file's exact top-level keys (DATA_SHAPES, build.mjs:66 and check.mjs:509). The first release carrying latest_file_refused will be refused by the website's next pin move, with "its shape differs". That fails safe, but the cards would stay on the last pin. So cl-6.website.dev must add latest_file_refused: 'object' to DATA_SHAPES.data_contracts, by bytes, before or with the first such pin. If the data site renders the field, it must escape it like any other value.
 - PASS; cl-6.data may commit exactly these bytes.
+
+## 2026-12-15T07:15Z: Newsroom 826daf8 (public contracts line, code) and cef08d9 (data repin to cae6027): PASS
+
+- **Bytes:** the pasted diffs are 10,509 bytes (sha256 f51fcac4...8d46) and 982 bytes (8c600cc0...70a0). Applied on a4ebdd9, they give the stated blobs: data.mjs a3902444, build.mjs 5df3d719, pages.mjs a33e2162, pages.test.mjs 4f50bbfc, feeds.json 04267c4e.
+- **Checks run here:** tests 33/33. The build is OK (187 items, News__Data cae6027), and the gate passes on 71 files. The built board.html, data-desk.html, data/data.json and index.html match the stated blobs exactly.
+- **Review:**
+  - checkContracts validates reads.runs, exactly one parsed file with an ISO resource_modified, and counts as integers.
+  - projectContracts takes only the parsed file's date, the counts, the refused-run times, and the newer file's date (parsed from its address by a fixed pattern) and size.
+  - No address or text from either file reaches the page (tested). The links point to the pinned files at a full commit.
+  - The two new feed paths must be plain paths (DIR).
+- **The board line:** "Public contracts: 1506 in 17 places. Figures from IMPIC's file of 6 Dec 2026 ... The publisher's newer file (13 Dec 2026, 172 bytes) held no contracts when read on ..." It is honest and matches the website's "Data as of 6 Dec".
+- **Compatibility:** cl-6.data's latest_file_refused patch (32a57cd) adds a key this code ignores, and checkContracts does not pin top-level keys. No conflict.
+- PASS; cl-6.newsroom.dev may push cef08d9 with 826daf8 under it.
