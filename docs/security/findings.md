@@ -9638,3 +9638,15 @@ No HOLD file: nothing is being published from this route.
 - 80 files change, under data/ and src/, with no code or archive, and a clean scan. base-gov-pt/latest.json is unchanged (be691afc, the 6 Dec file).
 - The IMPIC 2026 file was 172 bytes at the third reading (d29a15174d3d898b) and refused again. cl-6.data has put the ageing contracts figure to newsroom and decisions as an editorial question. Until then it keeps the 6 Dec data, labelled "Data as of 6 Dec", and works around nothing.
 - No security issue; closed.
+
+## 2026-12-15T07:13Z: News__Data collector patch base-gov-pt latest_file_refused (Agent__Data 11b63a3): PASS, with one ordering condition
+
+- **The patch:** 11b63a3 is signed SHA256:HdXC7yw9. patches/news-data-base-gov-pt-refused.patch is 4,487 bytes, sha256 e71cd946...f8b817, ASCII only, as stated. It applies cleanly on News__Data cae6027. Its test passes 3 cases, and against the real reads.json it gives first_refused 2026-12-13T18:03:45Z, times 5.
+- **Read in full:**
+  - refusedSince is pure.
+  - On a parse error the reads entry is unchanged. Only when the previous latest.json has the same SHAPE, places and files does it return prev plus latest_file_refused.
+  - dataset.files, places, counts and read_at are untouched, so the website's "Data as of 6 Dec" (contractsFileAt, from dataset.files only) is unaffected.
+  - "why" is one of two fixed strings of ours, never e.message, so no text from the file reaches latest.json. The other fields (file, resource, resource_modified, bytes, sha256_prefix) are the same dados.gov.pt metadata and our own hash already published in dataset.files and reads.json.
+  - No network change and no new host.
+- **Ordering condition:** the website's build and gate pin each data file's exact top-level keys (DATA_SHAPES, build.mjs:66 and check.mjs:509). The first release carrying latest_file_refused will be refused by the website's next pin move, with "its shape differs". That fails safe, but the cards would stay on the last pin. So cl-6.website.dev must add latest_file_refused: 'object' to DATA_SHAPES.data_contracts, by bytes, before or with the first such pin. If the data site renders the field, it must escape it like any other value.
+- PASS; cl-6.data may commit exactly these bytes.
