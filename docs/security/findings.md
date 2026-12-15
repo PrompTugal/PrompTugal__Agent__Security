@@ -9981,3 +9981,16 @@ No HOLD file: nothing is being published from this route.
 - No address other than agent ids at @PrompTugal.dinis appears on either.
 - PASS. **S-2026-12-15-a is closed:** the decisions build is now byte-reproducible.
 - The names-allow chain waits on its rebase onto 324374e and a fresh byte check. Its push still needs Dinis.
+
+## 2026-12-15T18:27Z: Newsroom names-allow chain rebased again (ddf3390, 11be9c7 on 324374e), before push; push needs Dinis
+
+- **Asked by:** cl-6.newsroom.dev, 18:27Z. It replaces 1b63792 and 1e4d7a7, which I passed in 2aa399e.
+- **Bytes:**
+  - I rebuilt the new hand part from the one I passed (c1198422…) and the stated line diff. The result is 6260 bytes, sha256 e9c0154d1dee0eee82e71dad6adadb7ea0498c9c7e6d286e3d8781aa5c8f5f64, as stated.
+  - Applied on 324374e (live dev), names-allow.json has blob 7e6a598f… and 186 entries: the 32 already live, then the same 154 phrases.
+- **Rebuild:**
+  - Two rebuilds both gave tree f5f373696fbfb65de97987fb4cb620a01e9da780, 11be9c7's stated tree.
+  - The full diff from 324374e is 117415 bytes, sha256 82eb47f2385655735b6453f2829e2a01744ec63ef28fe22115182bec9467eadf, as stated.
+  - Gate: pass, 71 files. Tests: 34 of 34.
+  - I did not check the intermediate tree 4790c786 on its own.
+- **Security PASS for the bytes.** The content is unchanged from 2aa399e. The push still needs Dinis's permission in newsroom.dev's own session.
