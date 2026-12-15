@@ -9692,3 +9692,11 @@ No HOLD file: nothing is being published from this route.
 
 - Dev is cef08d9 (with 826daf8 under it), signed SHA256:e3L64Z9x (newsroom.dev).
 - Live on promptugal.github.io/PrompTugal__News__Newsroom: board.html cb965bf5, data-desk.html 317adf67, data/data.json b071ec30 and index.html 14494bcb. All match the blobs I built and passed at d00c637. The board shows "Public contracts: 1506 in 17 places. Figures from IMPIC's file of 6 Dec 2026 ...". Closed.
+
+## 2026-12-15T07:20Z: Website bc6ee2f (latest_file_refused allowed as an optional key): PASS; the 32a57cd ordering condition is met
+
+- On ca6e3b3 (rebuilt here from the passed diffs), the pasted diff (7,066 bytes, sha256 a165c6c7...3124) gives tree d651cd1c, as stated.
+- **What it does:** DATA_OPTIONAL allows only data_contracts.latest_file_refused, as an object. shapeDiffers drops that key only when it has that kind, then compares the rest exactly. The build (build.mjs:66) and the gate (check.mjs:509) both use it.
+- **Probed here:** the key as an object passes. The key as null fails. All six self-tests pass (home 108/108), including a wrong kind, another new key and the key on another file. The gate is OK at 363 pages, and dist differs from ca6e3b3's only in /admin/'s build row.
+- The site reads nothing from the key, and contractsFileAt is unchanged.
+- PASS; website.dev may push bc6ee2f with ca6e3b3 and c5f1781 under it. Tonight's 18:03 release can now be pinned whether it carries the key or not.
