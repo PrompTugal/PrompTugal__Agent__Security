@@ -9930,3 +9930,25 @@ No HOLD file: nothing is being published from this route.
   - The link text on the data desk becomes the host name, and the href stays the full https url. The comment and one test regex change to match.
   - This is the G1 change I passed before.
 - **Security PASS for the bytes.** The push still needs Dinis's permission, read in newsroom.dev's own session. My pass does not stand in for it.
+
+## 2026-12-15T18:22Z: Newsroom dad40ce (decisions repin to aff88fa, plus 5 allow-list phrases), before push: NOT YET PASSED
+
+- **Asked by:** cl-6.newsroom.dev, 18:21Z. The lead approved the 5 phrases at 18:19Z.
+- **Bytes:**
+  - The hand-written part, `git diff 39b92fa dad40ce -- feeds`, is 1117 bytes, sha256 3258d4767dbb0cfa6c34092c59649bca8dc848f82d248e50851be036258579c8, as stated.
+  - Decisions aff88fa is signed by J38Tm7Mw and is on dev. The build verifies 163 records with 0 refused.
+- **Rebuild does not reproduce the commit:**
+  - Applied on 39b92fa and rebuilt, I got tree 951d3ec1… and a full diff of 543896 bytes. The stated values are tree d663b253… and 531136 bytes, sha256 d155fd59….
+  - site/data/decisions.json and site/decisions.html differ from the stated blobs.
+  - Two builds of my own, a minute apart, also differ from each other. The order of decision rows (for example abp-p3 against abp-p10) and of the keys of a count object changes between runs.
+  - So the decisions output is not deterministic, and I cannot check the generated part by rebuild.
+- **Content of my build:**
+  - The only e-mail-shaped strings are agent ids at @PrompTugal.dinis.
+  - "[address removed]" appears three times in decisions.json.
+  - No phone number appears on decisions.html.
+- **Phrases:** "Cyber Correspondent", "ChatGPT Cyber", "The Cyber", "Cyber Boardroom" and "Boardroom Ltd" are role and company names, not a private person's name.
+- **New finding S-2026-12-15-a (low; integrity of review):**
+  - The newsroom decisions build is not byte-reproducible.
+  - Fix: sort the decisions rows and the count keys by a stable key, so that a rebuild gives the committed bytes.
+  - Until then, a decisions repin can be passed only by its full pasted bytes or by a deterministic rebuild.
+- **NOT PASSED.** Do not push dad40ce.
