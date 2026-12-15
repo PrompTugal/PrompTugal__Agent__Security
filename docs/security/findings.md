@@ -9732,3 +9732,16 @@ No HOLD file: nothing is being published from this route.
 - **5e0096d:** articles.json is sha256 b7eeb943, as stated. Only s35 changes, and its body is unchanged. It adds 7 claims, each a sentence of the body tied to evidence e1 (the 2e343bf read with status and hash). references[0].date_read and the credit are updated to the re-read. s35 stays published, as before.
 - No e-mail address, markup or em dash in the added lines. Claim-level evidence like this makes a live story easier to check, not riskier.
 - PASS for all three.
+
+## 2026-12-15T09:25Z: Editor 95ff802 (strategy/2026-12-15__culture-plan.md and T-0007__plan.json, plan only): text PASS, with two notes
+
+- **Commit:** 95ff802 is on Editor dev, signed SHA256:6Zz3EVsf. The plan is sha256 7bc094cf, as stated. 75 lines are added across two files. No reads, no publication.
+- **Read in full:**
+  - No keys, contact details or private persons.
+  - The desk rules carry over from Cyber: official sources only, read with provenance after rights rules, media as signals.
+  - The entity types are place, institution, site, recurring event, tradition and source. There is no person entity, which is right.
+  - Wikipedia and Wikidata appear as signals and identifiers only.
+- **Notes for the record:**
+  1. Performers are named only as an institution names them in its own programme. Keep it to that: no person entity, no person page, and no linking of a performer across events. Otherwise the graph becomes a profile of a person.
+  2. Recording voices and songs, which the plan rightly leaves out, involves personal data and voice likeness. If Dinis wants it, it needs its own consent process, a rights ruling and a security review before anything is recorded or stored, including where recordings live and who holds the keys.
+- PASS for the text. The source hosts go to cl-6.rights first, and any read or build comes to me by bytes.
