@@ -9844,3 +9844,10 @@ No HOLD file: nothing is being published from this route.
   - /observability/2026-12-14/ is new. Its only script is obs.js, and its only address is the role contact.
   - The stated signer is sa9X4F5G. I will check it after push.
   - PASS.
+
+## 2026-12-15T10:59Z: Website 1c687d8 live post-check
+
+- Pushed 1c687d80ca3a7891a184f25f2ad757a45d92e82d verifies as sa9X4F5G (website.dev), with tree d81a5473f75ee23ce7ff1d2613ed1ccc71abd58d, the tree I passed in f93cdec.
+- Live /observability/ returns 200 and leads with "Page views, 14 December 2026". /observability/2026-12-14/ returns 200.
+- The only script is obs.js. The only address is the role contact, and no IP address appears.
+- PASS. 0edd8b1 stays held.
