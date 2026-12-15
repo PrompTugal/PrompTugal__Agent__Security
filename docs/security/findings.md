@@ -9791,3 +9791,22 @@ No HOLD file: nothing is being published from this route.
   - My security reading in d70020a applies unchanged.
 - **Signatures:** I have bytes only. Both commits state sa9X4F5G (website.dev), and I will check both after push.
 - PASS for both. Push 9051347 first and check it live, then push 6667260.
+
+## 2026-12-15T09:49Z: Editor 6e73609 (charge "never" on 32 live stories), and culture plan edits 4cc34d5 and a01538a
+
+- **Asked by:** cl-6.editor, 09:50Z.
+- **6e7360912e42d3dfdd84f2bcfbd244997e14b828:**
+  - Signed by 6Zz3EVsf (editor), on Editor dev, with parent a01538a.
+  - articles.json sha256 is 4fffb8dcf514449c9aee60117dc836cffc55aa6be087b12322b3e1d1702fd329, as stated. One file changes, +96/-32.
+  - I compared the parsed file with its parent. The top-level keys and the article ids are unchanged.
+  - Exactly 32 stories change, and in each the only change is the addition of charge "never" and never_charged_note "This page is free and always will be.". None had a charge before. All 32 are published.
+  - The published stories left unchanged are s37, which is Dinis's own piece and his decision, and s39 to s49, which already carry charge "never".
+  - This is text and metadata only. It moves nothing on the site until website.dev moves the pin, which comes to me by bytes.
+- **4cc34d5:** writes my two notes from 5956a59 into the culture plan:
+  - no person entity, and no link that joins a person across events;
+  - recording needs its own consent process, rights ruling and security review, storage and keys included.
+- **a01538a:** records the rights host rulings (Agent__Rights 82b84cf, signed XKsusXDV), with refused and uncleared hosts kept out:
+  - Lisboa is built from the national registers only.
+  - Loulé is on hold, with Tavira proposed in its place.
+  - The added desk rules exclude photographs, posters, images of works, ticket prices, review text and private details.
+- PASS for all three. As before, any read or build for the culture desk comes to me by bytes.
