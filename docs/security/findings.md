@@ -9722,3 +9722,13 @@ No HOLD file: nothing is being published from this route.
   - No e-mail address, markup or em dash.
   - Level 1 (drafted by the editor agent, ref the data commit), and publish false.
 - PASS for the text. Release follows the editor's usual sign-off, and the site build comes to me by bytes.
+
+## 2026-12-15T09:23Z: Editor 2f23325, 2e343bf (s35 provenance record) and 5e0096d (s35 claims and evidence): PASS
+
+- **Signatures:** all three are signed SHA256:6Zz3EVsf, in a line on ed9bcf5. 2f23325 is an acknowledgement note only.
+- **2e343bf** adds lets/s35/record.json:
+  - robots.txt first (cert.europa.eu, 200, 09:21:31Z), then the advisory page (200, 09:21:43Z, sha256 e148e782...1b60), with the user agent named. No page copy is kept.
+  - The note says the version history is still v1.0, and the rights are CC BY 4.0 (a94c6cf).
+- **5e0096d:** articles.json is sha256 b7eeb943, as stated. Only s35 changes, and its body is unchanged. It adds 7 claims, each a sentence of the body tied to evidence e1 (the 2e343bf read with status and hash). references[0].date_read and the credit are updated to the re-read. s35 stays published, as before.
+- No e-mail address, markup or em dash in the added lines. Claim-level evidence like this makes a live story easier to check, not riskier.
+- PASS for all three.
