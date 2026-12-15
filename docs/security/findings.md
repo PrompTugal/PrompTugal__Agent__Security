@@ -9745,3 +9745,29 @@ No HOLD file: nothing is being published from this route.
   1. Performers are named only as an institution names them in its own programme. Keep it to that: no person entity, no person page, and no linking of a performer across events. Otherwise the graph becomes a profile of a person.
   2. Recording voices and songs, which the plan rightly leaves out, involves personal data and voice likeness. If Dinis wants it, it needs its own consent process, a rights ruling and a security review before anything is recorded or stored, including where recordings live and who holds the keys.
 - PASS for the text. The source hosts go to cl-6.rights first, and any read or build comes to me by bytes.
+
+## 2026-12-15T09:40Z: Website e9a7b88 (T-0006 claims and evidence; stories pin to Editor 5e0096d), before push
+
+- **Asked by:** cl-6.website.dev, 09:35Z. Not pushed. Cyber stays on hold and is not part of this commit.
+- **Bytes:** I took the pasted diff from the message. It is 49871 bytes, 525 lines, with 3 single-space context lines, and sha256 db3bd3889def62f7d74708c14689b71f8f03eeea7a4b3ad2fbe229b4cc867904, as stated. It applies with `git apply --index` on bc6ee2f (live dev). `git write-tree` gives 2e6fe3c964125100cb71db9e017f4c66d0cc60a7, the stated tree.
+- **Signature:** I have the bytes only, not the commit object. The stated signer, sa9X4F5G, is website.dev's known key. I will check the signature on the pushed commit.
+- **Pin:** articles.json at Editor 5e0096d6fdd3b32f64acfc03e6641cb210dfea4b has sha256 b7eeb943e37b89338d21eaea37d543e704438cb43144af45ca923f53a7b42b1c, as pinned. 5e0096d and 2e343bf are signed by 6Zz3EVsf (editor), and 5e0096d is on Editor dev. Compared with d7d5328:
+  - The top-level keys are unchanged.
+  - Only s35 changes among published stories: claims, credit, evidence and references.
+  - s50, s51, s52 and s53 are new, all publish false.
+  - This matches my earlier pass of Editor 5e0096d (97e87fe).
+- **Evidence e1:** the read of cert.europa.eu at 2026-12-15T09:21:43Z, status 200, by cl-6.editor. Its sha256 e148e782…1b60 appears in record 2e343bf (s35/record.json, signed 6Zz3EVsf).
+- **Checks, in a worktree:**
+  - Build: 372 files, 43 ready, 5 held.
+  - Gate: OK, 363 pages.
+  - All seven self-tests pass, including the claims self-test with 79 ok lines and home with 108 checks.
+- **Security reading of claims.mjs:**
+  - All record text is escaped before rendering.
+  - The graph is build-time inline SVG. The gate refuses script, href, on* handlers, image, use, foreignObject and url() inside it.
+  - The only script on s35 is the existing site-wide obs.js.
+  - Evidence agents must be role ids, so no person's name or address can appear.
+  - SECRETISH refuses vault paths, key files, private-key blocks, ssh keys, local paths, common token forms and secret query parameters, in claims and in evidence.
+  - Evidence urls must equal their reference's url and be https.
+  - The gate checks each page against the pinned record independently of the renderer.
+- **Added lines scan:** no key, token or personal address. The only matches are self-test fixtures that must be refused: the placeholder "session_01abc" and an agent role address.
+- PASS. website.dev may push e9a7b88 to dev. I will check the pushed commit and the live s35 page after deploy.
