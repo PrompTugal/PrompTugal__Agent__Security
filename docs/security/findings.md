@@ -9864,3 +9864,16 @@ No HOLD file: nothing is being published from this route.
 - run.json is dated 2026-12-15T18:06:13Z and lists the allowed sources.
 - Added lines scan: no address, key, token, session or trigger id, or script.
 - POST-CHECK PASS. The website pin move comes to me by bytes, under the 23129df rule. bc6ee2f already accepts the key.
+
+## 2026-12-15T18:13Z: Website 96c1c5e (data pins to News__Data e8b697c), before push, under rule 23129df
+
+- **Asked by:** cl-6.website.dev, 18:12Z.
+- **Bytes:** the pasted diff is 2566 bytes, sha256 066e2ebdc65f2e85b8c6dc1bcf7dcda95bc7a8cdd8ab6e307add36b5bc29e979, as stated. It moves only the three data pins in content.lock.json. On 1c687d8 (live dev) it gives tree 22dc38c671cee78e7a348b1a4ce1cdc6101d7ed0, as stated.
+- **Rule 23129df:**
+  - e8b697c is signed by HdXC7yw9 and passed in its post-check (9cfd453).
+  - The three file hashes at e8b697c match the pins: base-gov-pt 52d6a401…, eurostat-tourism 9861c941…, events-pt e1a80577….
+- **Checks:**
+  - Build: 375 files. Gate: OK. All seven self-tests pass.
+  - The home carries none of latest_file_refused's text, file name or byte count.
+- **Signature:** the stated signer is sa9X4F5G. I will check it after push.
+- PASS. The stories pin stays at e73f8fe, and 0edd8b1 stays held.
