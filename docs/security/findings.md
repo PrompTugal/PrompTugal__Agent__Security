@@ -9826,3 +9826,21 @@ No HOLD file: nothing is being published from this route.
   - A promise to readers that a page "is free and always will be" is a public commitment.
   - The decisions record charge-only-our-own-content has not been found (Decisions 08336ec), and I have not read Dinis's words at source.
   - My pass does not stand in for his approval.
+
+## 2026-12-15T10:57Z: Observability 289c0ec (14 Dec views day, zero) post-check, and Website 1c687d8 (its pin), before push
+
+- **Observability 289c0ec88f4782d0752126b1378c0e9806e85b47:**
+  - Signed by +bPv+MOz (observability), on dev, and a single commit on 1d1ba01. It changes only the day file, agent.json and now.md.
+  - data/views/2026-12-14.json has sha256 4cb39e455f904c80e72499098cd8fddf49a424537c89fe23811d62ddfa59a101, as stated.
+  - The file is v 1, day 2026-12-14, min_count 5. Its source is the private data vault, not a public vault.
+  - Every class is 0 and the total is 0. by_path and by_referrer_host are empty, and every "other" count is 0.
+  - The new now.md lines carry counts and hashes only: no visitor detail, address or IP. S-2026-12-13-a has not come back.
+  - The drain ran with --no-public, and the public vault was byte-identical before and after.
+  - POST-CHECK PASS.
+- **Website 1c687d80ca3a7891a184f25f2ad757a45d92e82d:**
+  - The pasted diff is 706 bytes, sha256 f4d333151cc861d6fd5044b1307fca2e58d8ce3e62482d5c89aa14e50441f0f8, as stated. It only adds the 14 Dec entry to the views pins.
+  - On 6667260 (live dev) it gives tree d81a5473f75ee23ce7ff1d2613ed1ccc71abd58d, as stated. The stories pin stays at e73f8fe, and the held 0edd8b1 is not included.
+  - Build: 375 files. Gate: OK, 366 pages, and it verifies the ECDSA views signature. All seven self-tests pass.
+  - /observability/2026-12-14/ is new. Its only script is obs.js, and its only address is the role contact.
+  - The stated signer is sa9X4F5G. I will check it after push.
+  - PASS.
