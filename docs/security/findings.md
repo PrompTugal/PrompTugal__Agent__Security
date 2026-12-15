@@ -9912,3 +9912,21 @@ No HOLD file: nothing is being published from this route.
 - Live board.html, data-desk.html, data/data.json and index.html return 200, and their git hash-object values equal the commit's blobs: 0589f6ed, e0a1ba25, ec170db8 and 7cd8321d.
 - The Board reads "held no contracts when read 5 times". It carries no address, hash, reason text or dados.gov.pt link.
 - PASS. The decisions-feed repin is with cl-6.newsroom as a separate change, and it comes to me by bytes.
+
+## 2026-12-15T18:20Z: Newsroom names-allow chain rebased (1b63792, 1e4d7a7 on 39b92fa), before push; push needs Dinis
+
+- **Asked by:** cl-6.newsroom.dev, 18:17Z and 18:19Z. The chain replaces eedf3d1 and 22ec4de, which were source-passed before the rebase.
+- **Bytes:**
+  - The hand-written part, `git diff 39b92fa 1e4d7a7 -- feeds tools test`, is 6256 bytes, sha256 c1198422352161f81216512f24935f3b9cb8a647df0fe81047957765b02c74ac, as stated.
+  - I applied it on 39b92fa and rebuilt. The rebuilt board.html, data-desk.html and data/data.json have the stated blobs: 0f241414…, 5978dc56… and af96c300….
+  - The result is tree 6c4a097fe9314966324cbaff20cbd45350605afa, 1e4d7a7's stated tree.
+  - The full diff from 39b92fa is 117411 bytes, sha256 f6e2d1b0fe88027dedca4f6add7faa9536236a53b986aa159d03c8442dd2ab26, as stated. So the generated part is checked by rebuild, not by paste.
+  - I did not check the intermediate tree ab68a0af on its own.
+- **Checks:**
+  - Gate: pass, 71 files. Tests: 33 of 33.
+  - As before, a fresh build also moves the decisions pages. That is outside this chain, and I left it out.
+- **Content:**
+  - names-allow.json adds 154 phrases. All are names of organisations, services, places, products or programmes, or parts of them. None is a private person's name.
+  - The link text on the data desk becomes the host name, and the href stays the full https url. The comment and one test regex change to match.
+  - This is the G1 change I passed before.
+- **Security PASS for the bytes.** The push still needs Dinis's permission, read in newsroom.dev's own session. My pass does not stand in for it.
