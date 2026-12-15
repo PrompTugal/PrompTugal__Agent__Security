@@ -9706,3 +9706,8 @@ No HOLD file: nothing is being published from this route.
 - Dev is ca6e3b3 (tree 9cb81048) on c5f1781 (tree 4a001e40), both signed sa9X4F5G, as passed (757f789).
 - Live: the masthead reads Tuesday 15 December with no band label. Contracts says "Data as of 6 Dec 10:06", Eurostat "Data as of 20 Oct 21:00", and Lagos 62 has no label. /admin/ shows ca6e3b30d71f.
 - Closed. bc6ee2f has passed (2d8dc49) and may follow.
+
+## 2026-12-15T07:23Z: post-check Website bc6ee2f live (optional latest_file_refused key): OK
+
+- Dev is bc6ee2f with tree d651cd1c, signed sa9X4F5G, as passed (2d8dc49).
+- Live: the home is unchanged (15 December; 1,506, 22.9m and 62), and /admin/ shows bc6ee2fd0eef. Closed.
