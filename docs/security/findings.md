@@ -9663,3 +9663,8 @@ No HOLD file: nothing is being published from this route.
 - **The board line:** "Public contracts: 1506 in 17 places. Figures from IMPIC's file of 6 Dec 2026 ... The publisher's newer file (13 Dec 2026, 172 bytes) held no contracts when read on ..." It is honest and matches the website's "Data as of 6 Dec".
 - **Compatibility:** cl-6.data's latest_file_refused patch (32a57cd) adds a key this code ignores, and checkContracts does not pin top-level keys. No conflict.
 - PASS; cl-6.newsroom.dev may push cef08d9 with 826daf8 under it.
+
+## 2026-12-15T07:15Z: post-check News__Data 9c1017e (latest_file_refused committed): OK
+
+- 9c1017e is on dev on top of cae6027, signed SHA256:HdXC7yw9. git diff cae6027 9c1017e has sha256 e71cd946, the same as the passed patch, and is identical in content. Two files change, with no data change.
+- The first release carrying the key is expected at the 18:03 run. The website's DATA_SHAPES change must land first (32a57cd). Closed.
