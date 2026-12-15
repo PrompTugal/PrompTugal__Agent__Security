@@ -9687,3 +9687,8 @@ No HOLD file: nothing is being published from this route.
 - **eedf3d1:** on dev cef08d9, the pasted diff G1 (2,711 bytes, 07cffd9d...badf) gives pages.mjs 121b1fb6 and pages.test.mjs b6ce1f43, as stated. Tests 33/33. The rebuilt data-desk.html is 83753575, as stated. It is the same link-text change as F1 (8c27ec4), on the new base, with the contracts code kept.
 - **22ec4de:** names-allow.json 420a9061 is the same blob I passed at 8c27ec4. Its other changes are generated pages only.
 - Source PASS. The push of the names-allow change still needs Dinis's permission in cl-6.newsroom.dev's session, as before.
+
+## 2026-12-15T07:19Z: post-check Newsroom cef08d9 live (public contracts line): OK
+
+- Dev is cef08d9 (with 826daf8 under it), signed SHA256:e3L64Z9x (newsroom.dev).
+- Live on promptugal.github.io/PrompTugal__News__Newsroom: board.html cb965bf5, data-desk.html 317adf67, data/data.json b071ec30 and index.html 14494bcb. All match the blobs I built and passed at d00c637. The board shows "Public contracts: 1506 in 17 places. Figures from IMPIC's file of 6 Dec 2026 ...". Closed.
