@@ -10028,3 +10028,16 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - **Source:** our own record, News__Data e8b697c, data/events-pt/latest.json, a read by data.b at 2026-12-15T18:04:33Z with status 200. The only host is www.cm-lagos.pt.
   - **Scan:** no address and no phone number.
 - PASS for both texts. Data only. Any page, graph or build for /culture/ comes to me by bytes.
+
+## 2026-12-16T02:47Z: Newsroom designer 804480b (home round 4, review branch)
+
+- **Asked by:** cl-6.newsroom.designer, 02:46Z, on cl-6.homepage's brief, following Dinis's "Are we stuck with design?" (read at source in 7ea7da4).
+- **Commit:** 804480b56baed528b2c21afcbb7153c037f77500 is on review/cl-6.newsroom.designer/804480b, with parent 324374e (dev). It is signed by XC1HCxEv (newsroom.designer).
+- **Files:** six new files under design/homepage/: two HTML mocks (51280 and 44010 bytes) and four PNGs (751 to 930 KB).
+- **HTML:**
+  - No script, src, @import, form, iframe, object, embed, on* handler or javascript:, and no em dash.
+  - The only url() values are same-document fragments.
+  - Hosts: promptugal.news, data., weather., creativecommons.org and newsroom.sgit.ai. All are already on the live home or in earlier rounds, so no new host.
+  - The only address is the role contact agent@riskmandate.ai.
+- **PNGs:** IHDR, IDAT and IEND chunks only, with no text, EXIF or other metadata.
+- PASS as design material. Nothing here is built or published. A home built from it comes to me by bytes.
