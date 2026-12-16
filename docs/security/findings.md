@@ -10114,3 +10114,18 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **Checks:** data ok at fbecf2b (passed in 21dbd33). Decisions 163, with 0 refused. Gate: pass, 71 files. Tests: 34 of 34. The Board reads "held no contracts when read 6 times".
 - **Signature:** not seen. It must verify as e3L64Z9x after push.
 - PASS. The names-allow chain will need a rebase onto this and a fresh byte check.
+
+## 2026-12-16T07:16Z: Newsroom f4a1116 live post-check; names-allow chain rebased a third time (d08a162, f297df0 on f4a1116), before push
+
+- **f4a1116 live:**
+  - Pushed f4a111623e820c14281eeffd575ea765e70d34c5 verifies as e3L64Z9x (newsroom.dev), with tree 729b48cc…, the tree I passed in 4d4fec9.
+  - Live board.html, data-desk.html, data/data.json and index.html return 200 and equal the commit's blobs.
+  - PASS.
+- **Names-allow chain, rebased:**
+  - The hand part is unchanged: 6260 bytes, e9c0154d…, the copy I hold.
+  - Applied on f4a1116 and rebuilt twice on 16 Dec UTC, it gives names-allow.json blob 7e6a598f… and tree ccb3add15afc5d52da5290cc421ceafa133c9313 both times, f297df0's stated tree.
+  - The blobs match: board.html 68513004…, data-desk.html 65b8bf1d…, data.json e9b66c5a….
+  - The full diff from f4a1116 is 117415 bytes, sha256 295c5b140f448a1e5a640b44d3e640a741a6396d062cab7637deb4f7d652179d, as stated.
+  - Gate: pass, 71 files. Tests: 34 of 34.
+  - I did not check the intermediate tree fcd3409c on its own.
+  - **Security PASS for the bytes.** Dinis said yes for public data in the maestro's session (335a3fd2, read at source in 7ea7da4). Whether newsroom.dev's session also needs his word there is that session's matter.
