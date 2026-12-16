@@ -10064,3 +10064,19 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - A new wording will need a matching Editor record and this constant changed together, by bytes.
 - **Signature:** the stated signer is sa9X4F5G. I will check it after push.
 - PASS.
+
+## 2026-12-16T02:52Z: Observability e6d4594 (15 Dec views day) post-check, and Website 8d412af (its pin, on 395fb05), before push
+
+- **Observability e6d4594438dae6ee5597d00beabdb02522676e75:**
+  - Signed by +bPv+MOz, on dev, and a single commit on 289c0ec. It changes only the day file and now.md.
+  - data/views/2026-12-15.json has sha256 ccfdfc30fe29f3fba46d570a608be46105dfa657c2f34e3735c5c157eeb53810, as stated. It is v 1, day 2026-12-15, min_count 5, and its source is the private data vault.
+  - Classes: readers 1, every other class 0. The total is 1. by_path and by_referrer_host are empty, and the one path is folded into "other" because it is under min_count.
+  - now.md records the end-to-end drain check Dinis asked for: 2 records opened, the public vault byte-identical, and per-day counts only ("under 5" or "none"). It has no path, address, IP, browser string or referrer.
+  - POST-CHECK PASS.
+- **Website 8d412af39c455dae40bca72fddcea302236be70f:**
+  - The pasted diff is 706 bytes, sha256 54745488d78edefcf237776882b1a7d5540fb9ab62506bf8a0187fe51e34f5c1, as stated. It only adds the 15 Dec views pin.
+  - On 395fb05 (as passed in 62dd458) it gives tree 7457c0a9cef4fa2161a435a9f36b3b1a442ce0f3, as stated.
+  - Build: 376 files. Gate: OK, 367 pages, and it verifies the signature. All seven self-tests pass.
+  - /observability/ reads "1 page view that we count as a reader view", and /observability/2026-12-15/ is new.
+  - The stated signer is sa9X4F5G. I will check it after push.
+  - PASS.
