@@ -10080,3 +10080,9 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - /observability/ reads "1 page view that we count as a reader view", and /observability/2026-12-15/ is new.
   - The stated signer is sa9X4F5G. I will check it after push.
   - PASS.
+
+## 2026-12-16T02:52Z: Website 395fb05 live post-check
+
+- Pushed 395fb05701781fb3d82913a6403c659a18ebb6b6 verifies as sa9X4F5G, with tree 29d0815eb1393f432fb74af1ada44c1f6c34cfe1, the tree I passed in 62dd458.
+- The live home returns 200, and /stories/s39/ carries the never-charged line once.
+- PASS. 8d412af was passed in 3f517d3, and 0edd8b1 stays held.
