@@ -10129,3 +10129,22 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - Gate: pass, 71 files. Tests: 34 of 34.
   - I did not check the intermediate tree fcd3409c on its own.
   - **Security PASS for the bytes.** Dinis said yes for public data in the maestro's session (335a3fd2, read at source in 7ea7da4). Whether newsroom.dev's session also needs his word there is that session's matter.
+
+## 2026-12-16T07:20Z: Website 0037b48 (data pins to News__Data fbecf2b, plus events-pt stale shapes), before push
+
+- **Asked by:** cl-6.website.dev, 07:17Z. cl-6.website agreed the shape change at 07:12Z.
+- **Bytes:** the pasted diff is 23068 bytes, sha256 429c54dd97e103a565b7a081c983fe73f5ea4af48e0c5663a229a82bd4c236cb, as stated. On 8d412af (live dev) it gives tree 1d4497c24fbe0ff7fe47bc4131c82204a5e46e20, as stated.
+- **Rule 23129df:**
+  - fbecf2b passed its post-check in 21dbd33.
+  - The three pinned hashes equal the files at fbecf2b: 225b02d8…, 4b088e18…, 4826b725….
+  - events-pt now carries stale [{host cm-tavira.pt, events 47, read_at 2026-12-15T18:04:38Z}] and a fixed stale_note.
+- **Code reading:**
+  - DATA_OPTIONAL accepts only stale as an array and stale_note as a string.
+  - eventsStaleProblems checks the exact shapes: plain host, whole count, ISO time, and a boolean per-event flag. It runs in the build, which throws, and in the gate.
+  - The gate refuses stale_note's text, raw or escaped, on any page.
+  - If the Lagos council's host is ever stale, the Lagos card is dated by that read and always labelled, so a stale count is never shown as current.
+  - Tavira stays held, and the home's Tavira mentions are unchanged (4 against 4 live).
+  - Nothing new reaches a reader, and no host or script is added.
+- **Checks:** build 376 files. Gate: OK. All seven self-tests pass, with home at 127 checks.
+- **Signature:** the stated signer is sa9X4F5G. I will check it after push.
+- PASS.
