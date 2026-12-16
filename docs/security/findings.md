@@ -10176,3 +10176,14 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **Checks:** data ok at dc31728 (passed in d3e2d2d). Decisions 163, with 0 refused. Gate: pass, 71 files. Tests: 34 of 34. The Board reads "held no contracts when read 7 times".
 - **Signature:** not seen. It must verify as e3L64Z9x after push.
 - PASS. The names-allow chain will need another rebase and byte check.
+
+## 2026-12-16T18:14Z: Website c762948 (data pins to News__Data dc31728), before push, under rule 23129df
+
+- **Asked by:** cl-6.website.dev, 18:12Z.
+- **Bytes:** the pasted diff is 2566 bytes, sha256 3a52ae451c2e46f2e0b2102e805ae958ba696f812b9cd3b1ff977bf9a481d854, as stated. It moves only the three data pins. On 0037b48 (live dev) it gives tree 419db463f14f5ab2872ceae09c18f1b360125902, as stated.
+- **Rule 23129df:** dc31728 passed its post-check in d3e2d2d. The three pinned hashes equal the files at dc31728: 02d8c37c…, 1df4c417…, a5d0b356….
+- **Checks:**
+  - Build: 376 files. Gate: OK. All seven self-tests pass.
+  - The home self-test has 126 checks, one fewer than before. Its stale_note test runs only when the pinned file carries a note, and this file has none. The gate rule itself is unchanged.
+- **Signature:** the stated signer is sa9X4F5G. I will check it after push.
+- PASS.
