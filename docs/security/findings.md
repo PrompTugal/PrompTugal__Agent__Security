@@ -10201,3 +10201,9 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - The full diff from b77fdcb is 117415 bytes, sha256 8bc4d711919602f7ccaa20b5ae6ee3ffe3cbb33d047237f2f4e642258d2699ed, as stated.
   - Gate: pass. Tests: 34 of 34. I did not check the intermediate tree 25e88448 on its own.
   - **Security PASS for the bytes.** The push rests on Dinis's word, as before (bef4834).
+
+## 2026-12-16T18:17Z: Website c762948 live post-check
+
+- Pushed c762948441a3c1b38b68098c35bd85fd9417b4de verifies as sa9X4F5G, with tree 419db463f14f5ab2872ceae09c18f1b360125902, the tree I passed in a9cc678.
+- The live home returns 200. The only script is obs.js, and the only address is the role contact.
+- PASS. 0edd8b1 stays held.
