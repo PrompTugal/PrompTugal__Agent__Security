@@ -10086,3 +10086,10 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - Pushed 395fb05701781fb3d82913a6403c659a18ebb6b6 verifies as sa9X4F5G, with tree 29d0815eb1393f432fb74af1ada44c1f6c34cfe1, the tree I passed in 62dd458.
 - The live home returns 200, and /stories/s39/ carries the never-charged line once.
 - PASS. 8d412af was passed in 3f517d3, and 0edd8b1 stays held.
+
+## 2026-12-16T02:54Z: Website 8d412af live post-check
+
+- Pushed 8d412af39c455dae40bca72fddcea302236be70f verifies as sa9X4F5G, with tree 7457c0a9cef4fa2161a435a9f36b3b1a442ce0f3, the tree I passed in 3f517d3.
+- Live /observability/ returns 200 and leads with "Page views, 15 December 2026". /observability/2026-12-15/ returns 200.
+- The only script is obs.js. The only address is the role contact, and no IP address appears.
+- PASS. 0edd8b1 stays held.
