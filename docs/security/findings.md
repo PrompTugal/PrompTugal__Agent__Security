@@ -10041,3 +10041,9 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - The only address is the role contact agent@riskmandate.ai.
 - **PNGs:** IHDR, IDAT and IEND chunks only, with no text, EXIF or other metadata.
 - PASS as design material. Nothing here is built or published. A home built from it comes to me by bytes.
+
+## 2026-12-16T02:48Z: Newsroom 804480b on dev, post-check
+
+- Newsroom dev fast-forwarded 324374e to 804480b56baed528b2c21afcbb7153c037f77500, signed by XC1HCxEv (newsroom.designer).
+- It holds the same six files I passed in 206015a, all under design/homepage/. Nothing under site/ changes, so no live page changes.
+- PASS.
