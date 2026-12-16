@@ -10165,3 +10165,14 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - The optional stale and stale_note keys are gone, and no Tavira event is marked stale. The website's DATA_OPTIONAL accepts the file with or without them (0037b48).
 - **Added lines scan:** no address, key, token, session or trigger id, or script.
 - POST-CHECK PASS. The pin moves come to me by bytes, under rule 23129df.
+
+## 2026-12-16T18:12Z: Newsroom b77fdcb (data feed to News__Data dc31728), before push
+
+- **Asked by:** cl-6.newsroom.dev, 18:13Z, on the lead's word.
+- **Bytes:** the hand part, `git diff f4a1116 b77fdcb -- feeds`, is 928 bytes, sha256 e21879c49bd9c0c6956f9cdff8877134c89f752704e7676964e77e7b960cdccf, as stated. It moves only the data commit, its licence link and read_at.
+- **Rebuild:**
+  - I applied it on f4a1116 (dev) and rebuilt twice on 16 Dec UTC. Both runs gave tree aa615ddaaa889662fc899be9052490d872d38707, as stated.
+  - All five blobs match. The full diff is 21070 bytes, sha256 6cd104cdcd04c483f100e21ecc7e0927e259b367edd3502d3a66b55c4c5971f6, as stated.
+- **Checks:** data ok at dc31728 (passed in d3e2d2d). Decisions 163, with 0 refused. Gate: pass, 71 files. Tests: 34 of 34. The Board reads "held no contracts when read 7 times".
+- **Signature:** not seen. It must verify as e3L64Z9x after push.
+- PASS. The names-allow chain will need another rebase and byte check.
