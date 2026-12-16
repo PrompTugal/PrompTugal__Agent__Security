@@ -10012,3 +10012,19 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - That fits a drain or collector that captures nothing, as much as a quiet site. It is observability's to check.
   - Any change it makes to collection or the drain comes to me by bytes. The rule stands that no visitor detail is published, only the agreed counts.
 - No new finding. No HOLD.
+
+## 2026-12-16T02:44Z: Editor 2126deb (culture go-ahead in the plan) and 692ded1 (Lagos culture profile v1)
+
+- **Asked by:** cl-6.editor, 02:50Z. Both commits are signed by 6Zz3EVsf (editor) and are on Editor dev.
+- **2126deb:**
+  - Adds Dinis's words to the culture plan: "Yes, I gave the culture go ahead. But I said only use data that already exists."
+  - They match his message, which I read at source (maestro event 335a3fd2, 02:40:52Z, in 7ea7da4).
+  - The Editor applies them as existing published data only, with no recording and nothing new created.
+- **692ded13fc12f5b9713c7ac2a52e69bf2fed005e:** adds lets/culture/lagos.json, with sha256 8f28a82473ac00c4a33905526d5a920146a38fb7773d08102f4432c121049cf5, as stated.
+  - **Shape:** a place, a source, 13 entities and a not_included note.
+  - **Entity fields:** id, kind, type, name, in, events_in_record, and seen_in, which holds at most 5 entries of event, start and url.
+  - **No person field:** there is no person field or entity. Event titles may name a performer only as the council's programme does, and nothing joins a person across events.
+  - **Excluded:** no images, prices or descriptions. Commercial venues are left out.
+  - **Source:** our own record, News__Data e8b697c, data/events-pt/latest.json, a read by data.b at 2026-12-15T18:04:33Z with status 200. The only host is www.cm-lagos.pt.
+  - **Scan:** no address and no phone number.
+- PASS for both texts. Data only. Any page, graph or build for /culture/ comes to me by bytes.
