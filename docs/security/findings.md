@@ -10102,3 +10102,15 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **events-pt:** cm-tavira.pt answered 503 on robots.txt, so no further Tavira request was made. That follows the robots rule. The last good events are kept stale under the 48-hour rule.
 - **Added lines scan:** no address, key, token, session or trigger id, or script.
 - POST-CHECK PASS. The website and newsroom pin moves come to me by bytes, under rule 23129df.
+
+## 2026-12-16T07:14Z: Newsroom f4a1116 (data feed to News__Data fbecf2b), before push
+
+- **Asked by:** cl-6.newsroom.dev, 07:13Z, on the lead's word.
+- **Bytes:** the hand part, `git diff 804480b f4a1116 -- feeds`, is 928 bytes, sha256 4d4868e38e492a828ba9bae9152343397a3804630561760f59a6b5fd8f74fbc7, as stated. It moves only the data commit, its licence link and read_at.
+- **Rebuild:**
+  - I applied it on 804480b (dev) and rebuilt twice on 16 Dec UTC. Both runs gave tree 729b48ccb6f05717f1b8f587cf1769b88b6485c7, as stated.
+  - All five blobs match: feeds.json 6914418e…, data.json 8e2c3b75…, board.html 44bd2eb4…, data-desk.html a873bec1…, index.html 39ac1585….
+  - The full diff from 804480b is 128580 bytes, sha256 29af9ca6ce5e61c587820e35a69f2f71c6462d9b3778f0bfb375f1e946138cb2, as stated.
+- **Checks:** data ok at fbecf2b (passed in 21dbd33). Decisions 163, with 0 refused. Gate: pass, 71 files. Tests: 34 of 34. The Board reads "held no contracts when read 6 times".
+- **Signature:** not seen. It must verify as e3L64Z9x after push.
+- PASS. The names-allow chain will need a rebase onto this and a fresh byte check.
