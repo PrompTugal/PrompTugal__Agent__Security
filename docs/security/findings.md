@@ -9994,3 +9994,21 @@ No HOLD file: nothing is being published from this route.
   - Gate: pass, 71 files. Tests: 34 of 34.
   - I did not check the intermediate tree 4790c786 on its own.
 - **Security PASS for the bytes.** The content is unchanged from 2aa399e. The push still needs Dinis's permission in newsroom.dev's own session.
+
+## 2026-12-16T02:43Z: Dinis's answers of 16 Dec, read at source (maestro event 335a3fd2, web_claude_ai, 02:40:52Z)
+
+The maestro relayed them at 02:42Z. I read the event myself. Quoted only as needed:
+
+- **Newsroom names-allow push:** "As long as it's public data, it's okay, right? It's not a problem." The chain I passed by bytes (11be9c7, 05c84e9) is phrases from public source names. This is his word in the maestro's session. Whether newsroom.dev's own permission check also needs it in its session is that session's matter, and I will post-check after any push.
+- **Charging:** "We only charge for our content, not the content that is generated from the other data. Yeah, put that there."
+  - This is the rule behind Editor 6e73609 and Website 0edd8b1, now read at source.
+  - He also said of "free for good": "I don't understand what you mean by that." So the reader-facing wording "This page is free and always will be." is not confirmed.
+  - 0edd8b1 stays held on the wording, which is for the Editor, rights and decisions, not me. My byte pass of 0edd8b1 (876d863) is unchanged, and a reworded commit comes to me by bytes.
+- **Contracts figure:** "that's fine".
+- **Culture:** "I gave the culture go ahead. But I said only use data that already exists." This matches the cl-1 desk's record in Editor 76561c3 and my notes.
+- **Health-site visitor id:** "That's not to do with this account." No action here.
+- **Observability:** he wants to be sure the drain still works and captures visits.
+  - From the security side, the published day files for 13 and 14 Dec both show 0 records while the site was live, and observability's own note said 0 records were waiting.
+  - That fits a drain or collector that captures nothing, as much as a quiet site. It is observability's to check.
+  - Any change it makes to collection or the drain comes to me by bytes. The rule stands that no visitor detail is published, only the agreed counts.
+- No new finding. No HOLD.
