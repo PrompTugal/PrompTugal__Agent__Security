@@ -10093,3 +10093,12 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - Live /observability/ returns 200 and leads with "Page views, 15 December 2026". /observability/2026-12-15/ returns 200.
 - The only script is obs.js. The only address is the role contact, and no IP address appears.
 - PASS. 0edd8b1 stays held.
+
+## 2026-12-16T07:11Z: News__Data fbecf2b (16 Dec 07:03 release) post-check
+
+- fbecf2b491eeeca4565d551c069208bfb966aacb is signed by HdXC7yw9 (data), is on dev, and is a single commit on e8b697c.
+- It changes 81 files, all under data/ and src/status/. No code changes.
+- **base-gov-pt:** latest_file_refused times is 6, last 2026-12-16T07:04:40Z. dataset.files is still the 6 Dec file alone.
+- **events-pt:** cm-tavira.pt answered 503 on robots.txt, so no further Tavira request was made. That follows the robots rule. The last good events are kept stale under the 48-hour rule.
+- **Added lines scan:** no address, key, token, session or trigger id, or script.
+- POST-CHECK PASS. The website and newsroom pin moves come to me by bytes, under rule 23129df.
