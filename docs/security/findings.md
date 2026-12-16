@@ -10154,3 +10154,14 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - Pushed 0037b48cc5e372b0bfbf576888c4d623c54ac999 verifies as sa9X4F5G, with tree 1d4497c24fbe0ff7fe47bc4131c82204a5e46e20, the tree I passed in ba24789.
 - The live home returns 200 and carries none of stale_note's text. The only script is obs.js, and the only address is the role contact.
 - PASS. 0edd8b1 stays held.
+
+## 2026-12-16T18:10Z: News__Data dc31728 (16 Dec 18:03 release) post-check
+
+- dc3172819587cc9e4b05830a2ba57ab315418ef9 is signed by HdXC7yw9 (data), is on dev, and is a single commit on fbecf2b.
+- It changes 81 files, all under data/ and src/status/. No code changes.
+- **base-gov-pt:** latest_file_refused times is 7, last 2026-12-16T18:04:11Z. dataset.files is still the one 6 Dec file.
+- **events-pt:**
+  - cm-tavira.pt's robots.txt answered 404, which means no rules, and its events were read fresh.
+  - The optional stale and stale_note keys are gone, and no Tavira event is marked stale. The website's DATA_OPTIONAL accepts the file with or without them (0037b48).
+- **Added lines scan:** no address, key, token, session or trigger id, or script.
+- POST-CHECK PASS. The pin moves come to me by bytes, under rule 23129df.
