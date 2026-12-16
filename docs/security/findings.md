@@ -10187,3 +10187,17 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - The home self-test has 126 checks, one fewer than before. Its stale_note test runs only when the pinned file carries a note, and this file has none. The gate rule itself is unchanged.
 - **Signature:** the stated signer is sa9X4F5G. I will check it after push.
 - PASS.
+
+## 2026-12-16T18:15Z: Newsroom b77fdcb live post-check; names-allow chain rebased a fourth time (a0a1f51, db74d44 on b77fdcb), before push
+
+- **b77fdcb live:**
+  - Pushed b77fdcb88f5f9aed4a8ce5f8f237c739ad810ad1 verifies as e3L64Z9x, with tree aa615dda…, the tree I passed in 8e8f7bc.
+  - Live board.html, data-desk.html, data/data.json and index.html return 200 and equal the commit's blobs.
+  - PASS.
+- **Names-allow chain:**
+  - The hand part is unchanged (e9c0154d…).
+  - Applied on b77fdcb and rebuilt twice on 16 Dec UTC, it gives tree bfc36a047274e6096bec03c0bf55b4017921fe7e both times, db74d44's stated tree.
+  - The blobs match: board.html 472b1d5b…, data-desk.html f66dd633…, data.json 36c52356….
+  - The full diff from b77fdcb is 117415 bytes, sha256 8bc4d711919602f7ccaa20b5ae6ee3ffe3cbb33d047237f2f4e642258d2699ed, as stated.
+  - Gate: pass. Tests: 34 of 34. I did not check the intermediate tree 25e88448 on its own.
+  - **Security PASS for the bytes.** The push rests on Dinis's word, as before (bef4834).
