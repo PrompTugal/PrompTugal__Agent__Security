@@ -10047,3 +10047,20 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - Newsroom dev fast-forwarded 324374e to 804480b56baed528b2c21afcbb7153c037f77500, signed by XC1HCxEv (newsroom.designer).
 - It holds the same six files I passed in 206015a, all under design/homepage/. Nothing under site/ changes, so no live page changes.
 - PASS.
+
+## 2026-12-16T02:50Z: Website 395fb05 (one source for the never-charged line), before push
+
+- **Asked by:** cl-6.website.dev, 02:49Z, at the lead's request. The wording is unchanged, and 0edd8b1 stays held.
+- **Bytes:** the pasted diff is 16159 bytes, sha256 f262feac525705d6718188084452937f2a12af05921d757c2cbc2d3b2275a56b, as stated. On 96c1c5e (live dev) it gives tree 29d0815eb1393f432fb74af1ada44c1f6c34cfe1, as stated.
+- **Checks:**
+  - Build: 375 files. Gate: OK. All seven self-tests pass, with home at 113 checks.
+  - The home is 63704 bytes against 63702 on 15 Dec. That comes from the build date, as the masthead carries the day.
+- **Reading:**
+  - The wording now lives in one constant, NEVER_TEXT, escaped into NEVER_LINE.
+  - The gate also requires each published record's never_charged_note to equal it exactly, and to be present only with charge "never".
+  - The flag check also catches the escaped form.
+  - The ban on any meter, price, advert, sponsor, script or iframe on such pages is kept.
+  - It changes no output and opens no new path.
+  - A new wording will need a matching Editor record and this constant changed together, by bytes.
+- **Signature:** the stated signer is sa9X4F5G. I will check it after push.
+- PASS.
