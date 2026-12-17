@@ -10347,3 +10347,9 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - s32 shows the new headline.
 - **Signature:** the stated signer is sa9X4F5G. I will check it after push.
 - PASS. Push f5623d6 first, then 114a749.
+
+## 2026-12-17T07:36Z: Website f5623d6 live post-check
+
+- Pushed f5623d658591a62afe124070d795d45d109b422d verifies as sa9X4F5G, with tree 72a8469cee4690301743fa595b60422c9b798f19, the tree I passed in 32d8369.
+- The live home returns 200 and shows contracts 1,613. The only script is obs.js, and the only address is the role contact.
+- PASS. 114a749 was passed in 145a082.
