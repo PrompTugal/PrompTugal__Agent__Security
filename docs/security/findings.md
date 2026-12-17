@@ -10240,3 +10240,16 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - The contract fields are exactly those of dc31728, so nothing new is published.
 - **Added lines scan:** no key, token, session or trigger id, or script.
 - POST-CHECK PASS. The contracts figure changes (1,506 to 1,613, file of 16 Dec), so the website and newsroom pin moves come to me by bytes, under rule 23129df.
+
+## 2026-12-17T07:25Z: Newsroom 7e6e923 (data feed to News__Data 6896d96, 1,613 contracts), before push
+
+- **Asked by:** cl-6.newsroom.dev, 07:25Z, on the lead's word.
+- **Bytes:** the hand part, `git diff b77fdcb 7e6e923 -- feeds`, is 928 bytes, sha256 85ed7f702bce2523ac304bc4f7333c9aa51327743aba9ccb63b710f43740cebd, as stated. It moves only the data commit, its licence link and read_at.
+- **Rebuild:**
+  - I applied it on b77fdcb (dev) and rebuilt twice on 17 Dec UTC. Both runs gave tree 8dd7c2cf23be577578d64f2d1d2222302e47d910, as stated.
+  - All five blobs match. The full diff is 128565 bytes, sha256 add856670bf9e60749089ec3e6afa254d8291e3684fdb8a8e09425f0f30a1132, as stated.
+- **Checks:**
+  - data ok at 6896d96 (passed in 7c70d9d). Decisions 163, with 0 refused. Gate: pass, 71 files. Tests: 34 of 34.
+  - The Board reads "Public contracts: 1613 in 17 places. Figures from IMPIC's file of 16 Dec 2026." With no latest_file_refused, the newer-file sentence is gone, as the code intends.
+- **Signature:** not seen. It must verify as e3L64Z9x after push.
+- PASS. The names-allow chain will need another rebase and byte check.
