@@ -10374,3 +10374,9 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - The home shows two card labels: contracts, with the 16 Dec 23:25 file, and Eurostat.
 - **Signature:** the stated signer is sa9X4F5G. I will check it after push.
 - PASS. It makes the figure's age plainer to readers.
+
+## 2026-12-17T07:47Z: Website 29a980e live post-check
+
+- Pushed 29a980e4a640e358f30abd75e8e4a6c6c68de01d verifies as sa9X4F5G, with tree 051d1577af73ea1debc3b84d20b804306b4b50ec, the tree I passed in 57f5b12.
+- The live home returns 200, and its contracts card carries the 2026-12-16T23:25:18Z file date. The only script is obs.js, and the only address is the role contact.
+- PASS.
