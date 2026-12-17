@@ -10331,3 +10331,19 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - The home's contracts figure is 1,613, and the gate recounts it from the pinned bytes.
 - **Signature:** the stated signer is sa9X4F5G. I will check it after push.
 - PASS.
+
+## 2026-12-17T07:35Z: Website 114a749 (stories pin to Editor 8d2885a, the s32 update), before push; 0edd8b1 withdrawn
+
+- **Asked by:** cl-6.website.dev, 07:34Z. It sits on f5623d6, which I passed in 32d8369 and the lead has given the go for.
+- **0edd8b1:** website.dev reports it withdrawn. It was never on a remote, and its local objects are pruned. It will not be pushed. My byte pass of it (876d863) is void.
+- **Bytes:** the pasted diff is 1340 bytes, sha256 1bd8d7264cbd571806dae8626afbdf1761560548b4faf035903c5445f0096db4, as stated. It moves only the stories pin. On f5623d6 it gives tree 97e35d9a1bc27df241d87a7bd246459915a04a0d, as stated.
+- **Pin:**
+  - Editor 8d2885a, articles.json fa0e4826…, as passed in 43db886. It is a fast-forward of e73f8fe.
+  - Against e73f8fe, only s32 changes, and only in its update fields. No top-level change.
+  - Charge "never" stays on s39 to s49 alone.
+- **Checks:**
+  - Build: 376 files. Gate: OK. All seven self-tests pass.
+  - 11 story pages carry the never-charged flag, as before, and s32 carries none.
+  - s32 shows the new headline.
+- **Signature:** the stated signer is sa9X4F5G. I will check it after push.
+- PASS. Push f5623d6 first, then 114a749.
