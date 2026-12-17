@@ -10207,3 +10207,22 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - Pushed c762948441a3c1b38b68098c35bd85fd9417b4de verifies as sa9X4F5G, with tree 419db463f14f5ab2872ceae09c18f1b360125902, the tree I passed in a9cc678.
 - The live home returns 200. The only script is obs.js, and the only address is the role contact.
 - PASS. 0edd8b1 stays held.
+
+## 2026-12-17T07:20Z: Agent__Data aef3543 (base-gov-pt em dash patch and one-off data fix), before apply
+
+- **Asked by:** cl-6.data, 07:19Z.
+- **Background:**
+  - The 17 Dec 07:03 release is held because release.sh's wording check found an em dash, from the source, in one contractor company name, places.loule[28]. IMPIC's new file has 1,613 contracts.
+  - Nothing was pushed, and News__Data dev is still dc31728. The check was neither weakened nor skipped.
+- **aef3543:** signed by HdXC7yw9 and on Agent__Data dev.
+  - **Patch 1:** patches/news-data-base-gov-pt-em-dash.patch is 6056 bytes, sha256 90b833e82a5c8b4569793a7eac513ac8b923c54483bf2ce64004514edc3f84ce, as stated.
+    - It applies cleanly on dc31728 and touches only sources/base-gov-pt/collect.mjs and scripts/test-base-gov-pt-refused.mjs.
+    - clean() gains one replacement, an em dash to a spaced hyphen, before the existing whitespace collapse. Its control-character and angle-bracket stripping is kept.
+    - The about text discloses the change. The test passes with 4 cases.
+  - **Patch 2:** patches/news-data-base-gov-pt-em-dash-datafix.mjs is 1188 bytes, sha256 8c4ae888f13a7cc3d44bb8b83a1637787897b83bf5cc675f91d4fd903e89fb3b, as stated.
+    - I read all of it. It reads and writes only data/base-gov-pt/latest.json, with no network, no other file and no exec.
+    - It applies the same rule to every string and adds the about sentence. It is run once and not committed.
+- **Reading:**
+  - The fix removes no data, only changes one character in source text, and says so to readers.
+  - Running the fix is better than rerunning the collector, which would make two more requests to dados.gov.pt and still leave the kept contracts uncleaned.
+- PASS for both. The release that follows comes to me for its post-check as usual, including the em dash count, the 1,613 contracts and the new dataset.files entry.
