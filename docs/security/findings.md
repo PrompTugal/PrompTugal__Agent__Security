@@ -10402,3 +10402,14 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - Live /observability/ leads with "Page views, 16 December 2026", and /observability/2026-12-16/ returns 200.
 - The only script is obs.js. The only address is the role contact, and no IP address appears.
 - PASS.
+
+## 2026-12-17T18:09Z: News__Data c09fbb4 (17 Dec 18:03 release) post-check
+
+- c09fbb46ba5370130128986f9c2d5bb8c61cfda1 is signed by HdXC7yw9, is on dev, and is a single commit on 6896d96.
+- It changes 81 files, all under data/ and src/status/. No code changes.
+- **base-gov-pt:**
+  - Unchanged at 1,613 contracts from the 16 Dec 23:25:18Z file, which was not downloaded again.
+  - The optional note is back. Its fixed wording says the file had not changed.
+  - Only the read times change, and records_scanned becomes null.
+- **Scan:** the added lines carry no em dash, key, token, session or trigger id, or script.
+- POST-CHECK PASS. The website's DATA_OPTIONAL accepts the note (f5623d6). The pin moves come to me by bytes, under rule 23129df.
