@@ -10359,3 +10359,18 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - Pushed 114a74935938edc0c2d61e1b59de96c3ffe8e9f2 verifies as sa9X4F5G, with tree 97e35d9a1bc27df241d87a7bd246459915a04a0d, the tree I passed in 145a082.
 - Live /stories/s32/ returns 200 with the new headline and no never-charged line. The only script is obs.js, and the only address is the role contact.
 - PASS.
+
+## 2026-12-17T07:44Z: Website 29a980e (contracts card always dated by its IMPIC file), before push
+
+- **Asked by:** cl-6.website.dev, 07:42Z, at the lead's request, on the Editor's point.
+- **Bytes:** the pasted diff is 16308 bytes, sha256 f88dd7b4939f7fb32ac2b34e7ae21d89dc9afc8f2d26d7ff6dee6cbbbbe3033c, as stated. On 114a749 (live dev) it gives tree 051d1577af73ea1debc3b84d20b804306b4b50ec, as stated.
+- **Code:**
+  - CARD_ALWAYS holds contracts only.
+  - staleness returns a separate label for the card, while the band and masthead still use old only.
+  - The gate requires the contracts card's "Data as of" exactly once, with its file date, whatever its age.
+  - It uses the existing passed wording, with no new words, hosts or scripts.
+- **Checks:**
+  - Build: 376 files. Gate: OK. All seven self-tests pass, with home at 130 checks.
+  - The home shows two card labels: contracts, with the 16 Dec 23:25 file, and Eurostat.
+- **Signature:** the stated signer is sa9X4F5G. I will check it after push.
+- PASS. It makes the figure's age plainer to readers.
