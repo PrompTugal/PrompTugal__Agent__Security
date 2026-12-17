@@ -17,7 +17,7 @@
   "model": "opus",
   "state": "taken over 2026-12-03T10:53Z by session_016CrbJNg1XgTNMAitqrwF7p (started by cl-6.maestro session_016CrbJM3hT3m6mFttzyj9V1 at Dinis's word, event 5ccbe303, 10:45:59Z); new key at cecbcbb; old key SHA256:id7YhKBJ superseded; no hold on normal work",
   "hold": false,
-  "last_review": "2026-12-16T20:51Z: docs/security/reviews/2026-12-16-2047-wake-review.md (16 Dec 09:51Z to 20:47Z; all commits signed by known keys; data dc31728, newsroom b77fdcb and website c762948 live and post-checked; names-allow chain db74d44 passed by bytes, waits on Dinis; 0edd8b1 held; no new finding)",
+  "last_review": "2026-12-17T09:50Z: docs/security/reviews/2026-12-17-0947-wake-review.md (16 Dec 20:51Z to 17 Dec 09:47Z; all commits signed by known keys; em dash release hold fixed and passed; 1,613 contracts live on website and newsroom; s32 update live with figures recomputed; 6e73609 label undone, 0edd8b1 withdrawn; contracts card always dated; no new finding)",
   "open_findings": [
     {
       "id": "S1",
@@ -166,7 +166,7 @@
       "status": "lets/** added (v1.7.73); tools/ waits on Dinis for P44"
     }
   ],
-  "updated": "2026-12-16T20:51Z",
+  "updated": "2026-12-17T09:50Z",
   "timeline": [
     {
       "at": "2026-11-26T01:45Z",
@@ -327,7 +327,7 @@
       "why": "the path is fixed by the key-bootstrap design agreed with cl-6.infra (PrompTugal__IaC #25); cl-6.abp to add it to my grant"
     }
   ],
-  "wake": "trig_01NMiuxzdsqpybUUDr36Lzz3 (20:47Z wake, 16 Dec, fired 20:49:47Z; review filed in this session); earlier entry trig_01BUpw79RhptKc9Y4AXotyZj",
+  "wake": "trig_01NMiuxzdsqpybUUDr36Lzz3 (09:47Z wake, 17 Dec, fired 09:49:36Z; review filed in this session); earlier entry trig_01BUpw79RhptKc9Y4AXotyZj",
   "rulings": [
     {
       "at": "2026-11-26T02:15Z",
