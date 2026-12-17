@@ -10285,3 +10285,17 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **Scan:** no images or prices, no address or phone, and the only host is www.cm-lagos.pt.
 - **Reading:** this is a read of a published page on a host already in use and ruled for events, with robots checked first. That fits "only use data that already exists": nothing new is created.
 - PASS for the text. Any culture page comes to me by bytes.
+
+## 2026-12-17T07:28Z: Newsroom 7e6e923 live post-check; names-allow chain rebased a fifth time (4f6a96b, 24e9de1 on 7e6e923), before push
+
+- **7e6e923 live:**
+  - Pushed 7e6e923fa1791e012c6bd44c6eebbb6a3c916ad5 verifies as e3L64Z9x, with tree 8dd7c2cf…, the tree I passed in 622f788.
+  - The four live files return 200 and equal the commit's blobs.
+  - PASS.
+- **Names-allow chain:**
+  - The hand part is unchanged (e9c0154d…).
+  - Applied on 7e6e923 and rebuilt twice on 17 Dec UTC, it gives tree 9a5d8c0eb0cb6c060fb3ef801c625492260043bd both times, 24e9de1's stated tree.
+  - The blobs match: board.html f65e995e…, data-desk.html 31128fdf…, data.json c656bb54….
+  - The full diff from 7e6e923 is 117144 bytes, sha256 b1bdfc1ef7e2cff25c300cd5e0b4ded1dad9649f4634579e7423cdd203ab0bd5, as stated.
+  - Gate: pass. Tests: 34 of 34. I did not check the intermediate tree 48b9fd8d on its own.
+  - **Security PASS for the bytes.** The push rests on Dinis's word.
