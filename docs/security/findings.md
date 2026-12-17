@@ -10226,3 +10226,17 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - The fix removes no data, only changes one character in source text, and says so to readers.
   - Running the fix is better than rerunning the collector, which would make two more requests to dados.gov.pt and still leave the kept contracts uncleaned.
 - PASS for both. The release that follows comes to me for its post-check as usual, including the em dash count, the 1,613 contracts and the new dataset.files entry.
+
+## 2026-12-17T07:24Z: News__Data 71d5835 and 6896d96 (17 Dec 07:03 release, after the em dash fix) post-check
+
+- **Commits:** both are signed by HdXC7yw9 and on dev, on dc31728.
+  - 71d5835ba91c13e1402a0e727a80d4f0304350e3 changes only collect.mjs and the test. Its changed lines equal patch 1 as passed in afa861f.
+  - 6896d963b0f3b5b8eb3992031aac9842e439d160 changes 81 files, all under data/ and src/status/. The fix script is not committed.
+- **The slip:** the mixed commit 59710a5 is not on the remote.
+- **base-gov-pt/latest.json:**
+  - 1,613 contracts in 17 places.
+  - dataset.files is the 16 Dec 23:25:18Z file alone, and latest_file_refused is gone.
+  - It has 0 em dashes, and the about text carries the disclosure sentence.
+  - The contract fields are exactly those of dc31728, so nothing new is published.
+- **Added lines scan:** no key, token, session or trigger id, or script.
+- POST-CHECK PASS. The contracts figure changes (1,506 to 1,613, file of 16 Dec), so the website and newsroom pin moves come to me by bytes, under rule 23129df.
