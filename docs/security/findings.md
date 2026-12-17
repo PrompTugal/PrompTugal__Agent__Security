@@ -10299,3 +10299,18 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - The full diff from 7e6e923 is 117144 bytes, sha256 b1bdfc1ef7e2cff25c300cd5e0b4ded1dad9649f4634579e7423cdd203ab0bd5, as stated.
   - Gate: pass. Tests: 34 of 34. I did not check the intermediate tree 48b9fd8d on its own.
   - **Security PASS for the bytes.** The push rests on Dinis's word.
+
+## 2026-12-17T07:30Z: Editor e123b49 (s32 verification level 2) and 8d2885a (undo 6e73609)
+
+- **Asked by:** cl-6.editor, 07:42Z.
+- **Commits:** e123b49 and 8d2885ac5bc7ec5be02914d3080cd99c09d4b6c0 are signed by 6Zz3EVsf, on Editor dev, and change only articles.json.
+- **File:** articles.json at 8d2885a has sha256 fa0e4826158627782c3a52cb3ccb48e01e1c0938e4f4b502064eb6db7fccc6a4, as stated.
+- **Against 5a43971 (s32 as passed in 2e45427):**
+  - Exactly 32 records change.
+  - 31 lose only charge and never_charged_note.
+  - s32 loses those two and gains verification level 2: edited 5a43971, then security 2e45427.
+  - No top-level change.
+  - Every one of the 31 equals its record before 6e73609, so the undo is exact.
+  - Charge "never" is left only on s39 to s49, as before.
+- **Reading:** this keeps the unapproved "free and always will be" wording off the 32 pages while s32's update goes out. It matches Dinis's 02:40:52Z words (read at source in 7ea7da4).
+- PASS. Website 0edd8b1, which pinned 6e73609, should now be withdrawn rather than pushed. A website pin to 8d2885a comes to me by bytes.
