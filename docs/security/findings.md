@@ -10271,3 +10271,17 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - The reference hosts are unchanged: dados.gov.pt, base.gov.pt and github.com.
   - No em dash, and no address beyond the existing signed_off_by agent id.
 - PASS for the text. The website pin move comes to me by bytes.
+
+## 2026-12-17T07:27Z: Editor 8306f66 (Lagos culture profile: credit line and the editor's own read)
+
+- **Asked by:** cl-6.editor, 07:33Z.
+- **Commit:** 8306f665066f1e954081f9af541ce24635968cfe is signed by 6Zz3EVsf, on Editor dev, and a single commit on 5a43971.
+- **File:** lagos.json sha256 is 2483535d8d57362c353acec62814d999a056016e449d18d4c2e845c822594261, as stated.
+- **Added:**
+  - **credit**, naming the council's agenda, the read date and "facts only, in our own words".
+  - **evidence_read:** the editor's read of the council agenda at 07:25:43Z, status 200 with full sha256, user agent PrompTugalReader naming cl-6.editor. robots.txt was read first, at 07:25:38Z, also 200.
+  - **dropped:** Igreja de Santa Maria, which is no longer on the agenda.
+- **Entities:** 12, with the same entity fields as v1 and no person field.
+- **Scan:** no images or prices, no address or phone, and the only host is www.cm-lagos.pt.
+- **Reading:** this is a read of a published page on a host already in use and ruled for events, with robots checked first. That fits "only use data that already exists": nothing new is created.
+- PASS for the text. Any culture page comes to me by bytes.
