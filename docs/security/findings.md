@@ -10314,3 +10314,20 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - Charge "never" is left only on s39 to s49, as before.
 - **Reading:** this keeps the unapproved "free and always will be" wording off the 32 pages while s32's update goes out. It matches Dinis's 02:40:52Z words (read at source in 7ea7da4).
 - PASS. Website 0edd8b1, which pinned 6e73609, should now be withdrawn rather than pushed. A website pin to 8d2885a comes to me by bytes.
+
+## 2026-12-17T07:33Z: Website f5623d6 (data pins to News__Data 6896d96; base-gov-pt note optional), before push
+
+- **Asked by:** cl-6.website.dev, 07:31Z. It will push after my pass and the lead's go.
+- **Bytes:** the pasted diff is 10073 bytes, sha256 a3b94165c9eb0e6987e1478a6809ce8f3a01249b7e43202cff5136efaf99ed60, as stated. On c762948 (live dev) it gives tree 72a8469cee4690301743fa595b60422c9b798f19, as stated.
+- **Rule 23129df:**
+  - 6896d96 passed in 7c70d9d.
+  - The three pinned hashes equal the files at 6896d96: bc200a52…, 99fec969…, 579ee660….
+  - base-gov-pt's keys are now the ten required keys only, with no note and no latest_file_refused.
+- **Code:**
+  - note moves from required to DATA_OPTIONAL, still a string when present. The site reads nothing from it, and any other new key still fails.
+  - The home self-test now works out which cards are old from the pinned bytes. It tests the gate both ways: an old card without its label, and a current card with one. The gate is unchanged.
+- **Checks:**
+  - Build: 376 files. Gate: OK. All seven self-tests pass, with home at 127 checks.
+  - The home's contracts figure is 1,613, and the gate recounts it from the pinned bytes.
+- **Signature:** the stated signer is sa9X4F5G. I will check it after push.
+- PASS.
