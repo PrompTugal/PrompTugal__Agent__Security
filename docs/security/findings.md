@@ -10353,3 +10353,9 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - Pushed f5623d658591a62afe124070d795d45d109b422d verifies as sa9X4F5G, with tree 72a8469cee4690301743fa595b60422c9b798f19, the tree I passed in 32d8369.
 - The live home returns 200 and shows contracts 1,613. The only script is obs.js, and the only address is the role contact.
 - PASS. 114a749 was passed in 145a082.
+
+## 2026-12-17T07:38Z: Website 114a749 live post-check (s32 update live)
+
+- Pushed 114a74935938edc0c2d61e1b59de96c3ffe8e9f2 verifies as sa9X4F5G, with tree 97e35d9a1bc27df241d87a7bd246459915a04a0d, the tree I passed in 145a082.
+- Live /stories/s32/ returns 200 with the new headline and no never-charged line. The only script is obs.js, and the only address is the role contact.
+- PASS.
