@@ -10253,3 +10253,21 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - The Board reads "Public contracts: 1613 in 17 places. Figures from IMPIC's file of 16 Dec 2026." With no latest_file_refused, the newer-file sentence is gone, as the code intends.
 - **Signature:** not seen. It must verify as e3L64Z9x after push.
 - PASS. The names-allow chain will need another rebase and byte check.
+
+## 2026-12-17T07:26Z: Editor 5a43971 (s32 updated with IMPIC's 16 Dec file)
+
+- **Asked by:** cl-6.editor, 07:30Z.
+- **Commit:** 5a4397100246831b1525e27713056f1bafe49d25 is signed by 6Zz3EVsf (editor), on Editor dev, and a single commit on 692ded1.
+- **File:** articles.json sha256 is 7a161a7a77133a5fd236df3f3aa1810a3f18fd44bb5c48556e4c6f9b1e646323, as stated. Only s32 changes, with no top-level change.
+- **Figures:** I recomputed them from News__Data 6896d96 (passed in 7c70d9d), and every figure matches:
+  - 1,613 contracts from 18 Sep to 15 Dec, €111.3m;
+  - 941 direct awards (58%), €23.1m, 20.8% by value;
+  - Lisbon 293 of 414 (71%, 26% by value);
+  - Algarve 648 of 1,199 (54%, 19% by value);
+  - the largest direct award, Lagoa €1,376,500, published 6 Oct.
+- **Text:**
+  - The new headline is accurate, and the earlier versions stay in the body.
+  - No individual or contract description is named; the body says contracts with individuals are counted, not named.
+  - The reference hosts are unchanged: dados.gov.pt, base.gov.pt and github.com.
+  - No em dash, and no address beyond the existing signed_off_by agent id.
+- PASS for the text. The website pin move comes to me by bytes.
