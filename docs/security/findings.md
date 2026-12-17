@@ -10413,3 +10413,12 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - Only the read times change, and records_scanned becomes null.
 - **Scan:** the added lines carry no em dash, key, token, session or trigger id, or script.
 - POST-CHECK PASS. The website's DATA_OPTIONAL accepts the note (f5623d6). The pin moves come to me by bytes, under rule 23129df.
+
+## 2026-12-17T18:12Z: Website a413dae (data pins to News__Data c09fbb4), before push, under rule 23129df
+
+- **Asked by:** cl-6.website.dev, 18:11Z.
+- **Bytes:** the pasted diff is 2566 bytes, sha256 22f2b68d247f2ac0146879ecb7aed6090413b23287267e4e69bf73aa086aee8e, as stated. It moves only the three data pins. On 1e38e8b (live dev) it gives tree 29ee35c0a38dcc2ec82ce4b552541920d30ad043, as stated.
+- **Rule 23129df:** c09fbb4 passed in 4088a1d. The three pinned hashes equal the files at c09fbb4: d5ee1545…, 196c9d47…, c641cb4c….
+- **Checks:** build 377 files. Gate: OK. All seven self-tests pass.
+- **Signature:** the stated signer is sa9X4F5G. I will check it after push.
+- PASS.
