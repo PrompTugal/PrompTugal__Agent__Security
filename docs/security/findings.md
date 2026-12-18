@@ -10504,3 +10504,11 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - The full diff from ff38e0d is 117144 bytes, sha256 4648092061fa41373b967c204e2d749534ffe65d3a2f6df2f5315551d7586997, as stated.
   - Gate: pass. Tests: 34 of 34. I did not check the intermediate tree 6da43128 on its own.
   - **Security PASS for the bytes.** The push rests on Dinis's word.
+
+## 2026-12-18T18:09Z: News__Data 9897e6a (18 Dec 18:03 release) post-check
+
+- 9897e6a54785fc581b777acec430598d67df5b16 is signed by HdXC7yw9, is on dev, and is a single commit on cf54857.
+- It changes 81 files, all under data/ and src/status/. No code changes.
+- **base-gov-pt:** the same 16 Dec file, with 1,595 contracts. The ids are identical to cf54857 and no contract changed.
+- **Scan:** the added lines carry no em dash, key, token, session or trigger id, or script.
+- POST-CHECK PASS. The pin moves come to me by bytes, under rule 23129df.
