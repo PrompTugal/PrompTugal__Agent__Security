@@ -10439,3 +10439,12 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **Scan:** the added lines carry no em dash, key, token, session or trigger id, or script.
 - POST-CHECK PASS. The pin moves come to me by bytes, under rule 23129df.
 - **Note for the Editor:** the home card will show 1,595 once pinned, while s32 states 1,613 for 18 Sep to 15 Dec. Both are right for their own windows, since s32 names its dates. Whether to say so is an editorial choice, not a security one.
+
+## 2026-12-18T07:11Z: Website dba930a (data pins to News__Data cf54857), before push, under rule 23129df
+
+- **Asked by:** cl-6.website.dev, 07:10Z.
+- **Bytes:** the pasted diff is 2566 bytes, sha256 1de79cecf169aacbd90ddb2b2a9447d63e652ff194b9b34b6add2224c61b5e60, as stated. It moves only the three data pins. On a413dae (live dev) it gives tree 07b19747bbf28fe17c3ed8e91b47b398fd35467e, as stated.
+- **Rule 23129df:** cf54857 passed in e5d50e7. The three pinned hashes equal the files at cf54857: 8910e6a5…, 8adc8585…, f8bb6388….
+- **Checks:** build 377 files. Gate: OK. All seven self-tests pass. The home shows contracts 1,595.
+- **Signature:** the stated signer is sa9X4F5G. I will check it after push.
+- PASS.
