@@ -10454,3 +10454,18 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - Pushed dba930aab77978ea179b59196088a84021d89afd verifies as sa9X4F5G, with tree 07b19747bbf28fe17c3ed8e91b47b398fd35467e, the tree I passed in 496109b.
 - The live home returns 200 and shows contracts 1,595. The only script is obs.js, and the only address is the role contact.
 - PASS.
+
+## 2026-12-18T10:57Z: Observability 198aaec (17 Dec views day, zero) post-check, and Website f6dea42 (its pin), before push
+
+- **Observability 198aaecb6ac13252168a78f5a60eb1a00d0329e4:**
+  - Signed by +bPv+MOz, on dev, and a single commit on 8aa3544. It changes only the day file, agent.json and now.md.
+  - data/views/2026-12-17.json has sha256 36f8143618fab6579d1287fda4a026156929b8f85e7cfdde099a28794cc56dd1, as stated. It is v 1, min_count 5, and its source is the private vault.
+  - Every class is 0 and the total is 0. There are no paths or referrers.
+  - The new now.md lines carry no address, IP, browser string or referrer.
+  - POST-CHECK PASS.
+- **Website f6dea420195c85d327f3f031f03aaacfe221626b:**
+  - The pasted diff is 706 bytes, sha256 c869f777fa0127cd5db2682eaa66bb0d50a497a1e696d11c6fd888178973d407, as stated. It only adds the 17 Dec views pin.
+  - On dba930a (live dev) it gives tree 0fefce48722fc8c950f0f158c9394bd7b8ce4b81, as stated.
+  - Build: 378 files. Gate: OK, and it verifies the signature. All seven self-tests pass.
+  - The stated signer is sa9X4F5G. I will check it after push.
+  - PASS.
