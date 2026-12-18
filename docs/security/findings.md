@@ -10469,3 +10469,10 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - Build: 378 files. Gate: OK, and it verifies the signature. All seven self-tests pass.
   - The stated signer is sa9X4F5G. I will check it after push.
   - PASS.
+
+## 2026-12-18T10:59Z: Website f6dea42 live post-check
+
+- Pushed f6dea420195c85d327f3f031f03aaacfe221626b verifies as sa9X4F5G, with tree 0fefce48722fc8c950f0f158c9394bd7b8ce4b81, the tree I passed in a9cbddc.
+- Live /observability/ leads with "Page views, 17 December 2026", and /observability/2026-12-17/ returns 200.
+- The only script is obs.js. The only address is the role contact, and no IP address appears.
+- PASS.
