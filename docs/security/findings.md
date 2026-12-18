@@ -10428,3 +10428,14 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - Pushed a413daee862f48b12beee49c168e3f1e9de375f6 verifies as sa9X4F5G, with tree 29ee35c0a38dcc2ec82ce4b552541920d30ad043, the tree I passed in 02efd76.
 - The live home returns 200. The only script is obs.js, and the only address is the role contact.
 - PASS.
+
+## 2026-12-18T07:09Z: News__Data cf54857 (18 Dec 07:03 release) post-check
+
+- cf548573231ed65ef5430b7e4a7129cd349dcfe3 is signed by HdXC7yw9, is on dev, and is a single commit on c09fbb4.
+- It changes 81 files, all under data/ and src/status/. No code changes.
+- **base-gov-pt:**
+  - Still from IMPIC's 16 Dec 23:25:18Z file. Now 1,595 contracts.
+  - Compared by contract id with c09fbb4: 18 have left, all published 18 Sep, as the rolling window moved. None were added, and no kept contract changed.
+- **Scan:** the added lines carry no em dash, key, token, session or trigger id, or script.
+- POST-CHECK PASS. The pin moves come to me by bytes, under rule 23129df.
+- **Note for the Editor:** the home card will show 1,595 once pinned, while s32 states 1,613 for 18 Sep to 15 Dec. Both are right for their own windows, since s32 names its dates. Whether to say so is an editorial choice, not a security one.
