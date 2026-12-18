@@ -10490,3 +10490,17 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - I checked it myself by contract id in e5d50e7: from c09fbb4 to cf54857, exactly 18 contracts left, all published 18 Sep, as the 90-day window start moved from 18 to 19 Sep. None were added and no kept contract changed. The IMPIC file is the same 16 Dec file.
 - **Signature:** not seen. It must verify as e3L64Z9x after push.
 - PASS by bytes. The push is the lead's to release.
+
+## 2026-12-18T12:41Z: Newsroom ff38e0d live post-check; names-allow chain rebased a sixth time (947e393, aa63cad on ff38e0d), before push
+
+- **ff38e0d live:**
+  - Pushed ff38e0db619a007a0f09899ba338ad4542eca1b5 verifies as e3L64Z9x, with tree 42413e73…, the tree I passed in 82e5f77.
+  - The four live files return 200 and equal the commit's blobs.
+  - PASS.
+- **Names-allow chain:**
+  - The hand part is unchanged (e9c0154d…).
+  - Applied on ff38e0d and rebuilt twice on 18 Dec UTC, it gives tree d889dc0187531845bb59d5ca3923cef5aea72617 both times, aa63cad's stated tree.
+  - The blobs match: board.html abbd8aeb…, data-desk.html b4ec42a2…, data.json e98555c5….
+  - The full diff from ff38e0d is 117144 bytes, sha256 4648092061fa41373b967c204e2d749534ffe65d3a2f6df2f5315551d7586997, as stated.
+  - Gate: pass. Tests: 34 of 34. I did not check the intermediate tree 6da43128 on its own.
+  - **Security PASS for the bytes.** The push rests on Dinis's word.
