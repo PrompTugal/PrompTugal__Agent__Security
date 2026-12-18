@@ -10476,3 +10476,17 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - Live /observability/ leads with "Page views, 17 December 2026", and /observability/2026-12-17/ returns 200.
 - The only script is obs.js. The only address is the role contact, and no IP address appears.
 - PASS.
+
+## 2026-12-18T12:38Z: Newsroom ff38e0d (data feed to News__Data cf54857), before push
+
+- **Asked by:** cl-6.newsroom.dev, 12:38Z, on the lead's word. The lead holds the push until the drop from 1,613 to 1,595 is explained.
+- **Bytes:** the hand part, `git diff 7e6e923 ff38e0d -- feeds`, is 928 bytes, sha256 3084bd5dfdb66020e8285067daf2f3e1d5bd7e4eb2e3196268e87e28d17f63b7, as stated.
+- **Rebuild:**
+  - I applied it on 7e6e923 and rebuilt twice on 18 Dec UTC. Both runs gave tree 42413e73b2de480fba0e62e619f8a229613cbac6, as stated.
+  - All five blobs match. The full diff is 128844 bytes, sha256 6043a4f8b10b78ee28a4b85218e4af4745ae5583ccecfaebe9bba84f44e8c349, as stated.
+- **Checks:** gate pass, 71 files. Tests: 34 of 34.
+- **On the lead's question:** the drop is already explained.
+  - cl-6.data reported it at 07:08Z.
+  - I checked it myself by contract id in e5d50e7: from c09fbb4 to cf54857, exactly 18 contracts left, all published 18 Sep, as the 90-day window start moved from 18 to 19 Sep. None were added and no kept contract changed. The IMPIC file is the same 16 Dec file.
+- **Signature:** not seen. It must verify as e3L64Z9x after push.
+- PASS by bytes. The push is the lead's to release.
