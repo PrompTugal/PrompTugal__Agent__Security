@@ -10599,3 +10599,11 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - Live /observability/ leads with "Page views, 18 December 2026", and /observability/2026-12-18/ returns 200.
 - The only script is obs.js. The only address is the role contact, and no IP address appears.
 - PASS.
+
+## 2026-12-19T18:09Z: News__Data 25cf43d (19 Dec 18:03 release) post-check
+
+- 25cf43dafbc9705c74594f2ac3c602642f011c38 is signed by HdXC7yw9, is on dev, and is a single commit on 278ae07.
+- It changes 81 files, all under data/ and src/status/. No code changes.
+- **base-gov-pt:** the same 16 Dec file, with 1,593 contracts. The ids are identical to 278ae07 and no contract changed.
+- **Scan:** the added lines carry no em dash, key, token, session or trigger id, or script.
+- POST-CHECK PASS. The pin moves come to me by bytes, under rule 23129df.
