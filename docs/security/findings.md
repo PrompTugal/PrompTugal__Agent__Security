@@ -10546,3 +10546,9 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **Checks:** build 378 files. Gate: OK. All seven self-tests pass.
 - **Signature:** the stated signer is sa9X4F5G. I will check it after push.
 - PASS.
+
+## 2026-12-19T07:14Z: Website 4165362 live post-check
+
+- Pushed 4165362f2006d5c4bd220babb4973f69d9b97046 verifies as sa9X4F5G, with tree 8208ddfc543cf2fca90960d6938c77dfc299c2eb, the tree I passed in 70d9ace.
+- The live home returns 200 and shows contracts 1,593. The only script is obs.js, and the only address is the role contact.
+- PASS.
