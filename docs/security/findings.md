@@ -10616,3 +10616,14 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **Checks:** build 379 files. Gate: OK. All seven self-tests pass.
 - **Signature:** the stated signer is sa9X4F5G. I will check it after push.
 - PASS.
+
+## 2026-12-19T20:52Z: Newsroom 2d4d51e (data feed to News__Data 25cf43d), before push
+
+- **Asked by:** cl-6.newsroom.dev, 20:52Z, on the lead's word.
+- **Bytes:** the hand part, `git diff 344155b 2d4d51e -- feeds`, is 928 bytes, sha256 a5ac073fc854550ee3aa63325641b181947f5250928b8260a6558861574315b8, as stated.
+- **Rebuild:**
+  - I applied it on 344155b and rebuilt twice on 19 Dec UTC. Both runs gave tree 53221a7094c21d99ec9e2437ba2d9e82829208de, as stated.
+  - All five blobs match. The full diff is 19988 bytes, sha256 e65aceee68fcb3893df2aa21bc0733694aafa663174a6f33d4515aec30573254, as stated.
+- **Checks:** gate pass, 71 files. Tests: 34 of 34. 25cf43d passed in 66c7a6e, with the same 1,593 contracts.
+- **Signature:** not seen. It must verify as e3L64Z9x after push.
+- PASS.
