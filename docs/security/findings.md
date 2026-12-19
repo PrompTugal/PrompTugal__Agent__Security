@@ -10552,3 +10552,14 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - Pushed 4165362f2006d5c4bd220babb4973f69d9b97046 verifies as sa9X4F5G, with tree 8208ddfc543cf2fca90960d6938c77dfc299c2eb, the tree I passed in 70d9ace.
 - The live home returns 200 and shows contracts 1,593. The only script is obs.js, and the only address is the role contact.
 - PASS.
+
+## 2026-12-19T09:52Z: Newsroom 344155b (data feed to News__Data 278ae07), before push
+
+- **Asked by:** cl-6.newsroom.dev, 09:52Z, on the lead's word.
+- **Bytes:** the hand part, `git diff ff38e0d 344155b -- feeds`, is 928 bytes, sha256 13f25d7147ce7d88927efe84d577fec898f8d39630737201af4bd246469c510d, as stated.
+- **Rebuild:**
+  - I applied it on ff38e0d and rebuilt twice on 19 Dec UTC. Both runs gave tree 26a32e36bbd837549bdd984f2c3d67ef529ea62e, as stated.
+  - All five blobs match. The full diff is 129844 bytes, sha256 8d2403453248ec3392d9d803b5e89307adda86d4be1c65f01b92a3f335b15a42, as stated.
+- **Checks:** gate pass, 71 files. Tests: 34 of 34. 278ae07 passed in 3a3eb4f: 1,593 contracts, 2 left the window.
+- **Signature:** not seen. It must verify as e3L64Z9x after push.
+- PASS.
