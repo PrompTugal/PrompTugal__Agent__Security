@@ -10527,3 +10527,13 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - Pushed 184ef2a6fd0f9ba470f8e4834662299708f401d9 verifies as sa9X4F5G, with tree 8111b7bf2af0cdf9b2b860841620cdad74f215c8, the tree I passed in 92ae36c.
 - The live home returns 200. The only script is obs.js, and the only address is the role contact.
 - PASS.
+
+## 2026-12-19T07:09Z: News__Data 278ae07 (19 Dec 07:03 release) post-check
+
+- 278ae07240a7c7181b76cbd9dc248734050fa5a2 is signed by HdXC7yw9, is on dev, and is a single commit on 9897e6a.
+- It changes 81 files, all under data/ and src/status/. No code changes.
+- **base-gov-pt:**
+  - The same 16 Dec file, now 1,593 contracts.
+  - Compared by id with 9897e6a: 2 contracts left, both published 19 Sep, as the window moved. None were added, and no kept contract changed.
+- **Scan:** the added lines carry no em dash, key, token, session or trigger id, or script.
+- POST-CHECK PASS. The pin moves come to me by bytes, under rule 23129df.
