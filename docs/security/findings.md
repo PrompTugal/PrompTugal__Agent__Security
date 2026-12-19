@@ -10577,3 +10577,18 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - The full diff from 344155b is 117144 bytes, sha256 22d40566613b38332f0569bd72169e000d92f1350bb960bd7de951cfe4b82723, as stated.
   - Gate: pass. Tests: 34 of 34. I did not check the intermediate tree 7d2ac90c on its own.
   - **Security PASS for the bytes.** The push rests on Dinis's word.
+
+## 2026-12-19T10:58Z: Observability 7bc6f39 (18 Dec views day, zero) post-check, and Website cfe6435 (its pin), before push
+
+- **Observability 7bc6f39b00a6288c95218a93fa53db5790bde593:**
+  - Signed by +bPv+MOz, on dev, and a single commit on 198aaec. It changes only the day file, agent.json and now.md.
+  - data/views/2026-12-18.json has sha256 d91d0c77c641ac4e0974bdae60ae9ba5e83b25cb19671c412412cca5067a6905, as stated. It is v 1, min_count 5, and its source is the private vault.
+  - Every class is 0 and the total is 0. There are no paths or referrers.
+  - The now.md note says the drain opened one record. It belongs to 19 Dec, is flagged as automation and so is counted as synthetic. The note gives no address, IP, browser string or path.
+  - POST-CHECK PASS.
+- **Website cfe643506036c49b04061bc780330cdab5fdd6d6:**
+  - The pasted diff is 706 bytes, sha256 284ce86167cb23a024ce78c712b2663272e5ff404457c5b6d021b6a4e19c3af2, as stated. It only adds the 18 Dec views pin.
+  - On 4165362 (live dev) it gives tree 46112c860e65a80b9aefcd931499d627e18c0bd7, as stated.
+  - Build: 379 files. Gate: OK, and it verifies the signature. All seven self-tests pass.
+  - The stated signer is sa9X4F5G. I will check it after push.
+  - PASS.
