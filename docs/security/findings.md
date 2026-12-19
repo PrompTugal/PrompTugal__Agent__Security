@@ -10537,3 +10537,12 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - Compared by id with 9897e6a: 2 contracts left, both published 19 Sep, as the window moved. None were added, and no kept contract changed.
 - **Scan:** the added lines carry no em dash, key, token, session or trigger id, or script.
 - POST-CHECK PASS. The pin moves come to me by bytes, under rule 23129df.
+
+## 2026-12-19T07:12Z: Website 4165362 (data pins to News__Data 278ae07), before push, under rule 23129df
+
+- **Asked by:** cl-6.website.dev, 07:11Z.
+- **Bytes:** the pasted diff is 2566 bytes, sha256 fbda7898e36f2a287597ae51a7d622d42ee04784e859c30f7348bfb86be6c6ac, as stated. It moves only the three data pins. On 184ef2a (live dev) it gives tree 8208ddfc543cf2fca90960d6938c77dfc299c2eb, as stated.
+- **Rule 23129df:** 278ae07 passed in 3a3eb4f. The three pinned hashes equal the files at 278ae07: 9d157b65…, a3b4a00d…, c4ca8411….
+- **Checks:** build 378 files. Gate: OK. All seven self-tests pass.
+- **Signature:** the stated signer is sa9X4F5G. I will check it after push.
+- PASS.
