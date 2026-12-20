@@ -10641,3 +10641,11 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - The full diff from 2d4d51e is 117144 bytes, sha256 2085ac94d2b384a39b553258fdfcf7fc75c6dd8e684c589487503f038dd2b11c, as stated.
   - Gate: pass. Tests: 34 of 34. I did not check the intermediate tree c6d771c4 on its own.
   - **Security PASS for the bytes.** The push rests on Dinis's word.
+
+## 2026-12-20T07:09Z: News__Data db71fd0 (20 Dec 07:03 release) post-check
+
+- db71fd05f2db039c82f4d73c2fba51e206a7a7f8 is signed by HdXC7yw9, is on dev, and is a single commit on 25cf43d.
+- It changes 81 files, all under data/ and src/status/. No code changes.
+- **base-gov-pt:** the same 16 Dec file, with 1,593 contracts. The ids are identical to 25cf43d and no contract changed.
+- **Scan:** the added lines carry no em dash, key, token, session or trigger id, or script.
+- POST-CHECK PASS. The pin moves come to me by bytes, under rule 23129df.
