@@ -10670,3 +10670,18 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **Checks:** gate pass, 71 files. Tests: 34 of 34. db71fd0 passed in 2cacccc, with the same 1,593 contracts.
 - **Signature:** not seen. It must verify as e3L64Z9x after push.
 - PASS.
+
+## 2026-12-20T09:55Z: Newsroom 77b98f4 live post-check; names-allow chain rebased a ninth time (7f37e63, 2c6e271 on 77b98f4), before push
+
+- **77b98f4 live:**
+  - Pushed 77b98f4bfdad8acedf536b7e3e71be7693ffadc4 verifies as e3L64Z9x, with parent 2d4d51e and tree 465afdab…, the tree I passed in c491e80.
+  - The four live files equal the commit's blobs: board.html 4ac97749…, data-desk.html 19d5301d…, data/data.json 90ce5a99…, index.html 3646f789….
+  - The live Board reads "Public contracts: 1593 in 17 places".
+  - PASS.
+- **Names-allow chain:**
+  - The hand part is unchanged (e9c0154d…).
+  - Applied on 77b98f4 and rebuilt twice on 20 Dec UTC, it gives tree b2b9a9b8afdbb75d8dfabec072e2dafc04ebcdb8 both times, 2c6e271's stated tree.
+  - The blobs match: board.html 68d8f156…, data-desk.html e92bf72b…, data.json 69ed7ee6….
+  - The full diff from 77b98f4 is 117144 bytes, 2025 lines, sha256 2365ec639ea15f9098a960945db3810ddba57713181d23c7b8a5f30530b7ae04, as stated.
+  - Gate: pass, 71 files. Tests: 34 of 34. I did not check the intermediate tree b180e986 on its own.
+  - **Security PASS for the bytes.** The push rests on Dinis's word.
