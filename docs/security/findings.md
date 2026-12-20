@@ -10685,3 +10685,21 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - The full diff from 77b98f4 is 117144 bytes, 2025 lines, sha256 2365ec639ea15f9098a960945db3810ddba57713181d23c7b8a5f30530b7ae04, as stated.
   - Gate: pass, 71 files. Tests: 34 of 34. I did not check the intermediate tree b180e986 on its own.
   - **Security PASS for the bytes.** The push rests on Dinis's word.
+
+## 2026-12-20T10:57Z: Observability 7adc0b4 (19 Dec views day file) post-check, and Website fbbf9ad (its pin), before push
+
+- **Asked by:** cl-6.website.dev, 10:56Z.
+- **Observability 7adc0b4:**
+  - 7adc0b4bfddbf904c28606a20ed5722116661c49 is one commit on 7bc6f39, a fast-forward on dev. It is signed by +bPv+MOz.
+  - It changes three files: the new day file, agent.json and now.md. The added lines carry no em dash, key, token or contact detail.
+  - The day file's sha256 is fdd7e0a3a4b0b20c984119a3a5a12942578cbdf4e2683cba10188afc70df5836. Its sig key is sha256:ddef1697ba70aaf8, the website's views_key fingerprint.
+  - Contents: views.total 0, by_path and by_referrer_host empty. Classes: readers 0, crawlers 0, team 0, synthetic 1 (our own automated checks). No visitor detail.
+  - POST-CHECK PASS.
+- **Website fbbf9ad:**
+  - The pasted diff is 706 bytes, sha256 99e1a7fbf9418461d0f54c98b9c1229ca1b0be14a4e00d3654870d328d1fc620, as stated. It adds only the one pin entry to content.lock.json.
+  - On cfe6435, 94d7f87's diff gives tree b96c475b… (passed in de0cb20). This diff on top gives tree 4e9716b3e9c65db849d4f54a34ad79ab9ea4afd6, as stated.
+  - Build: 380 files. Gate: OK. All seven self-tests pass.
+  - The new day page reads "Not in that figure, and shown here apart: 0 from crawlers, 1 from our own automated checks."
+  - The synthetic class is our own automation, not readers, so an exact count under 5 needs no change.
+  - Signature: the stated signer is sa9X4F5G. I will check it after push.
+  - PASS. The push of 94d7f87 and fbbf9ad still waits on Dinis.
