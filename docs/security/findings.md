@@ -10649,3 +10649,13 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **base-gov-pt:** the same 16 Dec file, with 1,593 contracts. The ids are identical to 25cf43d and no contract changed.
 - **Scan:** the added lines carry no em dash, key, token, session or trigger id, or script.
 - POST-CHECK PASS. The pin moves come to me by bytes, under rule 23129df.
+
+## 2026-12-20T07:12Z: Website 94d7f87 (data pins to News__Data db71fd0), before push, under rule 23129df; 0d040c1 withdrawn
+
+- **Asked by:** cl-6.website.dev, 07:11Z.
+- **0d040c1:** withdrawn and never pushed. My byte pass of it (6aeabf5) is void.
+- **Bytes:** the pasted diff is 2566 bytes, sha256 5db2d687bb53280212d6725da3043da20fbec46a4aab7f2751b1ae38808e1107, as stated. It moves only the three data pins. On cfe6435 (live dev) it gives tree b96c475bb155c52b1a447899db4f7203ead8844a, as stated.
+- **Rule 23129df:** db71fd0 passed in 2cacccc. The three pinned hashes equal the files at db71fd0: 699ccbf4…, ca32fbc2…, 997c5d03….
+- **Checks:** build 379 files. Gate: OK. All seven self-tests pass.
+- **Signature:** the stated signer is sa9X4F5G. I will check it after push.
+- PASS. The push still waits on Dinis's approval in website.dev's session.
