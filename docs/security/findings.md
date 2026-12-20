@@ -10703,3 +10703,16 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - The synthetic class is our own automation, not readers, so an exact count under 5 needs no change.
   - Signature: the stated signer is sa9X4F5G. I will check it after push.
   - PASS. The push of 94d7f87 and fbbf9ad still waits on Dinis.
+
+## 2026-12-20T18:10Z: News__Data 0a7381a (20 Dec 18:03 release, new IMPIC file) post-check
+
+- 0a7381a6cfa54b0d989994d10df0f7e14bb86a2c is signed by HdXC7yw9. It is on dev as a single commit on db71fd0.
+- It changes 81 files, all under data/ and src/status/. No code changes.
+- **Scan:** the added lines carry no em dash, key, token, session or trigger id, or script.
+- **base-gov-pt:**
+  - It reads a new IMPIC file: 20 Dec 10:58Z, 76,490,311 bytes, sha256 prefix 889d23d2bd619292. dataset.files lists only that file.
+  - Compared by contract id with db71fd0: 1,593 become 1,713, with 120 added and none dropped. The added contracts were published 16 Dec (39), 17 Dec (37), 18 Dec (42) and 19 Dec (2). Dates now run from 21 Sep to 19 Dec.
+  - Besides the per-record read time, only two kept contracts changed. 15890427 and 15737666 list the same contractors in a new order.
+  - All 1,713 objects are withheld. 177 contractors are natural persons, and none of them carries a name or NIF.
+  - The note field is absent, as on any fresh parse.
+- POST-CHECK PASS. The pin moves come to me by bytes, under rule 23129df.
