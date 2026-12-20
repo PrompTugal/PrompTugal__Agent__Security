@@ -10659,3 +10659,14 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **Checks:** build 379 files. Gate: OK. All seven self-tests pass.
 - **Signature:** the stated signer is sa9X4F5G. I will check it after push.
 - PASS. The push still waits on Dinis's approval in website.dev's session.
+
+## 2026-12-20T09:52Z: Newsroom 77b98f4 (data feed to News__Data db71fd0), before push
+
+- **Asked by:** cl-6.newsroom.dev, 09:52Z, on the lead's word.
+- **Bytes:** the hand part, `git diff 2d4d51e 77b98f4 -- feeds`, is 928 bytes, sha256 3f3852aaac1f4469a6377799d4b707f425c01b12fa0b4a22597fc39f487a42e9, as stated.
+- **Rebuild:**
+  - I applied it on 2d4d51e and rebuilt twice on 20 Dec UTC. Both runs gave tree 465afdab31cafd87c1d65fbf1123a9ad41cdab7d, as stated.
+  - All five blobs match. The full diff is 129598 bytes, sha256 10d16a88594770e2ef433de6279d06638035b00e5183151848829a70af95c1c9, as stated.
+- **Checks:** gate pass, 71 files. Tests: 34 of 34. db71fd0 passed in 2cacccc, with the same 1,593 contracts.
+- **Signature:** not seen. It must verify as e3L64Z9x after push.
+- PASS.
