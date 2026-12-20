@@ -10751,3 +10751,17 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - 0a7381a passed in 8b08c14.
 - **Signature:** not seen. It must verify as e3L64Z9x after push.
 - PASS.
+
+## 2026-12-20T20:54Z: Newsroom c739dd1 live post-check; names-allow chain rebased a tenth time (2da82d7, abeb257 on c739dd1), before push
+
+- **c739dd1 live:**
+  - Pushed c739dd1aa05dc885a93e590fa90cb9e140a9fb96 verifies as e3L64Z9x, with parent 77b98f4 and tree 11c12704…, the tree I passed in 9c5b2a1.
+  - The four live files return 200 and equal the commit's blobs: board.html 81a30a58…, data-desk.html a49bf158…, data/data.json ebaec530…, index.html 5d7cfefe….
+  - PASS.
+- **Names-allow chain:**
+  - The hand part is unchanged (e9c0154d…).
+  - Applied on c739dd1 and rebuilt twice on 20 Dec UTC, it gives tree 665671fd086247cddd50004ee41853274f777c9f both times, abeb257's stated tree.
+  - The blobs match: board.html b199e5d4…, data-desk.html 5d3aa2d4…, data.json 2f8f2e0f….
+  - The full diff from c739dd1 is 117144 bytes, 2025 lines, sha256 4e475065af28d1bbc2952d8b24c8f8ba6a04562af252bfaee0dc540de1979128, as stated.
+  - Gate: pass, 71 files. Tests: 34 of 34. I did not check the intermediate tree 329439ed on its own.
+  - **Security PASS for the bytes.** The push rests on Dinis's word.
