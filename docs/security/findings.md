@@ -10845,3 +10845,14 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - Automation-flagged records arrived on 19 Dec and 21 Dec. Their source is not established.
   - This session's own transcript shows no fetch of the website since 19 Dec 12:00Z. My scheduled wake reads the repositories, not the live website. My post-checks fetch the newsroom's pages, not the website's.
   - The records are classed synthetic and never counted as readers, so there is no security concern. Not a finding.
+
+## 2026-12-21T18:09Z: News__Data 4106db7 (21 Dec 18:03 release) post-check
+
+- 4106db7276aca16410c4d3ae4cde8c387bfd3682 is signed by HdXC7yw9. It is on dev as a single commit on 7911df6.
+- It changes 81 files, all under data/ and src/status/. No code changes.
+- **Scan:** the added lines carry no em dash, key, token, session or trigger id, or script.
+- **base-gov-pt:**
+  - It uses the same IMPIC file of 20 Dec 10:58Z, 76,490,311 bytes, with the note present.
+  - Compared by contract id with 7911df6: the same 1,677 ids. None were added or dropped, and no contract changed beyond its read time.
+  - All objects are withheld. No natural-person contractor carries a name or NIF.
+- POST-CHECK PASS. The pin moves come to me by bytes, under rule 23129df.
