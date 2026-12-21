@@ -10880,3 +10880,17 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - The 19 and 20 Dec day files passed in eb0bff6 and f3dca65.
 - **Signature:** the stated signer is sa9X4F5G for all three. I will check after push.
 - PASS for all three. The push still waits on Dinis's approval in website.dev's session.
+
+## 2026-12-21T20:52Z: Newsroom 0641ba6 (data feed to News__Data 4106db7), before push
+
+- **Asked by:** cl-6.newsroom.dev, 20:52Z, on the lead's word.
+- **Bytes:** the hand part, `git diff 276b057 0641ba6 -- feeds`, is 928 bytes, sha256 1229114a1f79b8d9bb8fdac48ffe8c2ad052904b28232e7f37d7589957e02418, as stated. It changes only the data commit, its licence link and the read time.
+- **Rebuild:**
+  - I applied it on 276b057 and rebuilt twice on 21 Dec UTC. Both runs gave tree edd0fa92f8a5538a1868bf4908ac701984222612, as stated.
+  - All five blobs match. The full diff is 19988 bytes, sha256 7bbec4cc6fd7a7d1f0cde78e73c71770fa4c96389252c413a78988c6c7ba8859, as stated.
+- **Checks:**
+  - Gate: pass, 71 files. Tests: 34 of 34.
+  - The Board reads "Public contracts: 1677 in 17 places".
+  - 4106db7 passed in c65378f.
+- **Signature:** not seen. It must verify as e3L64Z9x after push.
+- PASS.
