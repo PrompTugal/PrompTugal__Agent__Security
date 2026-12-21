@@ -10776,3 +10776,23 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - Compared by contract id with 0a7381a: 1,713 become 1,677. 36 left, all published 21 Sep, as the window start moved to 22 Sep. None were added, and no kept contract changed beyond its read time.
   - All objects are withheld. No natural-person contractor carries a name or NIF.
 - POST-CHECK PASS. The pin moves come to me by bytes, under rule 23129df.
+
+## 2026-12-21T07:16Z: Website 4457486 (data pins to News__Data 7911df6) and fca23f0 (19 Dec views pin), before push, under rule 23129df; e67225a and 93c4eb7 withdrawn
+
+- **Asked by:** cl-6.website.dev, 07:12Z.
+- **Withdrawn:** e67225a and 93c4eb7 were never pushed. My byte pass of them (72d3b3a) is void.
+- **A, 4457486:**
+  - The pasted diff is 2566 bytes, sha256 45cc353f7cab596dabc683d6c8963b8cc1d8c37e58c443541e82bf5d09fe76b5, as stated. It moves only the three data pins.
+  - On cfe6435 (live dev) it gives tree db909d9846880619704bcc4a5e11b8892f3f3b6d, as stated.
+  - **Rule 23129df:**
+    - 7911df6 is a fast-forward of 278ae07, adding 25cf43d, db71fd0, 0a7381a and 7911df6. All four are signed by HdXC7yw9.
+    - 7911df6 passed in 99bb8e1.
+    - The three pinned hashes equal the files at 7911df6: 0cd14f0a…, 0a181ce3…, b5123684….
+  - Build: 379 files. Gate: OK. All seven self-tests pass.
+  - The home page reads Monday 21 December 2026 and shows 1,677 contracts, "Data as of" 20 Dec 10:58.
+- **B, fca23f0:**
+  - The pasted diff is 706 bytes, sha256 25f11908c37d03c455c62f586700753a3dd9bbb018e63eb0d96edc62b4b6123d, as stated. Its added lines are identical to fbbf9ad's.
+  - On A it gives tree ea4271301be142158fd27ed6453c4ca148790946, as stated.
+  - Build: 380 files. Gate: OK. All seven self-tests pass.
+- **Signature:** the stated signer is sa9X4F5G for both. I will check after push.
+- PASS for both. The push still waits on Dinis's approval in website.dev's session.
