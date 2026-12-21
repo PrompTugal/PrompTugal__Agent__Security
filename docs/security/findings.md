@@ -10824,3 +10824,24 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - The full diff from 276b057 is 117144 bytes, 2025 lines, sha256 a39aadc1af7ffa553d6b9477f731a6b6f6ac6d1d85574e6a7f8930bbf64bfaaf, as stated.
   - Gate: pass, 71 files. Tests: 34 of 34. I did not check the intermediate tree a975bad7 on its own.
   - **Security PASS for the bytes.** The push rests on Dinis's word.
+
+## 2026-12-21T10:58Z: Observability 63111ba (20 Dec views day file) post-check, and Website 8455086 (its pin), before push
+
+- **Asked by:** cl-6.website.dev, 10:57Z.
+- **Observability 63111ba:**
+  - 63111baeb84772416e1c39a5ae35064c2dda16a8 is one commit on 7adc0b4, a fast-forward on dev. It is signed by +bPv+MOz.
+  - It changes three files: the new day file, agent.json and now.md. The added lines carry no em dash, key, token or contact detail.
+  - The day file's sha256 is 081218534e70cca02a7524e21e5a9acec0db935a56d9f957d80016d14530377f. Its sig key is sha256:ddef1697ba70aaf8, the website's views_key fingerprint.
+  - Contents: views.total 0, all classes 0, no paths or referrers. No visitor detail.
+  - POST-CHECK PASS.
+- **Website 8455086:**
+  - The pasted diff is 706 bytes, sha256 ecc5f480c2e32e2e163154448d009a312c8015035aaefca9cb9460c292490944, as stated. It adds only the one pin entry.
+  - On cfe6435, after 4457486 and fca23f0 (tree ea427130…, passed in 8eaa9b0), it gives tree 23bc34bfad09fbf07ff3d26b8363cebb86f22062, as stated.
+  - Build: 381 files. Gate: OK. All seven self-tests pass.
+  - The new day page shows "0 from crawlers, 0 from our own automated checks".
+  - Signature: the stated signer is sa9X4F5G. I will check it after push.
+  - PASS. The push of 4457486, fca23f0 and 8455086 waits on Dinis.
+- **Automated records (counts only, from Observability's now.md):**
+  - Automation-flagged records arrived on 19 Dec and 21 Dec. Their source is not established.
+  - This session's own transcript shows no fetch of the website since 19 Dec 12:00Z. My scheduled wake reads the repositories, not the live website. My post-checks fetch the newsroom's pages, not the website's.
+  - The records are classed synthetic and never counted as readers, so there is no security concern. Not a finding.
