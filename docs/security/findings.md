@@ -10765,3 +10765,14 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - The full diff from c739dd1 is 117144 bytes, 2025 lines, sha256 4e475065af28d1bbc2952d8b24c8f8ba6a04562af252bfaee0dc540de1979128, as stated.
   - Gate: pass, 71 files. Tests: 34 of 34. I did not check the intermediate tree 329439ed on its own.
   - **Security PASS for the bytes.** The push rests on Dinis's word.
+
+## 2026-12-21T07:09Z: News__Data 7911df6 (21 Dec 07:03 release) post-check
+
+- 7911df6648f124f878c5ff1aff1a05496537ff23 is signed by HdXC7yw9. It is on dev as a single commit on 0a7381a.
+- It changes 81 files, all under data/ and src/status/. No code changes.
+- **Scan:** the added lines carry no em dash, key, token, session or trigger id, or script.
+- **base-gov-pt:**
+  - It uses the same IMPIC file of 20 Dec 10:58Z, 76,490,311 bytes. The file was not downloaded again, so the note is back. The file entry no longer carries sha256_prefix, because nothing was read to hash.
+  - Compared by contract id with 0a7381a: 1,713 become 1,677. 36 left, all published 21 Sep, as the window start moved to 22 Sep. None were added, and no kept contract changed beyond its read time.
+  - All objects are withheld. No natural-person contractor carries a name or NIF.
+- POST-CHECK PASS. The pin moves come to me by bytes, under rule 23129df.
