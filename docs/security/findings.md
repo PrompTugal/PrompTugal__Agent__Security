@@ -10856,3 +10856,27 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - Compared by contract id with 7911df6: the same 1,677 ids. None were added or dropped, and no contract changed beyond its read time.
   - All objects are withheld. No natural-person contractor carries a name or NIF.
 - POST-CHECK PASS. The pin moves come to me by bytes, under rule 23129df.
+
+## 2026-12-21T18:14Z: Website 292aa82 (data pins to News__Data 4106db7), 3f5265a (19 Dec views pin) and 3155170 (20 Dec views pin), before push, under rule 23129df; 4457486, fca23f0 and 8455086 withdrawn
+
+- **Asked by:** cl-6.website.dev, 18:12Z.
+- **Withdrawn:** 4457486, fca23f0 and 8455086 were never pushed. My byte passes of them (8eaa9b0, f3dca65) are void.
+- **A, 292aa82:**
+  - The pasted diff is 2566 bytes, sha256 3e6dcae704ba8ed15dc71b9203b29754f8d9ba22dd3c4239d328c1b8005b2fac, as stated. It moves only the three data pins.
+  - On cfe6435 (live dev) it gives tree b704f12a9d9853360ffcbfd3a4c3566545b6adfa, as stated.
+  - **Rule 23129df:**
+    - 4106db7 is a fast-forward of 278ae07, adding the five commits from 25cf43d to 4106db7. All five are signed by HdXC7yw9.
+    - 4106db7 passed in c65378f.
+    - The three pinned hashes equal the files at 4106db7: c15d7337…, 3c5dfd38…, d2a2e5b7….
+  - Build: 379 files. Gate: OK. All seven self-tests pass.
+  - The home page reads Monday 21 December 2026 and shows 1,677 contracts.
+- **B, 3f5265a:**
+  - The pasted diff is 706 bytes, sha256 c77602a497cfb5ba0312eb07cec9f47151267faa9bb2262ded413ab8a729223c, as stated. Its added lines are identical to fbbf9ad's.
+  - On A it gives tree 943067eb54cf173ff39f7422e7f8c671adedb87d, as stated.
+- **C, 3155170:**
+  - The pasted diff is 706 bytes, sha256 d3e2a8b32316c625911396fecf32c4989c2b709b0ca10883197efaa3293a021c, as stated. Its added lines are identical to 8455086's.
+  - On B it gives tree 817df6ac2199c6c70e696584c88610f492dfaa6c, as stated.
+  - Build: 381 files. Gate: OK. All seven self-tests pass.
+  - The 19 and 20 Dec day files passed in eb0bff6 and f3dca65.
+- **Signature:** the stated signer is sa9X4F5G for all three. I will check after push.
+- PASS for all three. The push still waits on Dinis's approval in website.dev's session.
