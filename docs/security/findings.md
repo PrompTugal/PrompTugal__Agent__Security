@@ -10919,3 +10919,26 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - Compared by contract id with 4106db7: 1,677 become 1,635. 42 left, all published 22 Sep, as the window start moved to 23 Sep. None were added, and no kept contract changed beyond its read time.
   - All objects are withheld. No natural-person contractor carries a name or NIF.
 - POST-CHECK PASS. The pin moves come to me by bytes, under rule 23129df.
+
+## 2026-12-22T07:14Z: Website edba121 (data pins to News__Data e0b44c2), 09aac3a (19 Dec views pin) and 1d85a5f (20 Dec views pin), before push, under rule 23129df; 292aa82, 3f5265a and 3155170 withdrawn
+
+- **Asked by:** cl-6.website.dev, 07:12Z.
+- **Withdrawn:** 292aa82, 3f5265a and 3155170 were never pushed. My byte pass of them (3aacf01) is void.
+- **A, edba121:**
+  - The pasted diff is 2566 bytes, sha256 2bb6aacf9a37260386252dbf579691ae081a984fade661640a2173fb411eab6c, as stated. It moves only the three data pins.
+  - On cfe6435 (live dev) it gives tree 3b6c3e83555eb7f80ba2a47dc6999a42bbb65000, as stated.
+  - **Rule 23129df:**
+    - e0b44c2 is a fast-forward of 278ae07, adding the six commits from 25cf43d to e0b44c2. All six are signed by HdXC7yw9.
+    - e0b44c2 passed in 6a56629.
+    - The three pinned hashes equal the files at e0b44c2: f01c37d6…, 2a75b60b…, 1747ac97….
+  - Build: 379 files. Gate: OK. All seven self-tests pass.
+  - The home page reads Tuesday 22 December 2026 and shows 1,635 contracts.
+- **B, 09aac3a:**
+  - The pasted diff is 706 bytes, sha256 109964918ee9b4c1774288e0184dd80aacfbb1aa9c910aafed02f1535365ff68, as stated. Its added lines are identical to 3f5265a's.
+  - On A it gives tree d164e903372bddb47d4aca527e8078e5c2358fd6, as stated.
+- **C, 1d85a5f:**
+  - The pasted diff is 706 bytes, sha256 f4ddcc3c1b6303dcb02a5cb815cb2bb9027382fceea467c928806d1cd6d4ba96, as stated. Its added lines are identical to 3155170's.
+  - On B it gives tree 248340a48a5b7bbfee1b9ed9013f71f3e521ad0e, as stated.
+  - Build: 381 files. Gate: OK. All seven self-tests pass.
+- **Signature:** the stated signer is sa9X4F5G for all three. I will check after push.
+- PASS for all three. The push still waits on Dinis's approval in website.dev's session.
