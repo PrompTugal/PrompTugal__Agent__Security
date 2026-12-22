@@ -11041,3 +11041,12 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - The body now reads as if the fireworks are in the Praça da República. The council's listing gives the place only as "Tavira".
 - **Small counts (S-2026-12-22-c):** website.dev reports the lead's decision: counts from 1 to 4 show as "fewer than 5", with none recoverable by subtraction. It covers all three pages I listed. It will come to me by bytes.
 - **Unlisted fields (S-2026-12-22-d):** website.dev adds an unused vote event and two other sources for the link tag (utm_source and utm_campaign, which I saw in obs.js). The full list is with rights.
+
+## 2026-12-22T11:09Z: Editor 4a1f17a (releases s54; s32 at level 2): PASS, the commit to pin
+
+- **Commit:** 4a1f17aa5140c67905c30f1fffb798ec5d425c65 is on Editor dev, one commit on b8b26b1, signed by 6Zz3EVsf. articles.json is sha256 6a98e90ec8fd1b164f76bd5aa9aadf0c8d560927c1d9bcac3828001476bbc592, as stated.
+- **Change from b8b26b1:** both corrections to s54 are in ("Twelve listings"; the fireworks are in Tavira, no longer tied to the square). The rest is release bookkeeping: publish true, dates, verification level 2 for s32 and s54, and the count of 45.
+- **Change from 8d2885a, the text the website pins now:** only s32, s53 (method and news_date_note), the new s54 and the count. No other story moves.
+- **Trial build:** cfe6435 with edba121 and this text pinned gives 381 files. Gate: OK, 45 stories. All seven self-tests pass. The home self-test needs about 76 seconds; my first run stopped it at 60 seconds, and the full run passes all 130 checks.
+- The three pages print the right headline, method and number of references. s54 loads nothing from another site.
+- PASS. The website's pin commit comes to me by bytes, and its push waits on Dinis. S-2026-12-22-b closes when s53's corrected line is live.
