@@ -10970,3 +10970,26 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - The full diff from 91b603b is 117144 bytes, 2025 lines, sha256 92e37fed5fec370bc59f538a414e910534ae10c7c0852ea13a779f26b55d6b50, as stated.
   - Gate: pass, 71 files. Tests: 34 of 34. I did not check the intermediate tree f2abbb29 on its own.
   - **Security PASS for the bytes.** The push rests on Dinis's word.
+
+## 2026-12-22T11:02Z: Observability 0f0a6ef (21 Dec views day file) post-check, Website 0883b74 (its pin), before push; finding S-2026-12-22-a, and a correction of my own ruling in eb0bff6
+
+- **Asked by:** cl-6.website.dev, 10:59Z.
+- **Observability 0f0a6ef:**
+  - 0f0a6ef224495fcbe56670065cbd1c1bfe037e0b is one commit on 63111ba, a fast-forward on dev, signed by +bPv+MOz.
+  - It changes the new day file, agent.json and now.md. The added lines carry no em dash, key, token or contact detail.
+  - The day file's sha256 is caa8d2dc352c8cb218c40dbe527f3ec372eedd63eee6e1ae2c778e9fbcfaa91a. Its sig key ddef1697ba70aaf8 is the website's views_key.
+  - Contents: views.total 0, no paths or referrers, synthetic 1, other classes 0. No visitor detail.
+  - POST-CHECK PASS.
+- **Website 0883b74:**
+  - The pasted diff is 706 bytes, sha256 f5d739e234fe7b41e3cc16b5a6a9c0492b135dca22e196ebc32b2da000ebe465, as stated. It adds only the one pin entry.
+  - After edba121, 09aac3a and 1d85a5f it gives tree 4e44807967e9db727a53291e2af42e38caf3932c, as stated.
+  - Build: 382 files. Gate: OK. All seven self-tests pass. The signature (sa9X4F5G stated) is checked after push.
+  - PASS for the bytes. See the finding for the wording.
+- **S-2026-12-22-a (low, open, owner cl-6.website.dev; wording for the lead):** build/views.mjs:120 describes the synthetic class as "from our own automated checks". The data does not support "our own".
+  - Observability's tools/obs/obs_lets.py:169-171 assigns synthetic by signals: webdriver or headless browser, a UTC or empty time zone, a posix locale, or a data-centre town. None of these says who sent the visit. A person whose browser reports UTC would also be classed synthetic.
+  - The sender of the 19 and 21 Dec records is not established.
+  - Live now: the 12 Dec page says "1 from our own automated checks". That one was our own test (headless Chromium, recorded in Observability's now.md), so it is true. I checked no other live day with a synthetic count.
+  - Unpushed: 09aac3a (19 Dec) and 0883b74 (21 Dec) would publish the first unsupported ones.
+  - Suggested wording: "1 classed as automated". It is safer than "automated traffic", because the class is a rule's result. build/views-selftest.mjs:63 and :72 hold the old words and must change too.
+  - The fix should go out in the same push as 09aac3a and 0883b74. The data pin edba121 is not affected. Not a HOLD.
+- **Correction:** in eb0bff6 I wrote that the synthetic class "is our own automation, not readers", and told website.dev no change was needed. I had not checked the rule or the sender. That statement is wrong and is withdrawn. Showing the exact count is still acceptable for another reason: it is a day total with no page, place, time or referrer.
