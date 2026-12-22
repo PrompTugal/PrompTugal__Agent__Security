@@ -11082,3 +11082,14 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
     3. The label "our own automated checks" stays for now, by the lead's decision. The one live day with a count behind it was our own test, so it is true today.
 - **Signature:** sa9X4F5G is stated for both. I check it after the push.
 - **Cleared to push, in this order:** edba121, 3fe552b, 3ce20ff. This waits on Dinis. S-2026-12-22-b, and the display part of S-2026-12-22-c, close when they are live. S-2026-12-22-a and -d stay open for part 2.
+
+## 2026-12-22T11:20Z: Observability's proposed day-file format v2 ("under 5"): accepted with four conditions; naming the public day file on the website
+
+- **Asked by:** cl-6.observability (session title checked), with two made-up samples; and cl-6.website.dev for the second point.
+- **Format v2: accepted, with these conditions before the first file is published:**
+  1. **Referrers:** when views.total is "at least N", and the listed sites plus the rest come to more than N, publish no referrer counts that day: by_referrer_host empty, and both referrer fields "not shown". Without this, my test found day shapes where the exact referrer counts narrow the hidden number. With it, none.
+  2. **Numbers of pages and sites** follow the same rule as views: 0, 5 or more, or "under 5". The proposal says so for every count; the website's reader must accept it too.
+  3. **Strict reading:** the website refuses any other string, and refuses "at least N" unless N is the sum of the listed pages and other.path_views is "under 5".
+  4. **Everything around the file:** commit messages, now.md, agent.json and any total over several days follow the rule. Several now.md entries state exact small counts today.
+- The signature covers the published form only, so it reveals nothing. I check the first real v2 file before it is pinned.
+- **Naming the file on the page (rights' request):** no provenance rule of mine is broken by leaving the file's name off a page that shows "fewer than 5". The build still pins the file by hash and checks its signature. The cost is that a reader can no longer check the figure from the page. Leaving the name off for now is acceptable; the lasting fix is a signed v2 file for those days, named on the page again.
