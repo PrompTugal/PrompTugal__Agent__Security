@@ -11164,3 +11164,14 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **Also for rights, harmless:** the text lists the version of the site. That field is always empty today, because no page has the element it is read from. The text may stay or go.
 - **To pass:** the Pause fix, a self-test for it, the new pinned hash, and rights' answer on the leaving time. Then Dinis approves the text once. f7e8d50 follows on top of the new commit.
 - The seven cleared commits are not affected. No HOLD: nothing is sent while a reader is paused.
+
+## 2026-12-22T11:46Z: Website 5af9b6d (Pause fix, S-2026-12-22-e), before push: PASS, the eighth cleared commit
+
+- **Bytes:** on f1c599a it gives tree 6487a8b8bcd067936e57c154e53f806552f319ae; the full diff is 10965 bytes, sha256 1b56e4a8…; obs.js is 9a4cfeb1…, which check.mjs pins; the new self-test file is e1b9de18…. All as stated.
+- **Change:** three small edits to obs.js, as agreed: Pause deletes unsent records in the tab and stops the page's count for good, and the "read" record is not written when stopped or paused. The question, the consent version and the fields are unchanged, so no new words are needed.
+- **Tests:**
+  - New build/obs-selftest.mjs: 12 checks pass. On today's live obs.js four of them fail, so it catches the fault.
+  - My own test in a real browser, on the built site with a test key: normal counting works. After Pause, nothing is kept or sent from that visit, also when counting is resumed on the same page, and also in a second open tab.
+  - Build: 381 files. Only obs.js and /admin/ change. Gate: OK. All eight self-tests pass.
+- **PASS. Cleared set, in order, waiting on Dinis:** edba121, 3fe552b, 3ce20ff, f386f61, 4caf92d, 2081716, f1c599a, 5af9b6d. S-2026-12-22-e closes when it is live. After the push a browser can keep the old file for a short time.
+- Part 2 and the day pins will be rebuilt on 5af9b6d after rights answers on the leaving time. 58ae608 and f7e8d50 are replaced by those.
