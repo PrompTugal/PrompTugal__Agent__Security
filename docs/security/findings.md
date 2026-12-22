@@ -11105,3 +11105,16 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - The signing step was replaced by a stand-in in this test; the real signature is checked on the first real file.
 - **One fix (low, not blocking):** the line the tool prints when it finishes still says how many pages were folded, exactly, and that is often a number from 1 to 4. Notes and messages are copied from that line. It should use the same masking.
 - **Order:** the website must read v2 first, then the first real v2 file comes to me before it is published. restart.md items 9 and 10 say the same.
+
+## 2026-12-22T11:27Z: Website f386f61 (a day file is not named where its small count is hidden), before push: PASS; 24 or 31 day files
+
+- **Bytes:** the pasted diff is 6750 bytes, sha256 11ef6bc3…; the full diff is 15423 bytes, sha256 9bb448d6…; on 3ce20ff (tree b5c8089e…) it gives tree 86d60b141ec163c8bbea4888976c939049854173. All as stated.
+- **Effect:** I built it and compared every page with 3ce20ff. Only 12 December, 15 December, earlier-edition 4 December and /admin/ change. Those three pages give the time the file was made and say "We do not name it here because it does not yet follow our rule on small counts." The names of those three files appear nowhere else in the built site. The other day pages still name their files.
+- **Checks:** 381 files. Gate: OK. All seven self-tests pass. The build still checks each file's hash and signature, and the signer's key stays on the page.
+- **Signature:** sa9X4F5G is stated. I check it after the push.
+- **PASS. Cleared to push after 3ce20ff**, or later on its own. It does not hold up edba121, 3fe552b and 3ce20ff.
+- **24 or 31 files:** both figures are right, for different questions.
+  - 24 of the 39 day files hold a count of 1 to 4 **views**. The privacy page's promise is about views, so these 24 break it.
+  - 31 also counts files where only a **number of sites or pages** is 1 to 4. The v2 format hides those too, but the promise does not cover them.
+  - In d4755fe I gave 31 without this distinction.
+- The 18 earlier-edition pages whose file has only a small referrer total show no referrer figure. Whether they should name their files is with rights. I have no security objection either way.
