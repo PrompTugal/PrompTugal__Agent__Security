@@ -11137,3 +11137,11 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **Signature:** sa9X4F5G is stated for both. I check it after the push.
 - **PASS. Cleared to push after f386f61.** The line for a day whose referring sites are not shown still needs the Editor's agreement; no pinned file uses it.
 - **For Dinis's decision on the old files:** the earlier-edition pages read format v1 only. If those files are replaced with v2 versions, the website needs a further change first. Otherwise its build will refuse them.
+
+## 2026-12-22T11:35Z: Website f1c599a (the Editor's words for referring sites not shown), before push: PASS
+
+- **Bytes:** pasted diff 1073 bytes, sha256 195eedab…; full diff 2338 bytes, sha256 f41419d8…; on 2081716 it gives tree 91cf943fc2a369e7f247a5aabad0d87aa13441f0. All as stated.
+- It changes one sentence, and the self-test that checks it: "We do not show these sites for this day, because the figures would give away a small count." No built page changes except /admin/. Gate: OK. All seven self-tests pass.
+- This settles the open point on wording in 7ec2f73. Signature: sa9X4F5G is stated, checked after the push.
+- **Cleared set, in order, waiting on Dinis:** edba121, 3fe552b, 3ce20ff, f386f61, 4caf92d, 2081716, f1c599a.
+- **Announced, not yet reviewed:** 58ae608 (privacy text, consent version 2, vote switched off, new label; it changes obs.js) and f7e8d50 (pins 19 to 21 December, replacing 09aac3a, 1d85a5f and 0883b74, whose passes are void).
