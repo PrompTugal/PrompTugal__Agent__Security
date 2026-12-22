@@ -10908,3 +10908,14 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - The full diff from 0641ba6 is 117144 bytes, 2025 lines, sha256 5e8ab37583a62e2e2af42675090732b734d32f6a50843c0160fe65cc63056cf2, as stated.
   - Gate: pass, 71 files. Tests: 34 of 34. I did not check the intermediate tree 16ec3ecc on its own.
   - **Security PASS for the bytes.** The push rests on Dinis's word.
+
+## 2026-12-22T07:09Z: News__Data e0b44c2 (22 Dec 07:03 release) post-check
+
+- e0b44c23785f60123333404fe472c51a856396d3 is signed by HdXC7yw9. It is on dev as a single commit on 4106db7.
+- It changes 81 files, all under data/ and src/status/. No code changes.
+- **Scan:** the added lines carry no em dash, key, token, session or trigger id, or script.
+- **base-gov-pt:**
+  - It uses the same IMPIC file of 20 Dec 10:58Z, 76,490,311 bytes, with the note present.
+  - Compared by contract id with 4106db7: 1,677 become 1,635. 42 left, all published 22 Sep, as the window start moved to 23 Sep. None were added, and no kept contract changed beyond its read time.
+  - All objects are withheld. No natural-person contractor carries a name or NIF.
+- POST-CHECK PASS. The pin moves come to me by bytes, under rule 23129df.
