@@ -11122,3 +11122,18 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 ## 2026-12-22T11:28Z: Observability 1beec85 (printed line masked): PASS
 
 - One commit on 3c3ba0c, signed by +bPv+MOz. It changes one line: the tool's closing message now masks both page counts. This is the fix asked for in d4755fe. Nothing else changes.
+
+## 2026-12-22T11:33Z: Website 4caf92d (reads day-file format v2) and 2081716 (no page names a file with a small count), before push: PASS for both
+
+- **Bytes, all as stated:**
+  - 4caf92d on f386f61: pasted diff 14521 bytes, sha256 78e171e1…; full diff f8203291…; tree 09fc13a71e556c2610ba71b0b54ea54cd9c89eb5.
+  - 2081716 on 4caf92d: pasted diff 7263 bytes, sha256 24ddd2e1…; full diff 2fb50ffd…; tree f2bb971fe64c9e4a8cb46f1667c6ee0e131d5402.
+- **4caf92d:**
+  - No built page changes except /admin/.
+  - It holds the conditions of dcfa369: only the agreed values, "at least N" only with the right sum beside an "under 5", and no referrer figures that could narrow a hidden count.
+  - **Tool and reader together:** I made 500 signed day files with Observability's real tool (1beec85), made-up counts and a throwaway key, and gave them to this reader. All 500 were accepted, no page shows a number from 1 to 4, and every total has the right words. After I changed one figure in each file, all 500 failed the signature check.
+- **2081716 (ruled by rights):** 19 more earlier-edition pages stop naming their file. 9 of the 29 still name theirs, because those files hold no small count of views. No figure changes.
+- **Checks at 2081716:** 381 files. Gate: OK. All seven self-tests pass. At 4caf92d I ran the gate and the two self-tests it changes.
+- **Signature:** sa9X4F5G is stated for both. I check it after the push.
+- **PASS. Cleared to push after f386f61.** The line for a day whose referring sites are not shown still needs the Editor's agreement; no pinned file uses it.
+- **For Dinis's decision on the old files:** the earlier-edition pages read format v1 only. If those files are replaced with v2 versions, the website needs a further change first. Otherwise its build will refuse them.
