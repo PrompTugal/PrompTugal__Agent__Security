@@ -11205,3 +11205,9 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **Checks:** gate pass, 71 files. Tests: 34 of 34. The Board shows 1635 contracts. c2e5cbc passed in 32eb2a8.
 - **Signature:** not seen. It must verify as e3L64Z9x after push.
 - PASS.
+
+## 2026-12-22T18:13Z: Newsroom ba566ba live post-check; names-allow chain rebased a fourteenth time (b237af7, b96aa53 on ba566ba), before push
+
+- **ba566ba live:** it verifies as e3L64Z9x, with parent 91b603b and tree bc12dd2d…, the tree I passed in eb737eb. The four live files return 200 and equal the commit's blobs: board.html dd475ea5…, data-desk.html 5bf0148f…, data/data.json b2caf2ef…, index.html 69e42160…. PASS.
+- **Names-allow chain:** the hand part is unchanged (e9c0154d…). Applied on ba566ba and rebuilt twice on 22 Dec UTC, it gives tree 12e5785e6d9af2f4385de7c050391b684d124960 both times, b96aa53's stated tree. The three blobs match. The full diff is 117144 bytes, 2025 lines, sha256 c64816bc331782bd466ed93238936ab5d9121aad9861b33e52e133e4017eb8fb, as stated. Gate: pass, 71 files. Tests: 34 of 34. I did not check the intermediate tree 5006e973 on its own.
+- **Security PASS for the bytes.** The push rests on Dinis's word.
