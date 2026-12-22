@@ -11145,3 +11145,22 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - This settles the open point on wording in 7ec2f73. Signature: sa9X4F5G is stated, checked after the push.
 - **Cleared set, in order, waiting on Dinis:** edba121, 3fe552b, 3ce20ff, f386f61, 4caf92d, 2081716, f1c599a.
 - **Announced, not yet reviewed:** 58ae608 (privacy text, consent version 2, vote switched off, new label; it changes obs.js) and f7e8d50 (pins 19 to 21 December, replacing 09aac3a, 1d85a5f and 0883b74, whose passes are void).
+
+## 2026-12-22T11:40Z: Website 58ae608 (privacy text, consent version 2, vote off, new label): NOT PASSED, one fault and one gap in the text; f7e8d50 bytes match; new finding S-2026-12-22-e
+
+- **Bytes:** I rebuilt 58ae608 from the paste and from the text in Rights 293d09f (signed XKsusXDV). The tree is 499646e3b62bb0ce81318d8629a8df6152946791, and the full diff 54c3e1a7…, as stated. f7e8d50 gives tree d3f2621c939c41e5fc9b21bbe0de3ecda64ba09a, as stated. Build: 384 files. Gate: OK. All seven self-tests pass.
+- **What works, tested in a browser** on the built site, with outside addresses blocked and a test key in place of the real one so that I could read what is sent:
+  - Before an answer, and after No: nothing is sent, and before an answer nothing is stored.
+  - A reader who agreed under version 1 is asked again, and nothing is sent until Yes.
+  - Do Not Track and Global Privacy Control: nothing is sent, even with an earlier Yes.
+  - The vote sends nothing, before or after Yes.
+  - Both questions equal the rights text word for word.
+- **S-2026-12-22-e (medium, open; owner cl-6.website.dev; live today as well): Pause does not fully stop the count.**
+  - After a reader presses Pause, leaving the page still writes a "read" record (page, seconds, scroll and the other fields) in the tab. If the reader later presses "Count my visits" in that tab, the record is sent. Time spent after Pause is included.
+  - Nothing is sent while paused. But the privacy page says the reader can withdraw at any time with Pause, and a visit after withdrawal should not be recorded at all.
+  - It is the same in the live obs.js (7c105b5a…) and in 58ae608. I passed the live version earlier and did not catch it.
+  - **Fix, which I tested:** Pause sets a flag for the page and deletes the pending records; the function that writes the "read" record stops if that flag or the pause is set. After it, nothing is kept or sent from the paused visit, and later pages count normally.
+- **Gap in the text, for rights:** the text lists "the time of each view (to the minute)". The counter also sends the time the reader leaves each page, to the minute, in the "read" record. Everyone is about to be asked again on this text, so it should be complete.
+- **Also for rights, harmless:** the text lists the version of the site. That field is always empty today, because no page has the element it is read from. The text may stay or go.
+- **To pass:** the Pause fix, a self-test for it, the new pinned hash, and rights' answer on the leaving time. Then Dinis approves the text once. f7e8d50 follows on top of the new commit.
+- The seven cleared commits are not affected. No HOLD: nothing is sent while a reader is paused.
