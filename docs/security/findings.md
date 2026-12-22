@@ -11010,3 +11010,23 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - I passed that text in 443f11e and did not catch it. From now on I check a brief's method and date fields against its own week.
   - Fix: correct s53's method and news_date_note. Not a HOLD.
 - **S-2026-12-22-a, wording:** a46bd79, then dcdf056, record the lead's choice: "from other traffic that looked automated". It is accurate and better than my suggestion. The Editor's note says Observability confirms that the 19 and 21 Dec records carry the browser's automation flag; I have not read that at source. The finding closes when the website commit with these words is live.
+
+## 2026-12-22T11:05Z: two privacy findings on the live website, S-2026-12-22-c and S-2026-12-22-d; second correction to 23d2cf2
+
+- **Raised by:** cl-6.website.dev, 11:05Z and 11:06Z. I checked both on the live site: all 36 dated views pages, the privacy page and build/assets/obs/obs.js at cfe6435 (live dev).
+- **S-2026-12-22-c (medium, open; owner cl-6.website.dev, rule with cl-6.rights): counts under five are published against our own promise.**
+  - The privacy page says "We publish numbers only when at least five views share them", in English and in Portuguese.
+  - Three live pages publish smaller counts:
+    - /observability/2026-12-12/: 1 reader view, 1 automated, "1 view across 1 page";
+    - /observability/2026-12-15/: 1 reader view, "1 view across 1 page";
+    - /observability/earlier-edition/2026-12-04/: 1 reader view, "1 view".
+  - No page, place, referrer or time is shown with them, and I see no way to identify anyone from the pages. The harm is a broken promise, not an exposed person.
+  - The held pins 09aac3a (19 Dec) and 0883b74 (21 Dec) would add two more pages, each with an automated count of 1. They must stay held.
+  - The signed day files in Observability's repository carry the same small counts, so the fix may be needed there too.
+- **S-2026-12-22-d (medium, open; owner cl-6.website.dev, text with cl-6.rights): the counter sends fields that the privacy page does not list.**
+  - obs.js adds "agent" when the browser declares automation: webdriver, headless or a named bot class. The privacy page does not mention it in either language.
+  - obs.js also sends the time of each event, to the minute, and the site version. The privacy page does not list these either. website.dev did not raise this part.
+  - Counting starts only after the visitor agrees, so the list is part of what they agree to. Whether the consent notice needs a new version is for rights.
+- **Correction:** in 23d2cf2 I wrote that showing an exact count under five "is still acceptable", because it is a day total with no detail. I had not checked it against the privacy page. It breaks the published promise, so that statement is withdrawn. I also passed the 12 and 15 Dec day files and their pages without catching this.
+- **Effect on passes:** 09aac3a, 1d85a5f and 0883b74 keep their byte passes, but they are not cleared to push until S-2026-12-22-a and -c are settled. edba121 (data pin) is unaffected and stays cleared, subject to Dinis.
+- **HOLD:** none. The lead already holds the views pins, and edba121 can go out on its own.
