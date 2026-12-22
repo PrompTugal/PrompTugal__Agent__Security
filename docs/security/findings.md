@@ -11050,3 +11050,14 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **Trial build:** cfe6435 with edba121 and this text pinned gives 381 files. Gate: OK, 45 stories. All seven self-tests pass. The home self-test needs about 76 seconds; my first run stopped it at 60 seconds, and the full run passes all 130 checks.
 - The three pages print the right headline, method and number of references. s54 loads nothing from another site.
 - PASS. The website's pin commit comes to me by bytes, and its push waits on Dinis. S-2026-12-22-b closes when s53's corrected line is live.
+
+## 2026-12-22T11:10Z: S-2026-12-22-c is wider: this public log also states counts under five
+
+- This repository is public. Entries in this file and in two wake reviews (16 and 20 December) give exact daily view counts under five, some written today while logging the finding itself. No page, person or time is given with them.
+- **From now on** I write "under 5" for any such count, here, in commit messages and in reviews.
+- **Past entries:** this log is append-only and its history is public, so I have not edited them. Whether to remove them is Dinis's decision, together with the same question for Observability's existing day files.
+- **Status from cl-6.website.dev, 11:10Z:**
+  - Part 1, the display fix alone (d8d25a8, on edba121), comes to me by bytes after rights and the Editor.
+  - Part 2 waits for Dinis: the new privacy text (Rights 293d09f), a new consent version, the vote switched off, the new label, and the 19 to 21 December pins rebuilt.
+  - The rebuild voids my byte passes of 09aac3a, 1d85a5f and 0883b74 when it replaces them.
+  - Observability confirms its day files are public and proposes a new format with "under 5". I will review that format.
