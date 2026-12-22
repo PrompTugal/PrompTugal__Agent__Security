@@ -10993,3 +10993,20 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - Suggested wording: "1 classed as automated". It is safer than "automated traffic", because the class is a rule's result. build/views-selftest.mjs:63 and :72 hold the old words and must change too.
   - The fix should go out in the same push as 09aac3a and 0883b74. The data pin edba121 is not affected. Not a HOLD.
 - **Correction:** in eb0bff6 I wrote that the synthetic class "is our own automation, not readers", and told website.dev no change was needed. I had not checked the rule or the sender. That statement is wrong and is withdrawn. Showing the exact count is still acceptable for another reason: it is a day total with no page, place, time or referrer.
+
+## 2026-12-22T11:03Z: Editor 63a290b (s32 update): text PASS; Editor 7ad913e (s54 draft): NOT PASSED, three fixes; finding S-2026-12-22-b on live s53; a46bd79 and dcdf056 (observability words)
+
+- **Signatures:** 7ad913e, 63a290b, a46bd79 and dcdf056 are on Editor dev in one line on 8d2885a, all signed by 6Zz3EVsf. articles.json is sha256 1af0379b… at 7ad913e and 101b4161… at 63a290b, as stated.
+- **s32, 63a290b: PASS for the text.** I recomputed every figure from News__Data e0b44c2:
+  - 1,635 contracts, 23 Sep to 19 Dec, EUR 112.855m; 975 direct awards (59.6%), EUR 24.564m (21.77%).
+  - Lisbon 313 of 438 (71.5%), 27.8% by value. Algarve 662 of 1,197 (55.3%), 19.4% by value.
+  - Largest direct award: Lagoa, EUR 1,376,500, 6 Oct.
+  - No individual is named. news_date_note and status still describe the 6 Dec file. The site does not print them, so they do not block, but they should be corrected.
+- **s54, 7ad913e: NOT PASSED.** All ten URLs are in the e0b44c2 events record, and the dates and places match it except as below.
+  1. **Fireworks, wrong evening:** the standfirst says "a fireworks show on New Year's Day" and the body says it "follows on 1 January". The council's own page gives 1 January 2027, 00:00 to 00:20. That is midnight on New Year's Eve. A reader could turn up on the wrong evening.
+  2. **Method, printed on the page:** it says record 539f123 and dates "between 12 and 18 December". It should say e0b44c2 and 26 December to 1 January. news_date_note has the same stale text.
+  3. **"Each listing linked below":** the 27 December craft show and the 30 December Tavira workshop are separate listings and are not linked. Both are in the record.
+- **S-2026-12-22-b (low, open, owner cl-6.editor):** the live page promptugal.news/stories/s53/ (19 to 25 December) prints the same Method line, "539f123 … between 12 and 18 December". It is carried over from s38 and is wrong for s53. The record used was 9c1017e.
+  - I passed that text in 443f11e and did not catch it. From now on I check a brief's method and date fields against its own week.
+  - Fix: correct s53's method and news_date_note. Not a HOLD.
+- **S-2026-12-22-a, wording:** a46bd79, then dcdf056, record the lead's choice: "from other traffic that looked automated". It is accurate and better than my suggestion. The Editor's note says Observability confirms that the 19 and 21 Dec records carry the browser's automation flag; I have not read that at source. The finding closes when the website commit with these words is live.
