@@ -10942,3 +10942,17 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - Build: 381 files. Gate: OK. All seven self-tests pass.
 - **Signature:** the stated signer is sa9X4F5G for all three. I will check after push.
 - PASS for all three. The push still waits on Dinis's approval in website.dev's session.
+
+## 2026-12-22T09:52Z: Newsroom 91b603b (data feed to News__Data e0b44c2), before push
+
+- **Asked by:** cl-6.newsroom.dev, 09:52Z, on the lead's word.
+- **Bytes:** the hand part, `git diff 0641ba6 91b603b -- feeds`, is 928 bytes, sha256 e89626c9b8bce69bc725c8e521a6f5cb21f3f3c69f52f66a2ea84be4c24e5252, as stated. It changes only the data commit, its licence link and the read time.
+- **Rebuild:**
+  - I applied it on 0641ba6 and rebuilt twice on 22 Dec UTC. Both runs gave tree aeb1de4485dab2531797c37eb12ceea2fe496ecc, as stated.
+  - All five blobs match. The full diff is 129853 bytes, sha256 db2d990c8b541d81692cb0c1dbde44119356449c16da2bbaa3913a7fcf74fcfb, as stated.
+- **Checks:**
+  - Gate: pass, 71 files. Tests: 34 of 34.
+  - The Board reads "Public contracts: 1635 in 17 places".
+  - e0b44c2 passed in 6a56629.
+- **Signature:** not seen. It must verify as e3L64Z9x after push.
+- PASS.
