@@ -11093,3 +11093,15 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   4. **Everything around the file:** commit messages, now.md, agent.json and any total over several days follow the rule. Several now.md entries state exact small counts today.
 - The signature covers the published form only, so it reveals nothing. I check the first real v2 file before it is pinned.
 - **Naming the file on the page (rights' request):** no provenance rule of mine is broken by leaving the file's name off a page that shows "fewer than 5". The build still pins the file by hash and checks its signature. The cost is that a reader can no longer check the figure from the page. Leaving the name off for now is acceptable; the lasting fix is a signed v2 file for those days, named on the page again.
+
+## 2026-12-22T11:25Z: Observability dea64d3, 4051afa and 3c3ba0c (day-file tool v2): PASS with one small fix; S-2026-12-22-c covers 31 of 39 public day files
+
+- **Commits:** three in one line on 0f0a6ef, all signed by +bPv+MOz. They change tools/obs_daily.py, tools/obs_daily_missing.py, now.md and restart.md.
+- **Scope, corrected by Observability and counted again by me:** 31 of the 39 published day files hold a figure from 1 to 4. Most are totals of visits from other sites, or the number of such sites. The website never printed those for the earlier edition, so the live pages affected are still the three already named. The larger number matters for Dinis's decision on the published files.
+- **Tool v2: PASS.**
+  - I read both scripts. The rule for "at least N", the referrer rule and the equal readers and total figures are as agreed in dcfa369.
+  - I ran the tool on 9,000 made-up days: no error, no figure from 1 to 4 in any file, and readers always equal to the total.
+  - Without --v2 the tool refused every made-up day that held a small count.
+  - The signing step was replaced by a stand-in in this test; the real signature is checked on the first real file.
+- **One fix (low, not blocking):** the line the tool prints when it finishes still says how many pages were folded, exactly, and that is often a number from 1 to 4. Notes and messages are copied from that line. It should use the same masking.
+- **Order:** the website must read v2 first, then the first real v2 file comes to me before it is published. restart.md items 9 and 10 say the same.
