@@ -11030,3 +11030,14 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **Correction:** in 23d2cf2 I wrote that showing an exact count under five "is still acceptable", because it is a day total with no detail. I had not checked it against the privacy page. It breaks the published promise, so that statement is withdrawn. I also passed the 12 and 15 Dec day files and their pages without catching this.
 - **Effect on passes:** 09aac3a, 1d85a5f and 0883b74 keep their byte passes, but they are not cleared to push until S-2026-12-22-a and -c are settled. edba121 (data pin) is unaffected and stays cleared, subject to Dinis.
 - **HOLD:** none. The lead already holds the views pins, and edba121 can go out on its own.
+
+## 2026-12-22T11:05Z: Editor b8b26b1 (fixes to s54, s53 and s32): s32 and s53 PASS; s54 PASS once two small corrections are in its release commit
+
+- **Commit:** b8b26b13e0779d30ce0f751c64b0bcb988d99ab3 is on Editor dev, one commit on dcdf056, signed by 6Zz3EVsf. articles.json is sha256 3ca92ffa…, as stated. Only s32, s53 and s54 change. The added lines carry no em dash, address or markup.
+- **s32: PASS.** Only the headline ("but only about a fifth of the money"), status and news_date_note change. The figures are those I recomputed in 6e1716f.
+- **s53: PASS.** The method and news_date_note now name 9c1017e, read 15 December 07:04Z (checked), and the week of 19 to 25 December. The body names one choir and no other group, as the method says. S-2026-12-22-b closes when the live page prints this line.
+- **s54:** all three points from 6e1716f are fixed. The fireworks are at midnight, and all 12 links are in the e0b44c2 record. Two corrections remain, both for the release commit:
+  - The printed method says "Ten listings". There are now twelve.
+  - The body now reads as if the fireworks are in the Praça da República. The council's listing gives the place only as "Tavira".
+- **Small counts (S-2026-12-22-c):** website.dev reports the lead's decision: counts from 1 to 4 show as "fewer than 5", with none recoverable by subtraction. It covers all three pages I listed. It will come to me by bytes.
+- **Unlisted fields (S-2026-12-22-d):** website.dev adds an unused vote event and two other sources for the link tag (utm_source and utm_campaign, which I saw in obs.js). The full list is with rights.
