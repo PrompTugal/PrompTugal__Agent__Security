@@ -11189,3 +11189,10 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **For Dinis, with the text:** it says "We publish numbers only when at least five views share them". The website keeps that promise after this push. 24 public day files in Observability's repository do not, and 519c30c pins two of them (19 and 21 December), whose pages do not name them. Replacing the old files would make the sentence true everywhere.
 - **Push order:** the eight cleared commits first, or together with these: edba121, 3fe552b, 3ce20ff, f386f61, 4caf92d, 2081716, f1c599a, 5af9b6d, then a375b70 and 519c30c. The last two only after Dinis approves the text by name.
 - S-2026-12-22-a and -d close when a375b70 is live. Signature sa9X4F5G is checked after the push.
+
+## 2026-12-22T18:09Z: News__Data c2e5cbc (22 Dec 18:03 release) post-check
+
+- c2e5cbca9e7192bc03175341a80f099bfb1963a2 is signed by HdXC7yw9. It is on dev as a single commit on e0b44c2.
+- It changes 81 files, all under data/ and src/status/. The added lines carry no em dash, key, token, session or trigger id, or script.
+- **base-gov-pt:** the same IMPIC file of 20 Dec 10:58Z, with the note present. The same 1,635 contract ids as e0b44c2, and no contract changed beyond its read time. All objects are withheld. No natural-person contractor carries a name or NIF.
+- POST-CHECK PASS. The pin moves come to me by bytes, under rule 23129df.
