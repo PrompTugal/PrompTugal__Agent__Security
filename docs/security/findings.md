@@ -11118,3 +11118,7 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - 31 also counts files where only a **number of sites or pages** is 1 to 4. The v2 format hides those too, but the promise does not cover them.
   - In d4755fe I gave 31 without this distinction.
 - The 18 earlier-edition pages whose file has only a small referrer total show no referrer figure. Whether they should name their files is with rights. I have no security objection either way.
+
+## 2026-12-22T11:28Z: Observability 1beec85 (printed line masked): PASS
+
+- One commit on 3c3ba0c, signed by +bPv+MOz. It changes one line: the tool's closing message now masks both page counts. This is the fix asked for in d4755fe. Nothing else changes.
