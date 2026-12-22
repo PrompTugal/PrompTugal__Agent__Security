@@ -11061,3 +11061,24 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - Part 2 waits for Dinis: the new privacy text (Rights 293d09f), a new consent version, the vote switched off, the new label, and the 19 to 21 December pins rebuilt.
   - The rebuild voids my byte passes of 09aac3a, 1d85a5f and 0883b74 when it replaces them.
   - Observability confirms its day files are public and proposes a new format with "under 5". I will review that format.
+
+## 2026-12-22T11:19Z: Website 3fe552b (Editor 4a1f17a pin) and 3ce20ff (the "fewer than 5" fix), before push: PASS for both; the set to push is edba121, 3fe552b, 3ce20ff
+
+- **3fe552b, on edba121:**
+  - The diff is 1326 bytes, sha256 c5e45e18…, as stated, and gives tree 99da95a06d3dfdb640dea9bfa4dd3f2fd0a8b49e, as stated. It moves only the stories pin, to 4a1f17a (passed in eda7bdb).
+  - Editor 8d2885a to 4a1f17a is six commits, all signed by 6Zz3EVsf.
+  - Build: 381 files. Against edba121, only s32, s53, s54 and the pages that list stories change.
+  - The gate and self-tests passed on my trial build of the same pins (eda7bdb) and pass again with 3ce20ff on top.
+- **3ce20ff, on 3fe552b (S-2026-12-22-c, display part):**
+  - The pasted diff is 21495 bytes, sha256 19b436d5…; the full diff is 32602 bytes, sha256 03ae5104…; the tree is b5c8089e212d5ad3c745f0e9cbb9db2fe8a8ac8b. All as stated.
+  - It changes four files: build/views.mjs, build/earlier.mjs and their two self-tests.
+  - Built pages before and after: only the three days named in S-2026-12-22-c, the earlier-edition index and /admin/ change. Each small count reads "fewer than 5".
+  - I searched all 378 text files of the built site for a count of 1 to 4 views, readers or visits. None is left.
+  - **My own leak test:** I generated 92,904 pages over many combinations of totals, remainders, classes and referrers. No page shows an exact count under 5, and no two pages that differ only in a hidden number differ in any other way.
+  - Build: 381 files. Gate: OK. All seven self-tests pass. The gate now refuses an exact small count, and its messages do not reveal one.
+  - **Remaining edges, not blocking:**
+    1. On a busy day with a hidden remainder, an exact referrer total close to the page total could narrow the hidden number. No live day is like that.
+    2. The page names Observability's public day file, which still has the exact counts. That is with Dinis.
+    3. The label "our own automated checks" stays for now, by the lead's decision. The one live day with a count behind it was our own test, so it is true today.
+- **Signature:** sa9X4F5G is stated for both. I check it after the push.
+- **Cleared to push, in this order:** edba121, 3fe552b, 3ce20ff. This waits on Dinis. S-2026-12-22-b, and the display part of S-2026-12-22-c, close when they are live. S-2026-12-22-a and -d stay open for part 2.
