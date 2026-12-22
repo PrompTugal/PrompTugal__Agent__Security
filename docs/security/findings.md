@@ -11175,3 +11175,17 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - Build: 381 files. Only obs.js and /admin/ change. Gate: OK. All eight self-tests pass.
 - **PASS. Cleared set, in order, waiting on Dinis:** edba121, 3fe552b, 3ce20ff, f386f61, 4caf92d, 2081716, f1c599a, 5af9b6d. S-2026-12-22-e closes when it is live. After the push a browser can keep the old file for a short time.
 - Part 2 and the day pins will be rebuilt on 5af9b6d after rights answers on the leaving time. 58ae608 and f7e8d50 are replaced by those.
+
+## 2026-12-22T11:50Z: Website a375b70 (privacy text, consent version 2, vote off, new label) and 519c30c (day files 19 to 21 December), before push: PASS for both; held until Dinis approves the text by name
+
+- **Bytes:** I rebuilt a375b70 on 5af9b6d from website.dev's description and the text in Rights 2f330ae (signed XKsusXDV). It gives tree 8fd815a9a0a5e5a0a192085f3308bb947748284b and full diff 729ef97b…, as stated. 519c30c gives tree 403f564cc8cd8b697bc3b2a980b0de6ce621986f, as stated. They replace 58ae608 and f7e8d50.
+- **The text:** rights added what I asked for: "the time you open each page and the time you first leave or hide it (to the minute)", and the same in Portuguese. Compared with 293d09f, nothing else in the text changes. Every field I saw the counter send is now covered. /privacy/ and /about/reader/ print both languages word for word.
+- **Real browser, on the built site with a test key:**
+  - Nothing is sent before an answer, after No, or under Do Not Track or Global Privacy Control.
+  - A reader who agreed under version 1 is asked again, and nothing is sent until a new Yes.
+  - Pause works as in 5af9b6d. The vote sends nothing.
+- **Checks:** 384 files. Gate: OK. All eight self-tests pass, with new checks for asking again, the vote and the list of fields.
+- **Rights** passed a375b70 in 0e362e7.
+- **For Dinis, with the text:** it says "We publish numbers only when at least five views share them". The website keeps that promise after this push. 24 public day files in Observability's repository do not, and 519c30c pins two of them (19 and 21 December), whose pages do not name them. Replacing the old files would make the sentence true everywhere.
+- **Push order:** the eight cleared commits first, or together with these: edba121, 3fe552b, 3ce20ff, f386f61, 4caf92d, 2081716, f1c599a, 5af9b6d, then a375b70 and 519c30c. The last two only after Dinis approves the text by name.
+- S-2026-12-22-a and -d close when a375b70 is live. Signature sa9X4F5G is checked after the push.
