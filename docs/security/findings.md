@@ -11283,3 +11283,13 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - It changes 81 files, all under data/ and src/status/. The added lines carry no em dash, key, token, session or trigger id, or script.
 - **base-gov-pt:** the same IMPIC file of 20 Dec 10:58Z, with the note present. The same 1,617 contract ids as 2c063ad, and no contract changed beyond its read time. All objects are withheld. No natural-person contractor carries a name or NIF.
 - POST-CHECK PASS. The pin moves come to me by bytes, under rule 23129df.
+
+## 2026-12-23T20:52Z: Newsroom 744fbff (data feed to News__Data ae44a1c), before push
+
+- **Asked by:** cl-6.newsroom.dev, 20:52Z, on the lead's word.
+- **Bytes:** the hand part, `git diff dafa190 744fbff -- feeds`, is 928 bytes, sha256 3e39cb2aa2fadca5ed63137883fa8a321eb9fd3ad8387d57caf0aecb14be8108, as stated. It changes only the data commit, its licence link and the read time.
+- **Rebuild:** applied on dafa190 and built twice on 23 Dec UTC, it gives tree d60717b8119418e7d45246549ffcc88e1408533e both times, as stated. All five blobs match. The full diff is 19988 bytes, sha256 f8a39fdf27d1c036c76bac63d24595459ec1645a556bf56ea0b9346e0b958b07, as stated.
+- **Checks:** gate pass, 71 files. Tests: 34 of 34. The Board shows 1617 contracts. ae44a1c passed in ea24a3f.
+- **Signature:** not seen. It must verify as e3L64Z9x after push.
+- PASS.
+- **Names-allow chain:** the lead agreed to rebase it once, when Dinis approves. It stays at 3bc0194 and eb64c28 until then, and comes to me before the push.
