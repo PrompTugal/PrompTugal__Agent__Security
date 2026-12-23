@@ -11251,3 +11251,10 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - Two commits on bc432ee, both signed by +bPv+MOz. They add the day file and update now.md and agent.json.
 - The pushed file is sha256 30833cd596b9cd7b22d9a4b2bc582230ee7ac4cdd644836b7aa04149c8b45c3d, the one I passed in 0b5165a. The notes state no exact view count under five in the added lines, and record the source of the 11 records correctly.
 - The website's pin of this file comes to me by bytes. It must sit on 4caf92d or later, because the live website cannot read v2.
+
+## 2026-12-23T11:04Z: source of the automated records of 19, 21, 22 and 23 December narrowed down (S-2026-12-22-a, S-2026-12-23-a)
+
+- **Observability, from the records (11:04Z):** every readable one names promptugal.news as its site, none a local address. None is timed between 11:30Z and 11:47Z on 22 December. All carry the browser's own webdriver flag. No place is filled in.
+- **cl-6.website.dev (11:07Z):** it replayed its three browser tests of 22 December in a safe setup and none of its records got out. It ran none on 19, 20 or 21 December. Its block had the same gap as mine, and it has changed its method too.
+- **Conclusion:** these are visits to the live site by an automated browser that accepted the counter's question. They are not from local tests by website.dev or me. Who runs it is not known, and nobody is to look for a person. It could be another of our agents opening the live site, so "our own" stays unsupported and "looked automated" is right.
+- No action. S-2026-12-23-a stays closed as to cause. The wording part of S-2026-12-22-a closes when a375b70 is live.
