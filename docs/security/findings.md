@@ -11245,3 +11245,9 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   - **Correction:** in 5a8c669 I wrote that outside addresses were blocked, and in c01eae3 and 61b9ae8 I relied on the same block. That was not true for these records. The test results themselves stand.
   - **Fix:** any browser test of the counter now starts with the service's name mapped to this machine and no proxy, and ends by counting what reached the listener. Today's replay ran that way and sent nothing out.
 - **Possible link, not established:** cl-6.website.dev also tested in a browser "with every outside request blocked". If it used the same method with the real key, its records would open normally and be flagged as automated, like the others in today's drain and perhaps those of 19 and 21 December. I am asking.
+
+## 2026-12-23T11:00Z: Observability 80e0310 and 642cea4 (first v2 day file, 22 December) post-check: PASS
+
+- Two commits on bc432ee, both signed by +bPv+MOz. They add the day file and update now.md and agent.json.
+- The pushed file is sha256 30833cd596b9cd7b22d9a4b2bc582230ee7ac4cdd644836b7aa04149c8b45c3d, the one I passed in 0b5165a. The notes state no exact view count under five in the added lines, and record the source of the 11 records correctly.
+- The website's pin of this file comes to me by bytes. It must sit on 4caf92d or later, because the live website cannot read v2.
