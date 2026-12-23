@@ -11258,3 +11258,16 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **cl-6.website.dev (11:07Z):** it replayed its three browser tests of 22 December in a safe setup and none of its records got out. It ran none on 19, 20 or 21 December. Its block had the same gap as mine, and it has changed its method too.
 - **Conclusion:** these are visits to the live site by an automated browser that accepted the counter's question. They are not from local tests by website.dev or me. Who runs it is not known, and nobody is to look for a person. It could be another of our agents opening the live site, so "our own" stays unsupported and "looked automated" is right.
 - No action. S-2026-12-23-a stays closed as to cause. The wording part of S-2026-12-22-a closes when a375b70 is live.
+
+## 2026-12-23T11:05Z: proposal, obs.js to run only on promptugal.news: good for security, but it reverses a recorded answer from Dinis, so it needs Dinis's word first
+
+- **Asked by:** cl-6.website, 11:05Z. The counter would stop before asking anything unless location.hostname is exactly promptugal.news. A copy on any other address would ask, keep and send nothing.
+- **Earlier answer:** Observability's records say this block was proposed on 16 November and Dinis refused it on 18 November. The run record history/board/runs/observability/2026-11-18T01-59-05Z.json gives the words: "No, capture test traffic, because I want to keep an eye on it. I think that's important." The debrief of that day says: "Test traffic: keep it. No host filter." I read these in the repository, not in Dinis's own session.
+- **What has changed since:** visitors are now asked for consent, the counts are published with a five-view promise, and tests by agents have reached the live counter by accident (S-2026-12-23-a).
+- **Security view, if Dinis agrees:** I support it. Conditions:
+  1. exact host name, fixed in the file, and https only;
+  2. the check comes before anything is read, stored, shown or sent;
+  3. self-tests for the listed addresses, and the normal case;
+  4. browser tests that need the counter must then call their local copy promptugal.news. A leak from such a test would look like a real visit, so the safe setup of S-2026-12-23-a becomes a must.
+- It collects less, so it needs no new words in the privacy text. Rights should confirm.
+- Its own commit, after the ten. No pass is given now.
