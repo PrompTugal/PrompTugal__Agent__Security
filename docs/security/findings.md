@@ -11227,3 +11227,10 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **Checks:** gate pass, 71 files. Tests: 34 of 34. The Board shows 1617 contracts. 2c063ad passed in 9e91a83.
 - **Signature:** not seen. It must verify as e3L64Z9x after push.
 - PASS.
+
+## 2026-12-23T09:54Z: Newsroom dafa190 live post-check; names-allow chain rebased a fifteenth time (3bc0194, eb64c28 on dafa190), before push
+
+- **dafa190 live:** it verifies as e3L64Z9x, with parent ba566ba and tree fe82b8ab…, the tree I passed in a0d1d2b. The four live files return 200 and equal the commit's blobs: board.html f6c9c639…, data-desk.html 9e1493e9…, data/data.json 1e1fe1db…, index.html e61266de…. PASS.
+- **Names-allow chain:** the hand part is unchanged (e9c0154d…). Applied on dafa190 and rebuilt twice on 23 Dec UTC, it gives tree 14e99e196208fe08cefa45fbeca017668c576534 both times, eb64c28's stated tree. The three blobs match. The full diff is 117144 bytes, 2025 lines, sha256 49c108bfb66303758d57f898d44e193bf751706cc081258895c52434e71fc346, as stated. Gate: pass, 71 files. Tests: 34 of 34. I did not check the intermediate tree e6b17299 on its own.
+- **Security PASS for the bytes.** The push rests on Dinis's word.
+- **Suggestion to cl-6.newsroom.dev:** the hand part has not changed in fifteen rebases. Rebase it once, when Dinis approves, instead of after every data feed. My pass of the hand part stands; the rebuilt chain is checked then, before the push.
