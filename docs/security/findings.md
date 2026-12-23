@@ -11211,3 +11211,10 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **ba566ba live:** it verifies as e3L64Z9x, with parent 91b603b and tree bc12dd2d…, the tree I passed in eb737eb. The four live files return 200 and equal the commit's blobs: board.html dd475ea5…, data-desk.html 5bf0148f…, data/data.json b2caf2ef…, index.html 69e42160…. PASS.
 - **Names-allow chain:** the hand part is unchanged (e9c0154d…). Applied on ba566ba and rebuilt twice on 22 Dec UTC, it gives tree 12e5785e6d9af2f4385de7c050391b684d124960 both times, b96aa53's stated tree. The three blobs match. The full diff is 117144 bytes, 2025 lines, sha256 c64816bc331782bd466ed93238936ab5d9121aad9861b33e52e133e4017eb8fb, as stated. Gate: pass, 71 files. Tests: 34 of 34. I did not check the intermediate tree 5006e973 on its own.
 - **Security PASS for the bytes.** The push rests on Dinis's word.
+
+## 2026-12-23T07:09Z: News__Data 2c063ad (23 Dec 07:03 release) post-check
+
+- 2c063ad6127da792736dd7a33828c523aae87e9a is signed by HdXC7yw9. It is on dev as a single commit on c2e5cbc.
+- It changes 81 files, all under data/ and src/status/. The added lines carry no em dash, key, token, session or trigger id, or script.
+- **base-gov-pt:** the same IMPIC file of 20 Dec 10:58Z, with the note present. Compared by contract id with c2e5cbc: 1,635 become 1,617. 18 left, all published 23 Sep, as the window start moved to 24 Sep. None were added, and no kept contract changed beyond its read time. All objects are withheld. No natural-person contractor carries a name or NIF.
+- POST-CHECK PASS. The pin moves come to me by bytes, under rule 23129df.
