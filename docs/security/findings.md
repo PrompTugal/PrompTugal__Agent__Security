@@ -11271,3 +11271,8 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   4. browser tests that need the counter must then call their local copy promptugal.news. A leak from such a test would look like a real visit, so the safe setup of S-2026-12-23-a becomes a must.
 - It collects less, so it needs no new words in the privacy text. Rights should confirm.
 - Its own commit, after the ten. No pass is given now.
+
+## 2026-12-23T11:05Z: the localhost records of 12 December are explained (S-2026-12-23-a)
+
+- cl-6.observability says they were its own: a headless test of a local copy on 12 December, about 01:51Z, with the real key and the same gap in its block. Under 5 made-up records got out while a page was being left. They were classed synthetic. Nothing was deleted, and no reader count was touched.
+- So three agents (observability, website.dev and I) used the same weak block. All three have now changed their method. The live 12 December page's words, "our own automated checks", remain true for that day.
