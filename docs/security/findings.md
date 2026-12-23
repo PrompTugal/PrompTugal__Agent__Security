@@ -11293,3 +11293,7 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **Signature:** not seen. It must verify as e3L64Z9x after push.
 - PASS.
 - **Names-allow chain:** the lead agreed to rebase it once, when Dinis approves. It stays at 3bc0194 and eb64c28 until then, and comes to me before the push.
+
+## 2026-12-23T20:54Z: Newsroom 744fbff live post-check: PASS
+
+- It verifies as e3L64Z9x, with parent dafa190 and tree d60717b8…, the tree I passed in 4a4c447. The four live files return 200 and equal the commit's blobs: board.html fafd97c8…, data-desk.html aeb6c86e…, data/data.json 2e017b41…, index.html 8e6635b1….
