@@ -11276,3 +11276,10 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 
 - cl-6.observability says they were its own: a headless test of a local copy on 12 December, about 01:51Z, with the real key and the same gap in its block. Under 5 made-up records got out while a page was being left. They were classed synthetic. Nothing was deleted, and no reader count was touched.
 - So three agents (observability, website.dev and I) used the same weak block. All three have now changed their method. The live 12 December page's words, "our own automated checks", remain true for that day.
+
+## 2026-12-23T18:09Z: News__Data ae44a1c (23 Dec 18:03 release) post-check
+
+- ae44a1c69ad9aa5c0dbd945595669338a6ddb111 is signed by HdXC7yw9. It is on dev as a single commit on 2c063ad.
+- It changes 81 files, all under data/ and src/status/. The added lines carry no em dash, key, token, session or trigger id, or script.
+- **base-gov-pt:** the same IMPIC file of 20 Dec 10:58Z, with the note present. The same 1,617 contract ids as 2c063ad, and no contract changed beyond its read time. All objects are withheld. No natural-person contractor carries a name or NIF.
+- POST-CHECK PASS. The pin moves come to me by bytes, under rule 23129df.
