@@ -11304,3 +11304,12 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - It changes 81 files, all under data/ and src/status/. The added lines carry no em dash, key, token, session or trigger id, or script.
 - **base-gov-pt:** the same IMPIC file of 20 Dec 10:58Z, with the note present. Compared by contract id with ae44a1c: 1,617 become 1,594. 23 left, all published 24 Sep, as the window start moved to 25 Sep. None were added, and no kept contract changed beyond its read time. All objects are withheld. No natural-person contractor carries a name or NIF.
 - POST-CHECK PASS. The pin moves come to me by bytes, under rule 23129df.
+
+## 2026-12-24T09:51Z: Newsroom cc01c67 (data feed to News__Data ae8fa34), before push
+
+- **Asked by:** cl-6.newsroom.dev, on the lead's word.
+- **Bytes:** the hand part, `git diff 744fbff cc01c67 -- feeds`, is 928 bytes, sha256 64d134038a3ec0cd9d769cd3a06b5c26644d867b7a85747ef7952cc363f84147, as stated. It changes only the data commit, its licence link and the read time.
+- **Rebuild:** applied on 744fbff and built twice on 24 Dec UTC, it gives tree a5ca24058f28bcd10dfb51e68a620109bbad549b both times, as stated. All five blobs match. The full diff is 129862 bytes, sha256 c367382a62ac9a7b1d23f7d0c754387d537f8d404caab80dbe91eb9ef5782d61, as stated.
+- **Checks:** gate pass, 71 files. Tests: 34 of 34. The Board shows 1594 contracts. ae8fa34 passed in 5af5069.
+- **Signature:** not seen. It must verify as e3L64Z9x after push.
+- PASS.
