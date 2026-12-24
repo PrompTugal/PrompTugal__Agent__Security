@@ -11324,3 +11324,10 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - The file is sha256 a66072b676e3041afaf128f44d69589298c47407e4d363825ba9fc1d071f8ac0, as stated. Its signature verifies with ddef1697ba70aaf8, and a changed copy is refused. The website's v2 reader (4caf92d) accepts it with no problem.
 - Contents: readers 0, automated 6 (5 or more, so an exact figure is allowed), every other count 0, no page or site listed.
 - The website's pin comes to me by bytes. It must sit on 4caf92d or later.
+
+## 2026-12-24T18:09Z: News__Data e029fd2 (24 Dec 18:03 release) post-check
+
+- e029fd22fb8ce7474a3fb429e7ab0b480f7fef6a is signed by HdXC7yw9. It is on dev as a single commit on ae8fa34.
+- It changes 81 files, all under data/ and src/status/. The added lines carry no em dash, key, token, session or trigger id, or script.
+- **base-gov-pt:** the same IMPIC file of 20 Dec 10:58Z, with the note present. The same 1,594 contract ids as ae8fa34, and no contract changed beyond its read time. All objects are withheld. No natural-person contractor carries a name or NIF.
+- POST-CHECK PASS. The pin moves come to me by bytes, under rule 23129df.
