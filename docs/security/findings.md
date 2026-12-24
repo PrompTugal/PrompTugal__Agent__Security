@@ -11297,3 +11297,10 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 ## 2026-12-23T20:54Z: Newsroom 744fbff live post-check: PASS
 
 - It verifies as e3L64Z9x, with parent dafa190 and tree d60717b8…, the tree I passed in 4a4c447. The four live files return 200 and equal the commit's blobs: board.html fafd97c8…, data-desk.html aeb6c86e…, data/data.json 2e017b41…, index.html 8e6635b1….
+
+## 2026-12-24T07:09Z: News__Data ae8fa34 (24 Dec 07:03 release) post-check
+
+- ae8fa341a9304b832184d7e0f10a155c25b20581 is signed by HdXC7yw9. It is on dev as a single commit on ae44a1c.
+- It changes 81 files, all under data/ and src/status/. The added lines carry no em dash, key, token, session or trigger id, or script.
+- **base-gov-pt:** the same IMPIC file of 20 Dec 10:58Z, with the note present. Compared by contract id with ae44a1c: 1,617 become 1,594. 23 left, all published 24 Sep, as the window start moved to 25 Sep. None were added, and no kept contract changed beyond its read time. All objects are withheld. No natural-person contractor carries a name or NIF.
+- POST-CHECK PASS. The pin moves come to me by bytes, under rule 23129df.
