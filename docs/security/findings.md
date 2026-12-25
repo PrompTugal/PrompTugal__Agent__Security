@@ -11360,3 +11360,7 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **Checks:** gate pass, 71 files. Tests: 34 of 34. The Board shows 1564 contracts. 084e24f passed in 9bc2f06.
 - **Signature:** not seen. It must verify as e3L64Z9x after push.
 - PASS.
+
+## 2026-12-25T09:54Z: Newsroom 68d0b9d live post-check: PASS
+
+- It verifies as e3L64Z9x, with parent 419077f and tree 8369055b…, the tree I passed in efcd239. The four live files return 200 and equal the commit's blobs: board.html ee8eaab0…, data-desk.html a0fcbf4b…, data/data.json 21b40ad5…, index.html 253480c1….
