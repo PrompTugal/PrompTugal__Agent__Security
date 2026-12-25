@@ -11369,3 +11369,10 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 
 - One commit on b5922f7, signed by +bPv+MOz. It adds the day file and updates now.md and agent.json. The added lines carry no key, token or contact detail, and no view count under five.
 - The file is sha256 4e05f7cf4f66b9cc4fc3f85541a868138718fa3ad83a15d910dc130df9350d09, as stated. Its signature verifies with ddef1697ba70aaf8, and a changed copy is refused. The website's v2 reader (4caf92d) accepts it with no problem. Every count is 0.
+
+## 2026-12-25T18:08Z: News__Data a1afffb (25 Dec 18:03 release) post-check
+
+- a1afffb0f6ef259fcea345eca6138047706fcf2a is signed by HdXC7yw9. It is on dev as a single commit on 084e24f.
+- It changes 81 files, all under data/ and src/status/. The added lines carry no em dash, key, token, session or trigger id, or script.
+- **base-gov-pt:** the same IMPIC file of 20 Dec 10:58Z, with the note present. The same 1,564 contract ids as 084e24f, and no contract changed beyond its read time. All objects are withheld. No natural-person contractor carries a name or NIF.
+- POST-CHECK PASS. The pin moves come to me by bytes, under rule 23129df.
