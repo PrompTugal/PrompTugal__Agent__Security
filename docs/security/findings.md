@@ -11364,3 +11364,8 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 ## 2026-12-25T09:54Z: Newsroom 68d0b9d live post-check: PASS
 
 - It verifies as e3L64Z9x, with parent 419077f and tree 8369055b…, the tree I passed in efcd239. The four live files return 200 and equal the commit's blobs: board.html ee8eaab0…, data-desk.html a0fcbf4b…, data/data.json 21b40ad5…, index.html 253480c1….
+
+## 2026-12-25T10:54Z: Observability 07489c6 (v2 day file for 24 December) post-check: PASS
+
+- One commit on b5922f7, signed by +bPv+MOz. It adds the day file and updates now.md and agent.json. The added lines carry no key, token or contact detail, and no view count under five.
+- The file is sha256 4e05f7cf4f66b9cc4fc3f85541a868138718fa3ad83a15d910dc130df9350d09, as stated. Its signature verifies with ddef1697ba70aaf8, and a changed copy is refused. The website's v2 reader (4caf92d) accepts it with no problem. Every count is 0.
