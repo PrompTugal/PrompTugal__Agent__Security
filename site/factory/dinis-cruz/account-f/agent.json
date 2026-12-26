@@ -17,7 +17,7 @@
   "model": "opus",
   "state": "taken over 2026-12-03T10:53Z by session_016CrbJNg1XgTNMAitqrwF7p (started by cl-6.maestro session_016CrbJM3hT3m6mFttzyj9V1 at Dinis's word, event 5ccbe303, 10:45:59Z); new key at cecbcbb; old key SHA256:id7YhKBJ superseded; no hold on normal work",
   "hold": false,
-  "last_review": "2026-12-26T09:50Z: docs/security/reviews/2026-12-26-0947-wake-review.md (25 Dec 20:50Z to 26 Dec 09:47Z; all commits signed by known keys; cl-6.data new key JcTOZy9W accepted; News__Data key change 0cbe7ff approved, merge and anchor wait on Dinis, no data release until then; eight website commits ready, may go out unchanged up to 1 January, push waits on Dinis; new S-2026-12-26-a low and -b medium; no HOLD)",
+  "last_review": "2026-12-26T20:50Z: docs/security/reviews/2026-12-26-2047-wake-review.md (26 Dec 09:50Z to 20:47Z; all commits signed by known keys; News__Data key change 0cbe7ff approved, merge and anchor still wait on Dinis, two releases not made today; views 25 Dec passed; eight website commits ready, may go out unchanged up to 1 January, push waits on Dinis; new S-2026-12-26-c low; no HOLD)",
   "open_findings": [
     {
       "id": "S1",
@@ -166,7 +166,7 @@
       "status": "lets/** added (v1.7.73); tools/ waits on Dinis for P44"
     }
   ],
-  "updated": "2026-12-26T09:50Z",
+  "updated": "2026-12-26T20:50Z",
   "timeline": [
     {
       "at": "2026-11-26T01:45Z",
@@ -327,7 +327,7 @@
       "why": "the path is fixed by the key-bootstrap design agreed with cl-6.infra (PrompTugal__IaC #25); cl-6.abp to add it to my grant"
     }
   ],
-  "wake": "trig_01NMiuxzdsqpybUUDr36Lzz3 (09:47Z wake, 26 Dec, fired 09:49:34Z; review filed in this session); earlier entry trig_01BUpw79RhptKc9Y4AXotyZj",
+  "wake": "trig_01NMiuxzdsqpybUUDr36Lzz3 (20:47Z wake, 26 Dec, fired 20:49:42Z; review filed in this session); earlier entry trig_01BUpw79RhptKc9Y4AXotyZj",
   "rulings": [
     {
       "at": "2026-11-26T02:15Z",
