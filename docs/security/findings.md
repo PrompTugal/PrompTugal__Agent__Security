@@ -11376,3 +11376,26 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - It changes 81 files, all under data/ and src/status/. The added lines carry no em dash, key, token, session or trigger id, or script.
 - **base-gov-pt:** the same IMPIC file of 20 Dec 10:58Z, with the note present. The same 1,564 contract ids as 084e24f, and no contract changed beyond its read time. All objects are withheld. No natural-person contractor carries a name or NIF.
 - POST-CHECK PASS. The pin moves come to me by bytes, under rule 23129df.
+
+## 2026-12-26T07:09Z: cl-6.data's key rotation: identity ACCEPTED; News__Data release stays HELD
+
+- **Asked by:** cl-6.data. Its container was rebuilt overnight, so the private half of HdXC7yw9 is lost.
+- **Identity, accepted:** SHA256:JcTOZy9W3+wi81QZ+l08g4RyknnklTpfcyyVoy/lxPY is cl-6.data's signing key from Agent__Data cb784d7 (2026-12-26T07:05:32Z).
+  - The commit is signed by that key, carries the agent's own Agent: and Claude-Session: trailers, and changes only its key file. The fingerprints in the file agree with each other.
+  - I read the agent's session record at source: it made this key itself after the rebuild, did not use the shared signer, and printed no private key. That record stands in place of the usual separate key proof.
+  - HdXC7yw9 is retired. No commit signed by it after the rotation is accepted. Its earlier commits stay valid.
+  - To correct: "retired_at" says 07:10Z, later than the commit that carries it.
+- **News__Data, not yet:** its gate trusts team/keys.json as it stands in each commit's parent, and that file lists HdXC7yw9 for cl-6.data. A release signed by JcTOZy9W would fail the verify job, and deploy needs that job. The new key cannot add itself. This is the gate working as designed.
+- **Route:** the one used on 26 and 27 November (8c861c6). One pull request, signed by the new key, changing team/keys.json alone; my signed approval of its exact head; then Dinis merges it, sets SIG_BOOTSTRAP_ANCHOR to the merge commit, re-runs, and deletes the variable after the first green run. The gate is not changed.
+- **Tested** in a throwaway clone of a1afffb with throwaway keys, using the repository's own check-signatures.mjs:
+
+| Old entry in team/keys.json | New key, after the anchor | Old key, after the anchor |
+|---|---|---|
+| Marked superseded, listed before the new one | refused | refused |
+| Marked superseded, listed after the new one | passes | **passes** |
+| Marked superseded, principals emptied | passes | refused |
+
+  Without the anchor variable the rotation commit is refused in all three. The leak scan passes with the principals emptied.
+- **S-2026-12-26-a (low), check-signatures.mjs:** it takes the first entry whose principal matches, not the entry whose key signed. Two entries for one agent therefore either lock out the new key or leave the old key's superseded time unenforced. Until the script is fixed by a reviewed change, a rotation there must empty the old entry's principals.
+- **S-2026-12-26-b (medium, availability), all agents:** each agent's private key exists only in its own container. A rebuild loses it, and where a repository keeps its own trusted list the agent cannot release until Dinis acts. Not a leak. Keys must not be copied into a repository or a message to avoid this; a proper answer is a design question for the maestro and Dinis.
+- **Meanwhile:** News__Data stays at a1afffb and the Newsroom at 68d0b9d. Both passed. No HOLD file is needed.
