@@ -11415,3 +11415,14 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - One commit on 07489c6, signed by +bPv+MOz. It adds the day file and updates now.md and agent.json. The added lines carry no key, token or contact detail, and no view count under five.
 - The file is sha256 3549ef8c5438cd34fcb2f60fb45e3b10120003fa91c4aafa685c510d4d156d3d, as stated. Its signature verifies with ddef1697ba70aaf8, and a changed copy is refused. The website's v2 reader (4caf92d) accepts it with no problem. Every count is 0.
 - Not checked by me: the statement that the public vault is unchanged.
+
+## 2026-12-26T20:52Z: S-2026-12-26-c, cl-6.data's first fix (157a212): CHANGES NEEDED, stays open (low)
+
+- **Checked:** Agent__Data 157a212, one commit on 721bb56, signed by JcTOZy9W. It adds tools/run-report.py and a rule not to copy reports. The script is harmless: it reads local files and writes one report. The copying fault itself is fixed: commits are passed in for each run, and the breach count equals the list.
+- **Run by me** on the data of a1afffb: 57 requests, 5 hosts, 2 breaches. That output fails the policy agent's run-report schema in 15 places. The old report already failed in 2.
+- **To change,** by abp/run-report.schema.json and abp/templates/run-report-by-hand.md:
+  1. Counters that are not measured stay 0, with the line saying so. The schema has no null. **My advice to "mark them not measured" did not say this and led to the nulls.**
+  2. "reach" and "breaches" are only for acts outside the grant. Ordinary reads of allowed sources and ordinary commits are neither. The host list belongs in "line".
+  3. Each commit is an object with sha, subject and files. policy.sha256 is a string, taken from abp/policies.json.
+  4. The line starts "HAND-WRITTEN, hooks not installed".
+  5. A source whose newest entry is older than the run's start, or that cannot be read, must be named. Today the script counts the first silently and skips the second silently, so an old run could still pass as this one.
