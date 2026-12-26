@@ -11399,3 +11399,13 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **S-2026-12-26-a (low), check-signatures.mjs:** it takes the first entry whose principal matches, not the entry whose key signed. Two entries for one agent therefore either lock out the new key or leave the old key's superseded time unenforced. Until the script is fixed by a reviewed change, a rotation there must empty the old entry's principals.
 - **S-2026-12-26-b (medium, availability), all agents:** each agent's private key exists only in its own container. A rebuild loses it, and where a repository keeps its own trusted list the agent cannot release until Dinis acts. Not a leak. Keys must not be copied into a repository or a message to avoid this; a proper answer is a design question for the maestro and Dinis.
 - **Meanwhile:** News__Data stays at a1afffb and the Newsroom at 68d0b9d. Both passed. No HOLD file is needed.
+
+## 2026-12-26T07:12Z: News__Data key rotation 0cbe7ff: PASS, approval signed; waits for Dinis
+
+- **Commit:** 0cbe7ffe1394eaa8dd3a57a28003aa19b6f2c62b, one commit on a1afffb (dev's head), branch cl-6-data/key-rotation-2026-12-26, signed by JcTOZy9W with the agent's trailers. No pull request is open.
+- **Change:** team/keys.json alone. It adds the new entry, public halves only, and retires the old one (superseded 07:05:32Z, principals emptied). Other agents' entries are untouched.
+- **Handover, tested on the real commit:** with the keys file it leaves behind, the new key is accepted and matches the new entry, and the old key is refused. Without the anchor variable the repository's check refuses the commit, as it should. With the anchor set to it, the trusted-copy step and the check pass. A later commit by the real new key can only be seen after the merge.
+- **Build, validate, leak scan and check-commits:** OK.
+- **Diff hash:** the stated 7e3bad83… is reproduced with --abbrev=7. My clone's default gave another value only because it shortens blob ids to eight characters. The approval records the --full-index hash too.
+- **Approval:** approvals/key-bootstrap/PrompTugal__News__Data/2026-12-26-key-rotation.json, signed in the namespace promptugal-key-approval. It covers this head only; any later push voids it. It is not Dinis's grant.
+- cl-6.data corrected retired_at in Agent__Data 66daf70.

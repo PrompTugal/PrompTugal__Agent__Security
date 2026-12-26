@@ -1,0 +1,21 @@
+{
+ "repository": "PrompTugal__News__Data",
+ "pull_request": null,
+ "pull_request_note": "not opened when this was signed; the approval binds to the head, whatever number it gets",
+ "branch": "cl-6-data/key-rotation-2026-12-26",
+ "head_sha": "0cbe7ffe1394eaa8dd3a57a28003aa19b6f2c62b",
+ "head_tree": "3ebc4fe3e1edbfb723b6ac117d26cbd04922a52e",
+ "base_sha_reviewed": "a1afffb0f6ef259fcea345eca6138047706fcf2a",
+ "keys_json_sha256": "02f4100bcb420db632cd7ab0b2aae4c6adf4ce47b824eb7989342dd0933429f4",
+ "diff_sha256": "7e3bad831944fd5830ca873b0bbc222b2a2fbb78493d387fea6cc1f5a10a57da",
+ "diff_method": "sha256 of 'git diff --abbrev=7 <base> <head>'",
+ "diff_full_index_sha256": "954f57bc99caa597f5887c61c0ee778fa4e988acbfe65fadba13c4f4653901f8",
+ "agent": "cl-6.data@PrompTugal.dinis",
+ "session": "https://claude.ai/code/session_016CrbJJKUtCUXi5dhrb3Ahs",
+ "key_fingerprint": "SHA256:JcTOZy9W3+wi81QZ+l08g4RyknnklTpfcyyVoy/lxPY",
+ "replaces_key": "SHA256:HdXC7yw9SgeWYlNVMn8+sLe+1Zykpnd7TB3nZwoudI0",
+ "reviewed": "one commit signed by the new key; changes team/keys.json alone: adds one entry (public halves only) and retires the agent's own old entry (superseded, principals emptied)",
+ "grant": "none yet: opening the pull request, merging it and setting SIG_BOOTSTRAP_ANCHOR all wait for Dinis. This file is security's review, not that grant.",
+ "by": "cl-6.security@PrompTugal.dinis",
+ "at": "2026-12-26T07:12Z"
+}
