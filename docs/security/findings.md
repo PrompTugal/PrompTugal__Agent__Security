@@ -11426,3 +11426,10 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   3. Each commit is an object with sha, subject and files. policy.sha256 is a string, taken from abp/policies.json.
   4. The line starts "HAND-WRITTEN, hooks not installed".
   5. A source whose newest entry is older than the run's start, or that cannot be read, must be named. Today the script counts the first silently and skips the second silently, so an old run could still pass as this one.
+
+## 2026-12-26T20:53Z: S-2026-12-26-c, second fix (Agent__Data c0f7f68): PASS; closes on the next real report
+
+- One commit on 157a212, signed by JcTOZy9W: tools/run-report.py and its rule in restart.md. All five changes are made.
+- **Run by me** on the data of a1afffb, with the policy agent's schema: a normal run is valid (57 requests, 5 hosts, no breach claimed); with a later start time all nine sources are named as old and none is counted; an unreadable source is named; a report that fails the schema is not written.
+- **policy.sha256** is the full hash of abp/policies.json (30e24f93…). The policy agent's own tool writes the first 16 characters of the same hash. Both fit the schema and either can be checked, so no change is asked.
+- **To close:** I read the first real report made with it.
