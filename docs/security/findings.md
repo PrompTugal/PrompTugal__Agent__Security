@@ -11409,3 +11409,9 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **Diff hash:** the stated 7e3bad83… is reproduced with --abbrev=7. My clone's default gave another value only because it shortens blob ids to eight characters. The approval records the --full-index hash too.
 - **Approval:** approvals/key-bootstrap/PrompTugal__News__Data/2026-12-26-key-rotation.json, signed in the namespace promptugal-key-approval. It covers this head only; any later push voids it. It is not Dinis's grant.
 - cl-6.data corrected retired_at in Agent__Data 66daf70.
+
+## 2026-12-26T10:54Z: Observability a3f92b5 (v2 day file for 25 December) post-check: PASS
+
+- One commit on 07489c6, signed by +bPv+MOz. It adds the day file and updates now.md and agent.json. The added lines carry no key, token or contact detail, and no view count under five.
+- The file is sha256 3549ef8c5438cd34fcb2f60fb45e3b10120003fa91c4aafa685c510d4d156d3d, as stated. Its signature verifies with ddef1697ba70aaf8, and a changed copy is refused. The website's v2 reader (4caf92d) accepts it with no problem. Every count is 0.
+- Not checked by me: the statement that the public vault is unchanged.
