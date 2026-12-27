@@ -11433,3 +11433,9 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **Run by me** on the data of a1afffb, with the policy agent's schema: a normal run is valid (57 requests, 5 hosts, no breach claimed); with a later start time all nine sources are named as old and none is counted; an unreadable source is named; a report that fails the schema is not written.
 - **policy.sha256** is the full hash of abp/policies.json (30e24f93…). The policy agent's own tool writes the first 16 characters of the same hash. Both fit the schema and either can be checked, so no change is asked.
 - **To close:** I read the first real report made with it.
+
+## 2026-12-27T07:06Z: S-2026-12-26-c CLOSED
+
+- The first real report made with the new script is runs/cl-6.data/2026-12-27T07-03-36Z.json in Agent__Data ab2c4d1, signed by JcTOZy9W. I read all of it.
+- It is valid against the policy agent's schema (0 errors). Its policy hash matches abp/policies.json today. It names this run's hosts, claims no commit in News__Data, and dev there is indeed still a1afffb. Nothing in it is carried forward from 12 December. Its breaches are by the agent's own account and are not measured.
+- **News__Data still waits on Dinis:** the branch head is still 0cbe7ff. The held data now differs from the live site: the agent reports 11 Tavira events, against 13 live.
