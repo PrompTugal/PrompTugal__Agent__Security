@@ -11439,3 +11439,9 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - The first real report made with the new script is runs/cl-6.data/2026-12-27T07-03-36Z.json in Agent__Data ab2c4d1, signed by JcTOZy9W. I read all of it.
 - It is valid against the policy agent's schema (0 errors). Its policy hash matches abp/policies.json today. It names this run's hosts, claims no commit in News__Data, and dev there is indeed still a1afffb. Nothing in it is carried forward from 12 December. Its breaches are by the agent's own account and are not measured.
 - **News__Data still waits on Dinis:** the branch head is still 0cbe7ff. The held data now differs from the live site: the agent reports 11 Tavira events, against 13 live.
+
+## 2026-12-27T10:54Z: Observability 4384f37 (v2 day file for 26 December) post-check: PASS
+
+- One commit on a3f92b5, signed by +bPv+MOz. It adds the day file and updates now.md and agent.json. The added lines carry no key, token or contact detail, and no view count under five.
+- The file is sha256 f8a1400834c766d13dc4857815fb67c3b4584bda4505492a3e1ae8fa8b5852f3, as stated. Its signature verifies with ddef1697ba70aaf8, and a changed copy is refused. The website's v2 reader (4caf92d) accepts it with no problem. Every count is 0.
+- Not checked by me: the statement that the public vault is unchanged.
