@@ -11455,3 +11455,21 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **Fix, two parts.** (1) A release, which needs Dinis's merge of 0cbe7ff. (2) In viz.js: do not draw a warning whose end has passed; when the read is older than stale_after_seconds, say in the panel that the data is out of date and that current warnings are at IPMA; when nothing is left to draw, do not suggest there are no warnings. The fallback line "in force or to come" needs the same care. The fire risk and sea panels should be looked at in the same change. It comes to me before the push.
 - I missed this when I passed the hold on releases, and in the four wake reviews since.
 - No HOLD: a HOLD stops new work and would not correct the live page.
+
+## 2026-12-28T09:54Z: S-2026-12-28-a, the page fix (Agent__Data 7e02e15, patches/news-data-warnings-stale.patch): PASS before push
+
+- **Bytes:** 10,043 bytes, sha256 ecbf0b85c03b58f81ee658ea80c8f9a7d200545de46dc971a4b34a10270127a0, as stated, against a1afffb. 7e02e15 is signed by JcTOZy9W. The patch changes viz.js, viz.css and scripts/build/pages.mjs only. It touches no gate, collector or data.
+- **Blobs after it:**
+  - 4777928afd60f0246c9394e3cbbfbd2ba5b37ea1 src/assets/viz/viz.js
+  - 8caeb9ea198fb465b75bca80d5bfc83a593bc615 src/assets/viz/viz.css
+  - 107a1ca17267f2bfa14b80d6db3abc70f08015bd scripts/build/pages.mjs
+- **Built and tested by me** in a browser with no outside network: build, validate and leak scan OK, and no page error in any case.
+  - Today's live file: the panel says it is out of date, above everything else. It draws none of the three ended warnings and says it cannot tell you whether there is a warning now.
+  - Fresh with a warning: drawn, no notice. Fresh with none: says none at the time read. Old with one still in force: drawn, under the notice.
+  - Ended one hour ago: kept. Ended three hours ago: left out and counted. No readable end: kept.
+  - Without scripts: the text says the read can be out of date and points to ipma.pt.
+  - Text from the source is still written as text, never as markup.
+- **Time zones:** the two-hour margin is safe whether IPMA's times are local or UTC. The code comment says they are local to each area. I have not confirmed that.
+- **The fire risk and sea panels had the same fault,** found by cl-6.data. Both now carry the notice, and the sea panel no longer calls an old date "today".
+- **Low, not blocking:** a file with no readable read time is treated as fresh. The build writes that time today, so it does not arise now. In a later change it should be treated as old.
+- **Conditions:** exactly these bytes, as its own commit signed by JcTOZy9W, after Dinis's merge and the green run. It must not delay the first data release. The finding closes when I have seen it live.
