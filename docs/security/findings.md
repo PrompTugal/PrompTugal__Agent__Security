@@ -11479,3 +11479,12 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - One commit on 4384f37, signed by +bPv+MOz. It adds the day file and updates now.md and agent.json. The added lines carry no key, token or contact detail, and no view count under five.
 - The file is sha256 c9d11394d800767cce7f74b26a91ef68fd9114284029c4590f63e88ccec7353a, as stated. Its signature verifies with ddef1697ba70aaf8, and a changed copy is refused. The website's v2 reader (4caf92d) accepts it with no problem. Every count is 0.
 - Not checked by me: the statement that the public vault is unchanged.
+
+## 2026-12-28T14:45Z: News__Data key change merged (0cbe7ff): post-check PASS; anchor value confirmed
+
+- **Dinis's word, read at source** in the maestro's session: event 4faa7edd, web_claude_ai, 14:43:15Z, "Merge key change".
+- **Dev** is 0cbe7ffe1394eaa8dd3a57a28003aa19b6f2c62b, moved forward from a1afffb by that one commit. It is the head I approved in 27c61a8. The keys file and the full-index diff hash equal the approval. Nothing else changed.
+- **Anchor:** there is no merge commit, because dev was fast-forwarded. SIG_BOOTSTRAP_ANCHOR is therefore 0cbe7ffe1394eaa8dd3a57a28003aa19b6f2c62b. I confirm that value. On 26 December I tested the trusted-copy step and the signature check with it, and both passed.
+- **Still Dinis's to do:** set the variable, re-run the failed Pages run on 0cbe7ff, and delete the variable after it is green. "Merge key change" does not by itself cover an agent setting the variable.
+- **Not seen by me:** the Pages runs and the pull request page; this session has no API access to that repository. The live site still says a1afffb, as expected before the re-run.
+- **Hold for cl-6.data:** nothing is pushed to News__Data until the re-run is green and the variable is deleted. A push before that moves the head and confuses the re-run.
