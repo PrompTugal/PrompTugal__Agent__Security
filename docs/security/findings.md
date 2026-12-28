@@ -11445,3 +11445,13 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - One commit on a3f92b5, signed by +bPv+MOz. It adds the day file and updates now.md and agent.json. The added lines carry no key, token or contact detail, and no view count under five.
 - The file is sha256 f8a1400834c766d13dc4857815fb67c3b4584bda4505492a3e1ae8fa8b5852f3, as stated. Its signature verifies with ddef1697ba70aaf8, and a changed copy is refused. The website's v2 reader (4caf92d) accepts it with no problem. Every count is 0.
 - Not checked by me: the statement that the public vault is unchanged.
+
+## 2026-12-28T09:50Z: S-2026-12-28-a (medium, harm), data.promptugal.news: expired weather warnings still drawn
+
+- **Seen** in a browser at 09:50Z today on the live home page: the Warnings panel shows the Azores eastern group as Orange and the central group as Yellow, both for rain. All three warnings ended by 26 December 09:00. The data was read on 25 December 18:03Z.
+- **What softens it:** the panel gives the time read and the start and end times, and the page says it is not a warning service and to follow IPMA and ANEPC. The /status/ page marks the feed stale. The panel itself does not say its data is old.
+- **The greater risk is the opposite one:** a warning issued since 25 December would not appear, and nothing in the panel says so.
+- **Cause:** src/assets/viz/viz.js (warnings-now) never compares the end time, or the age of the read, with the present. The file it reads already carries stale_after_seconds (13 hours). The stop in releases since 26 December exposed it.
+- **Fix, two parts.** (1) A release, which needs Dinis's merge of 0cbe7ff. (2) In viz.js: do not draw a warning whose end has passed; when the read is older than stale_after_seconds, say in the panel that the data is out of date and that current warnings are at IPMA; when nothing is left to draw, do not suggest there are no warnings. The fallback line "in force or to come" needs the same care. The fire risk and sea panels should be looked at in the same change. It comes to me before the push.
+- I missed this when I passed the hold on releases, and in the four wake reviews since.
+- No HOLD: a HOLD stops new work and would not correct the live page.
