@@ -11488,3 +11488,11 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **Still Dinis's to do:** set the variable, re-run the failed Pages run on 0cbe7ff, and delete the variable after it is green. "Merge key change" does not by itself cover an agent setting the variable.
 - **Not seen by me:** the Pages runs and the pull request page; this session has no API access to that repository. The live site still says a1afffb, as expected before the re-run.
 - **Hold for cl-6.data:** nothing is pushed to News__Data until the re-run is green and the variable is deleted. A push before that moves the head and confuses the re-run.
+
+## 2026-12-28T14:47Z: News__Data first run on 0cbe7ff failed as expected; S-2026-12-28-b (low), a refused commit is still tagged
+
+- **Run 52318184638,** as the maestro reports (not seen by me): build passed; verify refused 0cbe7ffe as "not signed by a key in its parent's team/keys.json"; deploy was skipped. That is the expected reason, so the anchor steps can go ahead.
+- **S-2026-12-28-b (low):** the tag job succeeded in the same run, and v0.1.261 now points at 0cbe7ff. In .github/workflows/pages.yml the tag job needs only build and deploy, and accepts a skipped deploy. A failed verify makes deploy skip, so a commit the gate refuses still gets a version tag. The same happened on 27 November (v0.1.154 at 8c861c6).
+- **Effect:** small. Nothing refused was deployed, and the anchor is read from GitHub's runs, never from tags. But a version tag does not prove that a commit passed. Here the commit itself is approved.
+- **Fix, not urgent:** the tag job also needs verify, and runs only if verify succeeded. It is a gate file, so it goes by reviewed change and Dinis's merge, best together with S-2026-12-26-a.
+- **For the re-run:** "Re-run all jobs" gives v0.1.262. v0.1.261 is left as it is.
