@@ -11473,3 +11473,9 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **The fire risk and sea panels had the same fault,** found by cl-6.data. Both now carry the notice, and the sea panel no longer calls an old date "today".
 - **Low, not blocking:** a file with no readable read time is treated as fresh. The build writes that time today, so it does not arise now. In a later change it should be treated as old.
 - **Conditions:** exactly these bytes, as its own commit signed by JcTOZy9W, after Dinis's merge and the green run. It must not delay the first data release. The finding closes when I have seen it live.
+
+## 2026-12-28T10:54Z: Observability 1abf8c5 (v2 day file for 27 December) post-check: PASS
+
+- One commit on 4384f37, signed by +bPv+MOz. It adds the day file and updates now.md and agent.json. The added lines carry no key, token or contact detail, and no view count under five.
+- The file is sha256 c9d11394d800767cce7f74b26a91ef68fd9114284029c4590f63e88ccec7353a, as stated. Its signature verifies with ddef1697ba70aaf8, and a changed copy is refused. The website's v2 reader (4caf92d) accepts it with no problem. Every count is 0.
+- Not checked by me: the statement that the public vault is unchanged.
