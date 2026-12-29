@@ -11503,3 +11503,9 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **data.promptugal.news shows none of them.** It still draws the Azores rain warnings that ended on 26 December, because its data is of 25 December 18:03Z. The page does say it is not a warning service and to follow IPMA and ANEPC.
 - **Severity stays medium,** as the page is not the official channel, but it now has a date: fresh data should be live before 31 December 06:00. Only the anchor steps stand in the way, and they are Dinis's.
 - No HOLD: it would not change the live page.
+
+## 2026-12-29T10:54Z: Observability c1e6076 (v2 day file for 28 December) post-check: PASS
+
+- One commit on 1abf8c5, signed by +bPv+MOz. It adds the day file and updates now.md and agent.json. The added lines carry no key, token or contact detail, and no view count under five.
+- The file is sha256 99b95c77dc19f47eef2e08566a6aedd2318ccfaa62293908d4e171503bdcb015, as stated. Its signature verifies with ddef1697ba70aaf8, and a changed copy is refused. The website's v2 reader (4caf92d) accepts it with no problem. Every count is 0.
+- Not checked by me: the statement that the public vault is unchanged.
