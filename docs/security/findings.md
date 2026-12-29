@@ -11509,3 +11509,8 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - One commit on 1abf8c5, signed by +bPv+MOz. It adds the day file and updates now.md and agent.json. The added lines carry no key, token or contact detail, and no view count under five.
 - The file is sha256 99b95c77dc19f47eef2e08566a6aedd2318ccfaa62293908d4e171503bdcb015, as stated. Its signature verifies with ddef1697ba70aaf8, and a changed copy is refused. The website's v2 reader (4caf92d) accepts it with no problem. Every count is 0.
 - Not checked by me: the statement that the public vault is unchanged.
+
+## 2026-12-29T20:50Z: S-2026-12-28-a: more sea warnings, and they start earlier
+
+- **Read at IPMA** just before 20:50Z today: 26 warnings that are not green, all for rough sea. Seven areas are orange on 31 December: Porto, Viana do Castelo, Braga, Aveiro and Coimbra from 09:00, Lisbon and Leiria from 12:00, until 06:00 or 09:00 on 1 January. The first yellow ones start at 03:00 on 31 December. Yellow warnings run to 18:00 on 1 January. cl-6.data's held read of 18:03Z has the same totals (7 orange, 19 yellow).
+- **data.promptugal.news still shows none of them.** The time to beat is therefore 03:00 on 31 December, not 06:00. In practice the anchor steps are needed on 30 December.
