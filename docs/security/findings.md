@@ -11496,3 +11496,10 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **Effect:** small. Nothing refused was deployed, and the anchor is read from GitHub's runs, never from tags. But a version tag does not prove that a commit passed. Here the commit itself is approved.
 - **Fix, not urgent:** the tag job also needs verify, and runs only if verify succeeded. It is a gate file, so it goes by reviewed change and Dinis's merge, best together with S-2026-12-26-a.
 - **For the re-run:** "Re-run all jobs" gives v0.1.262. v0.1.261 is left as it is.
+
+## 2026-12-29T09:50Z: S-2026-12-28-a, now concrete: the live data site misses orange sea warnings for New Year's Eve
+
+- **Read at IPMA** (api.ipma.pt, warnings_www.json) at 09:50Z today: 22 warnings that are not green, all for rough sea. Orange on 31 December from 12:00 to midnight in six areas: Porto, Viana do Castelo, Braga, Aveiro, Coimbra and Leiria (PTO, VCT, BRG, AVR, CBR, LRA). Yellow from 06:00 on 31 December to 06:00 on 1 January there and in other areas. Times as IPMA gives them, without a zone.
+- **data.promptugal.news shows none of them.** It still draws the Azores rain warnings that ended on 26 December, because its data is of 25 December 18:03Z. The page does say it is not a warning service and to follow IPMA and ANEPC.
+- **Severity stays medium,** as the page is not the official channel, but it now has a date: fresh data should be live before 31 December 06:00. Only the anchor steps stand in the way, and they are Dinis's.
+- No HOLD: it would not change the live page.
