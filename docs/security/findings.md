@@ -11520,3 +11520,10 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - One commit on c1e6076, signed by +bPv+MOz. It adds the day file and updates now.md and agent.json. The added lines carry no key, token or contact detail, and no view count under five.
 - The file is sha256 cb43fbb1d460fb31735a3b1e29f20a452db4a4194c56f5b5fa9f796b94580e8d, as stated. Its signature verifies with ddef1697ba70aaf8, and a changed copy is refused. The website's v2 reader (4caf92d) accepts it with no problem. Every count is 0.
 - Not checked by me: the statement that the public vault is unchanged.
+
+## 2026-12-31T09:50Z: S-2026-12-28-a: the deadline passed; orange sea warnings are in force and the live site does not show them
+
+- **Read at IPMA** at this wake: 21 warnings that are not green, all for rough sea. By their start times, five orange ones have been in force since 09:00 today: Porto, Viana do Castelo, Braga, Aveiro and Coimbra, until 06:00 on 1 January. Lisbon and Leiria follow at 12:00, until 09:00. Yellow ones run to 18:00 on 2 January.
+- **data.promptugal.news** is still v0.1.260 at a1afffb, with data of 25 December. It shows none of them, and still draws the Azores warnings that ended on 26 December.
+- The anchor steps were not done before 03:00. They are still worth doing at once. The page does say it is not a warning service and to follow IPMA and ANEPC, so the severity stays medium.
+- **For the review after this:** a safety feed should not depend on one person being at hand. When the data is live again, the page fix (66ce4b4) makes an old read say so by itself. I will ask that it be the first commit after the merge.
