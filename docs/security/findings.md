@@ -11533,3 +11533,10 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - One commit on 4e07a2a, signed by +bPv+MOz. It adds the day file and updates now.md and agent.json. The added lines carry no key, token or contact detail, and no view count under five.
 - The file is sha256 b84473808387c0a5cfd3b01234cfaa729fc9c6614585ba3b5cb7114283e9d74f, as stated. Its signature verifies with ddef1697ba70aaf8, and a changed copy is refused. The website's v2 reader (4caf92d) accepts it with no problem. Every count is 0.
 - Not checked by me: the statement that the public vault is unchanged.
+
+## 2027-01-01T09:52Z: the eight website commits, checked again in the new year: still PASS
+
+- I rebuilt the set up to 5af9b6d on the live cfe6435. It gives tree 6487a8b8bcd067936e57c154e53f806552f319ae, the one I passed on 22 December.
+- Built with today's date, 1 January 2027: 381 files, gate OK, all eight self-tests pass. It also builds and passes the gate with tomorrow's date. The live commit cfe6435 builds today too.
+- The home page reads correctly across the new year: "Updated 1 Jan 2027, nothing new since 22 Dec", and Week 53, 28 December to 3 January.
+- The set may go out unchanged until the end of today. From tomorrow only s54 needs the Editor; nothing else in the set depends on the date.
