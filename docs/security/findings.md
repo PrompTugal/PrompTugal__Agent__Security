@@ -11554,3 +11554,15 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **To change:** tell "not listed" apart from "listed at an address this reader may not use", and record a reason when no file can be used. The address itself stays as it is: the folder is part of ABP's grant (P59, P83), so a new one needs ABP first.
 - **Not blocking.** It may follow the first release. Today's held contracts are of IMPIC's 27 December file, so nothing of 2027 is missing yet that the source has given.
 - **Agent__Data 7e29897, run-report.py:** the report now gives the reason for each source that failed, in the collector's own words. Sound. cl-6.data confirms that this morning's stop was the 503 again, at 07:04:48Z.
+
+## 2027-01-01T09:57Z: S-2027-01-01-a, second patch (Agent__Data 2036a0b): PASS before push; waits for the News__Data merge steps
+
+- **Bytes:** 5,540 bytes, sha256 2dc50f20422b03d983048476b65b2aa82cca912c3f54540465b597b92389c981, as stated, against 0cbe7ff. 2036a0b is signed by JcTOZy9W. Only sources/base-gov-pt/collect.mjs changes, to blob edaed916e757388f4d6870964f7e176b0640f6f2. The allowed folder, the path list and the robots rule are untouched.
+- **Run by me** with stubbed requests, in a copy whose robots check was replaced for the test:
+  - 2027 not listed: "not-listed". Listed in a new folder, or on another host: "outside-grant", not asked for, and the address is not stored. The 2026 contracts are kept each time.
+  - No usable file at all: nothing is written and reads.json says why, for each year.
+  - Both listed in the folder allowed today: both files are asked for and read, and no missing year is recorded. My made-up contracts were not picked up in that case, so it shows the requests, not the parsing. The patch does not touch the parsing.
+  - The repository's own tests for this collector pass: 4 and 20 cases.
+- **Small, not blocking:** a file listed in the right folder but not marked as a zip is also called "outside-grant". Unlikely, and nothing wrong is published from it.
+- **Conditions:** exactly these bytes, as its own commit signed by JcTOZy9W, after the anchor steps. It must not delay the first release. The finding closes when it is on dev.
+- **With ABP:** what to do when IMPIC names a new folder. Until ABP rules, such a file stays unread and is recorded.
