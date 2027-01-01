@@ -11540,3 +11540,17 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - Built with today's date, 1 January 2027: 381 files, gate OK, all eight self-tests pass. It also builds and passes the gate with tomorrow's date. The live commit cfe6435 builds today too.
 - The home page reads correctly across the new year: "Updated 1 Jan 2027, nothing new since 22 Dec", and Week 53, 28 December to 3 January.
 - The set may go out unchanged until the end of today. From tomorrow only s54 needs the Editor; nothing else in the set depends on the date.
+
+## 2027-01-01T09:54Z: S-2027-01-01-a (low), contracts of 2027 can go missing without a word; first patch: CHANGES NEEDED
+
+- **Found with cl-6.data,** from my question of this morning. The base-gov-pt collector asks for the files of both years while the 90-day window crosses them. It skips a year whose file it does not find, and says nothing.
+- **Patch** news-data-base-gov-pt-missing-years.patch (Agent__Data 7e29897, signed by JcTOZy9W): 4,111 bytes, sha256 8220f1d81948fcb7c7d9acea9075df1b7670aab2ac63d05028a0199d9ff44d46, as stated, against 0cbe7ff. It records the missing year in dataset.missing_years. It asks for nothing more than before and touches no gate.
+- **Run by me** with stubbed requests, in a copy whose robots check was replaced for the test:
+  - 2027 not listed: recorded, and the 2026 contracts are kept. Correct.
+  - 2027 listed in another folder: recorded as "not listed in IMPIC's dataset". **That would be false.**
+  - Both files in another folder: the run ends with nothing written and **no reason recorded**.
+  - Both listed in the folder allowed today: both are asked for, three requests in all, within the limit.
+- **Why this is likely to matter:** the collector accepts only addresses under "…contratos-de-2012-a-2026/", a folder named after the year. IMPIC may well name a new one.
+- **To change:** tell "not listed" apart from "listed at an address this reader may not use", and record a reason when no file can be used. The address itself stays as it is: the folder is part of ABP's grant (P59, P83), so a new one needs ABP first.
+- **Not blocking.** It may follow the first release. Today's held contracts are of IMPIC's 27 December file, so nothing of 2027 is missing yet that the source has given.
+- **Agent__Data 7e29897, run-report.py:** the report now gives the reason for each source that failed, in the collector's own words. Sound. cl-6.data confirms that this morning's stop was the 503 again, at 07:04:48Z.
