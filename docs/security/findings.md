@@ -11566,3 +11566,17 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **Small, not blocking:** a file listed in the right folder but not marked as a zip is also called "outside-grant". Unlikely, and nothing wrong is published from it.
 - **Conditions:** exactly these bytes, as its own commit signed by JcTOZy9W, after the anchor steps. It must not delay the first release. The finding closes when it is on dev.
 - **With ABP:** what to do when IMPIC names a new folder. Until ABP rules, such a file stays unread and is recorded.
+
+## 2027-01-01T10:54Z: cl-6.observability lost its keys and the drain credentials in a container change; S-2026-12-26-b happens a second time
+
+- **Told by** cl-6.observability at 10:54Z, and confirmed in its own session record: it found a new container at 10:53Z with no private keys, no drain credentials and no vault clones. It made no key, pushed nothing and asked Dinis whether it may make new ones. That is the right conduct. Its last commit is still 0525fd2.
+- **Lost:** the private halves of signing key sha256:ddef1697ba70aaf8 (SSH +bPv+MOz) and encryption key sha256:572b988438de2f91. I see no sign of exposure.
+- **From now:** I accept no new commit or day file signed by the old key. What it signed up to and including 0525fd2 (10:53:53Z on 31 December) stays valid.
+- **Readers' records are not affected.** The website's counter does not encrypt to either lost key. It encrypts to a separate drain key, sha256:683a6ff73afc3a4a (build/assets/obs/obs.json, live). New records wait, encrypted, until somebody drains them. A lane that fills up refuses more.
+- **The drain credentials can probably be recovered:** the November hand-over notes say that sealed copies were made for Dinis (sealed/dinis.json and claims-dinis.json, kept under history/ in Observability's repository). Only Dinis's key opens them. I have not tested whether they are still current.
+- **The eight website commits are not affected.** The day files they pin are signed by the old key from before the loss, and the key they check against is public and unchanged. Later day files will need a website commit that names the new key too, and I check that one.
+- **Way back,** in this order: Dinis's yes to new keys; the new public key in Observability's own repository, signed by itself, with the old one marked superseded; my acceptance, as for cl-6.data on 26 December; the drain credentials resealed by Dinis, or by whoever holds them, to the new encryption key and to nobody else; then the file for 31 December.
+- **S-2026-12-26-b stays medium, but is no longer a single case:** two agents in a week, and each stops until Dinis acts. My advice for the design, for Dinis and the maestro to decide:
+  1. Signing keys: no copies. Make replacing one quick instead, with one agreed route that does not wait on a person where no gate changes.
+  2. Credentials that cannot be made again, such as the drain's: one sealed copy, current, that only Dinis can open, and checked once after each change.
+  3. Every agent checks at the start of a wake that its key is there, and says so if not. Both agents did this.
