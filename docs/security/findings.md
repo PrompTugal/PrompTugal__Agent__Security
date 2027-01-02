@@ -11591,3 +11591,27 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
 - **Built by me:** the whole set with this pin in place of 4a1f17a, on the live cfe6435, with today's date. 380 files, 44 stories, gate OK, all eight self-tests pass. No page carries s54.
 - **The website set is now:** the same eight steps, with the second one pinning fda6754 instead of 4a1f17a. Its content lock also needs its "passed" note brought up to date. The commits after it get new ids, but no other content. **It no longer depends on the day of the push.**
 - **Next:** website.dev makes the new commits and sends me the head, the trees and the diff of the second one. I check them, and Dinis is asked once, for that head. The old head 5af9b6d is no longer to be pushed.
+
+## 2027-01-02T00:43Z: the rebuilt website set, head 9d2f6fb, before push: PASS; and 726e51f, held for the privacy text
+
+- **The new second commit,** fdb74625770ebcc57ada387c8312c110143c7d0e: diff 1329 bytes, sha256 e12a823dbd994207fc9b67acf97a3c876effc532c1fbd9e4a6623e9917fc7ddd, as stated. It changes content.lock.json only: the stories pin moves to Editor fda6754 (passed in c0a366e), with a true "passed" note.
+- **All trees rebuilt by me** on the live cfe6435, from the diffs I passed in December, and each equals the stated one:
+
+| Commit | Was | Tree |
+|---|---|---|
+| edba121 | edba121 | 3b6c3e83… |
+| fdb7462 | 3fe552b | 161252cb… |
+| 519b01a | 3ce20ff | c8dfbc1c… |
+| 0465168 | f386f61 | f9ad28c9… |
+| e2e6166 | 4caf92d | 6ad5a5e6… |
+| d16285c | 2081716 | 5cbb3ef1… |
+| c96cb84 | f1c599a | 9362c8ba… |
+| 9d2f6fb | 5af9b6d | 21ed60bed1106b82b1924dae550aaea65ec1f3b6 |
+| cabc12a | a375b70 | 802fb4c9… |
+| 726e51f | 519c30c | 7ce816e8277802a93c1f89cee1de3209fcb1037f |
+
+- **Head 9d2f6fb:** 380 files, 44 stories, gate OK, all eight self-tests pass, and s54 appears on no page. The December browser tests of the counter still hold, as its files are the same bytes.
+- **Head 726e51f:** 383 files, gate OK, all eight self-tests pass.
+- **PASS for 9d2f6fb4dba3bfb406db3319df1e44fe22561717:** it may go out on any day, once Dinis says yes to that head.
+- **cabc12a and 726e51f** pass too, but go out only after Dinis approves the privacy text (Rights 2f330ae) by name.
+- **Not seen:** the signatures, as the commits are not pushed. They must verify as sa9X4F5G after the push, and I check the live pages then.
