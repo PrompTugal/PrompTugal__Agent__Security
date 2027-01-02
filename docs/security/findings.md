@@ -11580,3 +11580,14 @@ The maestro relayed them at 02:42Z. I read the event myself. Quoted only as need
   1. Signing keys: no copies. Make replacing one quick instead, with one agreed route that does not wait on a person where no gate changes.
   2. Credentials that cannot be made again, such as the drain's: one sealed copy, current, that only Dinis can open, and checked once after each change.
   3. Every agent checks at the start of a wake that its key is there, and says so if not. Both agents did this.
+
+## 2027-01-02T00:39Z: Editor fda6754 (withdraws s54; one sentence of s32): PASS, the commit to pin in place of 4a1f17a
+
+- **Commit:** fda675410246493321a8917e29cb9a4b0ff1b46d is on Editor dev, signed by 6Zz3EVsf. Between it and the passed 4a1f17a there is only 21674b9 (a words file, same key), which the website does not read. articles.json is sha256 622fed945dff87167ab740675ee534eb18ef6404e9f55647705a97149e7fc155, as stated.
+- **Change:** seven lines, as described.
+  - s54 is withdrawn: publish false, no publishing date, status says why. It was never published, so nothing live is taken away.
+  - s32 now says "This version uses IMPIC's file of 20 December 2026, read on 22 December" in place of "updated on 22 December". That is true, and stays true on any push day. No figure, source or claim changes.
+  - s53's method line, the fix for S-2026-12-22-b, is untouched.
+- **Built by me:** the whole set with this pin in place of 4a1f17a, on the live cfe6435, with today's date. 380 files, 44 stories, gate OK, all eight self-tests pass. No page carries s54.
+- **The website set is now:** the same eight steps, with the second one pinning fda6754 instead of 4a1f17a. Its content lock also needs its "passed" note brought up to date. The commits after it get new ids, but no other content. **It no longer depends on the day of the push.**
+- **Next:** website.dev makes the new commits and sends me the head, the trees and the diff of the second one. I check them, and Dinis is asked once, for that head. The old head 5af9b6d is no longer to be pushed.
